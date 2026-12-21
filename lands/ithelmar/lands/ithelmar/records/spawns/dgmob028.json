@@ -1,0 +1,9 @@
+{
+  "id": "dgmob028",
+  "creature": "cswickb1",
+  "at": [15466.0, 152.0, 18984.0],
+  "yaw": 150.0,
+  "levels": [9, 9],
+  "respawn": 240.0,
+  "wander": 6.0
+}

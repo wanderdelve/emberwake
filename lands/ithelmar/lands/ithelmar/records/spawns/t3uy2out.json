@@ -1,0 +1,13 @@
+{
+  "id": "t3uy2out",
+  "creature": "nheel001",
+  "at": [8690.0, null, 23634.0],
+  "yaw": 330.0,
+  "levels": [5, 5],
+  "respawn": 300,
+  "spawnArea": "spwnnkdi",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-16T19:42:42Z"
+  }
+}

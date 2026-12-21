@@ -1,0 +1,10 @@
+{
+  "id": "plmob107",
+  "creature": "amohunt1",
+  "at": [6839.6, null, 18176.9],
+  "yaw": 95,
+  "levels": [10, 10],
+  "respawn": 300,
+  "wander": 8,
+  "spawnArea": "spwnqg01"
+}

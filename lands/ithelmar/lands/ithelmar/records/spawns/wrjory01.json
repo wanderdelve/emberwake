@@ -1,0 +1,18 @@
+{
+  "id": "wrjory01",
+  "npc": "nhfisher",
+  "name": "Tam Fenn",
+  "title": "Fisherman",
+  "dialogue": "wrjory01",
+  "vendor": {
+    "sells": ["stock-gameplay:fishing-pole", "stock-gameplay:fishing/sturdy-fishing-pole", "stock-gameplay:fishing/painted-spoon", "stock-gameplay:fishing/feathered-spinner", "stock-gameplay:fishing/glow-lure", "stock-gameplay:fishing/deepwater-lure"]
+  },
+  "trains": {
+    "profession": "fishing",
+    "upTo": "Journeyman"
+  },
+  "at": [6660, null, 21600],
+  "yaw": 90,
+  "levels": [8, 8],
+  "respawn": 300
+}

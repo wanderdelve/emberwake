@@ -1,0 +1,56 @@
+{
+  "id": "ddmate01",
+  "name": "The Drowned Mate",
+  "family": "skeletons",
+  "creatureType": "undead",
+  "look": {
+    "body": "skeleton",
+    "loadouts": [
+      {
+        "weapon": "sword",
+        "weaponStyle": "crude",
+        "offhand": "shield",
+        "offhandStyle": "crude",
+        "armor": {
+          "chest": {
+            "type": "chain",
+            "style": "tattered"
+          },
+          "shoulders": {
+            "type": "chain",
+            "style": "tattered"
+          }
+        }
+      },
+      {
+        "weapon": "greatsword",
+        "weaponStyle": "crude",
+        "armor": {
+          "chest": {
+            "type": "chain",
+            "style": "tattered"
+          },
+          "shoulders": {
+            "type": "chain",
+            "style": "tattered"
+          }
+        }
+      }
+    ]
+  },
+  "reaction": "hostile",
+  "levels": [10, 10],
+  "attack": {
+    "speed": 2.2
+  },
+  "abilities": ["stock-gameplay:undead/touch"],
+  "tags": ["melee"],
+  "health": 1.8,
+  "damage": 1.1,
+  "armor": 1.3,
+  "resists": {
+    "shadow": 25,
+    "holy": -25
+  },
+  "notes": "Lives in: the old fishers' graves north-west of Wrackholm. The Old Wreck's mate, still giving the crew their orders."
+}

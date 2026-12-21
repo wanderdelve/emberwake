@@ -1,0 +1,9 @@
+{
+  "id": "plmob168",
+  "creature": "stock-gameplay:kobold-geomancer",
+  "at": [12938.0, null, 20073.8],
+  "yaw": 183,
+  "levels": [6, 7],
+  "respawn": 300,
+  "spawnArea": "spwnyaie"
+}

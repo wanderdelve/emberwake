@@ -1,0 +1,10 @@
+{
+  "id": "plmob093",
+  "creature": "stock-gameplay:zombie",
+  "at": [6941.7, null, 20787.5],
+  "yaw": 82,
+  "levels": [9, 9],
+  "respawn": 300,
+  "wander": 8,
+  "spawnArea": "spwnqf01"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "wdmob112",
+  "creature": "stock-gameplay:bandit-archer",
+  "at": [9613.4, null, 19774.5],
+  "yaw": 284,
+  "levels": [8, 8],
+  "respawn": 300,
+  "wander": 10
+}

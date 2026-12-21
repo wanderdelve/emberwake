@@ -1,0 +1,14 @@
+{
+  "id": "bftilda1",
+  "npc": "nhtownfk",
+  "name": "Tilda Brack",
+  "title": "General Goods",
+  "vendor": {
+    "sells": ["stock-gameplay:cloth-pouch", "stock-gameplay:canvas-satchel", "stock-gameplay:travelers-haversack", "stock-gameplay:well-water", "stock-gameplay:mint-tea", "stock-gameplay:honeyed-milk", "stock-gameplay:mountain-cider", "stock-gameplay:berry-cordial", "stock-gameplay:pear-nectar", "stock-gameplay:glacier-water", "stock-gameplay:mining-pick", "stock-gameplay:skinning-knife", "stock-gameplay:smithing-hammer", "stock-gameplay:fishing-pole", "stock-gameplay:coarse-thread", "stock-gameplay:fine-thread", "stock-gameplay:silken-thread", "stock-gameplay:heavy-silken-thread", "stock-gameplay:glass-vial", "stock-gameplay:leaded-vial", "stock-gameplay:crystal-vial", "stock-gameplay:mild-spices", "stock-gameplay:hot-spices", "stock-gameplay:salt", "stock-gameplay:flour", "stock-gameplay:cooking-oil", "stock-gameplay:enchanting-vellum", "stock-gameplay:copper-rod", "stock-gameplay:coal", "stock-gameplay:merchants-pack"]
+  },
+  "at": [8196.5, 8.4, 23778.5],
+  "yaw": 225,
+  "levels": [9, 9],
+  "respawn": 300,
+  "dialogue": "bftilda1"
+}

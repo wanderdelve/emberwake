@@ -1,0 +1,11 @@
+{
+  "slug": "the-sea-cave",
+  "hewn": false,
+  "box": [6240, 16, 22004, 6736, 60, 22440],
+  "theme": "stock-grounds:jagged",
+  "score": "stock-audio:drowned-shore",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-17T14:38:14Z"
+  }
+}

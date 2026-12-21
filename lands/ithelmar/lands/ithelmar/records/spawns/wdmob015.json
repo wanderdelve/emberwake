@@ -1,0 +1,9 @@
+{
+  "id": "wdmob015",
+  "creature": "stock-gameplay:bandit-raider",
+  "at": [9670.8, null, 18587.0],
+  "yaw": 4,
+  "levels": [8, 8],
+  "respawn": 300,
+  "wander": 10
+}

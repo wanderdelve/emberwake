@@ -1,0 +1,34 @@
+{
+  "id": "wrgrave1",
+  "zone": "3e5710y9",
+  "hub": "ytkenc47",
+  "name": "Not All of Them",
+  "level": 9,
+  "giver": "wrjory01",
+  "after": ["wrcorwn1"],
+  "text": {
+    "offer": "The beach is quiet. It is, I checked. But they're not gone, not all of them. Some of them walked up past the village, inland, to the old graves in the wood. My father's there. They're standing on him. I can't go. Please. Just, put them down. As many as you can.",
+    "summary": "Put down 6 zombies and 4 skeletal warriors at the old fishers' graves, in the wood north of Wrackholm.",
+    "waiting": "In the wood, up past the road end. You'll see the crosses. Then you'll see them.",
+    "done": "You did it? All right. All right. I'll go up tomorrow and set the markers straight. In daylight. There's one still giving orders, isn't there? I heard a whistle. Last night. I heard it. Ask Marra. She knows whose it is. She won't tell me."
+  },
+  "objectives": [
+    {
+      "id": "zombies",
+      "kill": "stock-gameplay:zombie",
+      "count": 6,
+      "area": "nhcaqf01",
+      "mapAreas": ["nhcaqf01"]
+    },
+    {
+      "id": "bones",
+      "kill": "stock-gameplay:skeleton-warrior",
+      "count": 4,
+      "area": "nhcaqf01",
+      "mapAreas": ["nhcaqf01"]
+    }
+  ],
+  "rewards": {
+    "xpScale": 0.5
+  }
+}

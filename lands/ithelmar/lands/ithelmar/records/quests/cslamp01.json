@@ -1,0 +1,180 @@
+{
+  "id": "cslamp01",
+  "zone": "3e5710y9",
+  "hub": "r322s8fi",
+  "name": "Oil and Iron",
+  "level": 7,
+  "giver": "clossie1",
+  "after": ["csdigs01"],
+  "text": {
+    "offer": "The crane's thirsty. Bearings want oil, the hook wants iron, and the kobolds have both, which is, hm, rude. The oil's ours, they took it. The iron's theirs, I suppose, they dug it. But they're using our barrows! So that's fair. Oil's in the big hall they sleep in, bottom hole. Ore's in the one above, top hole. Where was I? Five of each.",
+    "summary": "Take back 5 jugs of lamp oil from the lamp hall, in by the diggings' main mouth, and 5 sacks of iron ore from the ore hall, in by the upper mouth, for Ossie Wrenfield.",
+    "waiting": "Bottom hole, oil. Top hole, ore. Or was it... no, that's right.",
+    "done": "Oh, lovely! Look at that ore. Sorted by size! Somebody in there's got a tidy mind. I'd hire them, if they'd stop biting."
+  },
+  "objectives": [
+    {
+      "id": "oil",
+      "bring": "heartland/csoil001",
+      "count": 5,
+      "drops": [
+        {
+          "pool": "oil",
+          "chance": 1,
+          "time": 2
+        }
+      ],
+      "mapAreas": ["pool:oil"]
+    },
+    {
+      "id": "ore",
+      "bring": "heartland/csore001",
+      "count": 5,
+      "drops": [
+        {
+          "pool": "ore",
+          "chance": 1,
+          "time": 2
+        }
+      ],
+      "mapAreas": ["pool:ore"]
+    }
+  ],
+  "rewards": {
+    "choice": [
+      {
+        "item": "heartland/csgwr001"
+      },
+      {
+        "item": "heartland/csgwr002"
+      },
+      {
+        "item": "heartland/csgwr003"
+      }
+    ]
+  },
+  "objectPools": [
+    {
+      "id": "oil",
+      "type": "stock-objects:b0z2io9c",
+      "show": 6,
+      "spots": [
+        {
+          "at": [15240, 19122],
+          "yaw": 0.0,
+          "scale": 1,
+          "y": 156.0
+        },
+        {
+          "at": [15270, 19152],
+          "yaw": 1.3,
+          "scale": 1,
+          "y": 156.0
+        },
+        {
+          "at": [15290, 19118],
+          "yaw": 2.6,
+          "scale": 1,
+          "y": 156.0
+        },
+        {
+          "at": [15308, 19162],
+          "yaw": 3.9,
+          "scale": 1,
+          "y": 156.0
+        },
+        {
+          "at": [15318, 19090],
+          "yaw": 5.2,
+          "scale": 1,
+          "y": 154.8
+        },
+        {
+          "at": [15332, 19142],
+          "yaw": 0.2,
+          "scale": 1,
+          "y": 156.0
+        },
+        {
+          "at": [15258, 19090],
+          "yaw": 1.5,
+          "scale": 1,
+          "y": 156.0
+        },
+        {
+          "at": [15284, 19090],
+          "yaw": 2.8,
+          "scale": 1,
+          "y": 156.0
+        },
+        {
+          "at": [15292, 19160],
+          "yaw": 4.1,
+          "scale": 1,
+          "y": 156.0
+        }
+      ]
+    },
+    {
+      "id": "ore",
+      "type": "stock-objects:bvill006",
+      "show": 6,
+      "spots": [
+        {
+          "at": [15254, 18891],
+          "yaw": 0.0,
+          "scale": 1,
+          "y": 223.1
+        },
+        {
+          "at": [15274, 18957],
+          "yaw": 1.3,
+          "scale": 1,
+          "y": 212.4
+        },
+        {
+          "at": [15276, 18941],
+          "yaw": 2.6,
+          "scale": 1,
+          "y": 216.0
+        },
+        {
+          "at": [15320, 18885],
+          "yaw": 3.9,
+          "scale": 1,
+          "y": 216.0
+        },
+        {
+          "at": [15350, 18887],
+          "yaw": 5.2,
+          "scale": 1,
+          "y": 212.0
+        },
+        {
+          "at": [15262, 18877],
+          "yaw": 0.2,
+          "scale": 1,
+          "y": 224.0
+        },
+        {
+          "at": [15290, 18957],
+          "yaw": 1.5,
+          "scale": 1,
+          "y": 213.9
+        },
+        {
+          "at": [15336, 18895],
+          "yaw": 2.8,
+          "scale": 1,
+          "y": 215.1
+        },
+        {
+          "at": [15352, 18915],
+          "yaw": 4.1,
+          "scale": 1,
+          "y": 215.6
+        }
+      ]
+    }
+  ]
+}

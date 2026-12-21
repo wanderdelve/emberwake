@@ -1,0 +1,31 @@
+{
+  "id": "spwnqa01",
+  "area": "nhcaqa01",
+  "notes": "Robbers, the north road wood (camp cmpnroad)",
+  "spawns": [
+    {
+      "density": 4.0,
+      "respawn": 300,
+      "creature": "bdhedge1",
+      "levels": [9, 10]
+    },
+    {
+      "density": 7.9,
+      "respawn": 300,
+      "creature": "stock-gameplay:bandit-archer",
+      "levels": [9, 10]
+    },
+    {
+      "density": 5.9,
+      "respawn": 300,
+      "creature": "bdlook01",
+      "levels": [9, 10]
+    },
+    {
+      "density": 13.8,
+      "respawn": 300,
+      "creature": "stock-gameplay:bandit-raider",
+      "levels": [9, 10]
+    }
+  ]
+}

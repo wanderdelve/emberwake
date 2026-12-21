@@ -1,0 +1,9 @@
+{
+  "id": "wdmob033",
+  "creature": "stock-gameplay:kobold-slinger",
+  "at": [10392.8, null, 20797.4],
+  "yaw": 283,
+  "levels": [6, 6],
+  "respawn": 300,
+  "wander": 10
+}

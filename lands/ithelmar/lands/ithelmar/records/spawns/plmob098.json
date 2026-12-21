@@ -1,0 +1,10 @@
+{
+  "id": "plmob098",
+  "creature": "stock-gameplay:skeleton-archer",
+  "at": [6807.1, null, 20867.1],
+  "yaw": 149,
+  "levels": [9, 9],
+  "respawn": 300,
+  "wander": 8,
+  "spawnArea": "spwnqf01"
+}

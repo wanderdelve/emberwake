@@ -1,0 +1,10 @@
+{
+  "id": "plmob111",
+  "creature": "amospea1",
+  "at": [6724.5, null, 18267.3],
+  "yaw": 296,
+  "levels": [10, 10],
+  "respawn": 300,
+  "wander": 8,
+  "spawnArea": "spwnqg01"
+}

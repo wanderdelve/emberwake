@@ -1,0 +1,9 @@
+{
+  "id": "wdmob109",
+  "creature": "stock-gameplay:kobold-skulker",
+  "at": [12550.5, null, 22410.8],
+  "yaw": 109,
+  "levels": [6, 6],
+  "respawn": 300,
+  "wander": 10
+}

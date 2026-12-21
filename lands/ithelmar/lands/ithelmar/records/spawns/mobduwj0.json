@@ -1,0 +1,13 @@
+{
+  "id": "mobduwj0",
+  "creature": "nheel001",
+  "at": [8600.0, null, 23648.0],
+  "yaw": 127.0,
+  "levels": [5, 5],
+  "respawn": 300,
+  "spawnArea": "spwnnkdi",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-16T18:15:05Z"
+  }
+}

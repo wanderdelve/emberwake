@@ -1,0 +1,25 @@
+{
+  "id": "spwnrqm0",
+  "area": "areakmdp",
+  "notes": "Wildlife over the Eastern Hills",
+  "spawns": [
+    {
+      "density": 0.7,
+      "respawn": 300,
+      "creature": "stock-gameplay:wolf",
+      "levels": [9, 10]
+    },
+    {
+      "density": 1.0,
+      "respawn": 300,
+      "creature": "stock-gameplay:black-bear",
+      "levels": [9, 10]
+    },
+    {
+      "density": 1.0,
+      "respawn": 300,
+      "creature": "stock-gameplay:stag",
+      "levels": [9, 10]
+    }
+  ]
+}

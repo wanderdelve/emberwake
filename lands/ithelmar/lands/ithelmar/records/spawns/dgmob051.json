@@ -1,0 +1,10 @@
+{
+  "id": "dgmob051",
+  "creature": "cswickb1",
+  "at": [15508.0, 192.0, 19040.0],
+  "yaw": 345.0,
+  "levels": [9, 9],
+  "respawn": 240.0,
+  "wander": 12.0,
+  "pack": "dgpack34"
+}

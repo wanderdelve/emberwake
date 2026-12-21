@@ -1,0 +1,53 @@
+{
+  "id": "wrmate01",
+  "zone": "3e5710y9",
+  "hub": "ytkenc47",
+  "name": "The Mate's Whistle",
+  "level": 10,
+  "giver": "wrmarra1",
+  "after": ["wrgrave1"],
+  "text": {
+    "offer": "Corwin says he never raised that one. I believe him. He's a poor liar. It's the mate off the Old Wreck, and he's been calling his crew with a whistle since before I was born. The boy only woke them up enough to hear it. Take the whistle off him. They'll stop if nobody calls.",
+    "summary": "Defeat the Drowned Mate at the old fishers' graves, in the wood north of Wrackholm, and bring Marra his whistle.",
+    "waiting": "A bone whistle. He'll have it in his teeth, or where his teeth were.",
+    "done": "That's it. Cold, isn't it? I'll sew it in a net with a stone and drop it off the shelf, where it's deep. Corwin can row. Do him good to carry something heavy."
+  },
+  "objectives": [
+    {
+      "id": "whistle",
+      "bring": "heartland/wrwhis01",
+      "count": 1,
+      "drops": [
+        {
+          "creature": "ddmate01",
+          "chance": 1
+        }
+      ],
+      "mapAreas": [
+        [
+          [6910, 20856],
+          [6901, 20877],
+          [6880, 20886],
+          [6858, 20877],
+          [6850, 20856],
+          [6858, 20834],
+          [6880, 20826],
+          [6901, 20834]
+        ]
+      ]
+    }
+  ],
+  "rewards": {
+    "choice": [
+      {
+        "item": "heartland/wrmle001"
+      },
+      {
+        "item": "heartland/wrmle002"
+      },
+      {
+        "item": "heartland/wrmle003"
+      }
+    ]
+  }
+}

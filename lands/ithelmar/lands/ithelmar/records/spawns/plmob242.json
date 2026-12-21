@@ -1,0 +1,9 @@
+{
+  "id": "plmob242",
+  "creature": "stock-gameplay:hornet",
+  "at": [6446.8, null, 25170.4],
+  "yaw": 221,
+  "levels": [6, 6],
+  "respawn": 300,
+  "wander": 8
+}

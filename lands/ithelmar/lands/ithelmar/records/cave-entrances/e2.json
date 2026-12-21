@@ -1,0 +1,24 @@
+{
+  "mouth": [15190.0, 237.0, 18886.0],
+  "yaw": 90.0,
+  "width": 24.0,
+  "length": 64,
+  "style": "natural",
+  "slope": "down",
+  "net": "the-diggings",
+  "id": "e2",
+  "carved": {
+    "mouth": [15190.0, 237.0, 18886.0],
+    "yaw": 90.0,
+    "width": 24.0,
+    "length": 64,
+    "style": "natural",
+    "slope": "down",
+    "net": "the-diggings",
+    "id": "e2"
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-16T20:15:36Z"
+  }
+}

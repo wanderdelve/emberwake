@@ -1,0 +1,13 @@
+{
+  "id": "mob42ou0",
+  "creature": "nhfry001",
+  "at": [14716.0, null, 22942.0],
+  "yaw": 88.0,
+  "levels": [3, 3],
+  "respawn": 300,
+  "spawnArea": "spwn3ppi",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-16T18:13:48Z"
+  }
+}

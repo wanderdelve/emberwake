@@ -1,0 +1,13 @@
+{
+  "id": "6wkycyga",
+  "creature": "csdigr01",
+  "at": [14843.8, null, 19061.3],
+  "yaw": 352.0,
+  "levels": [6, 7],
+  "respawn": 240.0,
+  "spawnArea": "spwnysth",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-16T19:39:02Z"
+  }
+}

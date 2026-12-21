@@ -1,0 +1,18 @@
+{
+  "id": "clossie1",
+  "npc": "nhlogger",
+  "name": "Ossie Wrenfield",
+  "title": "Sawwright",
+  "dialogue": "clossie1",
+  "vendor": {
+    "sells": ["stock-gameplay:spanner", "stock-gameplay:smithing-hammer", "stock-gameplay:coarse-thread", "stock-gameplay:coal"]
+  },
+  "trains": {
+    "profession": "engineering",
+    "upTo": "Journeyman"
+  },
+  "at": [14130, null, 19080],
+  "yaw": 300,
+  "levels": [10, 10],
+  "respawn": 300
+}

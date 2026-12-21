@@ -1,0 +1,8 @@
+{
+  "name": "Slade's wood camp",
+  "zone": "3e5710y9",
+  "levels": "9-10",
+  "why": "Slade's biggest camp on the plain, where what the band takes from the grain road is kept.",
+  "quests": ["thstore1", "thquart2"],
+  "scene": "A big tent with stacked crates and loot round a fire, and three smaller fires in the trees round it."
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Captain Gullet",
+  "summary": "The song needs its ending, and the ending is a hat.",
+  "objectives": "Defeat Captain Gullet and take his hat.",
+  "why": "The pirates' end, told as a song instead of a report.",
+  "level": "10",
+  "areas": ["the north stream's mouth"],
+  "giver": "Arnbjorn the skald",
+  "handIn": "Arnbjorn the skald",
+  "chain": "pirates",
+  "after": ["ngflags1"],
+  "zone": "3e5710y9"
+}

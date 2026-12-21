@@ -1,0 +1,13 @@
+{
+  "name": "Grey candles",
+  "summary": "With the Glowmother dead, the Wickfather's own diggers come up from below.",
+  "objectives": "Kill 8 wickbearers on the back ramp and the upper ways.",
+  "why": "The digging hasn't stopped.",
+  "level": "9",
+  "areas": ["the kobold diggings"],
+  "giver": "Foreman Gus Tarrant",
+  "handIn": "Foreman Gus Tarrant",
+  "chain": "glowdiggers",
+  "after": ["csglowm1"],
+  "zone": "3e5710y9"
+}

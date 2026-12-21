@@ -1,0 +1,9 @@
+{
+  "id": "brmob08",
+  "creature": "stock-gameplay:kobold-runt",
+  "at": [15127.5, 44.0, 21638.5],
+  "yaw": 188,
+  "levels": [3, 3],
+  "respawn": 300,
+  "wander": 4
+}

@@ -1,0 +1,25 @@
+{
+  "id": "spwnspyt",
+  "area": "nhca000a",
+  "notes": "Grey-coat robbers (camp mvipq1s8)",
+  "spawns": [
+    {
+      "density": 16,
+      "respawn": 300,
+      "creature": "stock-gameplay:bandit-raider",
+      "levels": [6, 7]
+    },
+    {
+      "density": 9.6,
+      "respawn": 300,
+      "creature": "stock-gameplay:bandit-archer",
+      "levels": [6, 7]
+    },
+    {
+      "density": 6.4,
+      "respawn": 300,
+      "creature": "stock-gameplay:bandit-thief",
+      "levels": [6, 7]
+    }
+  ]
+}

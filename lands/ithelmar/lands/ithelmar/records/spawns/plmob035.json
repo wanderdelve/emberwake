@@ -1,0 +1,10 @@
+{
+  "id": "plmob035",
+  "creature": "bdlook01",
+  "at": [9950.1, null, 19601.3],
+  "yaw": 179,
+  "levels": [9, 9],
+  "respawn": 300,
+  "wander": 8,
+  "spawnArea": "spwnqb01"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "hxdunst1",
+  "npc": "nhfarmer",
+  "name": "Dunstan Cobb",
+  "title": "Wheelwright",
+  "vendor": {
+    "sells": ["stock-gameplay:cloth-pouch", "stock-gameplay:canvas-satchel", "stock-gameplay:travelers-haversack", "stock-gameplay:well-water", "stock-gameplay:mint-tea", "stock-gameplay:honeyed-milk", "stock-gameplay:mountain-cider", "stock-gameplay:berry-cordial", "stock-gameplay:pear-nectar", "stock-gameplay:glacier-water", "stock-gameplay:mining-pick", "stock-gameplay:skinning-knife", "stock-gameplay:smithing-hammer", "stock-gameplay:fishing-pole", "stock-gameplay:coarse-thread", "stock-gameplay:fine-thread", "stock-gameplay:silken-thread", "stock-gameplay:heavy-silken-thread", "stock-gameplay:glass-vial", "stock-gameplay:leaded-vial", "stock-gameplay:crystal-vial", "stock-gameplay:mild-spices", "stock-gameplay:hot-spices", "stock-gameplay:salt", "stock-gameplay:flour", "stock-gameplay:cooking-oil", "stock-gameplay:enchanting-vellum", "stock-gameplay:copper-rod", "stock-gameplay:coal"],
+    "repairs": true
+  },
+  "at": [10525.7, null, 21225.7],
+  "yaw": 135,
+  "levels": [7, 7],
+  "respawn": 300,
+  "dialogue": "hxdunst1"
+}

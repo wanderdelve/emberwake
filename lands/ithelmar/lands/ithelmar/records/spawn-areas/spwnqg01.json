@@ -1,0 +1,31 @@
+{
+  "id": "spwnqg01",
+  "area": "nhcaqg01",
+  "notes": "Amphen pirates, the stream mouth (camp cmpamph1)",
+  "spawns": [
+    {
+      "density": 2.8,
+      "respawn": 300,
+      "creature": "amochie1",
+      "levels": [10, 10]
+    },
+    {
+      "density": 8.5,
+      "respawn": 300,
+      "creature": "amotide1",
+      "levels": [9, 10]
+    },
+    {
+      "density": 25.5,
+      "respawn": 300,
+      "creature": "amohunt1",
+      "levels": [9, 10]
+    },
+    {
+      "density": 19.8,
+      "respawn": 300,
+      "creature": "amospea1",
+      "levels": [9, 10]
+    }
+  ]
+}

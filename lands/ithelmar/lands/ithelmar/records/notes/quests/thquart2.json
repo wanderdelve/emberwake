@@ -1,0 +1,13 @@
+{
+  "name": "The Other Quartermaster",
+  "summary": "Somebody keeps Slade's stores as carefully as Rafe keeps the garrison's.",
+  "objectives": "Beat Slade's Quartermaster, take his key and open his strongbox.",
+  "why": "Puts a face on the robbers' biggest camp, and shows who really paid for it.",
+  "level": "10",
+  "areas": ["Slade's wood camp"],
+  "giver": "Rafe Saddler",
+  "handIn": "Rafe Saddler",
+  "chain": "stores",
+  "after": ["thstore1"],
+  "zone": "3e5710y9"
+}

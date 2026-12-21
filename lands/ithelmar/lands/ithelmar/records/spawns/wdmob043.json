@@ -1,0 +1,9 @@
+{
+  "id": "wdmob043",
+  "creature": "bdhedge1",
+  "at": [9522.1, null, 19237.4],
+  "yaw": 348,
+  "levels": [7, 7],
+  "respawn": 300,
+  "wander": 10
+}

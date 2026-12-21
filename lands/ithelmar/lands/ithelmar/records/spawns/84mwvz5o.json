@@ -1,0 +1,13 @@
+{
+  "id": "84mwvz5o",
+  "creature": "hcrat001",
+  "at": [10845.9, null, 21215.4],
+  "yaw": 355.0,
+  "levels": [4, 4],
+  "respawn": 120.0,
+  "spawnArea": "spwnxcla",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-16T19:42:34Z"
+  }
+}

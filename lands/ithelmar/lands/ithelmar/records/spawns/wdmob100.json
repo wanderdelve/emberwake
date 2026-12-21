@@ -1,0 +1,9 @@
+{
+  "id": "wdmob100",
+  "creature": "stock-gameplay:bandit-thief",
+  "at": [7643.4, null, 21444.9],
+  "yaw": 249,
+  "levels": [6, 6],
+  "respawn": 300,
+  "wander": 10
+}

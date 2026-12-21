@@ -1,0 +1,72 @@
+{
+  "id": "thquart2",
+  "zone": "3e5710y9",
+  "hub": "d908slex",
+  "name": "The Other Quartermaster",
+  "level": 10,
+  "giver": "thrafe01",
+  "after": ["thstore1"],
+  "text": {
+    "offer": "Asked about. Slade has a quartermaster. Keeps his stores. Keeps his books. Keeps a strongbox, locked, by the big tent. Garrison never owned a strongbox, so it isn't ours in there. It's somebody's. Beat him. Take the key. See whose.",
+    "summary": "Defeat Slade's Quartermaster at the camp in the wood west of the grain road, take his key, and open the strongbox near the big tent.",
+    "waiting": "Big tent. Key first. Then the box.",
+    "done": "Purses. Names on them. Cobb. Rusk. Hallam. More. That's farm money. Put by for the tithe, I'd say, and lifted off the road. Not stores, then. Not mine to count. Still. Count it twice."
+  },
+  "objectives": [
+    {
+      "id": "key",
+      "bring": "heartland/thkeyb01",
+      "count": 1,
+      "drops": [
+        {
+          "creature": "bdquart1",
+          "chance": 1
+        }
+      ],
+      "mapAreas": [
+        [
+          [9893, 19502],
+          [9884, 19524],
+          [9863, 19532],
+          [9842, 19524],
+          [9833, 19502],
+          [9842, 19481],
+          [9863, 19472],
+          [9884, 19481]
+        ]
+      ]
+    },
+    {
+      "id": "box",
+      "use": "objslbox",
+      "time": 3,
+      "text": "The strongbox opened",
+      "doneText": "The key turns. Inside are a dozen small purses, tied shut, each with a farm's name inked on it.",
+      "mapAreas": [
+        [
+          [9905, 19486],
+          [9899, 19500],
+          [9885, 19506],
+          [9871, 19500],
+          [9865, 19486],
+          [9871, 19472],
+          [9885, 19466],
+          [9899, 19472]
+        ]
+      ]
+    }
+  ],
+  "rewards": {
+    "choice": [
+      {
+        "item": "heartland/thqha001"
+      },
+      {
+        "item": "heartland/thqha002"
+      },
+      {
+        "item": "heartland/thqha003"
+      }
+    ]
+  }
+}

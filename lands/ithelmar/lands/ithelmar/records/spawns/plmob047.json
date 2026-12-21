@@ -1,0 +1,9 @@
+{
+  "id": "plmob047",
+  "creature": "stock-gameplay:bandit-thief",
+  "at": [8219.2, null, 20912.1],
+  "yaw": 4,
+  "levels": [7, 7],
+  "respawn": 300,
+  "wander": 8
+}

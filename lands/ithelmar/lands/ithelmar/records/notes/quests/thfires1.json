@@ -1,0 +1,12 @@
+{
+  "name": "Signal Fires",
+  "summary": "The robbers signal each other when a wagon leaves.",
+  "objectives": "Put out 3 signal fires in the north road wood.",
+  "why": "Shows how Slade's band always knows when a wagon is coming.",
+  "level": "10",
+  "areas": ["the north road wood"],
+  "giver": "Captain Wystan Hale",
+  "handIn": "Captain Wystan Hale",
+  "chain": "stores",
+  "zone": "3e5710y9"
+}

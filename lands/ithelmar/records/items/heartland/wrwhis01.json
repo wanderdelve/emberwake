@@ -1,0 +1,9 @@
+{
+  "id": "wrwhis01",
+  "name": "The Mate's Whistle",
+  "icon": "broken-bone",
+  "quality": "common",
+  "itemLevel": 50,
+  "kind": "quest",
+  "description": "A ship's whistle cut from bone, green with weed. It's cold, and it stays cold."
+}

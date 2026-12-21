@@ -1,0 +1,12 @@
+{
+  "id": "cswat001",
+  "npc": "nhlogger",
+  "name": "Wat Sorrel",
+  "title": "Logger",
+  "lean": "masculine",
+  "dialogue": "cswat001",
+  "at": [15285.0, 160.0, 19010.0],
+  "yaw": 60.0,
+  "levels": [8, 8],
+  "respawn": 300
+}

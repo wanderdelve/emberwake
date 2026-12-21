@@ -1,0 +1,14 @@
+{
+  "id": "csgha001",
+  "name": "Tallow-proof Gloves",
+  "icon": "gloves",
+  "quality": "uncommon",
+  "itemLevel": 45,
+  "requiredLevel": 8,
+  "slot": "hands",
+  "stats": {
+    "primary": 1,
+    "stamina": 1
+  },
+  "armorType": "cloth"
+}

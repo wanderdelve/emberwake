@@ -1,0 +1,8 @@
+{
+  "name": "Amphen pirates, the stream mouth",
+  "zone": "3e5710y9",
+  "levels": "9-10",
+  "why": "Captain Gullet's main camp, where the pirates land what they take.",
+  "quests": ["ngale001", "ngflags1", "nggull01"],
+  "scene": "Reed huts and fish racks round a totem, with a beached boat, barrels and a chest of stolen goods by the water."
+}

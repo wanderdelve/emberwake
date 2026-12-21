@@ -1,0 +1,13 @@
+{
+  "id": "spwnjg2q",
+  "area": "areanmv1",
+  "notes": "Wildlife over the Knoll",
+  "spawns": [
+    {
+      "density": 1.0,
+      "respawn": 300,
+      "creature": "stock-gameplay:stag",
+      "levels": [7, 8]
+    }
+  ]
+}

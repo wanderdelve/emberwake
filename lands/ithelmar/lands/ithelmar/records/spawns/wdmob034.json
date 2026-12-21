@@ -1,0 +1,9 @@
+{
+  "id": "wdmob034",
+  "creature": "stock-gameplay:zombie",
+  "at": [6736.2, null, 20558.3],
+  "yaw": 274,
+  "levels": [7, 7],
+  "respawn": 300,
+  "wander": 10
+}

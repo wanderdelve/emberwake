@@ -1,0 +1,14 @@
+{
+  "id": "ngflf001",
+  "name": "Stream-mouth Slippers",
+  "icon": "boots",
+  "quality": "uncommon",
+  "itemLevel": 55,
+  "requiredLevel": 10,
+  "slot": "feet",
+  "stats": {
+    "primary": 1,
+    "stamina": 1
+  },
+  "armorType": "cloth"
+}

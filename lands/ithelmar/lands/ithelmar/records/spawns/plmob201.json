@@ -1,0 +1,9 @@
+{
+  "id": "plmob201",
+  "creature": "stock-gameplay:bandit-raider",
+  "at": [12887.7, null, 18661.1],
+  "yaw": 27,
+  "levels": [9, 10],
+  "respawn": 300,
+  "spawnArea": "spwnxp3w"
+}

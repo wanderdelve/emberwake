@@ -1,0 +1,37 @@
+{
+  "id": "spwnuu3q",
+  "area": "nhca000s",
+  "notes": "Kobolds, loggers' valley southwest (camp uf2y8mwx)",
+  "spawns": [
+    {
+      "density": 22.0,
+      "respawn": 300,
+      "creature": "stock-gameplay:kobold-spearman",
+      "levels": [6, 7]
+    },
+    {
+      "density": 22.0,
+      "respawn": 300,
+      "creature": "stock-gameplay:kobold-slinger",
+      "levels": [6, 7]
+    },
+    {
+      "density": 14.6,
+      "respawn": 300,
+      "creature": "stock-gameplay:kobold-geomancer",
+      "levels": [6, 7]
+    },
+    {
+      "density": 7.3,
+      "respawn": 300,
+      "creature": "stock-gameplay:kobold-skulker",
+      "levels": [6, 7]
+    },
+    {
+      "density": 7.3,
+      "respawn": 300,
+      "creature": "stock-gameplay:kobold-runt",
+      "levels": [6, 6]
+    }
+  ]
+}

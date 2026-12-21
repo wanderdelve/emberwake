@@ -1,0 +1,52 @@
+{
+  "id": "hxcand01",
+  "zone": "3e5710y9",
+  "hub": "aesl88uw",
+  "name": "Dark Evenings",
+  "level": 6,
+  "giver": "hxama001",
+  "text": {
+    "offer": "Can you see your supper? No? Do you know why? Candles! Every one in the house, gone, and the Cobbs' too, and who eats candles? Kobolds, that's who. There's a nest of them in the wood north-west of here. Would you fetch some back? Would 8 be too many?",
+    "summary": "Take 8 stolen candles back from the kobolds in the wood north-west of Hallam's cross.",
+    "waiting": "Did you find the wood? Did you see any light in it? That'll be my candles, won't it?",
+    "done": "Are those teeth marks? Never mind. Sit by this one. Isn't that better? Now, did you happen to see a lamp? Brass, with a hook?"
+  },
+  "objectives": [
+    {
+      "id": "candles",
+      "bring": "heartland/hxcand01",
+      "count": 8,
+      "drops": [
+        {
+          "creature": "stock-gameplay:kobold-runt",
+          "area": "nhcaqd01",
+          "chance": 0.6
+        },
+        {
+          "creature": "stock-gameplay:kobold-spearman",
+          "area": "nhcaqd01",
+          "chance": 0.6
+        },
+        {
+          "creature": "stock-gameplay:kobold-slinger",
+          "area": "nhcaqd01",
+          "chance": 0.6
+        },
+        {
+          "creature": "stock-gameplay:kobold-geomancer",
+          "area": "nhcaqd01",
+          "chance": 0.6
+        },
+        {
+          "creature": "stock-gameplay:kobold-skulker",
+          "area": "nhcaqd01",
+          "chance": 0.6
+        }
+      ],
+      "mapAreas": ["nhcaqd01"]
+    }
+  ],
+  "rewards": {
+    "xpScale": 0.5
+  }
+}

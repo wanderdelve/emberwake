@@ -1,0 +1,14 @@
+{
+  "id": "csgwr001",
+  "name": "Lamplighter's Cuffs",
+  "icon": "bracer",
+  "quality": "uncommon",
+  "itemLevel": 40,
+  "requiredLevel": 7,
+  "slot": "wrists",
+  "stats": {
+    "primary": 1,
+    "stamina": 1
+  },
+  "armorType": "cloth"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "ngflags1",
+  "zone": "3e5710y9",
+  "hub": "fx4u6pd9",
+  "name": "Red Flags",
+  "level": 10,
+  "giver": "nharnbj1",
+  "text": {
+    "offer": "A red flag on a grey shore, and frogs in stolen coats beneath it. That's a verse already, and I don't like how it ends. They row in from the isles in the south, and they've stopped bothering to row home. Go and shorten the crew, wanderer. 8 of the blades, and 5 who throw.",
+    "summary": "Kill 8 Amphen Pirates and 5 Amphen Harpooners at the camp by the north stream's mouth, west of Northgate.",
+    "waiting": "Where the stream gives up and lets the sea have it. Mind the harpoons. They rhyme with nothing.",
+    "done": "Thirteen fewer. \"The tide came in with many hands, and went out with a few.\" Rough, but true. Their captain will want a word with you now, I think."
+  },
+  "objectives": [
+    {
+      "id": "pirates",
+      "kill": "amohunt1",
+      "count": 8,
+      "area": "nhcaqg01",
+      "mapAreas": ["nhcaqg01"]
+    },
+    {
+      "id": "harpoons",
+      "kill": "amospea1",
+      "count": 5,
+      "area": "nhcaqg01",
+      "mapAreas": ["nhcaqg01"]
+    }
+  ],
+  "rewards": {
+    "choice": [
+      {
+        "item": "heartland/ngflf001"
+      },
+      {
+        "item": "heartland/ngflf002"
+      },
+      {
+        "item": "heartland/ngflf003"
+      }
+    ]
+  }
+}

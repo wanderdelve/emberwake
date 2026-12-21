@@ -1,0 +1,14 @@
+{
+  "id": "thqha003",
+  "name": "Quartermaster's Gauntlets",
+  "icon": "gauntlet",
+  "quality": "uncommon",
+  "itemLevel": 55,
+  "requiredLevel": 10,
+  "slot": "hands",
+  "stats": {
+    "primary": 1,
+    "stamina": 1
+  },
+  "armorType": "plate"
+}

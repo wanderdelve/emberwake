@@ -1,0 +1,10 @@
+{
+  "id": "plmob063",
+  "creature": "stock-gameplay:kobold-slinger",
+  "at": [9889.3, null, 20797.0],
+  "yaw": 305,
+  "levels": [6, 6],
+  "respawn": 300,
+  "wander": 8,
+  "spawnArea": "spwnqd01"
+}

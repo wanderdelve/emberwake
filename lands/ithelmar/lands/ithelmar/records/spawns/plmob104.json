@@ -1,0 +1,9 @@
+{
+  "id": "plmob104",
+  "creature": "amochie1",
+  "at": [6793.2, null, 18211.7],
+  "yaw": 8,
+  "levels": [10, 10],
+  "respawn": 300,
+  "spawnArea": "spwnqg01"
+}

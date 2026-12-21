@@ -1,0 +1,10 @@
+{
+  "id": "plmob096",
+  "creature": "stock-gameplay:skeleton-mage",
+  "at": [6889.1, null, 20777.4],
+  "yaw": 134,
+  "levels": [9, 9],
+  "respawn": 300,
+  "wander": 8,
+  "spawnArea": "spwnqf01"
+}

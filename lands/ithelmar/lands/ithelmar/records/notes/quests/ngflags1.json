@@ -1,0 +1,12 @@
+{
+  "name": "Red Flags",
+  "summary": "Pirates have settled in at the stream's mouth.",
+  "objectives": "Kill 8 pirates and 5 harpooners at their main camp.",
+  "why": "Makes the shore near Northgate worth the walk, and opens the captain.",
+  "level": "10",
+  "areas": ["the north stream's mouth"],
+  "giver": "Arnbjorn the skald",
+  "handIn": "Arnbjorn the skald",
+  "chain": "pirates",
+  "zone": "3e5710y9"
+}

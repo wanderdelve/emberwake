@@ -1,0 +1,13 @@
+{
+  "id": "yz37fbtu",
+  "creature": "hcrat001",
+  "at": [10856.4, null, 21136.4],
+  "yaw": 212.0,
+  "levels": [4, 4],
+  "respawn": 120.0,
+  "spawnArea": "spwnxcla",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-16T19:42:34Z"
+  }
+}

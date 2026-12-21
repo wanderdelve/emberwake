@@ -1,0 +1,14 @@
+{
+  "id": "hxlwa001",
+  "name": "Lamplit Sash",
+  "icon": "belt-buckles",
+  "quality": "uncommon",
+  "itemLevel": 40,
+  "requiredLevel": 7,
+  "slot": "waist",
+  "stats": {
+    "primary": 1,
+    "stamina": 1
+  },
+  "armorType": "cloth"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "amospea1",
+  "name": "Amphen Harpooner",
+  "family": "amphen",
+  "creatureType": "humanoid",
+  "look": {
+    "body": "amphen",
+    "loadouts": [
+      {
+        "weapon": "thrown",
+        "weaponStyle": "crude",
+        "armor": {
+          "chest": {
+            "type": "leather",
+            "style": "tattered"
+          },
+          "hands": {
+            "type": "leather",
+            "style": "tattered"
+          }
+        }
+      }
+    ]
+  },
+  "reaction": "hostile",
+  "levels": [5, 10],
+  "attack": {
+    "speed": 2.5,
+    "range": 90
+  },
+  "abilities": ["stock-gameplay:ranged/throw"],
+  "tags": ["archer"],
+  "armor": 0.92,
+  "notes": "Lives in: Captain Gullet's camps on the heartland's shores. Throws a harpoon at anyone who comes near the boats."
+}

@@ -1,0 +1,9 @@
+{
+  "id": "wdmob081",
+  "creature": "stock-gameplay:kobold-geomancer",
+  "at": [9650.0, null, 20865.7],
+  "yaw": 69,
+  "levels": [6, 6],
+  "respawn": 300,
+  "wander": 10
+}

@@ -1,0 +1,9 @@
+{
+  "id": "thpurs01",
+  "name": "The Farmers' Savings",
+  "icon": "swap-bag",
+  "quality": "common",
+  "itemLevel": 50,
+  "kind": "quest",
+  "description": "A dozen tied purses. Each has a farm's name inked on it."
+}

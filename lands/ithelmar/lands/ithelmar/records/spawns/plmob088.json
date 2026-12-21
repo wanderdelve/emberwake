@@ -1,0 +1,9 @@
+{
+  "id": "plmob088",
+  "creature": "ddmate01",
+  "at": [6879.6, null, 20855.7],
+  "yaw": 87,
+  "levels": [10, 10],
+  "respawn": 300,
+  "spawnArea": "spwnqf01"
+}

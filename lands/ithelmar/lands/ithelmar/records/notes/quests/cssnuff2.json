@@ -1,0 +1,13 @@
+{
+  "name": "Overseer Snuff",
+  "summary": "The Wickfather's overseer keeps the kobolds digging down.",
+  "objectives": "Kill Overseer Snuff at the head of the ramp and bring back his candle.",
+  "why": "The Glowmother only wanted the glass. Snuff has them digging toward what sings below.",
+  "level": "10",
+  "areas": ["the kobold diggings"],
+  "giver": "Foreman Gus Tarrant",
+  "handIn": "Foreman Gus Tarrant",
+  "chain": "glowdiggers",
+  "after": ["cswickb1"],
+  "zone": "3e5710y9"
+}

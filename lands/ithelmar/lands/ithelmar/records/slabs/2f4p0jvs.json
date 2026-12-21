@@ -1,0 +1,18 @@
+{
+  "at": [14251.72, 79.0, 25854.94],
+  "turn": [22.5, 0, 0],
+  "outline": [
+    [0, 0],
+    [9, 0],
+    [9, 32],
+    [0, 32]
+  ],
+  "thickness": 2,
+  "surface": "cobblestone",
+  "id": "2f4p0jvs",
+  "template": "stock-objects:bstru097",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-16T18:53:30Z"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "spwnxcla",
+  "points": [
+    [10838.0, 21118.0],
+    [10932.0, 21118.0],
+    [10932.0, 21236.0],
+    [10838.0, 21236.0]
+  ],
+  "spawns": [
+    {
+      "creature": "hcrat001",
+      "density": 236.0,
+      "levels": [4, 4],
+      "respawn": 120.0
+    }
+  ],
+  "notes": "Barn rats (camp 3fhl1u5w)",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-16T19:42:34Z"
+  }
+}

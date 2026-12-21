@@ -1,0 +1,9 @@
+{
+  "id": "cssupp01",
+  "name": "Wat's Supper",
+  "icon": "hot-meal",
+  "quality": "common",
+  "itemLevel": 35,
+  "kind": "quest",
+  "description": "Barley stew in a lidded tin, wrapped in a scarf to keep it hot."
+}

@@ -1,0 +1,9 @@
+{
+  "id": "nghat001",
+  "name": "Captain Gullet's Hat",
+  "icon": "hood",
+  "quality": "common",
+  "itemLevel": 50,
+  "kind": "quest",
+  "description": "A wide, wet hat with a red band. It was never made for a head that shape."
+}

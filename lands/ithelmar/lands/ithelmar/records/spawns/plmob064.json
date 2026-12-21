@@ -1,0 +1,10 @@
+{
+  "id": "plmob064",
+  "creature": "stock-gameplay:kobold-runt",
+  "at": [9868.1, null, 20707.4],
+  "yaw": 24,
+  "levels": [5, 5],
+  "respawn": 300,
+  "wander": 8,
+  "spawnArea": "spwnqd01"
+}

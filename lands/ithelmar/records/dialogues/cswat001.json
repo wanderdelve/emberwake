@@ -1,0 +1,62 @@
+{
+  "id": "cswat001",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "Shh! Down! They can't count past the crates, and I'd like to keep it that way.",
+      "choices": [
+        {
+          "text": "How did you end up here?",
+          "next": "how"
+        },
+        {
+          "text": "What are they keeping in here?",
+          "next": "stores"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "how": {
+      "text": "Came in after my axe. Got my axe. Then there were nine of them between me and the door, so I sat down behind a barrel to think. That was two days ago.",
+      "choices": [
+        {
+          "text": "Stay quiet.",
+          "next": "hello"
+        }
+      ]
+    },
+    "stores": {
+      "text": "Everything we ever lost. Lamps, saws, Nan's good ladle. All in rows. They polish it.",
+      "choices": [
+        {
+          "text": "Stay quiet.",
+          "next": "hello"
+        }
+      ]
+    },
+    "fed": {
+      "text": "Best stew I ever had in a hole. Tell Nan I'll walk out when my ankle will. It's nearly there.",
+      "choices": [
+        {
+          "text": "How did you end up here?",
+          "next": "how"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  },
+  "openings": [
+    {
+      "line": "fed",
+      "when": {
+        "finished": ["csmiss01"]
+      }
+    }
+  ]
+}

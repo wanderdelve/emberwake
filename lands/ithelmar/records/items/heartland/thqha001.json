@@ -1,0 +1,14 @@
+{
+  "id": "thqha001",
+  "name": "Strongbox Gloves",
+  "icon": "gloves",
+  "quality": "uncommon",
+  "itemLevel": 55,
+  "requiredLevel": 10,
+  "slot": "hands",
+  "stats": {
+    "primary": 1,
+    "stamina": 1
+  },
+  "armorType": "cloth"
+}

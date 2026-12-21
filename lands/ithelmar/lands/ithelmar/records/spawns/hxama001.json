@@ -1,0 +1,16 @@
+{
+  "id": "hxama001",
+  "npc": "nhfarmer",
+  "name": "Ama Rusk",
+  "title": "Innkeeper",
+  "dialogue": "hxama001",
+  "innkeeper": true,
+  "restArea": "hxrest01",
+  "vendor": {
+    "sells": ["stock-gameplay:oat-cake", "stock-gameplay:smoked-sausage", "stock-gameplay:roast-fowl", "stock-gameplay:spiced-venison", "stock-gameplay:cured-ham", "stock-gameplay:pepper-steak", "stock-gameplay:hearty-meat-pie", "stock-gameplay:well-water", "stock-gameplay:mint-tea", "stock-gameplay:honeyed-milk", "stock-gameplay:mountain-cider", "stock-gameplay:berry-cordial", "stock-gameplay:pear-nectar", "stock-gameplay:glacier-water"]
+  },
+  "at": [10528.8, 38.5, 21531.2],
+  "yaw": 45,
+  "levels": [6, 6],
+  "respawn": 300
+}

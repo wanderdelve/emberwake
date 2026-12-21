@@ -1,0 +1,44 @@
+{
+  "id": "csmiss01",
+  "zone": "3e5710y9",
+  "hub": "r322s8fi",
+  "name": "Supper for Wat",
+  "level": 8,
+  "giver": "clnan001",
+  "turnIn": "cswat001",
+  "after": ["csdigs01"],
+  "text": {
+    "offer": "I put out a bowl for every logger, and two nights now there's been one left over. Wat Sorrel. He went up to the diggings after his axe, the daft lump. Dell heard someone swearing in there last night, in the room where they keep what they steal, so he's alive, and he'll be hungry. Take him this. It's hot, so be quick, love.",
+    "summary": "Find Wat Sorrel in the stolen stores, on the lower level of the diggings, north off the rift, and give him Nan Brewis's stew.",
+    "waiting": "Is that... is that barley? Pass it here. Quietly.",
+    "done": "Oh, that's Nan's. That's Nan's, that is. I'll stop here till my ankle holds, they never look behind the crates. You go careful. There's new ones about. They carry grey candles, and the others are scared of them."
+  },
+  "given": [
+    {
+      "item": "heartland/cssupp01"
+    }
+  ],
+  "objectives": [
+    {
+      "id": "supper",
+      "bring": "heartland/cssupp01",
+      "count": 1,
+      "text": "Supper for Wat Sorrel",
+      "mapAreas": [
+        [
+          [15315, 19010],
+          [15306, 19031],
+          [15285, 19040],
+          [15264, 19031],
+          [15255, 19010],
+          [15264, 18989],
+          [15285, 18980],
+          [15306, 18989]
+        ]
+      ]
+    }
+  ],
+  "rewards": {
+    "xpScale": 0.5
+  }
+}

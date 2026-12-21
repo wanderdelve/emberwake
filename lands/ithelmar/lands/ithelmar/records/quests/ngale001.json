@@ -1,0 +1,86 @@
+{
+  "id": "ngale001",
+  "zone": "3e5710y9",
+  "hub": "fx4u6pd9",
+  "name": "Northgate's Ale",
+  "level": 10,
+  "giver": "nghild01",
+  "text": {
+    "offer": "Sit! No ale. Don't look at me like that. Frogs came up the stream in a boat and rolled my kegs down the bank, laughing, if that noise was laughing. They're camped where the stream meets the sea, under a red flag. Bring me 6 kegs back and you'll drink free. Once.",
+    "summary": "Bring 6 of Hild's ale kegs back from the pirates' camp at the north stream's mouth, west of Northgate.",
+    "waiting": "West along the stream, till you see the red flag. Don't drink any on the way. I'll know by the weight.",
+    "done": "Ha! Six, and all full! They can't work the bungs with those hands. Sit. This one's free. The next one isn't."
+  },
+  "objectives": [
+    {
+      "id": "kegs",
+      "bring": "heartland/ngkeg001",
+      "count": 6,
+      "drops": [
+        {
+          "pool": "kegs",
+          "chance": 1,
+          "time": 2
+        }
+      ],
+      "mapAreas": ["pool:kegs"]
+    }
+  ],
+  "rewards": {
+    "xpScale": 0.5
+  },
+  "objectPools": [
+    {
+      "id": "kegs",
+      "type": "stock-objects:bvill001",
+      "show": 7,
+      "spots": [
+        {
+          "at": [6734, 18212],
+          "yaw": 5.44,
+          "scale": 1
+        },
+        {
+          "at": [6728, 18131],
+          "yaw": 1.47,
+          "scale": 1
+        },
+        {
+          "at": [6694, 18274],
+          "yaw": 4.85,
+          "scale": 1
+        },
+        {
+          "at": [6824, 18253],
+          "yaw": 3.78,
+          "scale": 1
+        },
+        {
+          "at": [6867, 18225],
+          "yaw": 0.06,
+          "scale": 1
+        },
+        {
+          "at": [6740, 18302],
+          "yaw": 4.13,
+          "scale": 1
+        },
+        {
+          "at": [6723, 18162],
+          "yaw": 2.23,
+          "scale": 1
+        },
+        {
+          "at": [6767, 18207],
+          "yaw": 4.85,
+          "scale": 1
+        },
+        {
+          "at": [6835, 18214],
+          "yaw": 4.87,
+          "scale": 1
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "nghild01",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "Sit! Mead or ale, they're both mine and they're both good.",
+      "choices": [
+        {
+          "text": "What's to eat?",
+          "do": "vendor"
+        },
+        {
+          "text": "I'll take a bench for the night.",
+          "do": "home"
+        },
+        {
+          "text": "Who drinks here?",
+          "next": "who"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "who": {
+      "text": "Herders that side, drovers this side, and they fight about the meadow till the third cup, and sing together after the fourth. Ha! You owe me for one, by the way.",
+      "choices": [
+        {
+          "text": "Fair.",
+          "next": "hello"
+        }
+      ]
+    }
+  }
+}

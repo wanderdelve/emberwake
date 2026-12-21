@@ -1,0 +1,25 @@
+{
+  "id": "spwn6w2d",
+  "area": "nhca003g",
+  "notes": "Bandits, eastern hills southwest (camp x1b3uydm)",
+  "spawns": [
+    {
+      "density": 26.7,
+      "respawn": 300,
+      "creature": "stock-gameplay:bandit-raider",
+      "levels": [9, 10]
+    },
+    {
+      "density": 20.1,
+      "respawn": 300,
+      "creature": "stock-gameplay:bandit-archer",
+      "levels": [9, 10]
+    },
+    {
+      "density": 13.3,
+      "respawn": 300,
+      "creature": "bdhedge1",
+      "levels": [9, 10]
+    }
+  ]
+}

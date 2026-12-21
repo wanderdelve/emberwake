@@ -1,0 +1,24 @@
+{
+  "id": "forcamph",
+  "name": "Captain Gullet's pirates",
+  "color": "#4f9a5b",
+  "notes": "Amphen pirates under Captain Gullet, up from the pirate isles. They row in at night to rob boats, fishers and farms, from camps at the north stream's mouth, on the Lake river and by the south-west pool. Villains, and no part of the marsh amphen's quarrel with the Council.",
+  "loci": [
+    [6796, 18196]
+  ],
+  "strokes": [
+    [
+      [6796, 18196],
+      [7600, 18650],
+      [8600, 18900]
+    ],
+    [
+      [10308, 22716],
+      [9700, 23150]
+    ],
+    [
+      [6340, 24316],
+      [6900, 24000]
+    ]
+  ]
+}

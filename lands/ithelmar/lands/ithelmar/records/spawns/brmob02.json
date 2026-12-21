@@ -1,0 +1,9 @@
+{
+  "id": "brmob02",
+  "creature": "stock-gameplay:kobold-spearman",
+  "at": [15021.5, 48.0, 21575.5],
+  "yaw": 87,
+  "levels": [4, 4],
+  "respawn": 300,
+  "wander": 4
+}

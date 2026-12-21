@@ -1,0 +1,10 @@
+{
+  "id": "thcrat01",
+  "name": "Garrison Stores",
+  "icon": "shoulder-bag",
+  "quality": "common",
+  "itemLevel": 50,
+  "kind": "quest",
+  "description": "Blankets, boots and lamp wicks, packed in a crate stamped for Tennely Hall.",
+  "stack": 20
+}

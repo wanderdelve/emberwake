@@ -1,0 +1,25 @@
+{
+  "creatureType": "beast",
+  "look": {
+    "body": "eel"
+  },
+  "reaction": "hostile",
+  "name": "Eel",
+  "id": "nheel001",
+  "family": "eels",
+  "variants": 3,
+  "levels": [3, 7],
+  "attack": {
+    "speed": 1.4
+  },
+  "abilities": ["stock-gameplay:beast/bite"],
+  "tags": ["melee"],
+  "health": 0.85,
+  "damage": 1.15,
+  "armor": 0.85,
+  "notes": "Lives in: the river at the Brightford ford. The stock eel, for the first levels.",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-16T18:15:04Z"
+  }
+}

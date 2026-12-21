@@ -1,0 +1,8 @@
+{
+  "name": "Drowned dead, the fishers' graves",
+  "zone": "3e5710y9",
+  "levels": "8-10",
+  "why": "The drowned dead, come inland from the cove to the old fishers' graves.",
+  "quests": ["wrgrave1", "wrmate01"],
+  "scene": "An old burying ground in the trees, its wooden markers leaning and some of its graves open."
+}

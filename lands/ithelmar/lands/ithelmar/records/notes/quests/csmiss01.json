@@ -1,0 +1,12 @@
+{
+  "name": "Supper for Wat",
+  "summary": "A logger who went in after his axe is hiding in the stolen stores.",
+  "objectives": "Take Nan's stew to Wat Sorrel in the stores.",
+  "why": "Nan counts bowls, and one's been left over for two nights.",
+  "level": "8",
+  "areas": ["the kobold diggings"],
+  "giver": "Nan Brewis",
+  "handIn": "Wat Sorrel",
+  "after": ["csdigs01"],
+  "zone": "3e5710y9"
+}

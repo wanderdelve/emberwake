@@ -1,0 +1,9 @@
+{
+  "id": "plmob277",
+  "creature": "bswolf01",
+  "at": [7884.5, null, 20021.5],
+  "yaw": 339,
+  "levels": [8, 8],
+  "respawn": 300,
+  "wander": 8
+}

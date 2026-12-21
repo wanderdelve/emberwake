@@ -1,0 +1,67 @@
+{
+  "id": "thfires1",
+  "zone": "3e5710y9",
+  "hub": "d908slex",
+  "name": "Signal Fires",
+  "level": 10,
+  "giver": "nhhale01",
+  "text": {
+    "offer": "There are fires in the wood above the north road. Every night a wagon leaves, one more is lit. That is a signal, and someone is reading it. My men may not leave the hall. You may. Put out 3 of them.",
+    "summary": "Put out 3 of the robbers' signal fires in the wood east of the north road, south of Northgate.",
+    "waiting": "West to the north road, then south of Northgate, in the trees. You will see the smoke.",
+    "done": "The wood was dark last night. Two wagons came in full, and on time. I have written it down as good weather."
+  },
+  "objectives": [
+    {
+      "id": "fires",
+      "use": "pool:fires",
+      "count": 3,
+      "time": 2.5,
+      "text": "Signal fires put out",
+      "doneText": "You kick the fire apart and tread on the coals. A row of stones beside it has been laid out to count wagons.",
+      "mapAreas": ["pool:fires"]
+    }
+  ],
+  "rewards": {
+    "xpScale": 0.5
+  },
+  "objectPools": [
+    {
+      "id": "fires",
+      "type": "stock-objects:b1tt4x37",
+      "show": 4,
+      "spots": [
+        {
+          "at": [7633, 19637],
+          "yaw": 1.23,
+          "scale": 1
+        },
+        {
+          "at": [7652, 19573],
+          "yaw": 1.15,
+          "scale": 1
+        },
+        {
+          "at": [7628, 19608],
+          "yaw": 1.18,
+          "scale": 1
+        },
+        {
+          "at": [7780, 19693],
+          "yaw": 0.28,
+          "scale": 1
+        },
+        {
+          "at": [7753, 19689],
+          "yaw": 2.02,
+          "scale": 1
+        },
+        {
+          "at": [7703, 19518],
+          "yaw": 0.32,
+          "scale": 1
+        }
+      ]
+    }
+  ]
+}

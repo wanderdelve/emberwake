@@ -1,0 +1,49 @@
+{
+  "id": "amohunt1",
+  "name": "Amphen Pirate",
+  "family": "amphen",
+  "creatureType": "humanoid",
+  "look": {
+    "body": "amphen",
+    "loadouts": [
+      {
+        "weapon": "sword",
+        "weaponStyle": "crude",
+        "armor": {
+          "chest": {
+            "type": "cloth",
+            "style": "tattered"
+          },
+          "legs": {
+            "type": "cloth",
+            "style": "tattered"
+          }
+        }
+      },
+      {
+        "weapon": "dagger",
+        "weaponStyle": "crude",
+        "offhand": "dagger",
+        "offhandStyle": "crude",
+        "armor": {
+          "chest": {
+            "type": "leather",
+            "style": "tattered"
+          },
+          "legs": {
+            "type": "cloth",
+            "style": "tattered"
+          }
+        }
+      }
+    ]
+  },
+  "reaction": "hostile",
+  "levels": [5, 10],
+  "attack": {
+    "speed": 2
+  },
+  "abilities": ["stock-gameplay:humanoid/strike"],
+  "tags": ["melee"],
+  "notes": "Lives in: Captain Gullet's camps on the heartland's shores. Comes ashore to rob farms, fishers and boats."
+}

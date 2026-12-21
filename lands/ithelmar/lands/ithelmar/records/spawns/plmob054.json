@@ -1,0 +1,9 @@
+{
+  "id": "plmob054",
+  "creature": "kbtally1",
+  "at": [9975.1, null, 20797.5],
+  "yaw": 230,
+  "levels": [7, 7],
+  "respawn": 300,
+  "spawnArea": "spwnqd01"
+}

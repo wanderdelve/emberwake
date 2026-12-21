@@ -1,0 +1,9 @@
+{
+  "id": "wdmob086",
+  "creature": "stock-gameplay:skeleton-warrior",
+  "at": [6589.9, null, 20958.8],
+  "yaw": 285,
+  "levels": [6, 6],
+  "respawn": 300,
+  "wander": 10
+}

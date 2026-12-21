@@ -1,0 +1,14 @@
+{
+  "id": "ngchw001",
+  "name": "Gullet's Cutlass",
+  "icon": "broadsword",
+  "quality": "uncommon",
+  "itemLevel": 55,
+  "requiredLevel": 10,
+  "slot": "oneHand",
+  "stats": {
+    "primary": 1,
+    "stamina": 1
+  },
+  "weaponType": "sword"
+}

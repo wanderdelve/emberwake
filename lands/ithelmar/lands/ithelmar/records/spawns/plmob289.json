@@ -1,0 +1,9 @@
+{
+  "id": "plmob289",
+  "creature": "bsspid01",
+  "at": [8528.6, null, 22761.5],
+  "yaw": 267,
+  "levels": [6, 6],
+  "respawn": 300,
+  "wander": 8
+}

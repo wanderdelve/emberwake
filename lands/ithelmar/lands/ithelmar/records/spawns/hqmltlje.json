@@ -1,0 +1,13 @@
+{
+  "id": "hqmltlje",
+  "creature": "stock-gameplay:kobold-slinger",
+  "at": [14956.3, null, 19098.8],
+  "yaw": 179.0,
+  "levels": [6, 7],
+  "respawn": 240.0,
+  "spawnArea": "spwnysth",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-16T19:39:02Z"
+  }
+}

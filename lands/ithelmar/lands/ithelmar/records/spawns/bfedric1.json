@@ -1,0 +1,18 @@
+{
+  "id": "bfedric1",
+  "npc": "nhtownfk",
+  "name": "Edric Lowe",
+  "title": "Tailor",
+  "dialogue": "bfedric1",
+  "vendor": {
+    "sells": ["stock-gameplay:oak-wand", "stock-gameplay:birch-wand", "stock-gameplay:linen-hood", "stock-gameplay:linen-mantle", "stock-gameplay:wool-cloak", "stock-gameplay:patched-cloak", "stock-gameplay:linen-robe", "stock-gameplay:linen-cuffs", "stock-gameplay:linen-gloves", "stock-gameplay:linen-sash", "stock-gameplay:linen-trousers", "stock-gameplay:linen-shoes", "stock-gameplay:yew-wand", "stock-gameplay:polished-orb", "stock-gameplay:homespun-hood", "stock-gameplay:homespun-mantle", "stock-gameplay:travelers-cloak", "stock-gameplay:homespun-robe", "stock-gameplay:homespun-cuffs", "stock-gameplay:homespun-gloves", "stock-gameplay:homespun-sash", "stock-gameplay:homespun-trousers", "stock-gameplay:homespun-shoes", "stock-gameplay:coarse-thread", "stock-gameplay:fine-thread", "stock-gameplay:silken-thread", "stock-gameplay:heavy-silken-thread", "stock-gameplay:golden-thread"]
+  },
+  "trains": {
+    "profession": "tailoring",
+    "upTo": "Journeyman"
+  },
+  "at": [8309, 9.46, 23677.6],
+  "yaw": 30,
+  "levels": [9, 9],
+  "respawn": 300
+}

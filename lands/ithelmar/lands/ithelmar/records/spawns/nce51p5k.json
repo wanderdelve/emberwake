@@ -1,0 +1,13 @@
+{
+  "id": "nce51p5k",
+  "creature": "stock-gameplay:zombie",
+  "at": [6733.5, null, 21899.4],
+  "yaw": 52.0,
+  "levels": [6, 8],
+  "respawn": 300.0,
+  "spawnArea": "spwnnc1i",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-16T19:42:36Z"
+  }
+}

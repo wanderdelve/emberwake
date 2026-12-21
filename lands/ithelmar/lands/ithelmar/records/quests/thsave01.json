@@ -1,0 +1,31 @@
+{
+  "id": "thsave01",
+  "zone": "3e5710y9",
+  "hub": "d908slex",
+  "name": "The Farmers' Savings",
+  "level": 10,
+  "giver": "thrafe01",
+  "turnIn": "hxwenna1",
+  "after": ["thquart2"],
+  "given": [
+    {
+      "item": "heartland/thpurs01"
+    }
+  ],
+  "text": {
+    "offer": "Twelve purses. Twelve farms. All round Hallam's cross. Can't send a guard. Can't write it down, or the Council will want its tenth. So. You never saw me. Give them to Wenna Hallam. She'll know every name.",
+    "summary": "Take the farmers' savings to Wenna Hallam at Hallam's cross, south down the grain road.",
+    "waiting": "Hallam's cross. Wenna. Don't stop to count it.",
+    "done": "That's Orla Cobb's knot. She cried for a week over this. And ours. I'd told Grandfather it was a bad harvest. Twelve, and not a coin short. I didn't think anybody up at that hall could still count for us. Thank you."
+  },
+  "objectives": [
+    {
+      "id": "purses",
+      "bring": "heartland/thpurs01",
+      "count": 1
+    }
+  ],
+  "rewards": {
+    "xpScale": 0.25
+  }
+}

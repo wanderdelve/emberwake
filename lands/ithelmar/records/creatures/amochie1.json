@@ -1,0 +1,36 @@
+{
+  "id": "amochie1",
+  "name": "Captain Gullet",
+  "family": "amphen",
+  "creatureType": "humanoid",
+  "look": {
+    "body": "amphen",
+    "loadouts": [
+      {
+        "weapon": "sword",
+        "weaponStyle": "crude",
+        "armor": {
+          "chest": {
+            "type": "leather",
+            "style": "tattered"
+          },
+          "legs": {
+            "type": "cloth",
+            "style": "tattered"
+          }
+        }
+      }
+    ],
+    "scale": 1.25
+  },
+  "reaction": "hostile",
+  "levels": [10, 10],
+  "attack": {
+    "speed": 2
+  },
+  "abilities": ["stock-gameplay:humanoid/strike"],
+  "tags": ["melee"],
+  "health": 1.8,
+  "damage": 1.1,
+  "notes": "Lives in: the pirates' camp at the north stream's mouth. An amphen captain up from the pirate isles, robbing the coast while the Council's navy is busy elsewhere."
+}

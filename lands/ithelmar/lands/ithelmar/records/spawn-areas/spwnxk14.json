@@ -1,0 +1,19 @@
+{
+  "id": "spwnxk14",
+  "area": "areaii1v",
+  "notes": "Wildlife over the Coast Pasture",
+  "spawns": [
+    {
+      "density": 1.0,
+      "respawn": 300,
+      "creature": "stock-gameplay:boar",
+      "levels": [6, 8]
+    },
+    {
+      "density": 1.0,
+      "respawn": 300,
+      "creature": "stock-gameplay:stag",
+      "levels": [6, 8]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "ngchw002",
+  "name": "Red-flag Harpoon",
+  "icon": "thrown-spear",
+  "quality": "uncommon",
+  "itemLevel": 55,
+  "requiredLevel": 10,
+  "slot": "twoHand",
+  "stats": {
+    "primary": 1,
+    "stamina": 1
+  },
+  "weaponType": "polearm"
+}

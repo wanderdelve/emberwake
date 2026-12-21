@@ -1,0 +1,9 @@
+{
+  "id": "plmob212",
+  "creature": "stock-gameplay:bandit-archer",
+  "at": [12671.7, null, 18154.0],
+  "yaw": 163,
+  "levels": [10, 10],
+  "respawn": 300,
+  "spawnArea": "spwnrol8"
+}

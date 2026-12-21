@@ -1,0 +1,10 @@
+{
+  "id": "plmob113",
+  "creature": "amotide1",
+  "at": [6870.2, null, 18258.0],
+  "yaw": 53,
+  "levels": [9, 9],
+  "respawn": 300,
+  "wander": 8,
+  "spawnArea": "spwnqg01"
+}

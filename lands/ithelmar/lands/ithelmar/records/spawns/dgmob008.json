@@ -1,0 +1,10 @@
+{
+  "id": "dgmob008",
+  "creature": "stock-gameplay:kobold-geomancer",
+  "at": [15280.0, 156.0, 19134.0],
+  "yaw": 225.0,
+  "levels": [7, 8],
+  "respawn": 240.0,
+  "wander": 12.0,
+  "pack": "dgpack05"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "cssnuf01",
+  "name": "Snuff's Candle",
+  "icon": "candle-holder",
+  "quality": "common",
+  "itemLevel": 35,
+  "kind": "quest",
+  "description": "A fat grey candle, cut with notches. It smells of deep water, and it won't blow out."
+}

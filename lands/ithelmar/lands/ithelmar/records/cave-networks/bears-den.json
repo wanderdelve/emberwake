@@ -1,0 +1,11 @@
+{
+  "slug": "bears-den",
+  "hewn": false,
+  "box": [8284, 80, 17856, 8316, 108, 18000],
+  "theme": "stock-grounds:jagged",
+  "score": "stock-audio:dripping-cave",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-17T14:38:14Z"
+  }
+}

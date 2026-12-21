@@ -1,0 +1,10 @@
+{
+  "id": "dgmob034",
+  "creature": "csglowd1",
+  "at": [15317.0, 216.0, 18940.0],
+  "yaw": 225.0,
+  "levels": [7, 8],
+  "respawn": 240.0,
+  "wander": 7.0,
+  "pack": "dgpack23"
+}

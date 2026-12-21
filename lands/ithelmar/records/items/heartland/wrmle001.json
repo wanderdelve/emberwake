@@ -1,0 +1,14 @@
+{
+  "id": "wrmle001",
+  "name": "Grave-watch Trousers",
+  "icon": "trousers",
+  "quality": "uncommon",
+  "itemLevel": 55,
+  "requiredLevel": 10,
+  "slot": "legs",
+  "stats": {
+    "primary": 1,
+    "stamina": 1
+  },
+  "armorType": "cloth"
+}

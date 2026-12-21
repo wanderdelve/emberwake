@@ -1,0 +1,14 @@
+{
+  "id": "ngchw003",
+  "name": "Stormcaller's Staff",
+  "icon": "wizard-staff",
+  "quality": "uncommon",
+  "itemLevel": 55,
+  "requiredLevel": 10,
+  "slot": "twoHand",
+  "stats": {
+    "primary": 1,
+    "stamina": 1
+  },
+  "weaponType": "staff"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "wdmob087",
+  "creature": "stock-gameplay:skeleton-archer",
+  "at": [6569.9, null, 20924.1],
+  "yaw": 298,
+  "levels": [7, 7],
+  "respawn": 300,
+  "wander": 10
+}

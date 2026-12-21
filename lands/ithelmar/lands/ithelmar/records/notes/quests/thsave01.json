@@ -1,0 +1,13 @@
+{
+  "name": "The Farmers' Savings",
+  "summary": "The strongbox held twelve farms' savings.",
+  "objectives": "Take the purses to Wenna Hallam.",
+  "why": "Pays the crossroads back, and sends a level 10 player past their first farms again.",
+  "level": "10",
+  "areas": ["Hallam's cross"],
+  "giver": "Rafe Saddler",
+  "handIn": "Wenna Hallam",
+  "chain": "stores",
+  "after": ["thquart2"],
+  "zone": "3e5710y9"
+}

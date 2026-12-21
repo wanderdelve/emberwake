@@ -1,0 +1,36 @@
+{
+  "id": "thlies01",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "The wards here are older than the Council, and older than the Tennelys too. Shall I show you how they're laid?",
+      "choices": [
+        {
+          "text": "What do you have for sale?",
+          "do": "vendor"
+        },
+        {
+          "text": "Teach me enchanting.",
+          "do": "train"
+        },
+        {
+          "text": "Who laid them?",
+          "next": "wards"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "wards": {
+      "text": "Not the Tennelys. They only kept them. I kept the Tennelys' books, and in forty years there is no line for their making. Note that down, if you like. I did.",
+      "choices": [
+        {
+          "text": "Strange.",
+          "next": "hello"
+        }
+      ]
+    }
+  }
+}

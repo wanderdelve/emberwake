@@ -1,0 +1,10 @@
+{
+  "id": "csoil001",
+  "name": "Stolen Lamp Oil",
+  "icon": "round-bottom-flask",
+  "quality": "common",
+  "itemLevel": 35,
+  "kind": "quest",
+  "description": "A clay jug of the camp's lamp oil, half burned already.",
+  "stack": 20
+}

@@ -1,0 +1,8 @@
+{
+  "name": "The sneaks' burrows",
+  "zone": "3e5710y9",
+  "levels": "3-4",
+  "what": "A small warren of low runs under the Prow's south face, by the Abbey. A run leads in to a fork. North-east is Tallowtooth's burrow, the deepest, with his glass lantern; south-east is the sneaks' store, with stolen candles stuck round a totem. Kobold sneaks throughout.",
+  "quests": ["nhcandle", "nhglass1", "nhtallow"],
+  "inside": "Waits for the cave skills (#714)."
+}

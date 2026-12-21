@@ -1,0 +1,9 @@
+{
+  "id": "plmob164",
+  "creature": "stock-gameplay:kobold-skulker",
+  "at": [12363.0, null, 20431.3],
+  "yaw": 37,
+  "levels": [6, 7],
+  "respawn": 300,
+  "spawnArea": "spwnuu3q"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Dark Evenings",
+  "summary": "Kobolds have had every candle in the inn.",
+  "objectives": "Take 8 candles back from the wood camp.",
+  "why": "Ties the new wood camp to the candle thieves at the Abbey.",
+  "level": "6",
+  "areas": ["the kobolds' wood camp"],
+  "giver": "Ama Rusk",
+  "handIn": "Ama Rusk",
+  "chain": "candles",
+  "zone": "3e5710y9"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Garrison Stores",
+  "summary": "A wagon of the garrison's own stores never arrived.",
+  "objectives": "Recover 8 stamped crates from the wood camp.",
+  "why": "Gives Rafe something to do besides sell, and sets up his opposite number.",
+  "level": "10",
+  "areas": ["Slade's wood camp"],
+  "giver": "Rafe Saddler",
+  "handIn": "Rafe Saddler",
+  "chain": "stores",
+  "zone": "3e5710y9"
+}

@@ -1,0 +1,53 @@
+{
+  "id": "nggull01",
+  "zone": "3e5710y9",
+  "hub": "fx4u6pd9",
+  "name": "Captain Gullet",
+  "level": 10,
+  "giver": "nharnbj1",
+  "after": ["ngflags1"],
+  "text": {
+    "offer": "He calls himself Captain Gullet. He took the name from what he does to prisoners' suppers, or so I've decided. He wears a hat. Every pirate song ends with the hat. So bring me the hat, and I'll have my ending, and Hild will have her shore.",
+    "summary": "Defeat Captain Gullet by the fire at the pirates' camp, at the north stream's mouth, and bring Arnbjorn his hat.",
+    "waiting": "By the fire, in the middle of it all. Captains always are. Look for the hat.",
+    "done": "Look at it. Dreadful. It smells like low tide. \"And all that came ashore again was the captain's big red hat.\" Listen to them laugh! That one will be sung in three towns by spring."
+  },
+  "objectives": [
+    {
+      "id": "hat",
+      "bring": "heartland/nghat001",
+      "count": 1,
+      "drops": [
+        {
+          "creature": "amochie1",
+          "chance": 1
+        }
+      ],
+      "mapAreas": [
+        [
+          [6823, 18212],
+          [6814, 18233],
+          [6793, 18242],
+          [6772, 18233],
+          [6763, 18212],
+          [6772, 18190],
+          [6793, 18182],
+          [6814, 18190]
+        ]
+      ]
+    }
+  ],
+  "rewards": {
+    "choice": [
+      {
+        "item": "heartland/ngchw001"
+      },
+      {
+        "item": "heartland/ngchw002"
+      },
+      {
+        "item": "heartland/ngchw003"
+      }
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Northgate's Ale",
+  "summary": "Pirates rolled Hild's ale down the bank and away.",
+  "objectives": "Take 6 kegs back from the stream-mouth camp.",
+  "why": "It's a light way into the pirates' camp, open as soon as you reach Northgate.",
+  "level": "10",
+  "areas": ["the north stream's mouth"],
+  "giver": "Hild Gunnar's-daughter",
+  "handIn": "Hild Gunnar's-daughter",
+  "chain": "pirates",
+  "zone": "3e5710y9"
+}

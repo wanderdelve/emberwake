@@ -1,0 +1,35 @@
+{
+  "id": "cswickb1",
+  "name": "Wickbearer",
+  "family": "kobolds",
+  "creatureType": "humanoid",
+  "reaction": "hostile",
+  "levels": [9, 9],
+  "look": {
+    "body": "kobold",
+    "scale": 1.1,
+    "coloration": "kobold 6",
+    "loadouts": [
+      {
+        "weapon": "mace",
+        "weaponStyle": "crude",
+        "armor": {
+          "chest": {
+            "type": "leather",
+            "style": "tattered"
+          },
+          "head": {
+            "type": "cloth",
+            "style": "tattered"
+          }
+        }
+      }
+    ]
+  },
+  "attack": {
+    "speed": 2.4
+  },
+  "abilities": ["stock-gameplay:humanoid/strike"],
+  "tags": ["melee"],
+  "notes": "Lives in: the diggings, the back ramp and the ways above it. The Wickfather's own diggers, sent up from below, who carry candles that burn with a grey flame."
+}

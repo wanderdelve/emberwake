@@ -1,0 +1,37 @@
+{
+  "id": "kbtally1",
+  "name": "Kobold Candlemaster",
+  "family": "kobolds",
+  "creatureType": "humanoid",
+  "look": {
+    "body": "kobold",
+    "loadouts": [
+      {
+        "weapon": "polearm",
+        "weaponStyle": "crude",
+        "armor": {
+          "chest": {
+            "type": "leather",
+            "style": "tattered"
+          },
+          "shoulders": {
+            "type": "leather",
+            "style": "tattered"
+          }
+        }
+      }
+    ],
+    "scale": 1.3
+  },
+  "reaction": "hostile",
+  "levels": [7, 7],
+  "attack": {
+    "speed": 2.2
+  },
+  "abilities": ["stock-gameplay:humanoid/strike"],
+  "tags": ["melee"],
+  "health": 1.7,
+  "damage": 1.05,
+  "armor": 1.3,
+  "notes": "Lives in: the kobolds' wood camp north-west of Hallam's cross. Counts every stolen candle and shares none."
+}

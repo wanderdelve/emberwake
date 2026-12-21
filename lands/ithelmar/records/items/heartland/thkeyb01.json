@@ -1,0 +1,9 @@
+{
+  "id": "thkeyb01",
+  "name": "Strongbox Key",
+  "icon": "linked-rings",
+  "quality": "common",
+  "itemLevel": 50,
+  "kind": "quest",
+  "description": "An iron key on a ring, with a paper tag: \"Not yours.\""
+}

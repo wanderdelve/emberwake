@@ -1,0 +1,9 @@
+{
+  "id": "dgmob027",
+  "creature": "stock-gameplay:kobold-skulker",
+  "at": [15586.0, 120.0, 19232.0],
+  "yaw": 150.0,
+  "levels": [7, 8],
+  "respawn": 240.0,
+  "wander": 9.0
+}

@@ -1,0 +1,29 @@
+{
+  "creatureType": "elemental",
+  "look": {
+    "body": "wisp"
+  },
+  "reaction": "neutral",
+  "name": "Wisp",
+  "id": "nhwisp01",
+  "family": "wisps",
+  "levels": [1, 3],
+  "attack": {
+    "speed": 2.5,
+    "range": 90,
+    "school": "nature"
+  },
+  "abilities": ["stock-gameplay:ranged/thornBolt"],
+  "tags": ["caster"],
+  "health": 0.85,
+  "armor": 0.85,
+  "damage": 0.73,
+  "resists": {
+    "arcane": 50
+  },
+  "notes": "Lives in: the falls pool by Wakewell Abbey. The stock wisp, for the first levels.",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-16T17:42:12Z"
+  }
+}

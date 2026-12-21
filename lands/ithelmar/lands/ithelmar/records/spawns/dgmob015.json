@@ -1,0 +1,9 @@
+{
+  "id": "dgmob015",
+  "creature": "stock-gameplay:kobold-slinger",
+  "at": [15328.0, 158.75, 19001.0],
+  "yaw": 315.0,
+  "levels": [7, 8],
+  "respawn": 240.0,
+  "wander": 1.0
+}

@@ -1,0 +1,29 @@
+{
+  "id": "spwnysth",
+  "points": [
+    [14840.0, 18980.0],
+    [14960.0, 18975.0],
+    [14975.0, 19125.0],
+    [14845.0, 19120.0],
+    [14810.0, 19050.0]
+  ],
+  "spawns": [
+    {
+      "creature": "csdigr01",
+      "density": 125.0,
+      "levels": [6, 7],
+      "respawn": 240.0
+    },
+    {
+      "creature": "stock-gameplay:kobold-slinger",
+      "density": 15.0,
+      "levels": [6, 7],
+      "respawn": 240.0
+    }
+  ],
+  "notes": "Kobold diggers (camp 4fp17dik)",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-16T19:39:02Z"
+  }
+}

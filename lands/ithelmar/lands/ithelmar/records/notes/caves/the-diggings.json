@@ -1,0 +1,8 @@
+{
+  "name": "The diggings",
+  "zone": "3e5710y9",
+  "levels": "6-10",
+  "what": "A kobold mine into the cliff foot east of Cliffside, up the basin from the camp, on two levels. The main mouth leads to the lamp hall, where they live, and on to the rift, with the stolen stores off it to the north. Past the rift is the glass chamber, where the Glowmother is, and past that the deepest tunnel, cold air at its end. The second mouth, higher up the cliff, opens into the ore hall. From there one way goes round by the shrine room, a stone bridge over the rift and a ledge over the glass chamber, and the other by the store at the head of the ramp. The ramp climbs from the back of the rift. A hole in the shrine room's floor drops into the lamp hall. The Wickfather's wickbearers hold the ramp and the ways above it, with Overseer Snuff in the store at its head. Wat Sorrel, a logger, hides in the stolen stores.",
+  "quests": ["csdigs01", "csglass1", "csshrin1", "csglowm1", "csrock01", "cslamp01", "csmiss01", "cswickb1", "cssnuff2"],
+  "inside": "Waits for the cave skills (#714)."
+}

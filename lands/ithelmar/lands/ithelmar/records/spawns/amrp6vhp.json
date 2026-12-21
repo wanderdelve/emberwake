@@ -1,0 +1,13 @@
+{
+  "id": "amrp6vhp",
+  "creature": "csdigr01",
+  "at": [14926.3, null, 18993.8],
+  "yaw": 344.0,
+  "levels": [6, 7],
+  "respawn": 240.0,
+  "spawnArea": "spwnysth",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-16T19:39:02Z"
+  }
+}

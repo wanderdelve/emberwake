@@ -1,0 +1,19 @@
+{
+  "id": "spwnj340",
+  "area": "areapleb",
+  "notes": "Wildlife over the South Gap",
+  "spawns": [
+    {
+      "density": 1.5,
+      "respawn": 300,
+      "creature": "stock-gameplay:wolf",
+      "levels": [5, 6]
+    },
+    {
+      "density": 1,
+      "respawn": 300,
+      "creature": "stock-gameplay:stag",
+      "levels": [5, 6]
+    }
+  ]
+}

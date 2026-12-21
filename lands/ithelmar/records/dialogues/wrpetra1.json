@@ -1,0 +1,36 @@
+{
+  "id": "wrpetra1",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "Smells, doesn't it? Good leather always does.",
+      "choices": [
+        {
+          "text": "What are you selling?",
+          "do": "vendor"
+        },
+        {
+          "text": "Teach me leatherwork.",
+          "do": "train"
+        },
+        {
+          "text": "Why do you spit?",
+          "next": "spit"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "spit": {
+      "text": "Ptoo. For luck. Sea takes what it wants, and the dead walk up out of it now. You want me to stop spitting? Ptoo. No.",
+      "choices": [
+        {
+          "text": "Fair enough.",
+          "next": "hello"
+        }
+      ]
+    }
+  }
+}

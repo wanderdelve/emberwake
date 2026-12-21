@@ -1,0 +1,53 @@
+{
+  "id": "csglowm1",
+  "zone": "3e5710y9",
+  "hub": "r322s8fi",
+  "name": "The Glowmother",
+  "level": 8,
+  "giver": "nhtarra1",
+  "after": ["csshrin1"],
+  "text": {
+    "offer": "Shrines are down, and they're still digging. Ossie heard them, the night he was in there. Chanting a name. The Glowmother. She's at the back, in a chamber they broke into, all cut stone and glass. And there's another name they say, lower: the Wickfather. Below, they say. I don't like the sound of either. Kill her, and bring me her crown so I know it's done.",
+    "summary": "Kill the Glowmother in the glass chamber, at the back of the diggings, and bring Foreman Tarrant her glass crown.",
+    "waiting": "The back of the diggings. Follow the glow.",
+    "done": "That's it, then. Glass and wire. Warm, too. I'll keep this somewhere the Council won't look. Wickfather. You didn't see anything, did you? Below?"
+  },
+  "objectives": [
+    {
+      "id": "crown",
+      "bring": "heartland/cscrown1",
+      "count": 1,
+      "drops": [
+        {
+          "creature": "csglowm1",
+          "chance": 1
+        }
+      ],
+      "mapAreas": [
+        [
+          [15578, 19122],
+          [15569, 19143],
+          [15548, 19152],
+          [15527, 19143],
+          [15518, 19122],
+          [15527, 19101],
+          [15548, 19092],
+          [15569, 19101]
+        ]
+      ]
+    }
+  ],
+  "rewards": {
+    "choice": [
+      {
+        "item": "heartland/csgwp001"
+      },
+      {
+        "item": "heartland/csgwp002"
+      },
+      {
+        "item": "heartland/csgwp003"
+      }
+    ]
+  }
+}

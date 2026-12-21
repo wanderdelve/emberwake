@@ -1,0 +1,10 @@
+{
+  "id": "csore001",
+  "name": "Sack of Iron Ore",
+  "icon": "rock",
+  "quality": "common",
+  "itemLevel": 35,
+  "kind": "quest",
+  "description": "Good red ore, dug out of the cliff and sorted by size.",
+  "stack": 20
+}

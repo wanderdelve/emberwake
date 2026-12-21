@@ -1,0 +1,13 @@
+{
+  "name": "The Mate's Whistle",
+  "summary": "The wreck's mate still calls his crew.",
+  "objectives": "Defeat the Drowned Mate and bring Marra his whistle.",
+  "why": "Shows the dead were here before Corwin, and lays them down for good.",
+  "level": "10",
+  "areas": ["the fishers' graves"],
+  "giver": "Marra Tidwell",
+  "handIn": "Marra Tidwell",
+  "chain": "drowned",
+  "after": ["wrgrave1"],
+  "zone": "3e5710y9"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "brmob10",
+  "creature": "stock-gameplay:kobold-slinger",
+  "at": [15178.5, 40.0, 21667.5],
+  "yaw": 328,
+  "levels": [4, 4],
+  "respawn": 300,
+  "wander": 4
+}

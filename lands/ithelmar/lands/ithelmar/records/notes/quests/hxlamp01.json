@@ -1,0 +1,13 @@
+{
+  "name": "The Candlemaster",
+  "summary": "The inn's old lamp is in the Candlemaster's hoard.",
+  "objectives": "Defeat the Candlemaster and bring the lamp back.",
+  "why": "A small, warm end to the kobold camp by the crossroads.",
+  "level": "7",
+  "areas": ["the kobolds' wood camp"],
+  "giver": "Ama Rusk",
+  "handIn": "Ama Rusk",
+  "chain": "candles",
+  "after": ["hxcand01"],
+  "zone": "3e5710y9"
+}

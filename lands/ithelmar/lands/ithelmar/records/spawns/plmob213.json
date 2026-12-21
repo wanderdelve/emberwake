@@ -1,0 +1,9 @@
+{
+  "id": "plmob213",
+  "creature": "bdhedge1",
+  "at": [12760.4, null, 18173.3],
+  "yaw": 203,
+  "levels": [10, 10],
+  "respawn": 300,
+  "spawnArea": "spwnrol8"
+}

@@ -1,0 +1,11 @@
+{
+  "slug": "the-diggings",
+  "hewn": false,
+  "box": [14996, 120, 18860, 15612, 256, 19260],
+  "theme": "stock-grounds:jagged",
+  "score": "stock-audio:old-mine",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-17T14:38:14Z"
+  }
+}

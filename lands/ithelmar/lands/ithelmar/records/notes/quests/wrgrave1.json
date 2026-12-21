@@ -1,0 +1,13 @@
+{
+  "name": "Not All of Them",
+  "summary": "Corwin went home, but some of what he raised didn't lie down.",
+  "objectives": "Put down 10 of the dead at the fishers' graves.",
+  "why": "Corwin's mistake outlasts him, and Tam finally asks for help.",
+  "level": "9",
+  "areas": ["the fishers' graves"],
+  "giver": "Tam Fenn",
+  "handIn": "Tam Fenn",
+  "chain": "drowned",
+  "after": ["wrcorwn1"],
+  "zone": "3e5710y9"
+}

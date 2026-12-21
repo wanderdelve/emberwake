@@ -1,0 +1,13 @@
+{
+  "id": "xjvpjj2c",
+  "creature": "hcrat001",
+  "at": [10919.6, null, 21168.0],
+  "yaw": 217.0,
+  "levels": [4, 4],
+  "respawn": 120.0,
+  "spawnArea": "spwnxcla",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-16T19:42:34Z"
+  }
+}

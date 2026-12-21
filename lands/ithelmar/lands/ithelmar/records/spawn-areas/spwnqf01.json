@@ -1,0 +1,37 @@
+{
+  "id": "spwnqf01",
+  "area": "nhcaqf01",
+  "notes": "Drowned dead, the fishers' graves (camp cmpdrown)",
+  "spawns": [
+    {
+      "density": 2.2,
+      "respawn": 300,
+      "creature": "ddmate01",
+      "levels": [10, 10]
+    },
+    {
+      "density": 4.5,
+      "respawn": 300,
+      "creature": "stock-gameplay:skeleton-mage",
+      "levels": [9, 9]
+    },
+    {
+      "density": 9.0,
+      "respawn": 300,
+      "creature": "stock-gameplay:skeleton-warrior",
+      "levels": [8, 9]
+    },
+    {
+      "density": 13.5,
+      "respawn": 300,
+      "creature": "stock-gameplay:zombie",
+      "levels": [8, 9]
+    },
+    {
+      "density": 6.7,
+      "respawn": 300,
+      "creature": "stock-gameplay:skeleton-archer",
+      "levels": [9, 9]
+    }
+  ]
+}

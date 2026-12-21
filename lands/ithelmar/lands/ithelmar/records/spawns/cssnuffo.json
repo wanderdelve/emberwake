@@ -1,0 +1,9 @@
+{
+  "id": "cssnuffo",
+  "creature": "cssnuff1",
+  "at": [15557.0, 200.0, 18880.0],
+  "yaw": 270.0,
+  "levels": [10, 10],
+  "respawn": 240.0,
+  "wander": 0.0
+}

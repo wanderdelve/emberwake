@@ -1,0 +1,9 @@
+{
+  "id": "wdmob088",
+  "creature": "stock-gameplay:kobold-spearman",
+  "at": [10018.8, null, 21334.8],
+  "yaw": 283,
+  "levels": [6, 6],
+  "respawn": 300,
+  "wander": 10
+}

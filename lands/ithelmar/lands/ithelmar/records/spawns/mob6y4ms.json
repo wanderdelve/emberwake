@@ -1,0 +1,13 @@
+{
+  "id": "mob6y4ms",
+  "creature": "nhwisp01",
+  "at": [14908.0, null, 22866.0],
+  "yaw": 226.0,
+  "levels": [1, 2],
+  "respawn": 120,
+  "spawnArea": "spwnx7v6",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-16T18:13:39Z"
+  }
+}

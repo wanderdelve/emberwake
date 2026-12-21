@@ -1,0 +1,37 @@
+{
+  "id": "spwnqb01",
+  "area": "nhcaqb01",
+  "notes": "Slade's wood camp (camp cmpwoodc)",
+  "spawns": [
+    {
+      "density": 2.5,
+      "respawn": 300,
+      "creature": "bdquart1",
+      "levels": [10, 10]
+    },
+    {
+      "density": 19.8,
+      "respawn": 300,
+      "creature": "stock-gameplay:bandit-raider",
+      "levels": [9, 10]
+    },
+    {
+      "density": 12.4,
+      "respawn": 300,
+      "creature": "stock-gameplay:bandit-archer",
+      "levels": [9, 10]
+    },
+    {
+      "density": 9.9,
+      "respawn": 300,
+      "creature": "bdlook01",
+      "levels": [9, 10]
+    },
+    {
+      "density": 9.9,
+      "respawn": 300,
+      "creature": "bdhedge1",
+      "levels": [9, 10]
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "id": "thstore1",
+  "zone": "3e5710y9",
+  "hub": "d908slex",
+  "name": "Garrison Stores",
+  "level": 10,
+  "giver": "thrafe01",
+  "text": {
+    "offer": "Short again. Not grain. Blankets, boots, wicks, soap. Eleven crates, off one wagon. Stamped, every one. They're in the wood west of the grain road. Robbers have a camp there, a big one. I need 8 back. I can lose three. I can't explain eleven.",
+    "summary": "Take 8 crates of garrison stores back from Slade's camp, in the wood west of the grain road, south-west of Tennely Hall.",
+    "waiting": "West of the road. Big camp. Look for the stamp. Eight.",
+    "done": "Six. Seven. Eight. Dry, too. Somebody stacked these properly. By size. Labels out. Hm. I don't like that. That's how I'd do it."
+  },
+  "objectives": [
+    {
+      "id": "crates",
+      "bring": "heartland/thcrat01",
+      "count": 8,
+      "drops": [
+        {
+          "pool": "crates",
+          "chance": 1,
+          "time": 2
+        }
+      ],
+      "mapAreas": ["pool:crates"]
+    }
+  ],
+  "rewards": {
+    "xpScale": 0.5
+  },
+  "objectPools": [
+    {
+      "id": "crates",
+      "type": "stock-objects:bvill003",
+      "show": 10,
+      "spots": [
+        {
+          "at": [9896, 19391],
+          "yaw": 0.52,
+          "scale": 1
+        },
+        {
+          "at": [9822, 19524],
+          "yaw": 5.14,
+          "scale": 1
+        },
+        {
+          "at": [9860, 19440],
+          "yaw": 3.45,
+          "scale": 1
+        },
+        {
+          "at": [9888, 19571],
+          "yaw": 3.73,
+          "scale": 1
+        },
+        {
+          "at": [9780, 19473],
+          "yaw": 1.91,
+          "scale": 1
+        },
+        {
+          "at": [10002, 19503],
+          "yaw": 5.39,
+          "scale": 1
+        },
+        {
+          "at": [9981, 19413],
+          "yaw": 2.86,
+          "scale": 1
+        },
+        {
+          "at": [10009, 19465],
+          "yaw": 0.32,
+          "scale": 1
+        },
+        {
+          "at": [9905, 19472],
+          "yaw": 5.18,
+          "scale": 1
+        },
+        {
+          "at": [9790, 19423],
+          "yaw": 2.29,
+          "scale": 1
+        },
+        {
+          "at": [9943, 19474],
+          "yaw": 4.3,
+          "scale": 1
+        },
+        {
+          "at": [9855, 19505],
+          "yaw": 4.58,
+          "scale": 1
+        }
+      ]
+    }
+  ]
+}

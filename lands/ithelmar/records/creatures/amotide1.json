@@ -1,0 +1,38 @@
+{
+  "id": "amotide1",
+  "name": "Amphen Stormcaller",
+  "family": "amphen",
+  "creatureType": "humanoid",
+  "look": {
+    "body": "amphen",
+    "loadouts": [
+      {
+        "weapon": "staff",
+        "weaponStyle": "crude",
+        "armor": {
+          "chest": {
+            "type": "cloth",
+            "style": "tattered"
+          },
+          "head": {
+            "type": "cloth",
+            "style": "tattered"
+          }
+        }
+      }
+    ]
+  },
+  "reaction": "hostile",
+  "levels": [5, 10],
+  "attack": {
+    "speed": 2.5,
+    "range": 90,
+    "school": "frost"
+  },
+  "abilities": ["stock-gameplay:ranged/frostBolt"],
+  "tags": ["caster"],
+  "health": 0.85,
+  "armor": 0.85,
+  "damage": 0.73,
+  "notes": "Lives in: Captain Gullet's camps on the heartland's shores. Calls the wind for the pirates' boats, and cold water down on anyone else."
+}

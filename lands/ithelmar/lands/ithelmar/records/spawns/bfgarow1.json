@@ -1,0 +1,19 @@
+{
+  "id": "bfgarow1",
+  "npc": "nhtownfk",
+  "name": "Garrow Fenwick",
+  "title": "Blacksmith",
+  "dialogue": "bfgarow1",
+  "vendor": {
+    "sells": ["stock-gameplay:worn-hatchet", "stock-gameplay:iron-hatchet", "stock-gameplay:worn-dagger", "stock-gameplay:iron-dagger", "stock-gameplay:worn-knuckles", "stock-gameplay:iron-knuckles", "stock-gameplay:worn-cudgel", "stock-gameplay:iron-mace", "stock-gameplay:worn-shortsword", "stock-gameplay:iron-shortsword", "stock-gameplay:felling-axe", "stock-gameplay:woodsmans-axe", "stock-gameplay:worn-greatsword", "stock-gameplay:iron-greatsword", "stock-gameplay:worn-sledge", "stock-gameplay:iron-maul", "stock-gameplay:pitchfork", "stock-gameplay:ash-spear", "stock-gameplay:walking-staff", "stock-gameplay:ash-staff", "stock-gameplay:bearded-axe", "stock-gameplay:stiletto", "stock-gameplay:brass-knuckles", "stock-gameplay:flanged-mace", "stock-gameplay:broadsword", "stock-gameplay:battle-axe", "stock-gameplay:claymore", "stock-gameplay:war-maul", "stock-gameplay:boar-spear", "stock-gameplay:quarterstaff", "stock-gameplay:plank-buckler", "stock-gameplay:ringmail-coif", "stock-gameplay:ringmail-spaulders", "stock-gameplay:ringmail-vest", "stock-gameplay:ringmail-bracers", "stock-gameplay:ringmail-gloves", "stock-gameplay:ringmail-belt", "stock-gameplay:ringmail-leggings", "stock-gameplay:ringmail-boots", "stock-gameplay:militia-shield", "stock-gameplay:chainmail-coif", "stock-gameplay:chainmail-spaulders", "stock-gameplay:chainmail-hauberk", "stock-gameplay:chainmail-bracers", "stock-gameplay:chainmail-gloves", "stock-gameplay:chainmail-belt", "stock-gameplay:chainmail-leggings", "stock-gameplay:chainmail-boots", "stock-gameplay:battered-helm", "stock-gameplay:battered-pauldrons", "stock-gameplay:battered-breastplate", "stock-gameplay:battered-vambraces", "stock-gameplay:battered-gauntlets", "stock-gameplay:battered-girdle", "stock-gameplay:battered-legplates", "stock-gameplay:battered-sabatons", "stock-gameplay:militia-helm", "stock-gameplay:militia-pauldrons", "stock-gameplay:militia-breastplate", "stock-gameplay:militia-vambraces", "stock-gameplay:militia-gauntlets", "stock-gameplay:militia-girdle", "stock-gameplay:militia-legplates", "stock-gameplay:militia-sabatons", "stock-gameplay:smithing-hammer", "stock-gameplay:mining-pick", "stock-gameplay:coal"],
+    "repairs": true
+  },
+  "trains": {
+    "profession": "blacksmithing",
+    "upTo": "Journeyman"
+  },
+  "at": [8057.9, 7.7, 23817],
+  "yaw": 240,
+  "levels": [11, 11],
+  "respawn": 300
+}

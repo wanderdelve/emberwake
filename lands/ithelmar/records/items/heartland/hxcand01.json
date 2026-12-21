@@ -1,0 +1,10 @@
+{
+  "id": "hxcand01",
+  "name": "Crossroads Candle",
+  "icon": "candle-holder",
+  "quality": "common",
+  "itemLevel": 30,
+  "kind": "quest",
+  "description": "A good tallow candle, with tooth marks near the wick.",
+  "stack": 20
+}

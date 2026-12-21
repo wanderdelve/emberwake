@@ -1,0 +1,12 @@
+{
+  "name": "Oil and iron",
+  "summary": "The crane needs oil and iron, and the kobolds have both.",
+  "objectives": "Take 5 jugs of lamp oil from the lamp hall and 5 sacks of ore from the ore hall.",
+  "why": "It sends you in by both mouths, so you learn the mine has two levels.",
+  "level": "7",
+  "areas": ["the kobold diggings"],
+  "giver": "Ossie Wrenfield",
+  "handIn": "Ossie Wrenfield",
+  "after": ["csdigs01"],
+  "zone": "3e5710y9"
+}

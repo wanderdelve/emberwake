@@ -1,0 +1,10 @@
+{
+  "id": "ngkeg001",
+  "name": "Hild's Ale Keg",
+  "icon": "cooking-pot",
+  "quality": "common",
+  "itemLevel": 50,
+  "kind": "quest",
+  "description": "A small keg, branded with a drinking horn. Still full, by the weight.",
+  "stack": 20
+}

@@ -1,0 +1,54 @@
+{
+  "id": "bdhedge1",
+  "name": "Bandit Hedge-Mage",
+  "family": "bandits",
+  "creatureType": "humanoid",
+  "reaction": "hostile",
+  "levels": [6, 10],
+  "attack": {
+    "speed": 2.5,
+    "range": 90,
+    "school": "fire"
+  },
+  "abilities": ["stock-gameplay:ranged/fireBolt"],
+  "tags": ["caster"],
+  "armor": 0.85,
+  "notes": "Lives in: Slade's camps in the northern woods and hills. Knows one fire charm, learned badly.",
+  "look": {
+    "body": "humanoid",
+    "build": [0.3, 0.7],
+    "hair": ["short", "receding", "ponytail", "long", "bald", "mullet", "braids"],
+    "beard": ["none", "none", "goatee", "full", "handlebar"],
+    "expression": ["smirk", "frown", "grin"],
+    "lips": ["thin", "default"],
+    "colors": {
+      "skin": ["#f3d6bd", "#e8c2a0", "#e0b48c", "#d1a077", "#be8558", "#a56d48", "#8d5a3a", "#6b4029", "#4f2f1f"],
+      "hair": ["#2a1e16", "#3a2a1a", "#4a3020", "#5e4030", "#7a5a3a", "#9a7a50", "#6b6b6b"],
+      "primary": ["#4a4038", "#5a4a38", "#3a3a32", "#6b5a3a", "#4a3a2a", "#3a4038"],
+      "secondary": ["#4a4038", "#5a4a38", "#3a3a32", "#6b5a3a", "#4a3a2a", "#3a4038"]
+    },
+    "loadouts": [
+      {
+        "weapon": "staff",
+        "weaponStyle": "crude",
+        "armor": {
+          "chest": {
+            "type": "cloth",
+            "style": "tattered",
+            "colors": [
+              ["#4a4038", "#5a4a38", "#3a3a32", "#6b5a3a", "#4a3a2a", "#3a4038"],
+              ["#4a4038", "#5a4a38", "#3a3a32", "#6b5a3a", "#4a3a2a", "#3a4038"]
+            ]
+          },
+          "legs": {
+            "type": "cloth",
+            "style": "tattered"
+          }
+        }
+      }
+    ],
+    "height": [5.6, 6.2]
+  },
+  "health": 0.85,
+  "damage": 0.73
+}

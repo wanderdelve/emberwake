@@ -1,0 +1,13 @@
+{
+  "id": "ctot7o1q",
+  "creature": "nhwisp01",
+  "at": [14980.0, null, 22838.0],
+  "yaw": 250.0,
+  "levels": [1, 2],
+  "respawn": 120,
+  "spawnArea": "spwnx7v6",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-16T19:39:03Z"
+  }
+}

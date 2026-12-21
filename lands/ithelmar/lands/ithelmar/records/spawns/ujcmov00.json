@@ -1,0 +1,13 @@
+{
+  "id": "ujcmov00",
+  "creature": "csdigr01",
+  "at": [14948.8, null, 19061.3],
+  "yaw": 44.0,
+  "levels": [6, 7],
+  "respawn": 240.0,
+  "spawnArea": "spwnysth",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-16T19:39:02Z"
+  }
+}

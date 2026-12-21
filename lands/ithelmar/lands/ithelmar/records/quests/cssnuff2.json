@@ -1,0 +1,53 @@
+{
+  "id": "cssnuff2",
+  "zone": "3e5710y9",
+  "hub": "r322s8fi",
+  "name": "Overseer Snuff",
+  "level": 10,
+  "giver": "nhtarra1",
+  "after": ["cswickb1"],
+  "text": {
+    "offer": "Ossie's been lying with his ear to the cliff. He's got a name for the shouting one. Snuff. Overseer Snuff, if you please! Sits in the store at the top of the ramp and tells them when to dig. It wasn't the Glowmother's dig at all, was it? She only wanted the glass. This one wants them going down. Put a stop to him, and bring me that candle of his.",
+    "summary": "Kill Overseer Snuff in the store at the head of the ramp, on the upper level of the diggings, and bring Foreman Tarrant his candle.",
+    "waiting": "Top of the ramp, at the back. Listen for the shouting.",
+    "done": "Put it out, will you? ...No. No, I can't either. Right. It's going in a bucket, and the bucket's going in the brook. But listen. No picks! First quiet night since spring. Go and get some stew."
+  },
+  "objectives": [
+    {
+      "id": "candle",
+      "bring": "heartland/cssnuf01",
+      "count": 1,
+      "drops": [
+        {
+          "creature": "cssnuff1",
+          "chance": 1
+        }
+      ],
+      "mapAreas": [
+        [
+          [15585, 18882],
+          [15576, 18903],
+          [15555, 18912],
+          [15534, 18903],
+          [15525, 18882],
+          [15534, 18861],
+          [15555, 18852],
+          [15576, 18861]
+        ]
+      ]
+    }
+  ],
+  "rewards": {
+    "choice": [
+      {
+        "item": "heartland/csghe001"
+      },
+      {
+        "item": "heartland/csghe002"
+      },
+      {
+        "item": "heartland/csghe003"
+      }
+    ]
+  }
+}

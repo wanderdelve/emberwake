@@ -1,0 +1,19 @@
+{
+  "id": "spwnt8eh",
+  "area": "areagnya",
+  "notes": "Wildlife over Gull Head",
+  "spawns": [
+    {
+      "density": 1.5,
+      "respawn": 300,
+      "creature": "stock-gameplay:sand-crab",
+      "levels": [6, 8]
+    },
+    {
+      "density": 1,
+      "respawn": 300,
+      "creature": "stock-gameplay:crow",
+      "levels": [6, 8]
+    }
+  ]
+}

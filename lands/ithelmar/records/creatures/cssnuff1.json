@@ -1,0 +1,37 @@
+{
+  "id": "cssnuff1",
+  "name": "Overseer Snuff",
+  "family": "kobolds",
+  "creatureType": "humanoid",
+  "reaction": "hostile",
+  "levels": [10, 10],
+  "look": {
+    "body": "kobold",
+    "scale": 1.35,
+    "coloration": "kobold 6",
+    "loadouts": [
+      {
+        "weapon": "mace",
+        "weaponStyle": "crude",
+        "armor": {
+          "chest": {
+            "type": "leather",
+            "style": "tattered"
+          },
+          "head": {
+            "type": "leather",
+            "style": "tattered"
+          }
+        }
+      }
+    ]
+  },
+  "attack": {
+    "speed": 2.4
+  },
+  "abilities": ["stock-gameplay:humanoid/strike"],
+  "tags": ["melee"],
+  "health": 1.8,
+  "damage": 1.15,
+  "notes": "Lives in: the diggings, the store at the head of the ramp. Sent up by the Wickfather to keep the kobolds digging."
+}

@@ -1,0 +1,77 @@
+{
+  "id": "cswickb1",
+  "zone": "3e5710y9",
+  "hub": "r322s8fi",
+  "name": "Grey Candles",
+  "level": 9,
+  "giver": "nhtarra1",
+  "after": ["csglowm1"],
+  "text": {
+    "offer": "Their queen's dead, and I've still got picks going under my feet! Dell went up for a look. There's a new lot in there, on the ramp at the back and all along the top. Bigger. Every one with a candle, and the candles burn grey. The little ones run from them. That's the Wickfather's lot, I'd put my saw on it. Clear them off that ramp before they get comfortable.",
+    "summary": "Kill 8 wickbearers on the back ramp and the upper ways of the diggings, then go back to Foreman Tarrant.",
+    "waiting": "The ramp at the back of the rift, and up. Grey candles. You can't miss them.",
+    "done": "Eight! Good. And the picks have gone slower. Not stopped, mind. Slower. Somebody's still in there shouting at them."
+  },
+  "objectives": [
+    {
+      "id": "wick",
+      "kill": "cswickb1",
+      "count": 8,
+      "mapAreas": [
+        [
+          [15550, 18988],
+          [15535, 19023],
+          [15500, 19038],
+          [15465, 19023],
+          [15450, 18988],
+          [15465, 18953],
+          [15500, 18938],
+          [15535, 18953]
+        ],
+        [
+          [15485, 18885],
+          [15472, 18917],
+          [15440, 18930],
+          [15408, 18917],
+          [15395, 18885],
+          [15408, 18853],
+          [15440, 18840],
+          [15472, 18853]
+        ],
+        [
+          [15585, 18895],
+          [15572, 18927],
+          [15540, 18940],
+          [15508, 18927],
+          [15495, 18895],
+          [15508, 18863],
+          [15540, 18850],
+          [15572, 18863]
+        ],
+        [
+          [15544, 19040],
+          [15532, 19068],
+          [15504, 19080],
+          [15476, 19068],
+          [15464, 19040],
+          [15476, 19012],
+          [15504, 19000],
+          [15532, 19012]
+        ]
+      ]
+    }
+  ],
+  "rewards": {
+    "choice": [
+      {
+        "item": "heartland/csgha001"
+      },
+      {
+        "item": "heartland/csgha002"
+      },
+      {
+        "item": "heartland/csgha003"
+      }
+    ]
+  }
+}

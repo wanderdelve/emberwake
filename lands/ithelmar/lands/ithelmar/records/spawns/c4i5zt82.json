@@ -1,0 +1,13 @@
+{
+  "id": "c4i5zt82",
+  "creature": "stock-gameplay:kobold-skulker",
+  "at": [14703.7, null, 21558.1],
+  "yaw": 229.0,
+  "levels": [3, 4],
+  "respawn": 120.0,
+  "spawnArea": "spwnk1av",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-16T19:38:48Z"
+  }
+}

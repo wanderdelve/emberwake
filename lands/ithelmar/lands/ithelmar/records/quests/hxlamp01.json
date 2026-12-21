@@ -1,0 +1,54 @@
+{
+  "id": "hxlamp01",
+  "zone": "3e5710y9",
+  "hub": "aesl88uw",
+  "name": "The Candlemaster",
+  "level": 7,
+  "giver": "hxama001",
+  "after": ["hxcand01"],
+  "text": {
+    "offer": "It was my mother's, that lamp. Did I say? It hung over that door for forty years, so people could find us in the fog. And who's got it? The big one, the one that counts. Counts! What does a kobold need to count for? Will you ask him? Not nicely?",
+    "summary": "Defeat the Kobold Candlemaster by the totem in the kobolds' wood camp, north-west of Hallam's cross, and bring Ama Rusk the inn's lamp.",
+    "waiting": "Is he very big? Bigger than you? Not by much, surely?",
+    "done": "Oh, look. He's polished it. Isn't that funny? Forty years and I never got it that bright. Would you hang it up? You're taller. There. Now they'll find us."
+  },
+  "objectives": [
+    {
+      "id": "lamp",
+      "bring": "heartland/hxlamp01",
+      "count": 1,
+      "drops": [
+        {
+          "creature": "kbtally1",
+          "chance": 1
+        }
+      ],
+      "mapAreas": [
+        [
+          [10005, 20798],
+          [9996, 20819],
+          [9975, 20828],
+          [9954, 20819],
+          [9945, 20798],
+          [9954, 20776],
+          [9975, 20768],
+          [9996, 20776]
+        ]
+      ]
+    }
+  ],
+  "rewards": {
+    "choice": [
+      {
+        "item": "heartland/hxlwa001"
+      },
+      {
+        "item": "heartland/hxlwa002"
+      },
+      {
+        "item": "heartland/hxlwa003"
+      }
+    ],
+    "xpScale": 0.5
+  }
+}

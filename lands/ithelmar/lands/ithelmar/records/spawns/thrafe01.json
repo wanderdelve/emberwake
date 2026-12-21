@@ -1,0 +1,15 @@
+{
+  "id": "thrafe01",
+  "npc": "nhgarisn",
+  "name": "Rafe Saddler",
+  "title": "Quartermaster",
+  "vendor": {
+    "sells": ["stock-gameplay:cloth-pouch", "stock-gameplay:canvas-satchel", "stock-gameplay:travelers-haversack", "stock-gameplay:well-water", "stock-gameplay:mint-tea", "stock-gameplay:honeyed-milk", "stock-gameplay:mountain-cider", "stock-gameplay:berry-cordial", "stock-gameplay:pear-nectar", "stock-gameplay:glacier-water", "stock-gameplay:mining-pick", "stock-gameplay:skinning-knife", "stock-gameplay:smithing-hammer", "stock-gameplay:fishing-pole", "stock-gameplay:coarse-thread", "stock-gameplay:fine-thread", "stock-gameplay:silken-thread", "stock-gameplay:heavy-silken-thread", "stock-gameplay:glass-vial", "stock-gameplay:leaded-vial", "stock-gameplay:crystal-vial", "stock-gameplay:mild-spices", "stock-gameplay:hot-spices", "stock-gameplay:salt", "stock-gameplay:flour", "stock-gameplay:cooking-oil", "stock-gameplay:enchanting-vellum", "stock-gameplay:copper-rod", "stock-gameplay:coal", "stock-gameplay:bearded-axe", "stock-gameplay:stiletto", "stock-gameplay:brass-knuckles", "stock-gameplay:flanged-mace", "stock-gameplay:broadsword", "stock-gameplay:battle-axe", "stock-gameplay:claymore", "stock-gameplay:war-maul", "stock-gameplay:boar-spear", "stock-gameplay:quarterstaff", "stock-gameplay:militia-shield", "stock-gameplay:chainmail-coif", "stock-gameplay:chainmail-spaulders", "stock-gameplay:chainmail-hauberk", "stock-gameplay:chainmail-bracers", "stock-gameplay:chainmail-gloves", "stock-gameplay:chainmail-belt", "stock-gameplay:chainmail-leggings", "stock-gameplay:chainmail-boots"],
+    "repairs": true
+  },
+  "at": [10278, null, 18334],
+  "yaw": 90,
+  "levels": [11, 11],
+  "respawn": 300,
+  "dialogue": "thrafe01"
+}

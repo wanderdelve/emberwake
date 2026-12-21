@@ -1,0 +1,10 @@
+{
+  "id": "plmob056",
+  "creature": "stock-gameplay:kobold-spearman",
+  "at": [10026.6, null, 20781.4],
+  "yaw": 303,
+  "levels": [6, 6],
+  "respawn": 300,
+  "wander": 8,
+  "spawnArea": "spwnqd01"
+}
