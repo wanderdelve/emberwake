@@ -1,0 +1,4 @@
+{
+  "$overrides": "stock-gameplay:piranha",
+  "levels": [3, 20]
+}

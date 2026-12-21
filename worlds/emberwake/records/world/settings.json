@@ -1,0 +1,25 @@
+{
+  "name": "Emberwake",
+  "levelCap": 60,
+  "professions": {
+    "mining": "stock-gameplay:mining",
+    "blacksmithing": "stock-gameplay:blacksmithing",
+    "herbalism": "stock-gameplay:herbalism",
+    "alchemy": "stock-gameplay:alchemy",
+    "tailoring": "stock-gameplay:tailoring",
+    "first-aid": "stock-gameplay:first-aid",
+    "skinning": "stock-gameplay:skinning",
+    "leatherworking": "stock-gameplay:leatherworking",
+    "enchanting": "stock-gameplay:enchanting",
+    "engineering": "stock-gameplay:engineering",
+    "fishing": "stock-gameplay:fishing",
+    "cooking": "stock-gameplay:cooking"
+  },
+  "origins": [
+    {
+      "origin": "stock-gameplay:human",
+      "arrivals": ["ithelmar:d2qjkdq7"]
+    }
+  ],
+  "classes": ["stock-gameplay:warrior", "stock-gameplay:paladin", "stock-gameplay:druid", "stock-gameplay:mage"]
+}

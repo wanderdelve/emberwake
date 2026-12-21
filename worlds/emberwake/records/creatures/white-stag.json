@@ -1,0 +1,4 @@
+{
+  "$overrides": "stock-gameplay:white-stag",
+  "levels": [7, 30]
+}

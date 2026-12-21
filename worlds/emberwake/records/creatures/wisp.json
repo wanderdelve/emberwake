@@ -1,0 +1,4 @@
+{
+  "$overrides": "stock-gameplay:wisp",
+  "levels": [2, 32]
+}

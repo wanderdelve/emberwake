@@ -1,0 +1,4 @@
+{
+  "$overrides": "stock-gameplay:eel",
+  "levels": [5, 32]
+}

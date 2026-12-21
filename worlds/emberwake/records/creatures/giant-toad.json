@@ -1,0 +1,4 @@
+{
+  "$overrides": "stock-gameplay:giant-toad",
+  "levels": [5, 22]
+}
