@@ -1,0 +1,155 @@
+{
+  "address": "https://github.com/wanderdelve/emberwake/releases/download/{tag}/{file}",
+  "packages": [
+    {
+      "manifest": {
+        "slug": "emberwake",
+        "name": "Emberwake",
+        "version": "0.4",
+        "format": 1,
+        "dependencies": [
+          {
+            "slug": "ithelmar",
+            "version": "0.2"
+          },
+          {
+            "slug": "south",
+            "version": "0.2"
+          },
+          {
+            "slug": "stock-objects",
+            "version": "1.0",
+            "hash": "6e615d2891aa0ae15c633e7be00351f7f42cf0b5174fcd9221285d0644579ad9"
+          },
+          {
+            "slug": "stock-gameplay",
+            "version": "1.0",
+            "hash": "5621de4b160121fb49e1333a2b14d5df35955694034a95db30bfba25ffb2732c"
+          },
+          {
+            "slug": "stock-grounds",
+            "version": "1.0",
+            "hash": "b29c53baeb23c4e758ff63d88fa144190f02392d2a6b024c22cfbce42cf55808"
+          },
+          {
+            "slug": "stock-models",
+            "version": "1.0",
+            "hash": "8b314b5c0c898a4e091a6009995e016a0a06304bb01c888dfada66ab69f9c619"
+          },
+          {
+            "slug": "stock-audio",
+            "version": "1.0",
+            "hash": "a1ab5a03667ca8081b1b357d7fbf85b2e322052de84ce921d94a3297b450366d"
+          },
+          {
+            "slug": "stock-soundfonts",
+            "version": "1.0",
+            "hash": "c76468d32e013e414ce282899f023073ee50f7a5a782ccb048176f025c7149a3"
+          }
+        ],
+        "holds": {
+          "records": [
+            "creatures",
+            "world"
+          ],
+          "lands": [],
+          "assets": []
+        }
+      },
+      "hash": "5d84f63cd13a97a49496cf9c4916c89e14e58d900e38ca78369d06ace92211af",
+      "size": 1543,
+      "url": "https://github.com/wanderdelve/emberwake/releases/download/worlds/emberwake-0.4/emberwake-0.4-5d84f63c.zip"
+    },
+    {
+      "manifest": {
+        "slug": "ithelmar",
+        "name": "Ithelmar",
+        "version": "0.2",
+        "format": 1,
+        "dependencies": [
+          {
+            "slug": "stock-objects",
+            "version": "1.0"
+          },
+          {
+            "slug": "stock-gameplay",
+            "version": "1.0"
+          },
+          {
+            "slug": "stock-grounds",
+            "version": "1.0"
+          },
+          {
+            "slug": "stock-models",
+            "version": "1.0"
+          },
+          {
+            "slug": "stock-audio",
+            "version": "1.0"
+          }
+        ],
+        "holds": {
+          "records": [
+            "colorations",
+            "creatures",
+            "dialogues",
+            "items",
+            "notes",
+            "npcs",
+            "structure-collections",
+            "structures"
+          ],
+          "lands": [
+            "ithelmar"
+          ],
+          "assets": [
+            "lore"
+          ]
+        }
+      },
+      "hash": "73109632e76dd5513aac43580510a94690a4f1a9167aebe4019d87dbe57ed3be",
+      "size": 15147632,
+      "url": "https://github.com/wanderdelve/emberwake/releases/download/lands/ithelmar-0.2/ithelmar-0.2-73109632.zip"
+    },
+    {
+      "manifest": {
+        "slug": "south",
+        "name": "South",
+        "version": "0.2",
+        "format": 1,
+        "dependencies": [
+          {
+            "slug": "stock-objects",
+            "version": "1.0"
+          },
+          {
+            "slug": "stock-gameplay",
+            "version": "1.0"
+          },
+          {
+            "slug": "stock-grounds",
+            "version": "1.0"
+          },
+          {
+            "slug": "stock-models",
+            "version": "1.0"
+          },
+          {
+            "slug": "stock-audio",
+            "version": "1.0"
+          }
+        ],
+        "holds": {
+          "records": [],
+          "lands": [
+            "south"
+          ],
+          "assets": []
+        }
+      },
+      "hash": "f03848631f63af23bff5f16cdc89ee33c53a0212388ca52d5fb5651ff10477dc",
+      "size": 12195325,
+      "url": "https://github.com/wanderdelve/emberwake/releases/download/lands/south-0.2/south-0.2-f0384863.zip"
+    }
+  ]
+}
