@@ -1,8 +1,8 @@
 {
   "slug": "south",
   "name": "South",
-  "version": "0.2",
-  "format": "1.0",
+  "version": "0.3",
+  "format": "2.0",
   "dependencies": [
     {
       "slug": "stock-objects",
