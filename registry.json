@@ -260,6 +260,46 @@
       "hash": "15febdba8cda8ad57b240805e31ee5299396dedb4b33495ee5d040a807a5d995",
       "size": 15147637,
       "url": "https://github.com/wanderdelve/emberwake/releases/download/lands/ithelmar-0.3/ithelmar-0.3-15febdba.zip"
+    },
+    {
+      "manifest": {
+        "slug": "south",
+        "name": "South",
+        "version": "0.3",
+        "format": "2.0",
+        "dependencies": [
+          {
+            "slug": "stock-objects",
+            "version": "1.0"
+          },
+          {
+            "slug": "stock-gameplay",
+            "version": "1.0"
+          },
+          {
+            "slug": "stock-grounds",
+            "version": "1.0"
+          },
+          {
+            "slug": "stock-models",
+            "version": "1.0"
+          },
+          {
+            "slug": "stock-audio",
+            "version": "1.0"
+          }
+        ],
+        "holds": {
+          "records": [],
+          "lands": [
+            "south"
+          ],
+          "assets": []
+        }
+      },
+      "hash": "a9a522eb2d4e0bca61fa734faef4b8dbd3c0d0645c93859184d6bc8f7d1a7536",
+      "size": 12195329,
+      "url": "https://github.com/wanderdelve/emberwake/releases/download/lands/south-0.3/south-0.3-a9a522eb.zip"
     }
   ]
 }
