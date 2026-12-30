@@ -1,12 +1,12 @@
 {
   "slug": "emberwake",
   "name": "Emberwake",
-  "version": "0.8",
+  "version": "0.9",
   "format": "2.0",
   "dependencies": [
     {
       "slug": "ithelmar",
-      "version": "0.2"
+      "version": "0.4"
     },
     {
       "slug": "south",
