@@ -8,6 +8,10 @@
   "giver": "Keeper Nell Sallow",
   "handIn": "Keeper Nell Sallow",
   "chain": "newwoken",
-  "after": ["nhrushes"],
-  "zone": "3e5710y9"
+  "after": ["nhfoxes1", "nhrushes"],
+  "zone": "3e5710y9",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T20:14:36Z"
+  }
 }

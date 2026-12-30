@@ -3,7 +3,7 @@
   "start": "hello",
   "lines": {
     "hello": {
-      "text": "Hail, wanderer, fresh from the road. Every road ends at Hild's, as the old verse goes. I made that one up. Sit.",
+      "text": "Hail to the wanderer fresh from the road! Every road ends at Hild's, as the old verse goes. I'll confess that I made that one up, so do sit down.",
       "choices": [
         {
           "text": "Sing me something.",
@@ -20,7 +20,7 @@
       ]
     },
     "song": {
-      "text": "\"The sea came up the meadow once, and left the stones to say it...\" No, that's a sad one. Bring me a deed and I'll sing you a better one.",
+      "text": "\"The sea came up the meadow once and left the stones to say it...\" No, that's a sad one. Bring me a deed and I'll sing you a better one.",
       "choices": [
         {
           "text": "I'll find one.",
@@ -29,16 +29,16 @@
       ]
     },
     "coast": {
-      "text": "Where the songs came from. The sea stands up in cliffs there, and the old halls sit on them. Nobody I know has been. Everybody I know sings about it.",
+      "text": "That's where the songs came from. The sea stands up in cliffs there, and the old halls sit on top of them. Nobody I know has ever been, yet everybody I know sings about it.",
       "choices": [
         {
-          "text": "One day.",
+          "text": "I'll go there one day.",
           "next": "hello"
         }
       ]
     },
     "sung": {
-      "text": "Here's the bear-slayer! \"Three stones and three bells and a bear grey at the muzzle...\" They've asked for it twice tonight. Sit, sit.",
+      "text": "Here's the bear-slayer! \"Three stones and three bells and a bear grey at the muzzle...\" They've asked for it twice tonight, so do sit down.",
       "choices": [
         {
           "text": "What's to the north-west?",
@@ -58,5 +58,9 @@
         "finished": ["ngsaga01"]
       }
     }
-  ]
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T21:28:25Z"
+  }
 }

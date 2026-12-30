@@ -3,7 +3,7 @@
   "start": "hello",
   "lines": {
     "hello": {
-      "text": "A Waker! Come in, sit, there's stew. Where did you wake, then? The Abbey? Who's keeping the door these days?",
+      "text": "A Waker! Come in and sit down, because there's stew on. Did you wake up at the Abbey, then? Who's keeping the door there these days?",
       "choices": [
         {
           "text": "What have you got to eat?",
@@ -14,7 +14,7 @@
           "do": "home"
         },
         {
-          "text": "Any news?",
+          "text": "Any news round here?",
           "next": "news"
         },
         {
@@ -24,16 +24,16 @@
       ]
     },
     "news": {
-      "text": "News? You're asking me? Well. Someone leaves grain on the Hallams' step, and nobody asks who. Would you ask? Would I? I would, wouldn't I. More stew?",
+      "text": "News? Someone leaves grain on the Hallams' step and nobody asks who it is. Wouldn't you ask, if it were your step? I know I would, so have more stew while you think on it.",
       "choices": [
         {
-          "text": "Maybe later.",
+          "text": "Maybe a little later.",
           "next": "hello"
         }
       ]
     },
     "slade": {
-      "text": "Back again! Is it true, about the robber in the hills? Slade? Did you see him? Did he yield, or did you have to... no, don't tell me. Tell me. Sit down first.",
+      "text": "You're back, and is it true what they say about the robber Slade in the hills? Did he yield or did you have to... no, don't tell me. Sit down and then tell me everything.",
       "choices": [
         {
           "text": "What have you got to eat?",
@@ -57,5 +57,9 @@
         "finished": ["thslade1"]
       }
     }
-  ]
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T21:27:39Z"
+  }
 }

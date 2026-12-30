@@ -75,10 +75,10 @@
     }
   ],
   "text": {
-    "offer": "Friend! You look like someone who walks on beaches. I smoke fish for the road north, and fish want dry wood, and the coast south-west of here is thick with it. Only there are crabs on the tideline the size of shields, and I bruise. Eight bundles. I'll make it worth your while. Probably.",
-    "summary": "Gather 8 bundles of driftwood along the north coast's tideline, south-west of Northgate.",
-    "waiting": "Along the tideline. Watch the crabs. They watch you.",
-    "done": "Dry as a sermon. Lovely. The fish will thank you. I'll thank you too, look, here, with something that isn't fish."
+    "offer": "Friend! You look like someone who walks on beaches. I smoke fish for the traders going north, and smoking wants dry wood, which the coast south-west of here has plenty of.\n\nThe trouble is the crabs on the tideline. They're the size of shields, and I bruise easily.\n\nBring me eight bundles of driftwood and I'll make it worth your while, probably.",
+    "summary": "Gather 8 bundles of driftwood for Ottar along the north coast's tideline, south-west of Northgate.",
+    "waiting": "Watch the crabs along the tideline, friend. They're watching you.",
+    "done": "Dry as a sermon, and lovely with it! The fish will thank you for this.\n\nI'll thank you too, with something that isn't fish."
   },
   "objectives": [
     {
@@ -103,5 +103,9 @@
       }
     ],
     "xpScale": 0.5
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T21:28:14Z"
   }
 }

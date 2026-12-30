@@ -6,12 +6,24 @@
   "level": 7,
   "giver": "nhberti1",
   "turnIn": "nhjory01",
-  "after": ["bfrobber"],
+  "rewards": {
+    "choice": [
+      {
+        "item": "heartland/bfgch001"
+      },
+      {
+        "item": "heartland/bfgch002"
+      },
+      {
+        "item": "heartland/bfgch003"
+      }
+    ]
+  },
   "text": {
-    "offer": "You fought the robbers on the north road. Then you have seen their coats. I wore the grey for thirty years, for the old lord. Those are not Greycoats. And there is a man in the lock-up, Jory Venn, taken for a robbery he did not do, who can prove it. Bring him one of their coats. He will show you.",
-    "summary": "Take a robber's grey coat from the camp on the north road to Jory Venn in the lock-up, by the militia post.",
-    "waiting": "A coat from one of them. Jory is in the lock-up, by the militia post, west of the road.",
-    "done": "Give it here. Ha. Feel that? Thin. And the grey's wrong, see, too blue. Tennely grey is dyed with alder, it goes brown in the rain. And the cut: ours button left over right. Somebody made this to look like us, from a description. Someone wants the Greycoats blamed. Wystan Hale holds the granary at Tennely Hall, up the grain road, and it's his wagons they're robbing. Show him that."
+    "offer": "The robbers on the north road wear grey coats, so the town calls them Greycoats. I wore the grey for thirty years in the old lord's service, and I tell you those are not Greycoats.\n\nThere is a man in the lock-up called Jory Venn who was taken for a robbery he did not do, and he can prove what I say. Take one of their coats from the camp off the north road to Jory at the lock-up by the militia post. He will show you.",
+    "summary": "Take a robber's grey coat from the north road camp to Jory Venn in the militia post's lock-up.",
+    "waiting": "Have you got a coat yet? Jory's in the lock-up by the militia post.",
+    "done": "Ha! Feel how thin it is, and the grey's too blue. Ours was alder grey that browns in the rain, and we buttoned left over right.\n\nSomebody made this from a description to get us blamed. It's Wystan Hale's wagons they rob on the grain road to Tennely Hall."
   },
   "objectives": [
     {
@@ -33,22 +45,28 @@
           "creature": "stock-gameplay:bandit-thief",
           "area": "nhca000a",
           "chance": 0.35
+        },
+        {
+          "creature": "stock-gameplay:bandit-raider",
+          "area": "115bdido",
+          "chance": 0.35
+        },
+        {
+          "creature": "stock-gameplay:bandit-archer",
+          "area": "115bdido",
+          "chance": 0.35
+        },
+        {
+          "creature": "stock-gameplay:bandit-thief",
+          "area": "115bdido",
+          "chance": 0.35
         }
       ],
-      "mapAreas": ["nhca000a"]
+      "mapAreas": ["nhca000a", "115bdido"]
     }
   ],
-  "rewards": {
-    "choice": [
-      {
-        "item": "heartland/bfgch001"
-      },
-      {
-        "item": "heartland/bfgch002"
-      },
-      {
-        "item": "heartland/bfgch003"
-      }
-    ]
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T21:27:51Z"
   }
 }

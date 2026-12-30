@@ -1,6 +1,10 @@
 {
   "name": "Dark evenings (6-7)",
   "zone": "3e5710y9",
-  "summary": "Kobolds in the wood by Hallam's cross have taken the inn's candles, and its lamp.",
-  "quests": ["hxcand01", "hxlamp01"]
+  "summary": "Kobolds in the wood by Hallam's cross have taken the inn's candles and its lamp. A batch at their wood camp: take back the candles, and take the lamp off the Candlemaster.",
+  "quests": ["hxcand01", "hxlamp01"],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T20:13:49Z"
+  }
 }

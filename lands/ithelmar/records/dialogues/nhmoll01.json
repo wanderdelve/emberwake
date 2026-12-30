@@ -3,7 +3,7 @@
   "start": "hello",
   "lines": {
     "hello": {
-      "text": "Come in, duckling, come in! Sit, eat, and tell me everything.",
+      "text": "Come in, duckling! Sit yourself down and tell me everything while you eat.",
       "choices": [
         {
           "text": "What's cooking?",
@@ -24,7 +24,7 @@
       ]
     },
     "news": {
-      "text": "Oh, sweetheart. Varn Ostrey eats alone in that corner every night and jumps when the door goes. The loggers say the elves are shooting at them. And the sergeant's had no sleep since the levy. Not that I listen.",
+      "text": "Varn Ostrey eats alone every night and jumps whenever the door goes, sweetheart. The loggers say elves are shooting at them, and the sergeant hasn't slept since the levy. Not that I listen to gossip.",
       "choices": [
         {
           "text": "Not at all.",
@@ -32,5 +32,9 @@
         }
       ]
     }
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T21:28:08Z"
   }
 }

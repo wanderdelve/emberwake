@@ -3,7 +3,7 @@
   "start": "hello",
   "lines": {
     "hello": {
-      "text": "You'll want a bed and a bowl. Door's barred at dark, mind.",
+      "text": "You'll be wanting a bed and a bowl, I expect. Mind that the door is barred at dark.",
       "choices": [
         {
           "text": "What have you got to eat?",
@@ -24,16 +24,16 @@
       ]
     },
     "door": {
-      "text": "Because the dead walk up the beach at night, and they don't knock. Pass me that float. No, the cork one.",
+      "text": "Because the dead walk up the beach at night and they don't knock. Pass me that float, would you? No, I meant the cork one.",
       "choices": [
         {
-          "text": "Here.",
+          "text": "Here you are.",
           "next": "hello"
         }
       ]
     },
     "knows": {
-      "text": "I know whose hand that is. Don't say it. Bed and bowl, if you want them.",
+      "text": "I know whose hand that is, so don't say it. There's a bed and a bowl if you want them.",
       "choices": [
         {
           "text": "What have you got to eat?",
@@ -50,7 +50,7 @@
       ]
     },
     "home": {
-      "text": "Corwin's mending nets. Badly, but he's mending them. Sit down. You eat free here, I said so.",
+      "text": "Corwin is mending nets now. He does it badly, but he's mending them. Sit down, because I said you eat free here and I meant it.",
       "choices": [
         {
           "text": "What have you got to eat?",
@@ -80,5 +80,9 @@
         "finished": ["wrcave01"]
       }
     }
-  ]
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T21:28:30Z"
+  }
 }

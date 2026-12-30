@@ -6,10 +6,10 @@
   "level": 6,
   "giver": "nhcrake1",
   "text": {
-    "offer": "See this? A shrine bell, good bronze. The militia sold it me for the war in the gap. Thing is, I sell by weight, and nobody'll buy a bell everybody knows came off the Hallams' shrine. So: I'll trade it for its weight in iron. The robbers have left wrecked carts all down the north road, and Sergeant Pike's posted them as salvage for whoever clears them off the road. Tyres, hinges, nails. Six lots. Bargain of the year.",
-    "summary": "Clear 6 wrecked carts off the north road, as Sergeant Pike's salvage, and bring Ludo the iron.",
-    "waiting": "Six lots of iron, off the carts on the north road. Pike wants them off the road anyway. Mind the robbers.",
-    "done": "Lovely. Good, honest salvage, and the road's clear besides. Pike owes you a drink. The bell's yours. Pleasure doing business."
+    "offer": "See this? It's a shrine bell of good bronze, and the militia sold it me for the war in the gap. But I sell by weight, and nobody will buy a bell everybody knows came off the Hallams' shrine.\n\nSo I'll trade it for its weight in iron! The robbers have left wrecked carts down the north road, and Sergeant Pike has posted them as salvage for whoever clears them off.\n\nBring me six lots of tyres, hinges and nails off those carts. It's the bargain of the year.",
+    "summary": "Clear 6 wrecked carts off the north road as Sergeant Pike's salvage, and bring Ludo Crake the iron.",
+    "waiting": "Have you got my six lots of iron? Mind the robbers on that north road.",
+    "done": "Lovely, that's good honest salvage, and the road's clear besides! Pike owes you a drink for it.\n\nThe bell is yours now, so take it off my hands. It's been a pleasure doing business."
   },
   "objectives": [
     {
@@ -112,5 +112,9 @@
   ],
   "rewards": {
     "xpScale": 0.5
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T21:27:48Z"
   }
 }

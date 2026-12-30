@@ -5,12 +5,24 @@
   "name": "Captain Gullet",
   "level": 10,
   "giver": "nharnbj1",
-  "after": ["ngflags1"],
+  "rewards": {
+    "choice": [
+      {
+        "item": "heartland/ngchw001"
+      },
+      {
+        "item": "heartland/ngchw002"
+      },
+      {
+        "item": "heartland/ngchw003"
+      }
+    ]
+  },
   "text": {
-    "offer": "He calls himself Captain Gullet. He took the name from what he does to prisoners' suppers, or so I've decided. He wears a hat. Every pirate song ends with the hat. So bring me the hat, and I'll have my ending, and Hild will have her shore.",
-    "summary": "Defeat Captain Gullet by the fire at the pirates' camp, at the north stream's mouth, and bring Arnbjorn his hat.",
-    "waiting": "By the fire, in the middle of it all. Captains always are. Look for the hat.",
-    "done": "Look at it. Dreadful. It smells like low tide. \"And all that came ashore again was the captain's big red hat.\" Listen to them laugh! That one will be sung in three towns by spring."
+    "offer": "He calls himself Captain Gullet. I've decided he took the name from what he does to his prisoners' suppers, though nobody has told me so.\n\nHe wears a hat, and every pirate song ends with the hat.\n\nSo bring me the hat! Then I'll have my ending and Hild will have her shore back. He sits by the fire at the camp where the north stream meets the sea, west of here.",
+    "summary": "Defeat Captain Gullet by the fire at the pirates' camp at the north stream's mouth, and bring Arnbjorn his hat.",
+    "waiting": "He'll be by the fire, as captains always are. Look for the hat.",
+    "done": "Look at it! It smells like low tide, and I've never seen anything so dreadful. \"And all that came ashore again was the captain's big red hat.\"\n\nListen to them laugh. That one will be sung in three towns by spring."
   },
   "objectives": [
     {
@@ -37,17 +49,8 @@
       ]
     }
   ],
-  "rewards": {
-    "choice": [
-      {
-        "item": "heartland/ngchw001"
-      },
-      {
-        "item": "heartland/ngchw002"
-      },
-      {
-        "item": "heartland/ngchw003"
-      }
-    ]
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T21:28:16Z"
   }
 }

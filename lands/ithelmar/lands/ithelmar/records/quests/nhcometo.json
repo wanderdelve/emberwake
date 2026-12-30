@@ -8,9 +8,16 @@
   "turnIn": "nhbranni",
   "next": "nhfoxes1",
   "text": {
-    "offer": "There you are, love. You came to in the dormitory, same as the rest of them, and nobody can tell you why, least of all me. The levy took our lay brothers for the war in the gap, so I'm afraid you're our lay brother now. Keeper Brannick's out on the road. He'll want to see if you can hold a stick.",
-    "summary": "Find Keeper Brannick on the road outside the Abbey's front door.",
-    "done": "So you're the new one. On your feet, sleeper. Let's see what you're good for. I've foxes, when you're ready. And Nell wants a pair of hands. She's over by the well."
+    "offer": "There you are, love. You came to in the dormitory like all the others, and I'm afraid nobody can tell you why, least of all me.\n\nThe Council's levy took our lay brothers for the war in the gap. That makes you our lay brother now, if you'll have the job.\n\nKeeper Brannick is out on the road beyond the front door. Go and find him, because he'll want to see whether you can hold a stick.",
+    "summary": "Find Keeper Brannick waiting on the road outside the Abbey's front door, to the south.",
+    "done": "So you're the new one? On your feet, sleeper, and we'll see what you're good for.\n\nI've foxes for you when you're ready. Nell wants a pair of hands too, and she's over by the well."
   },
-  "objectives": []
+  "rewards": {
+    "xp": 80
+  },
+  "objectives": [],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T21:27:12Z"
+  }
 }

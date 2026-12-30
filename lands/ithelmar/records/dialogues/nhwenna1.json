@@ -3,7 +3,7 @@
   "start": "hello",
   "lines": {
     "hello": {
-      "text": "Come in, come in. There is soup, and there are beds, and you look as if you want both. Sorry. I always say that. It's always true, though, isn't it?",
+      "text": "Come in, come in! There's soup and there are beds and you look as if you want both. I always say that, I'm afraid. It's always true though, isn't it?",
       "choices": [
         {
           "text": "What can you spare?",
@@ -24,13 +24,17 @@
       ]
     },
     "bread": {
-      "text": "Oh, fine, fine. Only I count the bread twice now, since the assessor came. He's a nice man, he never takes a crumb, but I count it anyway. Twice. Sometimes three times. Sorry. Soup?",
+      "text": "Things are fine. Only I count the bread twice since the assessor came, and sometimes three times. He's a nice man who never takes a crumb, but I count anyway. Sorry, would you like soup?",
       "choices": [
         {
-          "text": "Maybe later.",
+          "text": "Maybe later, thank you.",
           "next": "hello"
         }
       ]
     }
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T21:27:31Z"
   }
 }

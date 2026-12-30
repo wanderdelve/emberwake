@@ -6,10 +6,10 @@
   "name": "The Boundary Stones",
   "level": 8,
   "text": {
-    "offer": "The Angean farmers say the meadow south of the gap is theirs. My herd has no right to it, they say. There are three old stones in that meadow. Older than their farms. Older than our tents. Go and read them. Then we'll know whose meadow it is.",
-    "summary": "Read the 3 old boundary stones in the north meadow, south of Northgate.",
-    "waiting": "South, out of the gate, in the long grass. Big grey stones. You can't miss them.",
-    "done": "Common grazing. For any herd that keeps the road open. Not theirs. Not ours either. Good. That's harder to argue with than either."
+    "offer": "The Angean farmers say the meadow south of the gap is theirs, and that my herd has no right to it. I'd like to know if they're right.\n\nThere are three old stones standing in that meadow. They're older than the farms, and older than our tents too.\n\nGo and read them for me. Walk south out of the gate into the long grass, and you'll find them there. Then we'll know whose meadow it is.",
+    "summary": "Read the 3 old boundary stones in the north meadow south of Northgate, and tell Sigrun what they say.",
+    "waiting": "Have you read the stones? They're big grey ones, and you can't miss them.",
+    "done": "Common grazing, for any herd that keeps the road open? Then it isn't theirs, and it isn't ours either.\n\nGood. That's harder to argue with than either."
   },
   "objectives": [
     {
@@ -55,7 +55,7 @@
       "use": "objwnb7w",
       "time": 2,
       "text": "The south stone",
-      "doneText": "The same words again, and below them, the marks of the road's keepers: a gate, and a horn.",
+      "doneText": "The same words are cut here again, and below them are the marks of the road's keepers, a gate and a horn.",
       "mapAreas": [
         [
           [7550, 19480],
@@ -77,5 +77,9 @@
       }
     ],
     "xpScale": 0.5
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T21:29:46Z"
   }
 }

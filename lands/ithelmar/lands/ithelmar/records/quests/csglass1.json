@@ -7,10 +7,10 @@
   "giver": "nhtarra1",
   "after": ["csdigs01"],
   "text": {
-    "offer": "Dell found one dead by the brook this morning, and it had a shard of glass on a string round its neck. Glowing. On its own. Like the old windows at the Abbey. If that's what they're digging for, there's more of it in that cliff than anyone knows, and the Council will want it before we've hauled another log. I want to know first. Bring me what the ones inside are carrying.",
-    "summary": "Bring 8 glowing shards from the glowdiggers inside the diggings.",
-    "waiting": "Inside, mind. The ones out front only carry what they stole from us.",
-    "done": "Eight shards, and every one glowing. That's not a seam they've struck. That's someone's window, broken up small. Somebody built in that cliff, long before any of us."
+    "offer": "Dell found a dead kobold by the brook this morning, and it had a shard of glass on a string round its neck. The glass glows on its own, like the old windows at the Abbey.\n\nIf that's what they're digging for, there's more of it in that cliff than anyone knows. The Council will want it before we've hauled another log. I want to know first!\n\nGo into the diggings and bring me what the ones inside are carrying.",
+    "summary": "Bring Foreman Tarrant 8 glowing shards from the glowdiggers inside the diggings.",
+    "waiting": "Did you go inside? The ones out front only carry what they stole from us.",
+    "done": "Eight shards, and every one of them glowing! That's no seam they've struck, because it's somebody's window broken up small. Somebody built inside that cliff long before any of us came."
   },
   "objectives": [
     {
@@ -93,5 +93,9 @@
         "item": "heartland/csgnk001"
       }
     ]
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T21:28:34Z"
   }
 }

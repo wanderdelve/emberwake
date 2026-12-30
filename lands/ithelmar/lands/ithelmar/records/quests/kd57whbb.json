@@ -1,0 +1,27 @@
+{
+  "id": "kd57whbb",
+  "name": "Spiders on the Rise",
+  "level": 5,
+  "zone": "3e5710y9",
+  "text": {
+    "offer": "The rise was good summer grass when I was a lad. Now the spiders have it, and they're as big as a dog and twice as bold when they come down into the hedges at dusk.\n\nI can burn webs in the ruin, but I can't burn these. The sheep can't eat cobweb.\n\nWould you go up the rise west of the cross and thin them out? Eight should do it.",
+    "summary": "Grandsire Tobin wants you to kill 8 cave spiders on the rise, west of Hallam's cross.",
+    "waiting": "Have you been up the rise yet? Mind where you put your hands.",
+    "done": "Eight of them? That'll keep them off the hedges for a while. There'll be more by harvest because there always are, but a while is something."
+  },
+  "objectives": [
+    {
+      "id": "spiders",
+      "kill": "stock-gameplay:cave-spider",
+      "count": 8,
+      "area": "v7zly27b",
+      "mapAreas": ["v7zly27b"]
+    }
+  ],
+  "hub": "aesl88uw",
+  "giver": "nhtobin1",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T21:27:38Z"
+  }
+}

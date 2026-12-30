@@ -8,6 +8,10 @@
   "giver": "Sigrun Asa's-daughter",
   "handIn": "Arnbjorn the skald",
   "chain": "northroad",
-  "after": ["ngbear01"],
-  "zone": "3e5710y9"
+  "after": ["ngstone1"],
+  "zone": "3e5710y9",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T20:14:14Z"
+  }
 }

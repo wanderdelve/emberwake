@@ -6,10 +6,10 @@
   "level": 6,
   "giver": "nhberti1",
   "text": {
-    "offer": "I cut cress along the river, east of town, in the meadows past the farms. I sell it at the ford. An old soldier must do something. But toads have taken the beds. Great fat ones, big as dogs. Kill eight of them, and an old man will be in your debt.",
-    "summary": "Kill 8 giant toads in the river meadows east of town, past the farms.",
-    "waiting": "Eight toads. In the river meadows, east, past the farms.",
-    "done": "Eight. Then the cress will come back by spring. The old lord had a taste for it, you know. Took it with his eggs."
+    "offer": "I cut cress along the river in the meadows past the farms, east of town, and I sell it down at the ford. An old soldier must do something with his days.\n\nBut toads have taken the beds, great fat ones as big as dogs. I am too stiff for them now. Kill eight of them in the river meadows, and an old man will be in your debt.",
+    "summary": "Kill 8 giant toads in Old Bertil's cress beds, in the river meadows east of town past the farms.",
+    "waiting": "Have you been out to the river meadows yet, past the farms?",
+    "done": "Eight of them? Then the cress will come back by spring.\n\nThe old lord had a taste for it, you know. He took it with his eggs every morning of his life."
   },
   "objectives": [
     {
@@ -21,5 +21,9 @@
   ],
   "rewards": {
     "xpScale": 0.5
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T21:27:56Z"
   }
 }

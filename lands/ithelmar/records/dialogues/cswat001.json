@@ -3,7 +3,7 @@
   "start": "hello",
   "lines": {
     "hello": {
-      "text": "Shh! Down! They can't count past the crates, and I'd like to keep it that way.",
+      "text": "Shh, get down behind the barrel with me! They can't count past the crates, and I'd like to keep it that way.",
       "choices": [
         {
           "text": "How did you end up here?",
@@ -20,7 +20,7 @@
       ]
     },
     "how": {
-      "text": "Came in after my axe. Got my axe. Then there were nine of them between me and the door, so I sat down behind a barrel to think. That was two days ago.",
+      "text": "I came in after my axe, and I got it. Then there were nine of them between me and the door, so I sat down behind a barrel to think. That was two days ago.",
       "choices": [
         {
           "text": "Stay quiet.",
@@ -29,7 +29,7 @@
       ]
     },
     "stores": {
-      "text": "Everything we ever lost. Lamps, saws, Nan's good ladle. All in rows. They polish it.",
+      "text": "It's everything we ever lost, from lamps and saws to Nan's good ladle. They keep it all in rows, and they polish it.",
       "choices": [
         {
           "text": "Stay quiet.",
@@ -38,7 +38,7 @@
       ]
     },
     "fed": {
-      "text": "Best stew I ever had in a hole. Tell Nan I'll walk out when my ankle will. It's nearly there.",
+      "text": "That's the best stew I ever had in a hole. Tell Nan I'll walk out as soon as my ankle lets me, which won't be long now.",
       "choices": [
         {
           "text": "How did you end up here?",
@@ -58,5 +58,9 @@
         "finished": ["csmiss01"]
       }
     }
-  ]
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T21:30:50Z"
+  }
 }

@@ -6,10 +6,10 @@
   "name": "Fat for the Lamps",
   "level": 9,
   "text": {
-    "offer": "Our lamps burn bear fat. The hall's nearly out, and the hunters who'd fetch it are out on the road watching for wolves. There are bears in the hills east of here, past the beck. Bring me six rounds of fat.",
+    "offer": "Our lamps burn bear fat, and the hall is nearly out of it. The hunters who would fetch more are all out on the north road watching for wolves, so they can't help.\n\nIt falls to you, then.\n\nThere are black bears in the hills east of here, past the beck. They're big ones, so take care. Bring me six rounds of fat from them.",
     "summary": "Bring Sigrun 6 rounds of bear fat from the bears in the western hills, east of Northgate.",
-    "waiting": "East, in the hills. Black bears. Big ones.",
-    "done": "Six. The lamps will burn till spring. Hild will want some for her kitchen. Don't tell her."
+    "waiting": "Have you found the bears yet? They're in the hills to the east.",
+    "done": "Six rounds, and good fat too! The lamps will burn till spring with that.\n\nHild will want some for her kitchen, so don't tell her I have it."
   },
   "objectives": [
     {
@@ -22,7 +22,7 @@
           "chance": 0.6
         }
       ],
-      "mapAreas": ["nhca0035", "nhca001y", "areax6g7"]
+      "mapAreas": ["nhca0035", "nhca001y", "areax6g7", "bn0ofik6", "kdjq4i2q", "dbb76blm"]
     }
   ],
   "rewards": {
@@ -38,5 +38,9 @@
       }
     ],
     "xpScale": 0.5
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T21:28:15Z"
   }
 }

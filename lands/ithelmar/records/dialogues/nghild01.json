@@ -3,7 +3,7 @@
   "start": "hello",
   "lines": {
     "hello": {
-      "text": "Sit! Mead or ale, they're both mine and they're both good.",
+      "text": "Sit down! It's mead or ale here, and they're both mine and both good.",
       "choices": [
         {
           "text": "What's to eat?",
@@ -24,13 +24,17 @@
       ]
     },
     "who": {
-      "text": "Herders that side, drovers this side, and they fight about the meadow till the third cup, and sing together after the fourth. Ha! You owe me for one, by the way.",
+      "text": "Herders sit on that side and drovers on this one. They fight about the meadow till the third cup and sing together after the fourth. Ha! You owe me for one, by the way.",
       "choices": [
         {
-          "text": "Fair.",
+          "text": "That seems fair.",
           "next": "hello"
         }
       ]
     }
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T21:28:23Z"
   }
 }

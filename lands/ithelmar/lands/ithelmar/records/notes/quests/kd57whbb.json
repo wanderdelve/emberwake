@@ -1,0 +1,16 @@
+{
+  "name": "Spiders on the Rise",
+  "zone": "3e5710y9",
+  "summary": "Spiders from the rise come down into the hedges and the sheep's summer grazing.",
+  "objectives": "Kill 8 cave spiders on the rise.",
+  "why": "Tobin won't send the sheep up the rise till the spiders are thinned, and they need the grass.",
+  "areas": ["the Rise"],
+  "level": "5",
+  "giver": "Grandsire Tobin",
+  "handIn": "Grandsire Tobin",
+  "after": [],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T20:12:54Z"
+  }
+}

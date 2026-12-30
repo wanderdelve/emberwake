@@ -3,7 +3,7 @@
   "start": "hello",
   "lines": {
     "hello": {
-      "text": "You're pale. Eat something. And don't pick the hemlock in the ditch, it looks like parsley and it isn't. Now. What is it?",
+      "text": "You're pale and you ought to eat something. Don't pick the hemlock in the ditch, because it looks like parsley and it isn't. Now what is it you want?",
       "choices": [
         {
           "text": "Teach me about herbs.",
@@ -20,7 +20,7 @@
       ]
     },
     "hedges": {
-      "text": "Chamomile on the field edges, burdock under the hedges, and nettles everywhere, which you'll thank me for when you've a cough. Sit down. You're still pale.",
+      "text": "There's chamomile on the field edges and burdock under the hedges. Nettles grow everywhere, which you'll thank me for when you've a cough. Sit down, because you're still pale.",
       "choices": [
         {
           "text": "Thank you, Gran.",
@@ -28,5 +28,9 @@
         }
       ]
     }
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T21:27:42Z"
   }
 }

@@ -7,10 +7,10 @@
   "giver": "nhbranni",
   "after": ["nhdream1"],
   "text": {
-    "offer": "The chapel's candles. Kobold sneaks, from burrows in the cliff's north end. They creep in at night and take them. Beeswax, bought dear, and the Council's assessor has every one on his list. Go up there. Kill sneaks. Bring back six candles.",
-    "summary": "Kill kobold sneaks at their burrows in the cliff's north end and bring back 6 stolen candles.",
-    "waiting": "Watch for them. They hide till they're on you.",
-    "done": "Chewed, some of them. Still beeswax. The assessor can count them twice for all I care."
+    "offer": "Somebody's been taking the chapel's candles, and it's the kobold sneaks from the burrows in the cliff's north end. They creep in at night while we sleep.\n\nThose candles are beeswax, bought dear. The Council's assessor has every one of them on his list, and I'd rather have them back than explain.\n\nGo north along the foot of the cliff to the burrows. Kill the sneaks and bring me back six candles.",
+    "summary": "Kill kobold sneaks at their burrows in the cliff's north end and bring Keeper Brannick 6 stolen candles.",
+    "waiting": "Watch for them up there, because they hide until they're on you.",
+    "done": "Some of these have been chewed, but they're still beeswax.\n\nThe assessor can count them twice over for all I care."
   },
   "objectives": [
     {
@@ -49,6 +49,6 @@
   ],
   "$written": {
     "build": "unknown",
-    "at": "2026-12-16T17:44:02Z"
+    "at": "2026-12-29T21:27:12Z"
   }
 }

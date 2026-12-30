@@ -6,10 +6,10 @@
   "level": 6,
   "giver": "nhpike01",
   "text": {
-    "offer": "Wolves in the woods south of town. They go for travellers coming over the crags. I've no lads for it. I pay by the pelt. Six.",
-    "summary": "Bring Sergeant Pike 6 wolf pelts from the woods south of town.",
-    "waiting": "Six pelts. South woods.",
-    "done": "Six. Paid. Road's safer. Next."
+    "offer": "There are wolves in the woods south of town, and they go for travellers coming down off the crags to the ford. I've no lads to spare for it. I'd rather have men at the ford than coin on the table, but coin is what I've got.\n\nSo I pay by the pelt. Bring me six from the south bank woods and you'll be paid for each.",
+    "summary": "Bring Sergeant Pike 6 wolf pelts from the woods on the south bank, south of Brightford.",
+    "waiting": "Have you got six pelts from the south woods yet?",
+    "done": "Six pelts, and there's your pay. The road over the ford will be safer for a while.\n\nNow, who's next in line?"
   },
   "objectives": [
     {
@@ -21,9 +21,14 @@
           "creature": "stock-gameplay:wolf",
           "area": "nhca0009",
           "chance": 0.7
+        },
+        {
+          "creature": "stock-gameplay:wolf",
+          "area": "dguezg24",
+          "chance": 0.7
         }
       ],
-      "mapAreas": ["nhca0009"]
+      "mapAreas": ["nhca0009", "dguezg24"]
     }
   ],
   "rewards": {
@@ -39,5 +44,9 @@
       }
     ],
     "xpScale": 0.5
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T21:27:57Z"
   }
 }

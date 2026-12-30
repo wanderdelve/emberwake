@@ -6,10 +6,10 @@
   "level": 4,
   "giver": "hxwenna1",
   "text": {
-    "offer": "If the Abbess sent you, you're welcome. If she didn't, you're still welcome, if you'll work. Start in the big barn, behind the house. Rats. Every sack they open is a sack short when the collector comes, and we're short enough. The cat won't go in. Kill eight.",
-    "summary": "Kill 8 barn rats in the Hallams' big barn, behind their farmhouse.",
-    "waiting": "Eight. I can hear them from here.",
-    "done": "Quieter. Good. That's eight sacks I won't have to explain."
+    "offer": "If the Abbess sent you, you're welcome here. You're just as welcome without her, as long as you'll work.\n\nWe've rats in the big barn. Every sack they open is a sack short when the Council's collector comes, and we're short enough already. The cat won't even go in there.\n\nKill eight of them for me. You'll find the big barn behind our farmhouse, just off the cross.",
+    "summary": "Wenna Hallam wants you to kill 8 barn rats in the big barn behind her farmhouse.",
+    "waiting": "Have you killed the eight yet? I can still hear them from here.",
+    "done": "The barn's gone quiet at last. That's eight sacks I won't have to explain to the collector when he comes round."
   },
   "objectives": [
     {
@@ -19,5 +19,9 @@
       "area": "nhca0005",
       "mapAreas": ["nhca0005"]
     }
-  ]
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T21:27:34Z"
+  }
 }

@@ -1,0 +1,16 @@
+{
+  "name": "The Gap Road",
+  "zone": "3e5710y9",
+  "summary": "Wolves on the road through the south gap go for carts coming up from the south.",
+  "objectives": "Kill 6 wolves on the gap road.",
+  "why": "Pike can't post men on the gap road, so she asks travellers to clear it.",
+  "areas": ["the South Gap"],
+  "level": "6",
+  "giver": "Sergeant Ada Pike",
+  "handIn": "Sergeant Ada Pike",
+  "after": [],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T20:13:08Z"
+  }
+}

@@ -6,10 +6,10 @@
   "level": 4,
   "giver": "hxwenna1",
   "text": {
-    "offer": "Boars come down off the rise at night and root up the barley, east of the cross along the Abbey road. A row a night, near enough. And the cart cover's in rags. Bring me five hides, and I'm rid of both troubles.",
-    "summary": "Bring 5 boar hides from the boars in the barley, east of the cross along the Abbey road.",
-    "waiting": "Five hides. Whole ones, if you can.",
-    "done": "Good hides. Orla will scrape them, and the cart goes covered to Brightford."
+    "offer": "Boars come down off the rise at night and root up our barley. We lose a row a night to them near enough, which is more than a farm that's short can spare.\n\nThe cart cover's in rags as well. I'd like both troubles gone at once.\n\nBring me five boar hides from the barley fields east of the cross, along the Abbey road.",
+    "summary": "Bring Wenna Hallam 5 boar hides from the boars in the barley, east of the cross along the Abbey road.",
+    "waiting": "Have you got the five hides? Bring whole ones, if you can.",
+    "done": "These are good whole hides. Orla will scrape them for me, so the cart can go covered to Brightford for once instead of in rags."
   },
   "objectives": [
     {
@@ -58,5 +58,9 @@
         "item": "heartland/hcgwa003"
       }
     ]
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T21:27:32Z"
   }
 }

@@ -3,7 +3,7 @@
   "start": "hello",
   "lines": {
     "hello": {
-      "text": "Rope, packs, thread, vials. Coin first, goods after. No credit. Not even for Wakers.",
+      "text": "I sell rope and packs and thread and vials. Coin comes first and goods after. I give no credit to anyone, not even to Wakers.",
       "choices": [
         {
           "text": "Show me your goods.",
@@ -20,7 +20,7 @@
       ]
     },
     "trade": {
-      "text": "Better than under the Tennelys. Council pays its bills. Mostly. Four, five, six. Sorry, counting.",
+      "text": "Trade's better than under the Tennelys because the Council pays its bills, mostly. Four and five and six... Now you've made me lose count of these vials.",
       "choices": [
         {
           "text": "Carry on.",
@@ -28,5 +28,9 @@
         }
       ]
     }
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T21:28:01Z"
   }
 }

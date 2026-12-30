@@ -1,8 +1,12 @@
 {
   "id": "hcoldbr1",
   "creature": "hcbrist1",
-  "at": [10150, null, 21560],
-  "yaw": 0,
+  "at": [10140.0, null, 21980.0],
+  "yaw": 0.0,
   "levels": [5, 5],
-  "respawn": 120
+  "respawn": 120,
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T20:08:26Z"
+  }
 }

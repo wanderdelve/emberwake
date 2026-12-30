@@ -3,7 +3,7 @@
   "start": "hello",
   "lines": {
     "hello": {
-      "text": "You're welcome at the cross if you'll work. Most who stop here do. The rest don't stop long.",
+      "text": "You're welcome at the cross if you'll work. Most who stop here are willing, and the rest don't stay long.",
       "choices": [
         {
           "text": "Why are you short?",
@@ -20,25 +20,25 @@
       ]
     },
     "short": {
-      "text": "We aren't. The Council says we are. Their measure says a sack is more than a sack. I can't prove it. Yet.",
+      "text": "We aren't short, whatever the Council says. Their measure makes a sack out to be more than a sack. I can't prove that yet.",
       "choices": [
         {
-          "text": "Yet.",
+          "text": "Not yet, you said?",
           "next": "hello"
         }
       ]
     },
     "bell": {
-      "text": "The militia took it for scrap for the gap. Iron is iron, they said. Grandfather hasn't forgiven them. Nor have I. I'm only quieter about it.",
+      "text": "The militia took it as scrap for the gap, since to them iron is iron. My grandfather hasn't forgiven them for it. I haven't either, but I'm quieter about it.",
       "choices": [
         {
-          "text": "I'm sorry.",
+          "text": "I'm sorry to hear that.",
           "next": "hello"
         }
       ]
     },
     "weighed": {
-      "text": "Full sacks, and you saw them weighed. That's one stranger's word beside mine. It's more than I had.",
+      "text": "The sacks were full and you saw them weighed. That puts one stranger's word beside mine, which is more than I had before.",
       "choices": [
         {
           "text": "Where's the shrine's bell?",
@@ -51,7 +51,7 @@
       ]
     },
     "true": {
-      "text": "The reeve sent word. The measure was false, Varn's moved, and our cart's struck off. I said it was wrong. It's better to have it said by someone else.",
+      "text": "The reeve sent word that she's written to Haven about the measure. Haven will read it or it won't. The collector still comes on the first of the month, and we're still not short.",
       "choices": [
         {
           "text": "Where's the shrine's bell?",
@@ -68,7 +68,7 @@
     {
       "line": "true",
       "when": {
-        "finished": ["bfvarn01"]
+        "finished": ["bfledger"]
       }
     },
     {
@@ -77,5 +77,9 @@
         "finished": ["hcsacks1"]
       }
     }
-  ]
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T21:27:45Z"
+  }
 }

@@ -6,10 +6,10 @@
   "level": 10,
   "giver": "nghild01",
   "text": {
-    "offer": "Sit! No ale. Don't look at me like that. Frogs came up the stream in a boat and rolled my kegs down the bank, laughing, if that noise was laughing. They're camped where the stream meets the sea, under a red flag. Bring me 6 kegs back and you'll drink free. Once.",
+    "offer": "Sit! There's no ale, so don't look at me like that. Frogs came up the stream in a boat and rolled my kegs down the bank laughing, if that noise was laughing.\n\nThey're camped where the stream meets the sea, under a red flag. Follow the stream west until you see it.\n\nBring me 6 kegs back and you'll drink free, but only the once.",
     "summary": "Bring 6 of Hild's ale kegs back from the pirates' camp at the north stream's mouth, west of Northgate.",
-    "waiting": "West along the stream, till you see the red flag. Don't drink any on the way. I'll know by the weight.",
-    "done": "Ha! Six, and all full! They can't work the bungs with those hands. Sit. This one's free. The next one isn't."
+    "waiting": "Don't drink any on the way, because I'll know by the weight.",
+    "done": "Ha! Six kegs, and all of them full! They can't work the bungs with those hands.\n\nSit down, because this one's free. The next one isn't."
   },
   "objectives": [
     {
@@ -82,5 +82,9 @@
         }
       ]
     }
-  ]
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T21:28:12Z"
+  }
 }

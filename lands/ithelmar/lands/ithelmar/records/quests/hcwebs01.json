@@ -11,10 +11,10 @@
     }
   ],
   "text": {
-    "offer": "We graze the sheep down by Crumbling Ruin in summer, out west at the rise's south-west foot. Did, I should say. Two ewes last year, wrapped up and hung like hams. Spiders. The ruin's full of their webs. Take this torch and burn out the nests, five of them, and I'll put the flock back. I'd go myself, but my knees have opinions.",
+    "offer": "We graze the sheep down by Crumbling Ruin in summer. Well, we did until last year, when two ewes were found wrapped up and hung like hams.\n\nIt was spiders that did it, and the ruin's full of their webs now. I'd go and burn them out myself, but my knees have opinions.\n\nTake this torch west to the ruin at the south-west foot of the rise and burn five of the nests. Then I'll put the flock back.",
     "summary": "Burn 5 web nests in and round Crumbling Ruin, west at the rise's south-west foot, with Tobin's torch.",
-    "waiting": "Burn them right through. Half a web's a whole spider.",
-    "done": "All five? Then the sheep go down next week. That ruin was old when I was a boy, you know, and my grandfather never knew what it had been. Something holy, he thought. Holy or not, it's ours to graze."
+    "waiting": "Did you burn them right through? Half a web's still a whole spider.",
+    "done": "All five of them? Then the sheep can go down next week.\n\nThat ruin was old when I was a boy, you know, and my grandfather never knew what it had been. He thought it was something holy. Holy or not, it's ours to graze."
   },
   "objectives": [
     {
@@ -101,5 +101,9 @@
         "item": "heartland/hcglg003"
       }
     ]
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T21:27:36Z"
   }
 }

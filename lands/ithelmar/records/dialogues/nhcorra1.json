@@ -3,7 +3,7 @@
   "start": "hello",
   "lines": {
     "hello": {
-      "text": "Hello, love. Mind the step, it's older than I am. Only just.",
+      "text": "Mind the step, love. It's older than I am by a whisker.",
       "choices": [
         {
           "text": "Where am I?",
@@ -24,16 +24,16 @@
       ]
     },
     "place": {
-      "text": "Wakewell Abbey. Keepers, a chapel, some hens and a great deal of washing. The falls are across the lake. Aubin will tell you about them. At length.",
+      "text": "You've come to Wakewell Abbey. We have keepers and a chapel and some hens, and a great deal of washing. The falls are across the lake and Aubin will tell you about them at length.",
       "choices": [
         {
-          "text": "Thank you.",
+          "text": "Thank you for telling me.",
           "next": "hello"
         }
       ]
     },
     "waker": {
-      "text": "Nobody who comes to here remembers, love. A bit of a dream, and then the dormitory ceiling. We call you Wakers. It's not much of an answer. It's the one we've got.",
+      "text": "Nobody who comes to here remembers anything. There's a bit of a dream and then the dormitory ceiling. We call you Wakers, love. It isn't much of an answer, but it's the one we've got.",
       "choices": [
         {
           "text": "It'll have to do.",
@@ -42,16 +42,16 @@
       ]
     },
     "levy": {
-      "text": "The Council's levy took our lay brothers for the gap. I'm sure the war needs them more than my hens do. I'm sure of it most days. Don't tell Duvane I said that.",
+      "text": "The Council's levy took our lay brothers for the gap. I'm sure the war needs them more than my hens do, most days. Don't tell Duvane I said that.",
       "choices": [
         {
-          "text": "I won't.",
+          "text": "I won't say a word.",
           "next": "hello"
         }
       ]
     },
     "gone": {
-      "text": "Love! Look at you, all grown up and wandering. Are the Hallams feeding you? Wenna will. She feeds everyone, and then sends them off to work it off.",
+      "text": "Look at you all grown up and wandering, love! Are the Hallams feeding you? I'm sure Wenna is, since she feeds everyone and then sends them off to work it off.",
       "choices": [
         {
           "text": "Where am I?",
@@ -75,5 +75,9 @@
         "finished": ["nhsendof"]
       }
     }
-  ]
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T21:27:26Z"
+  }
 }

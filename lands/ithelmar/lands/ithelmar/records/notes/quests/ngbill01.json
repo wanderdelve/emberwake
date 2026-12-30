@@ -8,6 +8,10 @@
   "giver": "Ottar Haldsson",
   "handIn": "Captain Wystan Hale",
   "chain": "northroad",
-  "after": ["ngottar1"],
-  "zone": "3e5710y9"
+  "after": ["ngwagon1"],
+  "zone": "3e5710y9",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T20:14:50Z"
+  }
 }

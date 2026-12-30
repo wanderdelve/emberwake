@@ -7,10 +7,10 @@
   "giver": "nhodile1",
   "after": ["bfsouth1"],
   "text": {
-    "offer": "A tenth from every farm in the heartland is a great deal of grain. It went somewhere. Varn writes down everything, and he keeps his ledger in his desk in the tithe barn. If I ask him for it, I give him a night to make it say whatever he likes, and whoever set his scales a night to warn him. Copy it out for me, every page, while he's at Moll's. Leave it as you found it.",
-    "summary": "Copy Varn's ledger at his desk in the tithe barn, while he's at the inn, and bring the reeve the copy.",
-    "waiting": "His desk, at the back of the tithe barn. Every page, and put it back as it lay.",
-    "done": "Every sack, and the extra tenth in its own column. All of it loaded onto the grain wagons to Tennely Hall, \"by order.\" By whose order, he doesn't say. Varn never asks whose."
+    "offer": "A tenth from every farm in the heartland is a great deal of grain, and it went somewhere. Varn writes everything down. He keeps his ledger in his desk at the back of the tithe barn.\n\nIf I ask him for it, I give him a night to make it say whatever he likes, and I give whoever set his scales a night to warn him. Copy it out for me, every page, while he is at Moll's. Then leave it exactly as you found it.",
+    "summary": "Copy Varn's ledger at his tithe barn desk while he's at the inn, and bring the reeve the copy.",
+    "waiting": "Have you copied every page? Put it back exactly as it lay.",
+    "done": "There is the extra tenth, in its own column! It all went to Tennely Hall on the grain wagons \"by order,\" and Varn never asks whose.\n\nI will copy it fair and send it to Haven. They will read it, or they will not."
   },
   "objectives": [
     {
@@ -38,5 +38,9 @@
         ]
       ]
     }
-  ]
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T21:27:53Z"
+  }
 }

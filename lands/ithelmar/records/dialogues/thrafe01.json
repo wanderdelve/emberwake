@@ -3,7 +3,7 @@
   "start": "hello",
   "lines": {
     "hello": {
-      "text": "Quartermaster. Kit, rope, rations. Mending. Coin only.",
+      "text": "I'm the quartermaster here. I sell kit and rope and rations and mend kit too, for coin the Council never sees.",
       "choices": [
         {
           "text": "Show me what you've got.",
@@ -20,16 +20,16 @@
       ]
     },
     "count": {
-      "text": "Sacks in. Sacks out. Wagons late. Captain counts twice. I count three times. Still short.",
+      "text": "Sacks come in and sacks go out, and the wagons are late. The captain counts twice and I count three times. Even so, we're still short.",
       "choices": [
         {
-          "text": "Hm.",
+          "text": "That doesn't add up.",
           "next": "hello"
         }
       ]
     },
     "counted": {
-      "text": "Quartermaster. Kit, rope, rations. Count's right now. Captain's pleased. Doesn't show it.",
+      "text": "Kit and rope and rations are what I sell. The count's right now, and the captain's pleased even if he won't show it.",
       "choices": [
         {
           "text": "Show me what you've got.",
@@ -49,5 +49,9 @@
         "finished": ["thcount1"]
       }
     }
-  ]
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T21:28:59Z"
+  }
 }

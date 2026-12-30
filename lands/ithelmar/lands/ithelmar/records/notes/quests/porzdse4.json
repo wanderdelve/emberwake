@@ -1,0 +1,16 @@
+{
+  "name": "Adders in the Crags",
+  "zone": "3e5710y9",
+  "summary": "Wilma's salves want adder skins, and the adders live in the south crags.",
+  "objectives": "Bring 6 adder skins from the adders in the South Crags.",
+  "why": "The apothecary's best salve for the levy's blisters is made with adder skin.",
+  "areas": ["the South Crags"],
+  "level": "7",
+  "giver": "Wilma Rooke",
+  "handIn": "Wilma Rooke",
+  "after": [],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T20:13:13Z"
+  }
+}

@@ -5,12 +5,24 @@
   "name": "The Other Quartermaster",
   "level": 10,
   "giver": "thrafe01",
-  "after": ["thstore1"],
+  "rewards": {
+    "choice": [
+      {
+        "item": "heartland/thqha001"
+      },
+      {
+        "item": "heartland/thqha002"
+      },
+      {
+        "item": "heartland/thqha003"
+      }
+    ]
+  },
   "text": {
-    "offer": "Asked about. Slade has a quartermaster. Keeps his stores. Keeps his books. Keeps a strongbox, locked, by the big tent. Garrison never owned a strongbox, so it isn't ours in there. It's somebody's. Beat him. Take the key. See whose.",
-    "summary": "Defeat Slade's Quartermaster at the camp in the wood west of the grain road, take his key, and open the strongbox near the big tent.",
-    "waiting": "Big tent. Key first. Then the box.",
-    "done": "Purses. Names on them. Cobb. Rusk. Hallam. More. That's farm money. Put by for the tithe, I'd say, and lifted off the road. Not stores, then. Not mine to count. Still. Count it twice."
+    "offer": "I've asked about, and Slade has a quartermaster. He keeps stores and books and a locked strongbox by the big tent. The garrison never owned a strongbox, so whatever's in it isn't ours. It's somebody's.\n\nHis camp is in the wood west of the grain road. Go there and beat him, then take his key from him and open that box to see whose it is.",
+    "summary": "Defeat Slade's Quartermaster west of the grain road and open his strongbox by the big tent with his key.",
+    "waiting": "Get the key first, then the box by the big tent.",
+    "done": "Purses with names on them? I see Cobb and Rusk and Hallam, and more besides. I'd say that's farm money put by for the tithe and lifted off the road.\n\nSo these aren't stores, and they aren't mine to count. Count it twice all the same."
   },
   "objectives": [
     {
@@ -56,17 +68,8 @@
       ]
     }
   ],
-  "rewards": {
-    "choice": [
-      {
-        "item": "heartland/thqha001"
-      },
-      {
-        "item": "heartland/thqha002"
-      },
-      {
-        "item": "heartland/thqha003"
-      }
-    ]
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T21:28:43Z"
   }
 }

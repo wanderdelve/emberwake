@@ -7,10 +7,10 @@
   "giver": "nhbranni",
   "after": ["nhcometo"],
   "text": {
-    "offer": "Foxes. Up from the west shore every night, after the hens. Lay brothers used to sit up with them. No lay brothers now. Go down the shore and kill six. Don't come back with feathers in your teeth.",
-    "summary": "Kill 6 foxes on the lakeshore west of the Abbey.",
-    "waiting": "Six. I'm counting the hens, sleeper.",
-    "done": "Six. Good. You'll do. I'll stop calling you sleeper. Probably. Aubin wants a word. He's down at the jetty, on the lake."
+    "offer": "Foxes come up from the west shore every night after the hens. The lay brothers used to sit up with the birds, but the levy took them and now there's nobody to do it but me.\n\nI can't sit up all night and walk the wall all day. The Abbey can't spare a single hen.\n\nGo down the lakeshore west of the hen yard and kill six of them. Don't come back with feathers in your teeth, sleeper.",
+    "summary": "Kill 6 foxes on the lakeshore west of the Abbey, then report back to Keeper Brannick.",
+    "waiting": "Have you killed six yet? I'm counting the hens, sleeper.",
+    "done": "Six foxes, and you're still in one piece. You'll do, so I suppose I'll stop calling you sleeper. Probably.\n\nAubin wants a word down at the jetty on the lake. Nell's after you for her draught as well, and she's in the Abbey's herb garden."
   },
   "objectives": [
     {
@@ -20,8 +20,11 @@
       "mapAreas": ["nhca0001", "areaym5k"]
     }
   ],
+  "rewards": {
+    "xp": 100
+  },
   "$written": {
     "build": "unknown",
-    "at": "2026-12-16T17:41:18Z"
+    "at": "2026-12-29T21:27:15Z"
   }
 }

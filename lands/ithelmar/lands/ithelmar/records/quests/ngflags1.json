@@ -6,10 +6,10 @@
   "level": 10,
   "giver": "nharnbj1",
   "text": {
-    "offer": "A red flag on a grey shore, and frogs in stolen coats beneath it. That's a verse already, and I don't like how it ends. They row in from the isles in the south, and they've stopped bothering to row home. Go and shorten the crew, wanderer. 8 of the blades, and 5 who throw.",
+    "offer": "\"A red flag on a grey shore and frogs in stolen coats beneath it.\" That's a verse already, and I don't like how it ends.\n\nThey row in from the isles to the south, but these days they don't bother rowing home at all. Their camp sits where the north stream meets the sea, west of here.\n\nGo and shorten the crew for me! Kill eight of the blades and five of the ones who throw.",
     "summary": "Kill 8 Amphen Pirates and 5 Amphen Harpooners at the camp by the north stream's mouth, west of Northgate.",
-    "waiting": "Where the stream gives up and lets the sea have it. Mind the harpoons. They rhyme with nothing.",
-    "done": "Thirteen fewer. \"The tide came in with many hands, and went out with a few.\" Rough, but true. Their captain will want a word with you now, I think."
+    "waiting": "Mind the harpoons when you get there. They rhyme with nothing.",
+    "done": "Thirteen fewer! \"The tide came in with many hands and went out with a few.\" It's rough, but it's true.\n\nTheir captain will want a word with you now, I think."
   },
   "objectives": [
     {
@@ -39,5 +39,9 @@
         "item": "heartland/ngflf003"
       }
     ]
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T21:28:15Z"
   }
 }

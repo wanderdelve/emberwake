@@ -3,7 +3,7 @@
   "start": "hello",
   "lines": {
     "hello": {
-      "text": "Friend! You have the look of someone who needs things. I have things. Funny how that works.",
+      "text": "Friend, you have the look of someone who needs things. As it happens I have things. Isn't it funny how that works?",
       "choices": [
         {
           "text": "Show me your things.",
@@ -20,7 +20,7 @@
       ]
     },
     "grain": {
-      "text": "From the ground, friend! Where else? Ha! Have you tried the smoked herring? Best on the coast. Don't answer, I know it is.",
+      "text": "From the ground, friend, where else would it come from? Ha! Have you tried my smoked herring? It's the best on the coast and I know it, so don't bother answering.",
       "choices": [
         {
           "text": "That isn't an answer.",
@@ -29,7 +29,7 @@
       ]
     },
     "fair": {
-      "text": "Friend! You told the captain I trade fair? Twice? Good. I'm buying my grain off farmers now. Honest farmers. It's dull. Have some herring.",
+      "text": "Here's my good friend again! I hope you told the captain I trade fair, and told him twice. I buy my grain off honest farmers now and it's terribly dull, so have some herring.",
       "choices": [
         {
           "text": "Show me your things.",
@@ -49,5 +49,9 @@
         "finished": ["ngbill01"]
       }
     }
-  ]
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T21:28:26Z"
+  }
 }

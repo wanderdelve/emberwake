@@ -3,7 +3,7 @@
   "start": "hello",
   "lines": {
     "hello": {
-      "text": "Jerkins! Boots! Bows! Best hide this side of the crags, and cheaper than you'll find over them!",
+      "text": "I've got jerkins and boots and bows! You won't find better hide this side of the crags, or cheaper over them!",
       "choices": [
         {
           "text": "Let me see.",
@@ -20,13 +20,17 @@
       ]
     },
     "brother": {
-      "text": "My brother, up in the hills. Won't come to town. Hates people. I love people! I sell to them!",
+      "text": "My brother makes it all up in the hills. He won't come to town because he hates people. I love people, and I sell to them!",
       "choices": [
         {
-          "text": "Good arrangement.",
+          "text": "That's a good arrangement.",
           "next": "hello"
         }
       ]
     }
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T21:28:01Z"
   }
 }

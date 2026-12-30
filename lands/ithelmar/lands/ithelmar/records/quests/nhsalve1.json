@@ -13,10 +13,10 @@
     }
   ],
   "text": {
-    "offer": "That assessor. Limps like a three-legged dog. I don't care for the Council, but I'll not watch a man hobble. Comfrey and arnica, that tin. Give it him for the knee. And don't say it's from me.",
-    "summary": "Take Nell's salve to Assessor Pell Duvane.",
-    "waiting": "Well? Go on. Before I change my mind.",
-    "done": "For the knee? That's kind. Very kind. Who should I thank? No? Then I'll thank you, and perhaps you'll pass it along."
+    "offer": "That assessor limps about like a three-legged dog. I don't care much for the Council, but I'll not stand by and watch a man hobble when I've a salve that would mend him.\n\nIt's comfrey and arnica, in that tin there. He's to rub it on the knee.\n\nTake it to him in the refectory, just inside the Abbey. And don't you dare tell him it came from me!",
+    "summary": "Take Nell's salve to Assessor Pell Duvane, who is counting stores in the Abbey's refectory.",
+    "waiting": "Well, go on with it before I change my mind.",
+    "done": "For the knee? That's very kind of someone, whoever it was. Who should I thank for it?\n\nNo? Then I'll thank you instead, and perhaps you'll pass it along to whoever won't be named."
   },
   "objectives": [
     {
@@ -24,5 +24,9 @@
       "bring": "heartland/nhsalv01",
       "count": 1
     }
-  ]
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T21:27:17Z"
+  }
 }

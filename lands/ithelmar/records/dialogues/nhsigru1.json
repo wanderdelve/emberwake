@@ -3,7 +3,7 @@
   "start": "hello",
   "lines": {
     "hello": {
-      "text": "Sigrun. I herd. You want something, ask.",
+      "text": "I'm Sigrun, and I keep the herd here. Ask if you want something.",
       "choices": [
         {
           "text": "What do you sell?",
@@ -20,16 +20,16 @@
       ]
     },
     "farmers": {
-      "text": "My herd eats grass. They say it's their grass. I say grass grows. We both lose calves to the same wolves. That should count for something.",
+      "text": "My herd eats grass that the farmers say is theirs, but I say grass grows wherever it likes. We lose calves to the same wolves as they do. That should count for something.",
       "choices": [
         {
-          "text": "It should.",
+          "text": "It should count, yes.",
           "next": "hello"
         }
       ]
     },
     "shared": {
-      "text": "The meadow's sung shared. The farmers heard it at Hild's. One bought me a drink. One. That's a start.",
+      "text": "The meadow has been sung shared, and the farmers heard it at Hild's. One of them bought me a drink. It was only one, but that's a start.",
       "choices": [
         {
           "text": "What do you sell?",
@@ -49,5 +49,9 @@
         "finished": ["ngsaga01"]
       }
     }
-  ]
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T21:28:27Z"
+  }
 }

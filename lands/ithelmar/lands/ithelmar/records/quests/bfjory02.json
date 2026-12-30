@@ -13,10 +13,10 @@
     }
   ],
   "text": {
-    "offer": "Those robbers aren't after carts. They're after the grain wagons to Tennely Hall, and they want it pinned on us. The granary's captain, Wystan Hale, wore the grey once. He'll listen, if it comes from me. Take him this. Up the road to Hallam's cross, then north on the grain road, the way the wagons go. And don't read it. I'd know.",
-    "summary": "Take Jory's message to Captain Wystan Hale at Tennely Hall, north of Hallam's cross up the grain road.",
-    "waiting": "Captain Hale, at Tennely Hall. Nobody else.",
-    "done": "Jory Venn. In a cell, and still sending me orders. Hm. False coats, and they want my wagons. Then they'll come here before long. I'm glad you brought this. I'll need you."
+    "offer": "Those robbers aren't after carts at all. They're after the grain wagons to Tennely Hall, and they want it pinned on us. The granary's captain is Wystan Hale, who wore the grey once himself. He'll listen if it comes from me.\n\nTake him this message. Go up the road to Hallam's cross and then north on the grain road, the way the wagons go. And don't read it on the way, because I'd know!",
+    "summary": "Take Jory Venn's message to Captain Wystan Hale at Tennely Hall, north of Hallam's cross up the grain road.",
+    "waiting": "Have you not gone yet? It's for Captain Hale at Tennely Hall and nobody else.",
+    "done": "A letter from Jory Venn? He's sitting in a cell and still sending me orders.\n\nSo the coats are false, and it's my wagons they want. Then they'll come here before long, and I'm glad you brought this, because I'll need you."
   },
   "objectives": [
     {
@@ -27,5 +27,9 @@
   ],
   "rewards": {
     "xpScale": 0.5
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T21:27:52Z"
   }
 }

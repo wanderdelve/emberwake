@@ -5,24 +5,6 @@
   "name": "Short Sacks",
   "level": 5,
   "giver": "hxwenna1",
-  "after": ["hcrats01"],
-  "text": {
-    "offer": "Varn Ostrey weighs the tithe at Brightford, for the Council. His scales say we owe another cart. Our sacks are full. I filled them. But a Hallam saying so is farmers' lying, to the reeve. Weigh three of them on our steelyard, in the big barn. You aren't a Hallam. You'll say what you saw.",
-    "summary": "Weigh 3 of the Hallams' tithe sacks on the steelyard in their big barn.",
-    "waiting": "Three sacks. Read the beam, not my face.",
-    "done": "Full. You saw it. Then Varn's scales are wrong, or Varn is. I'd like to know which."
-  },
-  "objectives": [
-    {
-      "id": "weigh",
-      "use": "pool:sacks",
-      "count": 3,
-      "time": 3,
-      "text": "Tithe sacks weighed on the steelyard",
-      "doneText": "Each time, the beam swings, then settles level at the Council's mark, with grain to spare. The sacks are full.",
-      "mapAreas": ["pool:sacks"]
-    }
-  ],
   "objectPools": [
     {
       "id": "sacks",
@@ -56,5 +38,26 @@
         }
       ]
     }
-  ]
+  ],
+  "text": {
+    "offer": "The Council has Varn Ostrey weigh the tithe at Brightford, and his scales say we owe them another cart. Our sacks are full because I filled them myself.\n\nWhen a Hallam says so, the reeve calls it farmers' lying. But you aren't a Hallam. You'll say what you saw.\n\nWeigh three of our tithe sacks on the steelyard in the big barn behind the farmhouse.",
+    "summary": "Weigh 3 of the Hallams' tithe sacks on the steelyard in their big barn.",
+    "waiting": "Have you weighed the three sacks? Read the beam, not my face.",
+    "done": "They're full and you saw it with your own eyes. Then either Varn's scales are wrong or Varn is, and I'd like to know which."
+  },
+  "objectives": [
+    {
+      "id": "weigh",
+      "use": "pool:sacks",
+      "count": 3,
+      "time": 3,
+      "text": "Tithe sacks weighed on the steelyard",
+      "doneText": "Each time, the beam swings and then settles level at the Council's mark, with grain to spare. The sacks are full.",
+      "mapAreas": ["pool:sacks"]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T21:29:46Z"
+  }
 }

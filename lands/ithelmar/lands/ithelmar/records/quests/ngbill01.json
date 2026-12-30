@@ -6,17 +6,17 @@
   "name": "The Bill of Sale",
   "level": 10,
   "turnIn": "nhhale01",
-  "after": ["ngottar1"],
+  "after": ["ngwagon1"],
   "given": [
     {
       "item": "heartland/ngbill01"
     }
   ],
   "text": {
-    "offer": "Take it to whoever's missing the grain. That captain at Tennely Hall, I'd think, the one who counts sacks for fun. Tell him Ottar trades fair. Tell him twice.",
-    "summary": "Take Ottar's bill of sale to Captain Hale at Tennely Hall.",
-    "waiting": "Off you go, friend. And if anyone asks, you bought that bill off me for a song.",
-    "done": "A carter's mark. A Council stamp. A price. So the tenth that never reached me was sold on at Northgate by one of our own. Not Greycoats. Not robbers. A carter with a seal. I'll write to the Council tonight, with this and Varn's ledger side by side. Carefully."
+    "offer": "So you've found me out, friend, and I'm not even ashamed. A carter brought those sacks up the road and I paid him a fair price, which I wrote down because I write everything down.\n\nHere's the bill of sale. Take it to whoever is missing the grain.\n\nThat'll be the captain at Tennely Hall who counts sacks for fun, I'd think. Tell him Ottar trades fair. Tell him twice!",
+    "summary": "Take Ottar's bill of sale for the stamped grain to Captain Hale at Tennely Hall.",
+    "waiting": "If anyone asks, friend, you bought that bill off me for a song.",
+    "done": "A carter's mark, a Council stamp and a price? So the tenth that never reaches me is sold on at Northgate by one of our own.\n\nI'll write to the Council about it. I've written before, and it goes on the pile with the rest."
   },
   "objectives": [
     {
@@ -38,5 +38,9 @@
       }
     ],
     "xpScale": 0.5
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T21:28:13Z"
   }
 }

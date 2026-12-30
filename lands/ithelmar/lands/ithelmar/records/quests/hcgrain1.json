@@ -7,10 +7,10 @@
   "giver": "nhtobin1",
   "after": ["hcapples"],
   "text": {
-    "offer": "Now, here's a thing. Some mornings there's a sack of grain on our step. Good grain. Nobody sees who leaves it, and Wenna won't hear of asking. But the Council will ask, sooner or later, where a farm that's short finds spare grain. Whoever it is comes and goes by the hedge gap behind the shrine. Have a look there, would you? Bring me whatever you find.",
+    "offer": "Now, here's a thing. Some mornings there's a sack of good grain on our step, and nobody ever sees who leaves it.\n\nWenna won't hear of asking. The Council will ask sooner or later, because they'll want to know where a farm that's short finds spare grain.\n\nWhoever it is comes and goes by the hedge gap behind the shrine. Would you have a look there and bring me whatever you find?",
     "summary": "Search the hedge gap behind the wayside shrine at the crossroads, and bring Tobin what you find.",
-    "waiting": "Behind the shrine. Where the bluebells are trodden down.",
-    "done": "Grey wool. Close-woven... That's Tennely grey, or I'm a turnip. A kindness from the old days, that's all it is. No, I'll not say more. And neither will you, if you're wise."
+    "waiting": "Have you looked behind the shrine? It's where the bluebells are trodden down.",
+    "done": "Grey wool, and close-woven too... That's Tennely grey or I'm a turnip.\n\n<Tobin winks.> It's only a kindness from the old days. No, I'll not say more than that, and neither will you if you're wise."
   },
   "objectives": [
     {
@@ -47,5 +47,9 @@
       }
     ],
     "xpScale": 0.5
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T21:27:33Z"
   }
 }

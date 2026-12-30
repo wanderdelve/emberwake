@@ -1,6 +1,10 @@
 {
   "name": "The glowdiggers (4-10)",
   "zone": "3e5710y9",
-  "summary": "Kobold sneaks steal the Abbey's candles and drop shards of glowing glass, which lead to Cliffside camp and the diggings in the cliff foot, where the kobolds have broken into an Age of Light chamber and worship its glass, until the Glowmother who hoards it is dealt with and the deepest tunnel ends at a rockfall with cold, wet air and singing behind it, the Underfall's upper reaches, and the overseer the Wickfather sent up to keep them digging is stopped; against the kobolds, their locus dealt with.",
-  "quests": ["nhcandle", "nhtallow", "nhglass1", "csdigs01", "csglass1", "csshrin1", "csglowm1", "csrock01", "cswickb1", "cssnuff2"]
+  "summary": "Kobolds dig into the cliff foot for Age of Light glass, and the Wickfather below keeps them digging. Batches at the sneaks' burrows by the Abbey, in the loggers' valley, inside the diggings, at the glass chamber and on the back ramp, with the Glowmother and Overseer Snuff open from the start of theirs. The kobolds stay, and so does the singing past the rockfall.",
+  "quests": ["nhcandle", "nhtallow", "nhglass1", "csdigs01", "csglass1", "csshrin1", "csglowm1", "csrock01", "cswickb1", "cssnuff2"],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T20:13:50Z"
+  }
 }

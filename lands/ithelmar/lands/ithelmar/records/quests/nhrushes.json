@@ -7,10 +7,10 @@
   "giver": "nhnell01",
   "after": ["nhcometo"],
   "text": {
-    "offer": "Hold this. No, the other end. The chapel's candles keep walking off, so I make rushlights: lamp rush, peeled, dipped in fat. Burns near as well and nobody wants to steal it. The rushes grow along the shore below us. Eight good ones, the tall green kind, not the brown.",
-    "summary": "Cut 8 lamp rushes along the lakeshore below the Abbey.",
-    "waiting": "Lamp rush. Tall and green. Brown's no use.",
-    "done": "Lovely. These'll keep the chapel lit a week. Now, where did I put the fat."
+    "offer": "Hold this for me, would you? No, the other end of it. The chapel's candles keep walking off in the night, so I've taken to making rushlights out of lamp rush instead.\n\nYou peel the rush and dip it in fat, and it burns nearly as well as a candle. Nobody wants to steal one, either.\n\nI can't leave the garden to cut them. Go down the slope south of the Abbey to the lakeshore and cut me eight good ones. I want the tall green kind, not the brown.",
+    "summary": "Cut 8 lamp rushes along the lakeshore below the Abbey and bring them to Keeper Nell Sallow.",
+    "waiting": "Have you found the rushes? Remember that I want them tall and green.",
+    "done": "Lovely, these will keep the chapel lit for a week! Now where did I put the fat?\n\nKeeper Aubin was asking for you down at the jetty on the lake. I've a draught to make you myself when you're ready, and I'll need something for it."
   },
   "objectives": [
     {
@@ -99,5 +99,12 @@
         }
       ]
     }
-  ]
+  ],
+  "rewards": {
+    "xp": 100
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T21:27:17Z"
+  }
 }

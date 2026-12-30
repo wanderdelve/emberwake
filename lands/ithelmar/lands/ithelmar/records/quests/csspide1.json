@@ -6,10 +6,10 @@
   "level": 7,
   "giver": "nhtarra1",
   "text": {
-    "offer": "Damp up here rots hemp in a month, and a rope that goes on the chute drops a log on someone. Spider silk doesn't rot. The big spiders at the cliff foot, south of camp, spin it thick as your finger. Nobody here'll go near them. Would you?",
+    "offer": "The damp up here rots hemp in a month, and a rotten rope on the chute drops a log on somebody. Spider silk doesn't rot.\n\nThe big spiders along the cliff foot spin it as thick as your finger, but nobody here will go near them. I can't say I blame them. Would you go south of camp to the cliff foot and bring me some of that silk?",
     "summary": "Bring 6 coils of silk from the spiders at the cliff foot, south of Cliffside camp.",
-    "waiting": "South along the cliff foot. Mind the webs.",
-    "done": "Look at that. You could hang a bull from it. Nan'll braid it into a rope by tonight."
+    "waiting": "Did you find the spiders south along the cliff foot? Mind the webs.",
+    "done": "Look at that! You could hang a bull from it, and it'll never rot. Nan will braid it into a rope by tonight."
   },
   "objectives": [
     {
@@ -21,9 +21,14 @@
           "creature": "stock-gameplay:cave-spider",
           "area": "nhca000c",
           "chance": 0.7
+        },
+        {
+          "creature": "stock-gameplay:cave-spider",
+          "area": "8w9fv60n",
+          "chance": 0.7
         }
       ],
-      "mapAreas": ["nhca000c"]
+      "mapAreas": ["nhca000c", "8w9fv60n"]
     }
   ],
   "rewards": {
@@ -39,5 +44,9 @@
       }
     ],
     "xpScale": 0.5
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T21:28:39Z"
   }
 }

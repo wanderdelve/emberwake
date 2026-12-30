@@ -6,10 +6,10 @@
   "level": 5,
   "giver": "nhmoll01",
   "text": {
-    "offer": "Sweetheart, you look hungry, and I've nothing to feed you! My eel pie's the best this side of the gap, and my eel man went with the levy. The ford's full of eels, just east of town where the road crosses. Six, love, and you'll eat like a lord. Well. Like a reeve.",
-    "summary": "Bring Moll 6 eels from the ford, just east of town.",
-    "waiting": "Six eels, my duck. They bite, mind.",
-    "done": "Look at them! Pie tonight, and you'll have the first slice. Don't tell the sergeant, she thinks she gets the first slice."
+    "offer": "Sweetheart, you look half starved and I haven't a thing to feed you! My eel pie is the best this side of the gap, but my eel man went off with the levy and nobody has caught me one since.\n\nThe ford is full of them just east of town, where the road crosses the river. Bring me six and you'll eat like a lord for a week.\n\nWell, like a reeve.",
+    "summary": "Bring Moll Abernathy 6 eels from the ford just east of Brightford, where the road crosses the river.",
+    "waiting": "Have you got my six eels yet, duck? Mind your fingers because they bite.",
+    "done": "Look at them, all six! There'll be pie tonight, and you'll have the very first slice.\n\nDon't tell the sergeant, mind. She thinks the first slice is hers by right."
   },
   "objectives": [
     {
@@ -25,5 +25,9 @@
       ],
       "mapAreas": ["nhca0008"]
     }
-  ]
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T21:27:50Z"
+  }
 }

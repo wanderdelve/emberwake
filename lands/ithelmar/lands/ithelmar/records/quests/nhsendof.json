@@ -13,10 +13,10 @@
     }
   ],
   "text": {
-    "offer": "You've done everything this old place can teach you, love, and some things it shouldn't have. The Hallams are our neighbours west along the north shore, at Hallam's cross. We owe them for seed barley, and I can't pay in coin. Take Wenna Hallam these rushlights. Tell her they're from me, and that I'm sorry it isn't more.",
-    "summary": "Take the bundle of rushlights to Wenna Hallam at Hallam's cross.",
+    "offer": "You've done everything this old place can teach you, love, and a few things it shouldn't have.\n\nThe Hallams are our neighbours. We owe them for seed barley that I can't pay for in coin, and they're behind on their own tithe besides.\n\nTake these rushlights to Wenna Hallam at Hallam's cross, west along the north shore road. Tell her they're from me and that I'm sorry it isn't more.",
+    "summary": "Take the bundle of rushlights to Wenna Hallam at Hallam's cross, west along the north shore.",
     "waiting": "Hallam's cross is west along the shore road. You can't miss the shrine.",
-    "done": "Rushlights from the Abbess. She owes us for barley, and she sends what she has. That's more than some do. Welcome to Hallam's cross."
+    "done": "Rushlights from the Abbess? She owes us for barley and she sends what she has, which is more than some do.\n\nYou're welcome at Hallam's cross, so come in out of the road."
   },
   "objectives": [
     {
@@ -31,5 +31,9 @@
         "item": "heartland/nhgbk001"
       }
     ]
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T21:27:18Z"
   }
 }

@@ -3,7 +3,7 @@
   "start": "hello",
   "lines": {
     "hello": {
-      "text": "Ah, a visitor! I'd stand, but I've been asked to stay put. Pull up a bit of floor. Jory Venn, Greycoat, robber of no carts whatever.",
+      "text": "Somebody's come to visit me! I'd stand, but I've been told to stay put, so pull up some floor. I'm Jory Venn of the Greycoats and I've robbed no carts whatever.",
       "choices": [
         {
           "text": "Did you do it?",
@@ -20,7 +20,7 @@
       ]
     },
     "did": {
-      "text": "Rob a cart? On the north road? With my knees? I was in Hallam's barn with a cider in each hand, and old Tobin will tell you so, if anyone asks him. Nobody asks him.",
+      "text": "Rob a cart on the north road, with my knees? I was in Hallam's barn with a cider in each hand, and old Tobin would swear to it. But nobody thinks to ask him.",
       "choices": [
         {
           "text": "I'll keep it in mind.",
@@ -29,7 +29,7 @@
       ]
     },
     "need": {
-      "text": "A key. Failing that, a blanket. Failing that, Bertil, who brings both stories and bread. He's late. He's always late.",
+      "text": "I'd like a key, or failing that a blanket. Failing both I'd take Bertil, since he brings me stories and bread. The old man is late again today.",
       "choices": [
         {
           "text": "I'll tell him.",
@@ -38,7 +38,7 @@
       ]
     },
     "sent": {
-      "text": "Did Hale read it? Good. Then somebody up there knows, and I can sit in here a bit longer without going mad. Mostly.",
+      "text": "So Hale read it, did he? Then somebody up there knows. I can sit in here a bit longer without going mad, mostly.",
       "choices": [
         {
           "text": "Do you need anything?",
@@ -58,5 +58,9 @@
         "finished": ["bfjory02"]
       }
     }
-  ]
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T21:28:07Z"
+  }
 }

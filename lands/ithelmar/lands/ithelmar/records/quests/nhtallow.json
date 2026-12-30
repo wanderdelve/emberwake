@@ -5,12 +5,12 @@
   "name": "Tallowtooth",
   "level": 4,
   "giver": "nhbranni",
-  "after": ["nhcandle"],
+  "after": ["nhdream1"],
   "text": {
-    "offer": "The sneaks answer to a fat one. Tallowtooth, they call him. Sits on the candles in the deepest burrow with a glass lantern. While he's got a hoard to grow, they'll keep stealing for it. Go in. Kill him. Bring me the lantern.",
-    "summary": "Kill Tallowtooth in the deepest of the sneaks' burrows and bring back his glass lantern.",
-    "waiting": "Deepest burrow. Follow the smell of tallow.",
-    "done": "That's the lantern? Huh. Better glass than ours. Keep the sneaks hungry for a while, that will."
+    "offer": "The sneaks answer to a fat one they call Tallowtooth. He sits on the stolen candles in the deepest burrow, with a glass lantern beside him.\n\nWhile he's got a hoard to grow, they'll keep stealing for it. Take the lantern away and they've nothing left to work for.\n\nGo into the burrows in the cliff's north end and keep on until you find the deepest one. Kill him and bring me that lantern.",
+    "summary": "Kill Tallowtooth in the deepest of the sneaks' burrows and bring Keeper Brannick his glass lantern.",
+    "waiting": "He's in the deepest burrow. Follow the smell of tallow.",
+    "done": "That's the lantern? Huh, it's better glass than ours.\n\nLosing it should keep the sneaks hungry for a while, though they'll be back sooner or later."
   },
   "objectives": [
     {
@@ -56,5 +56,9 @@
         "item": "heartland/nhgwp003"
       }
     ]
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T21:27:19Z"
   }
 }

@@ -6,10 +6,10 @@
   "level": 5,
   "giver": "nhodile1",
   "text": {
-    "offer": "Farmers up the road say the tithe collector's scales weigh their sacks light. Farmers have said so since there were scales. But I will not accuse a man on a farmer's word, nor dismiss one on a collector's. This is the Council's standard, the true weight a sack must match. Varn Ostrey's scales stand in the tithe barn, east of the inn. He takes his supper at Moll's at this hour. Weigh the standard on his scales, and tell me what they read.",
-    "summary": "Weigh the Council's standard on Varn's scales in the tithe barn, east of the inn, and tell the reeve what they read.",
-    "waiting": "The standard, on his scales. Then come back and tell me plainly.",
-    "done": "A tenth light. A tenth, exactly. That is not wear, or damp, or a bent beam. Someone set them so."
+    "offer": "Farmers up the road say the tithe collector's scales weigh their sacks light, though farmers have said so since there were scales. I will not accuse a man on a farmer's word. Nor will I simply believe the collector.\n\nThis brass weight is the Council's standard, the true weight a sack must match. Varn Ostrey keeps his scales in the tithe barn east of the inn, and he takes his supper at Moll's at this hour. Weigh the standard on his scales and tell me what they read.",
+    "summary": "Weigh the Council's standard on Varn's tithe barn scales east of the inn, and tell the reeve the reading.",
+    "waiting": "Have you weighed the standard on his scales yet? Tell me plainly what they read.",
+    "done": "A tenth light, and exactly a tenth? That is not wear or damp or a bent beam. Someone set those scales to read short, and whoever did it knew precisely what they were doing."
   },
   "given": [
     {
@@ -41,5 +41,9 @@
         ]
       ]
     }
-  ]
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T21:27:56Z"
+  }
 }

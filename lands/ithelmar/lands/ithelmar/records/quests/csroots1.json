@@ -7,10 +7,10 @@
   "giver": "nhithri1",
   "after": ["csanswe1"],
   "text": {
-    "offer": "The trees on this slope are not standing on the cliff. They are holding it. Their roots go down into every crack, and the rock hangs on them. Where your loggers have cut, the roots die, and the rock lets go. You will not take my word for it. Go and look, along the slope's top, at the ground that has slumped since the cutting began.",
+    "offer": "The trees on this slope are not standing on the cliff. They are holding it. Their roots go down into every crack, and the rock hangs on them. Where your loggers have cut, the roots die and the rock lets go.\n\nYou will not take my word for it. Walk along the top of the slope by the chute's head, and look at the ground that has slumped since the cutting began.",
     "summary": "Look at 3 places along the top of the slope by the chute's head where the ground has slumped.",
-    "waiting": "Along the slope, under the cliff. Look where the stumps are.",
-    "done": "Now you have seen it. Next spring it will be larger, and the spring after, a piece of that cliff will come down on your foreman's camp. I would rather not watch that."
+    "waiting": "Look along the slope under the cliff, where the stumps are.",
+    "done": "Now you have seen it. Next spring it will be larger, and the spring after that a piece of the cliff will come down on the camp.\n\nYour foreman cannot stop, because his Council will not let him. So I will go on shooting at the chute."
   },
   "objectives": [
     {
@@ -64,5 +64,9 @@
   ],
   "rewards": {
     "xpScale": 0.5
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T21:28:37Z"
   }
 }

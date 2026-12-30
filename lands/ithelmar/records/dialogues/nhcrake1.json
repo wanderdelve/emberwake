@@ -3,7 +3,7 @@
   "start": "hello",
   "lines": {
     "hello": {
-      "text": "Hello, hello! Those boots, two silver. The buckle, three. You, I'd not sell, you'd only come back. What are you buying?",
+      "text": "Hello, hello! Those boots of yours are worth two silver and the buckle three. You I'd not sell, because you'd only come back. So what are you buying today?",
       "choices": [
         {
           "text": "Show me your wares.",
@@ -20,7 +20,7 @@
       ]
     },
     "statue": {
-      "text": "Bronze? By the hundredweight? A small fortune, friend. The Council won't sell me the plaque, not yet. The head I've got my eye on. Sentiment's lovely. It doesn't eat.",
+      "text": "Bronze by the hundredweight makes a small fortune. The Council won't sell me the plaque yet, so I've my eye on the head instead. Sentiment's lovely, but it doesn't eat.",
       "choices": [
         {
           "text": "I see.",
@@ -29,7 +29,7 @@
       ]
     },
     "plaque": {
-      "text": "Ah, the one who hung my plaque on the reeve's wall. No hard feelings. Mostly. I've still the statue's toes. Want them? For you, eight copper. Each.",
+      "text": "Ah, here's the one who hung my plaque on the reeve's wall! I bear no hard feelings, mostly. I've still got the statue's toes if you want them for eight copper each.",
       "choices": [
         {
           "text": "Show me your wares.",
@@ -49,5 +49,9 @@
         "finished": ["bfplaque"]
       }
     }
-  ]
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T21:28:04Z"
+  }
 }

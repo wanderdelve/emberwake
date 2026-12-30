@@ -6,11 +6,15 @@
   "level": 2,
   "giver": "nhaubin1",
   "turnIn": "nhcorra1",
-  "after": ["nhwisps1"],
+  "after": ["nhfoxes1", "nhrushes"],
   "text": {
-    "offer": "Soon I'll ask you to sleep by the water, for your first dream. Before I do... Have you heard of Brother Ansel? No. Well. The Abbess tells it better than I would. Ask her, at the nave door. His stone's in the graveyard behind the nave, the one with the cross.",
-    "summary": "Ask Abbess Corra about Brother Ansel.",
-    "done": "Ansel. He kept the dreams before Aubin, thirty years back. One night he walked into the falls pool in his sleep and didn't come out. We never found him, love. So when Aubin puts you down by that water, you wake up when he says. Promise me."
+    "offer": "Soon I'll ask you to sleep by the water, for your first dream. Before I do, I wonder... have you ever heard of Brother Ansel?\n\nNo, I suppose you wouldn't have. The Abbess tells it better than I ever could, and I'd rather it came from her.\n\nGo and ask her at the nave door, inside the Abbey. If you want to see his stone first, it's the one with the cross in the graveyard behind the nave.",
+    "summary": "Ask Abbess Corra Lind about Brother Ansel, at the nave door inside the Abbey.",
+    "done": "Ansel... He kept the dreams before Aubin, thirty years back. One night he walked into the falls pool in his sleep and never came out. We never found him, love.\n\nSo when Aubin puts you down by that water, you wake up when he says. Promise me."
   },
-  "objectives": []
+  "objectives": [],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T21:27:11Z"
+  }
 }

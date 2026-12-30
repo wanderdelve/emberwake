@@ -3,7 +3,7 @@
   "start": "hello",
   "lines": {
     "hello": {
-      "text": "Mm. Something's moving up on the rise. Not you, though. What do you want?",
+      "text": "Something's moving up on the rise, though it isn't you. What do you want?",
       "choices": [
         {
           "text": "Teach me to skin.",
@@ -20,13 +20,17 @@
       ]
     },
     "hunt": {
-      "text": "Whatever the boars leave. Hares, deer, now and then a fox that's been at the Abbey's hens. Skin it, eat it, sell the hide. Nobody's tithed a hare yet.",
+      "text": "I take whatever the boars leave, which is hares and deer and sometimes a fox that's been at the Abbey's hens. I skin them and sell the hides. Nobody's tithed a hare yet.",
       "choices": [
         {
-          "text": "Good hunting.",
+          "text": "Good hunting to you, then.",
           "next": "hello"
         }
       ]
     }
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T21:27:43Z"
   }
 }

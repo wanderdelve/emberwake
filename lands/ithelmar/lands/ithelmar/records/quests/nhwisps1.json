@@ -5,12 +5,12 @@
   "name": "Thin Wisps",
   "level": 2,
   "giver": "nhaubin1",
-  "after": ["nhfoxes1"],
+  "after": ["nhfoxes1", "nhrushes"],
   "text": {
-    "offer": "Aubin. I keep the Wakers' dreams, and write them down. You've seen the wisps? Over the falls pool, drifting... More every year, I think. Or am I counting wrong? Bring me some of their light. Six glimmers. They give them up when they come apart. I'd like to know what they're made of before...",
-    "summary": "Bring 6 wisp-glimmers from the dream-wisps over the falls pool.",
-    "waiting": "Any glimmers yet? They'll be cold. They always are.",
-    "done": "Cold. No weight at all. Like something remembered rather than... Never mind. Thank you. Would you go up and see Nell? By the Abbey's well. She's to make you a draught, and she'll need something for it."
+    "offer": "I'm Aubin, and I keep the Wakers' dreams. I write every one of them down.\n\nHave you seen the wisps drifting over the falls pool? There are more of them every year, I think... or perhaps I'm counting wrong.\n\nI'd like to know what they're made of before... well. When a wisp comes apart it gives up a glimmer of its light. Would you bring me six of those glimmers from the pool across the lake, below the falls?",
+    "summary": "Bring Keeper Aubin 6 wisp-glimmers from the dream-wisps drifting over the falls pool.",
+    "waiting": "Have you any glimmers yet? They'll be cold, as they always are.",
+    "done": "They're cold and weigh nothing, like something remembered rather than... Never mind. Thank you.\n\nWould you go up to Nell in the Abbey's herb garden, since she needs something for your draught? The Abbess also wants a climber for the assessor's count in the stores."
   },
   "objectives": [
     {
@@ -42,6 +42,6 @@
   },
   "$written": {
     "build": "unknown",
-    "at": "2026-12-16T17:41:56Z"
+    "at": "2026-12-29T21:26:51Z"
   }
 }

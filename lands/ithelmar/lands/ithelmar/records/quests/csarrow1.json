@@ -6,10 +6,10 @@
   "level": 7,
   "giver": "nhtarra1",
   "text": {
-    "offer": "Chute's stopped. Every time a man goes up to the head of it, arrows come down off the cliff top. Never hit anyone. Not yet. But no one'll go up, and the quota's due. You go. The chute's head is up the slope, north of camp, under the cliff. See what they're shooting at.",
+    "offer": "The chute's stopped! Every time one of my men climbs up to the head of it, the arrows come down off the cliff top. They've never hit anyone yet, but nobody will go up now, and the quota's due.\n\nSo I'm asking you to go instead. The chute's head is up the slope north of camp, under the cliff. Find out what they're shooting at.",
     "summary": "Climb to the chute's head, north of Cliffside camp under the cliff, and find what the arrows are aimed at.",
-    "waiting": "Up the slope behind camp. Keep your head down.",
-    "done": "The stumps. Only the stumps, the newest cut, every arrow. Not one in a man, not one in the chute. Somebody up there's telling us something. I wish they'd just say it."
+    "waiting": "It's up the slope behind camp, so keep your head down.",
+    "done": "The stumps? Every arrow went into the stumps, and only the newest cut. Not one hit a man or the chute. Somebody up there is telling us something, and I wish they'd just say it."
   },
   "objectives": [
     {
@@ -18,7 +18,7 @@
       "count": 3,
       "time": 2,
       "text": "Arrow-struck stumps looked at",
-      "doneText": "Another stump, cut this season, the sap still wet. Three arrows stand in it, fletched with grey feathers, in a tight ring round the heart of the wood.",
+      "doneText": "Another stump has been cut this season, and its sap is still wet. Three arrows stand in it, fletched with grey feathers, in a tight ring round the heart of the wood.",
       "mapAreas": ["pool:stumps"]
     }
   ],
@@ -63,5 +63,9 @@
   ],
   "rewards": {
     "xpScale": 0.5
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T21:29:44Z"
   }
 }

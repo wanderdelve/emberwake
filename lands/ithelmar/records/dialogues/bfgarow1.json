@@ -3,7 +3,7 @@
   "start": "hello",
   "lines": {
     "hello": {
-      "text": "Mind the sparks. You buying, mending, or learning?",
+      "text": "Mind the sparks there. Are you buying, mending or learning today?",
       "choices": [
         {
           "text": "Show me your work.",
@@ -24,7 +24,7 @@
       ]
     },
     "busy": {
-      "text": "Horses. Militia. Wakers. Gap takes the good iron. I make do. Iron. Doesn't. Argue.",
+      "text": "<He talks between hammer blows.> I've horses to shoe and the militia and Wakers besides. The gap takes all the good iron, so I make do with what's left. At least iron doesn't argue.",
       "choices": [
         {
           "text": "Fair enough.",
@@ -32,5 +32,9 @@
         }
       ]
     }
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T21:27:59Z"
   }
 }

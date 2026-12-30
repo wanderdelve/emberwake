@@ -3,7 +3,7 @@
   "start": "hello",
   "lines": {
     "hello": {
-      "text": "Sit, sit. Road dust comes off with ale, I always say.",
+      "text": "Come in and sit down. Road dust comes off with a pint of ale, as I always say.",
       "choices": [
         {
           "text": "What's to eat?",
@@ -24,13 +24,17 @@
       ]
     },
     "road": {
-      "text": "Wagons up full, wagons down empty. The wagoners talk, and I listen. The grey mare spooks at wolves before anyone hears them. I groomed her mother, in the old lord's day.",
+      "text": "The wagons go up full and come down empty, and the wagoners talk while I listen. The grey mare spooks at wolves before anyone hears them. I groomed her mother in the old lord's day.",
       "choices": [
         {
-          "text": "Good horse.",
+          "text": "She sounds like a good horse.",
           "next": "hello"
         }
       ]
     }
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T21:28:57Z"
   }
 }

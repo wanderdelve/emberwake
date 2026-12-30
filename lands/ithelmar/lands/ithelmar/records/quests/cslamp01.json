@@ -7,10 +7,10 @@
   "giver": "clossie1",
   "after": ["csdigs01"],
   "text": {
-    "offer": "The crane's thirsty. Bearings want oil, the hook wants iron, and the kobolds have both, which is, hm, rude. The oil's ours, they took it. The iron's theirs, I suppose, they dug it. But they're using our barrows! So that's fair. Oil's in the big hall they sleep in, bottom hole. Ore's in the one above, top hole. Where was I? Five of each.",
-    "summary": "Take back 5 jugs of lamp oil from the lamp hall, in by the diggings' main mouth, and 5 sacks of iron ore from the ore hall, in by the upper mouth, for Ossie Wrenfield.",
-    "waiting": "Bottom hole, oil. Top hole, ore. Or was it... no, that's right.",
-    "done": "Oh, lovely! Look at that ore. Sorted by size! Somebody in there's got a tidy mind. I'd hire them, if they'd stop biting."
+    "offer": "The crane's thirsty, you see. Its bearings want oil and its hook wants iron, and the kobolds have both of them, which is, hm, rather rude. The oil is ours because they took it. I suppose the iron is theirs since they dug it. But they're using our barrows!\n\nThe oil is in the big hall where they sleep, through the bottom hole of the diggings. The ore is in the hall above that one through the top hole. Where was I? Bring me five of each.",
+    "summary": "Bring 5 jugs of oil from the diggings' lamp hall and 5 sacks from its ore hall to Ossie's crane.",
+    "waiting": "Oil's in the bottom hole and ore's up top. Or is it... no, that's right.",
+    "done": "Oh, lovely! Somebody has sorted all this ore by size. Whoever it is in there has a tidy mind, and I'd hire them if they'd only stop biting."
   },
   "objectives": [
     {
@@ -38,6 +38,13 @@
         }
       ],
       "mapAreas": ["pool:ore"]
+    },
+    {
+      "id": "crane",
+      "use": "obja28tt",
+      "time": 2,
+      "text": "Oil and iron fitted to Ossie's crane",
+      "doneText": "The bearings drink the oil, and the new iron hook swings true. Ossie's crane creaks round to the log piles as if it had never stopped."
     }
   ],
   "rewards": {
@@ -176,5 +183,9 @@
         }
       ]
     }
-  ]
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T21:28:36Z"
+  }
 }

@@ -3,7 +3,7 @@
   "start": "hello",
   "lines": {
     "hello": {
-      "text": "Rope, four. Sacks, eleven. Whetstones, six. Six. You buying, or mending? Coin, mind. Not the Council's tally.",
+      "text": "I make it four rope, eleven sacks and six whetstones. I'd better count those whetstones again. Are you buying or mending? It's coin only and not the Council's tally, mind.",
       "choices": [
         {
           "text": "Show me what you've got.",
@@ -20,13 +20,17 @@
       ]
     },
     "count": {
-      "text": "Because the Council counts once, and the Council's always short. One, two... it's easier if you don't talk.",
+      "text": "I count twice because the Council counts once and is always short. Now you've made me lose my place, so it's easier if you don't talk.",
       "choices": [
         {
-          "text": "Sorry.",
+          "text": "Sorry, I'll keep quiet.",
           "next": "hello"
         }
       ]
     }
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T21:28:47Z"
   }
 }

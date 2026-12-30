@@ -3,7 +3,7 @@
   "start": "hello",
   "lines": {
     "hello": {
-      "text": "Sergeant Pike. Militia. Half of it, anyway. Other half's at the gap. You hurt? Bandage. You fit? Work.",
+      "text": "I'm Sergeant Pike, and I run half the militia while the other half is at the gap. If you're hurt I'll bandage you. If you're fit I've got work.",
       "choices": [
         {
           "text": "Teach me to bandage.",
@@ -20,7 +20,7 @@
       ]
     },
     "grey": {
-      "text": "Old lord's men. Kept the roads, once. Now they rob 'em. Grey coat, robbery, Greycoat. Don't need a why.",
+      "text": "They're the old lord's men who kept the roads once and rob them now. A grey coat and a robbery make a Greycoat, and I don't need to know why.",
       "choices": [
         {
           "text": "If you say so.",
@@ -29,7 +29,7 @@
       ]
     },
     "doubts": {
-      "text": "Old Bertil says the coats are wrong. Too blue. Buttoned wrong. Bertil says a lot. Still. Wrong coats, wrong men. Noted.",
+      "text": "Old Bertil says the coats are too blue and buttoned the wrong way. Bertil says a lot of things. Still, wrong coats might mean wrong men, so I've noted it.",
       "choices": [
         {
           "text": "Teach me to bandage.",
@@ -49,5 +49,9 @@
         "finished": ["bfjory01"]
       }
     }
-  ]
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T21:28:10Z"
+  }
 }

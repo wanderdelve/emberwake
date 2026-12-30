@@ -5,12 +5,24 @@
   "name": "Old Bristle",
   "level": 5,
   "giver": "hxwenna1",
-  "after": ["hcboars1"],
+  "rewards": {
+    "choice": [
+      {
+        "item": "heartland/hcgwp001"
+      },
+      {
+        "item": "heartland/hcgwp002"
+      },
+      {
+        "item": "heartland/hcgwp003"
+      }
+    ]
+  },
   "text": {
-    "offer": "The young boars follow an old one. Old Bristle, Grandfather calls him. He breaks the hedges to let them through, and he wallows at the edge of the rise, west of here off the Brightford road. Kill him and the rest will keep to the woods. Grandfather wants the tusks over the door. I want the hedges whole.",
-    "summary": "Kill Old Bristle in his wallow at the edge of the rise, west off the Brightford road, and bring back his tusks.",
-    "waiting": "He's big, and he's old. Old means clever.",
-    "done": "Those are his. Grandfather will tell you how he nearly had him once, in the old lord's day. Let him. It's a long story, but it's mostly true."
+    "offer": "The young boars follow an old one that Grandfather calls Old Bristle. He breaks through the hedges to let the others into the barley, which is why we lose a row a night.\n\nKill him and the rest will keep to the woods. Grandfather wants the tusks over the door. I just want the hedges whole.\n\nLook for his wallow south-west of here, off the Brightford road below the rise, and bring me those tusks.",
+    "summary": "Kill Old Bristle in his wallow south-west of Hallam's cross, off the Brightford road, and bring back his tusks.",
+    "waiting": "Is he dead yet? He's big and old, and old means clever.",
+    "done": "Those are his tusks, right enough. Grandfather will tell you how he nearly had him once in the old lord's day. Let him tell it, because it's a long story but it's mostly true."
   },
   "objectives": [
     {
@@ -19,14 +31,14 @@
       "count": 1,
       "mapAreas": [
         [
-          [10180, 21560],
-          [10171, 21581],
-          [10150, 21590],
-          [10129, 21581],
-          [10120, 21560],
-          [10129, 21539],
-          [10150, 21530],
-          [10171, 21539]
+          [10170, 21980],
+          [10161, 22001],
+          [10140, 22010],
+          [10119, 22001],
+          [10110, 21980],
+          [10119, 21959],
+          [10140, 21950],
+          [10161, 21959]
         ]
       ]
     },
@@ -42,29 +54,20 @@
       ],
       "mapAreas": [
         [
-          [10180, 21560],
-          [10171, 21581],
-          [10150, 21590],
-          [10129, 21581],
-          [10120, 21560],
-          [10129, 21539],
-          [10150, 21530],
-          [10171, 21539]
+          [10170, 21980],
+          [10161, 22001],
+          [10140, 22010],
+          [10119, 22001],
+          [10110, 21980],
+          [10119, 21959],
+          [10140, 21950],
+          [10161, 21959]
         ]
       ]
     }
   ],
-  "rewards": {
-    "choice": [
-      {
-        "item": "heartland/hcgwp001"
-      },
-      {
-        "item": "heartland/hcgwp002"
-      },
-      {
-        "item": "heartland/hcgwp003"
-      }
-    ]
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T21:27:33Z"
   }
 }

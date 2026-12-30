@@ -3,7 +3,7 @@
   "start": "hello",
   "lines": {
     "hello": {
-      "text": "Sit down, sit down. In the old lord's day a stranger at the cross got a cup before he got a question. I'll give you the cup. The questions I've forgotten.",
+      "text": "Sit down and make yourself easy! In the old lord's day a stranger at the cross got a cup before he got a question. I'll pour you the cup, but I've forgotten the questions.",
       "choices": [
         {
           "text": "Teach me to cook.",
@@ -24,25 +24,25 @@
       ]
     },
     "lord": {
-      "text": "Lord Tennely? Fair man. Big laugh. Rode through here every harvest and stood the whole cross a barrel. His luck came out of the ground, they said. Don't ask me what that means. My father said it, and he'd had a barrel. Where was I? The barrel.",
+      "text": "Lord Tennely had a big laugh and every harvest he stood the whole cross a barrel. My father said his luck came out of the ground, though he'd had a barrel at the time...",
       "choices": [
         {
-          "text": "The barrel.",
+          "text": "You were telling me about the barrel.",
           "next": "hello"
         }
       ]
     },
     "cider": {
-      "text": "Hedge apples, rain, patience, and a thing my grandmother did with the cask that I'll take to my grave. And no tithe. The Council never asks, and I never tell them.",
+      "text": "It's hedge apples and rain and patience, with a trick of my grandmother's with the cask that I'll take to my grave. The Council never asks for tithe on it and I never tell them.",
       "choices": [
         {
-          "text": "Your secret's safe.",
+          "text": "Your secret's safe with me.",
           "next": "hello"
         }
       ]
     },
     "grey": {
-      "text": "Ah, you. Seen any more grey wool on the hedges? No? Nor have I. Funny, that. Sit down.",
+      "text": "Ah, it's you again, is it? Have you seen any more grey wool on the hedges? Nor have I, and isn't that funny? <He winks.> Now sit yourself down by me.",
       "choices": [
         {
           "text": "Teach me to cook.",
@@ -63,7 +63,7 @@
       ]
     },
     "bell": {
-      "text": "Hear that? No, you don't, I rang it this morning. Gently, mind. First time since the old lord's wedding there's been a bell on that shrine and a Hallam alive to ring it.",
+      "text": "You missed the bell, because I rang it gently this morning. It's the first time since the old lord's wedding that the shrine has had a bell and a Hallam alive to ring it.",
       "choices": [
         {
           "text": "Teach me to cook.",
@@ -97,5 +97,9 @@
         "finished": ["hcgrain1"]
       }
     }
-  ]
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T21:27:47Z"
+  }
 }

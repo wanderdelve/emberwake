@@ -7,10 +7,10 @@
   "level": 7,
   "after": ["wrwreck1"],
   "text": {
-    "offer": "A cave, then. I don't like it. Nothing good ever sat in a cave and waited. Go in and find out who's in there, and what they're doing with my beach. Look, don't fight, if you can help it. I want to know what we're dealing with first.",
-    "summary": "Go into the sea-cave under Gull Head, by the hole on its south slope above the Old Wreck, find out who is raising the dead, and tell Marra.",
-    "waiting": "Follow the footprints up from the wreck. They go in through a hole in the turf, on the south slope of Gull Head.",
-    "done": "Show me that. No. No, I know this hand. I taught him his letters at my kitchen table. Corwin. My grandson. He went off to the city to study, and he wrote that he was doing well. He wrote that every month."
+    "offer": "A cave, then. I don't like it because nothing good ever sat in a cave and waited.\n\nSomebody in there is doing something with my beach, and I want to know who it is before anyone starts swinging. Don't fight if you can help it.\n\nFollow the footprints up from the wreck to the hole in the turf on Gull Head's south slope and go in after them.",
+    "summary": "Go in by the hole on Gull Head's south slope and learn who raises the dead, then tell Marra.",
+    "waiting": "Have you found the hole in the turf on Gull Head's south slope?",
+    "done": "Let me see that. I know this hand because I taught my grandson Corwin his first letters at my kitchen table.\n\nHe went off to Brightford to learn the rest, and he wrote every month to say he was doing well."
   },
   "objectives": [
     {
@@ -65,5 +65,9 @@
         "item": "heartland/wrgle003"
       }
     ]
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T21:28:19Z"
   }
 }

@@ -1,0 +1,27 @@
+{
+  "id": "g2pa73jq",
+  "name": "The Gap Road",
+  "level": 6,
+  "zone": "3e5710y9",
+  "giver": "nhpike01",
+  "text": {
+    "offer": "Carts still come up through the south gap from the farms past the crags, though there are fewer every month with wolves on that road. I can't post men there. Half of mine are at the other gap, and the rest are drinking.\n\nClear the gap road for me. It runs south-east of town, up between the hills. Six wolves should do it, and the carters will thank you.",
+    "summary": "Kill 6 wolves on the road through the South Gap, south-east of Brightford.",
+    "waiting": "Have you cleared the gap road? It climbs between the hills south-east of town.",
+    "done": "Six of them? The carters won't know who to thank, and that's how it should be.\n\nThe wolves will be back, mind you. They always come back to a road."
+  },
+  "objectives": [
+    {
+      "id": "wolves",
+      "kill": "stock-gameplay:wolf",
+      "count": 6,
+      "area": "lbznf0ki",
+      "mapAreas": ["lbznf0ki"]
+    }
+  ],
+  "hub": "e5uogbb6",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T21:27:57Z"
+  }
+}

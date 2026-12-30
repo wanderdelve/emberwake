@@ -5185,7 +5185,7 @@
 {"kind":"stock-objects:b1o6rsr4","at":[14777.5,19092.5],"turn":202.5,"scale":0.9548416039104164}
 {"kind":"stock-objects:bvill018","at":[13991.0,56.5,19094.0],"turn":151.875,"scale":1.0,"byHand":true,"id":"objd05o5","settings":{"template":"bfur0044","plain":false}}
 {"kind":"stock-objects:b1ogreg3","at":[14723.5,19094.5],"turn":56.25,"scale":1.096824979694626}
-{"kind":"stock-objects:bmill008","at":[14120.0,19095.0],"turn":0.0,"scale":1.0,"byHand":true,"id":"obja28tt","settings":{"plain":false}}
+{"kind":"stock-objects:bmill008","at":[14120.0,19095.0],"turn":0.0,"scale":1.0,"byHand":true,"id":"obja28tt","settings":{"plain":false,"label":"Ossie's crane"}}
 {"kind":"stock-objects:b09s8r1m","at":[14332.5,19095.5],"turn":320.625,"scale":0.4558612442791084}
 {"kind":"stock-objects:b15l7rof","at":[15488.5,19095.5],"turn":73.125,"scale":1.0472941228206267}
 {"kind":"stock-objects:b0owgp4m","at":[16364.5,19095.5],"turn":281.25,"scale":0.9117224885582168}

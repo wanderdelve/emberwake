@@ -5,13 +5,13 @@
   "giver": "nhsigru1",
   "name": "A Verse for the Meadow",
   "level": 9,
-  "after": ["ngbear01"],
+  "after": ["ngstone1"],
   "turnIn": "nharnbj1",
   "text": {
-    "offer": "A promise the Nordish make is a song. If Arnbjorn sings that the meadow is shared, it's shared. The farmers come to Hild's to drink. They'll hear it. Go and tell him. The stones, the calves, the bear. All of it.",
-    "summary": "Tell Arnbjorn the skald, in Hild's alehouse, about the boundary stones, the calves and the hill bear.",
+    "offer": "We Nordish keep our promises in song. If Arnbjorn sings that the meadow is shared, then to us it is shared.\n\nThe farmers come to Hild's alehouse to drink every night, so they'll hear it whether they like it or not.\n\nGo and tell him about the stones that are older than any farm. He sits in Hild's on the west side of the yard.",
+    "summary": "Go to Hild's alehouse in Northgate and tell Arnbjorn the skald about the boundary stones.",
     "waiting": "He's at Hild's. He's always at Hild's.",
-    "done": "Stones older than the farms, bells given back, and a bear that ate from both tables. Oh, that's a verse. That's three. The meadow's shared by the time the cups are empty, friend. And since you've earned an old song, I'll throw it in: the coast to the north-west, where the songs came from, where the sea stands up in cliffs. Go there one day. Not yet. One day."
+    "done": "Both herds graze round stones older than any farm? That's a verse, whether the farmers sing it back or not.\n\nThe old songs came from the north-west coast, where the sea stands up in cliffs. Go one day, but not yet."
   },
   "rewards": {
     "items": [
@@ -20,5 +20,10 @@
       }
     ],
     "xpScale": 0.5
+  },
+  "objectives": [],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T21:28:17Z"
   }
 }

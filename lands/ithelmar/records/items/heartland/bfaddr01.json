@@ -1,0 +1,19 @@
+{
+  "id": "bfaddr01",
+  "name": "Adder Skin",
+  "quality": "common",
+  "itemLevel": 35,
+  "slot": "chest",
+  "armorType": "leather",
+  "icon": "animal-hide",
+  "kind": "quest",
+  "description": "A shed-thin skin from a crag adder, still supple.",
+  "stack": 20,
+  "stats": {
+    "stamina": 1.0
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T20:12:35Z"
+  }
+}

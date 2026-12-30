@@ -1,0 +1,33 @@
+{
+  "id": "porzdse4",
+  "name": "Adders in the Crags",
+  "level": 7,
+  "zone": "3e5710y9",
+  "giver": "bfwilma1",
+  "text": {
+    "offer": "My blister salve wants adder skin, and you can stop making that face because it works. The levy marches its feet raw on these roads faster than I can brew enough salve for them.\n\nThe adders sun themselves on the warm rocks of the south crags, beyond the gap road. Bring me six skins, whole if you can manage it. If one bites you, come straight here. I'll want to see how it swells.",
+    "summary": "Bring Wilma Rooke 6 adder skins from the adders in the South Crags, beyond the gap road.",
+    "waiting": "Have you tried the warm rocks in the south crags, past the gap road?",
+    "done": "Six, and hardly torn at all? You're careful, I'll give you that.\n\nThat's a month of salve, with half the levy limping in for it. Here's something for your trouble."
+  },
+  "objectives": [
+    {
+      "id": "skins",
+      "bring": "heartland/bfaddr01",
+      "count": 6,
+      "drops": [
+        {
+          "creature": "stock-gameplay:snake",
+          "area": "45yw3eql",
+          "chance": 0.6
+        }
+      ],
+      "mapAreas": ["45yw3eql"]
+    }
+  ],
+  "hub": "e5uogbb6",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T21:27:58Z"
+  }
+}

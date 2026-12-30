@@ -3,7 +3,7 @@
   "start": "hello",
   "lines": {
     "hello": {
-      "text": "Don't touch that. Or that. What do you want?",
+      "text": "<She sniffs.> Don't touch that, or that either. What is it you want from me?",
       "choices": [
         {
           "text": "What are you selling?",
@@ -24,7 +24,7 @@
       ]
     },
     "herbs": {
-      "text": "Sniff. The Abbey, mostly. Nell Sallow's garden. Good woman, good sage. Better than anything that grows in Brightford's ditches.",
+      "text": "<She sniffs.> Most of them come from Nell Sallow's garden at the Abbey. She's a good woman who grows good sage, and that's better than anything in Brightford's ditches.",
       "choices": [
         {
           "text": "I'll tell her.",
@@ -32,5 +32,9 @@
         }
       ]
     }
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T21:28:02Z"
   }
 }

@@ -20,16 +20,16 @@
       ]
     },
     "who": {
-      "text": "Elsbet Rook. A captain, once, of men who kept the roads. Now I keep a burned lodge and a few friends. That's enough about me, I think.",
+      "text": "I'm Elsbet Rook, and once I was captain of the men who kept the roads. Now I keep a burned lodge and a few friends. That's enough about me, I think.",
       "choices": [
         {
-          "text": "For now.",
+          "text": "I'll ask again later.",
           "next": "hello"
         }
       ]
     },
     "grey": {
-      "text": "The old lord's guard. Grey because alder dye was cheap and didn't show mud. We kept the roads. Now we keep out of sight, and someone else robs the roads in our coats.",
+      "text": "We were the old lord's guard and wore grey because alder dye was cheap and hid the mud. We kept the roads, but now we hide while others rob them in our coats.",
       "choices": [
         {
           "text": "Not for long.",
@@ -38,7 +38,7 @@
       ]
     },
     "kept": {
-      "text": "You still have it? Good. Don't tell me where. I'd rather not know. Wystan and I stood a watch together, years ago. Tell him the lodge still stands. Mostly.",
+      "text": "You still have it? Good, but don't tell me where, because I'd rather not know. Wystan and I stood a watch together years ago. Tell him the lodge still stands, mostly.",
       "choices": [
         {
           "text": "Who are the Greycoats?",
@@ -58,5 +58,9 @@
         "finished": ["thlodge1"]
       }
     }
-  ]
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T21:29:01Z"
+  }
 }

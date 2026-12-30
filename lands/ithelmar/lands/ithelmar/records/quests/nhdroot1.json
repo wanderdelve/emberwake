@@ -5,12 +5,12 @@
   "name": "Dreamroot",
   "level": 2,
   "giver": "nhnell01",
-  "after": ["nhrushes", "nhwisps1"],
+  "after": ["nhfoxes1", "nhrushes"],
   "text": {
-    "offer": "Aubin wants a sleeping draught for you, and that means dreamroot. Pale thing, grows in the falls pool's shallows and nowhere else. I'd go myself, but those wisps make my skin crawl. Five roots. Pull them whole.",
-    "summary": "Pull 5 dreamroot from the falls pool's shallows.",
-    "waiting": "Whole roots, mind. A broken one's no good to me.",
-    "done": "Five. Smell that? Rain on stone. That's the Dream's water, Aubin says. I just call it dreamroot. Now, the Abbess wants somebody who can count. She's just inside the Abbey. And come back to me after, I've a tin for somebody's knee."
+    "offer": "Aubin wants a sleeping draught made up for you, and that means dreamroot. It's a pale thing that grows in the shallows of the falls pool and nowhere else.\n\nI'd go myself, but those wisps make my skin crawl.\n\nFollow the shore round the lake to the falls, where the water comes down off the plateau. Pull me five roots from the shallows there. Mind they come up whole!",
+    "summary": "Pull 5 dreamroot from the falls pool's shallows across the lake and bring them to Nell.",
+    "waiting": "Did you pull them whole? A broken root is no good to me.",
+    "done": "Five whole roots! Can you smell that? It's like rain falling on warm stone. Aubin says that's the Dream's water, though I just call it dreamroot.\n\nThe Abbess is just inside the Abbey and wants somebody who can count. Come back after, because I've a tin for somebody's knee."
   },
   "objectives": [
     {
@@ -82,6 +82,6 @@
   ],
   "$written": {
     "build": "unknown",
-    "at": "2026-12-16T18:13:53Z"
+    "at": "2026-12-29T21:27:14Z"
   }
 }

@@ -24,13 +24,17 @@
       ]
     },
     "wards": {
-      "text": "Not the Tennelys. They only kept them. I kept the Tennelys' books, and in forty years there is no line for their making. Note that down, if you like. I did.",
+      "text": "The Tennelys only kept them and never laid them. In forty years of keeping the Tennelys' books, I never found a line for their making. Note that down if you like, as I did.",
       "choices": [
         {
-          "text": "Strange.",
+          "text": "That's very strange.",
           "next": "hello"
         }
       ]
     }
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T21:28:58Z"
   }
 }

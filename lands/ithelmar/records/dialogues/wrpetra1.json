@@ -3,7 +3,7 @@
   "start": "hello",
   "lines": {
     "hello": {
-      "text": "Smells, doesn't it? Good leather always does.",
+      "text": "Ptoo! Good leather always smells like this, doesn't it? You'll get used to it soon enough. I tan sealskin and fish leather on the racks out back.",
       "choices": [
         {
           "text": "What are you selling?",
@@ -24,13 +24,17 @@
       ]
     },
     "spit": {
-      "text": "Ptoo. For luck. Sea takes what it wants, and the dead walk up out of it now. You want me to stop spitting? Ptoo. No.",
+      "text": "Ptoo! I spit for luck because the sea takes what it wants and the dead walk out of it. Ask me to stop and the answer is ptoo. My mother spat all her life.",
       "choices": [
         {
-          "text": "Fair enough.",
+          "text": "Fair enough, then.",
           "next": "hello"
         }
       ]
     }
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T21:28:31Z"
   }
 }

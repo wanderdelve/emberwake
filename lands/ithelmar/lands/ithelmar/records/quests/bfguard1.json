@@ -5,13 +5,15 @@
   "name": "A Guard for the Granary",
   "level": 8,
   "giver": "nhpike01",
-  "after": ["bfrobber"],
+  "rewards": {
+    "xpScale": 0.5
+  },
   "turnIn": "nhhale01",
   "text": {
-    "offer": "The granary at Tennely Hall's short of guards, with robbers about. Can't spare mine. You'll do. Up the road to Hallam's cross, then north on the grain road. Report to Captain Hale. Old Greycoat himself, mind. But he keeps the grain safe.",
-    "summary": "Go to Tennely Hall, north of Hallam's cross up the grain road, and report to Captain Wystan Hale.",
-    "waiting": "Hallam's cross, then the grain road north. Captain Hale.",
-    "done": "Pike sent you? Then she's worried, and she's not a worrier. Good. Stay. There's work."
+    "offer": "The granary at Tennely Hall is short of guards with these robbers about, and I can't spare any of mine. You'll do instead.\n\nFollow the road up to Hallam's cross, then take the grain road north to the Hall. Report to Captain Hale when you get there. He's an old Greycoat himself, mind. But he keeps the grain safe, and that's what matters to me.",
+    "summary": "Go north up the grain road from Hallam's cross to Tennely Hall, and report to Captain Wystan Hale.",
+    "waiting": "Have you reported to Captain Hale yet? Take the grain road north from Hallam's cross.",
+    "done": "Pike sent you, did she? Then she's worried, and Ada Pike is not one to worry over nothing.\n\nThat suits me well enough. Stay a while, because there's plenty of work for you here."
   },
   "objectives": [
     {
@@ -20,7 +22,8 @@
       "text": "Report to Captain Hale"
     }
   ],
-  "rewards": {
-    "xpScale": 0.5
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T21:27:51Z"
   }
 }

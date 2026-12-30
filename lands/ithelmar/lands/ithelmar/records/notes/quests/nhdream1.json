@@ -8,6 +8,10 @@
   "giver": "Keeper Aubin",
   "handIn": "Keeper Aubin",
   "chain": "newwoken",
-  "after": ["nhdroot1", "nhansel1"],
-  "zone": "3e5710y9"
+  "after": ["nhansel1", "nhdroot1"],
+  "zone": "3e5710y9",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T20:14:54Z"
+  }
 }

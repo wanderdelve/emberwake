@@ -6,10 +6,10 @@
   "level": 4,
   "giver": "nhtobin1",
   "text": {
-    "offer": "Ah, a strong back! In the old lord's day we'd have had six of you up the hedges by now, and a cask broached by dark, and my cousin Abel singing... Well. Hedge apples. Little hard sour things, wild in the hedges along the roads east of here. Make the best cider there is. And the Council's collector has no column for cider. Never has. Funny, that. Ten, if you would. My back won't do the high branches.",
+    "offer": "Ah, a strong back! In the old lord's day we'd have had six of you up the hedges by now, and my cousin Abel would be singing over a cask by dark... Well, those days are gone.\n\nHedge apples are hard sour things that grow wild along the roads, and they make the best cider there is. The Council's collector has no column for cider. He never has.\n\nMy back won't do the high branches. Would you pick me ten from the hedges east and north-east of the cross?",
     "summary": "Gather 10 hedge apples from the hedges along the roads east and north-east of the cross.",
-    "waiting": "The small sour ones. Sweet apples are for eating, and that's no use to anybody.",
-    "done": "Lovely. Hard as stones and twice as sour. Come spring they'll be the best thing this side of the gap, and not a penny of tithe on them."
+    "waiting": "Mind you pick the small sour ones, because sweet apples are no use to anybody.",
+    "done": "Lovely! These are as hard as stones and twice as sour. Come spring they'll be the best cider this side of the gap, and not a penny of tithe will be paid on them."
   },
   "objectives": [
     {
@@ -139,5 +139,9 @@
         }
       ]
     }
-  ]
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T21:27:32Z"
+  }
 }

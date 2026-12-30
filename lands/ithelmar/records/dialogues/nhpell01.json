@@ -3,7 +3,7 @@
   "start": "hello",
   "lines": {
     "hello": {
-      "text": "Ah. Forgive me, I'm mid-count. Pell Duvane, assessor, under the Council's Ordinance Nine. You're not a barrel, so you're not on my list. Was there something?",
+      "text": "Forgive me, but I'm in the middle of a count. I'm Pell Duvane, the Council's assessor under Ordinance Nine. You're not a barrel, so you aren't on my list. Was there something you needed?",
       "choices": [
         {
           "text": "What are you counting?",
@@ -20,25 +20,25 @@
       ]
     },
     "count": {
-      "text": "Everything the Abbey keeps against winter. The Council takes a tenth of what is there. Ordinance Nine, article two. Not a tenth of what someone wishes were there. I'm very particular about that part.",
+      "text": "Everything the Abbey keeps against winter goes on my list. Article two of Ordinance Nine takes a tenth of what is there, not of what someone wishes were there. I'm very particular about that part.",
       "choices": [
         {
-          "text": "Good to hear.",
+          "text": "That's good to hear.",
           "next": "hello"
         }
       ]
     },
     "fair": {
-      "text": "Fair? A tenth is a tenth. Whether the war in the gap is worth a tenth of the Abbey's beans is above my office. I count. I count honestly. I'm afraid that's all I can promise.",
+      "text": "Fair? A tenth is a tenth. Whether the war in the gap is worth a tenth of the Abbey's beans is above my office. I count honestly, and that's all I can promise.",
       "choices": [
         {
-          "text": "That's something.",
+          "text": "That's something, at least.",
           "next": "hello"
         }
       ]
     },
     "salved": {
-      "text": "The knee's much better, thank you. I've made a note. Not of who, since nobody will tell me. Only that someone here was kind to the Council's man. That's not on any list either.",
+      "text": "The knee is much better, thank you. I've made a note that someone here was kind to the Council's man, though nobody will tell me who. That isn't on any list either.",
       "choices": [
         {
           "text": "What are you counting?",
@@ -55,7 +55,7 @@
       ]
     },
     "counted": {
-      "text": "The Abbess's count and mine agree to the barrel. To the barrel! I'm told that's unusual. It shouldn't be. Ordinance Nine, article two.",
+      "text": "The Abbess's count and mine agree, and they agree to the very barrel! I'm told that's unusual, but it shouldn't be. Article two of Ordinance Nine asks for nothing less.",
       "choices": [
         {
           "text": "What are you counting?",
@@ -85,5 +85,9 @@
         "finished": ["nhsalve1"]
       }
     }
-  ]
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T21:27:30Z"
+  }
 }

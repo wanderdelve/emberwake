@@ -6,10 +6,10 @@
   "level": 6,
   "giver": "nhpike01",
   "text": {
-    "offer": "Robbers on the north road. Grey coats. Greycoats, the old lord's men, gone bandit since the revolution. They've stopped two carts this month, and if the grain wagons stop, the town eats bark. Take the left fork north of town. Their camp's in the trees west of the road, a good walk up. Half my lads are at the gap. You're not. Clear them out, and bring me those notched sticks they all carry. Five. I want to know what they're counting.",
-    "summary": "Clear out the grey-coated robbers at their camp west of the north road, the left fork north of town, and bring back 5 of their notched sticks.",
-    "waiting": "North road, camp in the trees. Five sticks.",
-    "done": "Notches. Rows of them. Carts, maybe, or days. Can't read it. Doesn't matter. Fewer robbers is fewer robbers. Old Bertil keeps on about their coats, though. Go and hear him out, so I don't have to. He's outside the inn, east of here."
+    "offer": "There are robbers in grey coats on the north road. They're Greycoats, the old lord's men who went bandit after the revolution. They've stopped two carts this month, and if the grain wagons stop, this town eats bark.\n\nHalf my lads are at the gap, but you're not. Take the left fork north of town and look for their camp in the trees west of the road.\n\nClear them out and bring me five of the notched sticks they all carry. I want to know what they're counting.",
+    "summary": "Clear the Greycoats from their camp west of the north road's left fork, and bring Pike 5 notched sticks.",
+    "waiting": "Have you been to their camp off the north road? I want five sticks.",
+    "done": "These are notches, and there are rows of them. They might count carts or days, but I can't read them. Still, fewer robbers is what I asked for.\n\nOld Bertil keeps on about their coats. He's outside the inn east of here, so go and hear him out for me."
   },
   "objectives": [
     {
@@ -31,9 +31,24 @@
           "creature": "stock-gameplay:bandit-thief",
           "area": "nhca000a",
           "chance": 0.6
+        },
+        {
+          "creature": "stock-gameplay:bandit-raider",
+          "area": "115bdido",
+          "chance": 0.6
+        },
+        {
+          "creature": "stock-gameplay:bandit-archer",
+          "area": "115bdido",
+          "chance": 0.6
+        },
+        {
+          "creature": "stock-gameplay:bandit-thief",
+          "area": "115bdido",
+          "chance": 0.6
         }
       ],
-      "mapAreas": ["nhca000a"]
+      "mapAreas": ["nhca000a", "115bdido"]
     }
   ],
   "rewards": {
@@ -48,5 +63,9 @@
         "item": "heartland/bfgwp003"
       }
     ]
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T21:27:54Z"
   }
 }

@@ -7,29 +7,29 @@
   "giver": "nhodile1",
   "after": ["bfstand1"],
   "text": {
-    "offer": "Light scales on one farm is a quarrel. Light scales on every farm is a crime, and one I can take to the Council. There are three farms between the road and the river, east of town: the Pellows, the Fairleys and Tamsin Ware. Ask each of them what Varn's scales made of their sacks.",
+    "offer": "Light scales on one farm make a quarrel. Light scales on every farm make a crime, and a crime is something I can take to the Council.\n\nThere are three farms between the road and the river east of town, which belong to the Pellows, the Fairleys and Tamsin Ware. Go and ask each of them what Varn's scales made of their sacks. Do not tell them what you found.",
     "summary": "Ask the 3 farms between the road and the river, east of Brightford, what Varn's scales made of their sacks.",
-    "waiting": "Three farms, east along the road. Ask, and listen. Don't tell them what you found.",
-    "done": "A tenth, from every one of them. Then it is not a mistake, and it was never only the Hallams."
+    "waiting": "Have you spoken to all three farms east along the road? Ask, and listen.",
+    "done": "A tenth from every one of them? Then it is no mistake, and it was never only the Hallams.\n\nI will want to see where all that grain went."
   },
   "objectives": [
     {
       "id": "farma",
       "talk": "bffarma1",
       "text": "Ask Agnes Pellow",
-      "doneText": "Agnes Pellow wipes her hands on her apron. \"Short? Every year since the Council came. Varn says a tenth for the sacks' weight, and a tenth it is. Twelve sacks, counted as eleven.\""
+      "doneText": "Agnes Pellow wipes her hands on her apron. \"Short? We've been short every year since the Council came. Varn takes a tenth for the sacks' weight, and a tenth it is, but my twelve sacks were counted as eleven.\""
     },
     {
       "id": "farmb",
       "talk": "bffarmb1",
       "text": "Ask Hob Fairley",
-      "doneText": "Hob Fairley spits. \"I told the reeve last spring. Twenty sacks in, eighteen on his ledger. Said I'd packed them loose. I've packed sacks forty years.\""
+      "doneText": "Hob Fairley spits. \"I told the reeve last spring that I'd brought twenty sacks in, and his ledger said eighteen. He said I'd packed them loose. I've been packing sacks for forty years!\""
     },
     {
       "id": "farmc",
       "talk": "bffarmc1",
       "text": "Ask Tamsin Ware",
-      "doneText": "Tamsin Ware frowns at her fingers. \"Fifteen I filled, and paid on thirteen and a half. I thought I'd counted wrong. Have I not?\""
+      "doneText": "Tamsin Ware frowns down at her fingers. \"I filled fifteen sacks and paid on thirteen and a half. I thought I must have counted wrong. Have I not?\""
     }
   ],
   "rewards": {
@@ -45,5 +45,9 @@
       }
     ],
     "xpScale": 0.5
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T21:29:44Z"
   }
 }

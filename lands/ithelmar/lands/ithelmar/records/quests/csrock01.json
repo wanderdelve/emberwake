@@ -5,12 +5,12 @@
   "name": "Cold Air",
   "level": 8,
   "giver": "nhtarra1",
-  "after": ["csshrin1"],
+  "after": ["csdigs01"],
   "text": {
-    "offer": "One tunnel runs on past the glass chamber, Ossie says, down and down. They were still digging it. I'll not send a logger down there. Go to the end of it and tell me what they were digging toward.",
-    "summary": "Go to the end of the deepest tunnel in the diggings, past the glass chamber, and tell Foreman Tarrant what you find.",
-    "waiting": "Past the chamber, down to the end. Then come straight back.",
-    "done": "Singing. Right. No. I'll have stone hauled up and it'll be walled shut before the week's out, and nobody goes past the chamber again. Not for glass, not for anything."
+    "offer": "Ossie says one tunnel runs on past the glass chamber and down and down. The kobolds were still digging it. I won't send one of my loggers down there for any money.\n\nWhatever they're after, I'd like to know about it before they reach it. Go past the glass chamber to the very end of that tunnel and tell me what they were digging toward.",
+    "summary": "Reach the end of the diggings' deepest tunnel, past the glass chamber, and tell Tarrant what you find.",
+    "waiting": "Go past the chamber, right down to the end, and then come straight back.",
+    "done": "Something down there is singing? I'd wall it up if I had the stone and the men, but I've got neither. So nobody of mine goes past that chamber, whether for glass or for anything else."
   },
   "objectives": [
     {
@@ -18,7 +18,7 @@
       "use": "objij1ix",
       "time": 3,
       "text": "The deepest tunnel's end",
-      "doneText": "The tunnel ends at a fall of fresh rock. Cold, wet air comes through the gaps, smelling of deep water. You put your ear to the stones. Far behind them, something is singing, one long low note, and then another.",
+      "doneText": "The tunnel ends at a fall of fresh rock, and cold, wet air comes through the gaps, smelling of deep water. When you put your ear to the stones, something is singing far behind them: one long, low note, and then another.",
       "mapAreas": [
         [
           [15618, 19243],
@@ -35,5 +35,9 @@
   ],
   "rewards": {
     "xpScale": 0.5
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T21:29:45Z"
   }
 }

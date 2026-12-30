@@ -3,7 +3,7 @@
   "start": "hello",
   "lines": {
     "hello": {
-      "text": "Reeve Marchbank. If you have business with the Council, I will hear it. If you have a complaint against the Council, I will hear that too. I hear a great many.",
+      "text": "I am Reeve Marchbank, and I will hear any business you have with the Council. I will hear a complaint against it just as readily since I hear a great many.",
       "choices": [
         {
           "text": "What does a reeve do?",
@@ -20,7 +20,7 @@
       ]
     },
     "reeve": {
-      "text": "I keep the true measure, the Council's peace and its accounts, in that order. The revolution promised fair weight to every farm. Someone must see that it is kept.",
+      "text": "I keep the true measure first and the Council's peace second, with its accounts after that. The revolution promised fair weight to every farm. Someone must see that it is kept.",
       "choices": [
         {
           "text": "Someone must.",
@@ -29,7 +29,7 @@
       ]
     },
     "statue": {
-      "text": "Because the town wanted it down, the night the Council came. I did not stop them. I would not stop them now. I would not have done it either.",
+      "text": "The town wanted it down on the night the Council came. I did not stop them, and I would not stop them now. Still, I would not have done it myself.",
       "choices": [
         {
           "text": "I see.",
@@ -38,7 +38,7 @@
       ]
     },
     "moved": {
-      "text": "Varn has gone to the Abbey. The measure is true again. I have written to the Council of the wagons to Tennely Hall, in my own hand, and I am waiting to learn whether that was brave or merely foolish.",
+      "text": "I sent a fair copy of Varn's ledger to Haven, with the farms' word beside it. His scales still weigh light. I am waiting to learn whether that was brave or foolish.",
       "choices": [
         {
           "text": "What does a reeve do?",
@@ -55,8 +55,12 @@
     {
       "line": "moved",
       "when": {
-        "finished": ["bfvarn01"]
+        "finished": ["bfledger"]
       }
     }
-  ]
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T21:28:09Z"
+  }
 }

@@ -5,12 +5,25 @@
   "name": "The Candlemaster",
   "level": 7,
   "giver": "hxama001",
-  "after": ["hxcand01"],
+  "rewards": {
+    "choice": [
+      {
+        "item": "heartland/hxlwa001"
+      },
+      {
+        "item": "heartland/hxlwa002"
+      },
+      {
+        "item": "heartland/hxlwa003"
+      }
+    ],
+    "xpScale": 0.5
+  },
   "text": {
-    "offer": "It was my mother's, that lamp. Did I say? It hung over that door for forty years, so people could find us in the fog. And who's got it? The big one, the one that counts. Counts! What does a kobold need to count for? Will you ask him? Not nicely?",
-    "summary": "Defeat the Kobold Candlemaster by the totem in the kobolds' wood camp, north-west of Hallam's cross, and bring Ama Rusk the inn's lamp.",
-    "waiting": "Is he very big? Bigger than you? Not by much, surely?",
-    "done": "Oh, look. He's polished it. Isn't that funny? Forty years and I never got it that bright. Would you hang it up? You're taller. There. Now they'll find us."
+    "offer": "That lamp was my mother's, did I tell you? It hung over our door for forty years so that people could find the inn when the fog came down.\n\nWho do you think has it now? It's the big kobold, the one who counts! What would a kobold ever need to count?\n\nHe keeps by the totem in their wood camp north-west of here. Would you go and ask him for it, and not too nicely?",
+    "summary": "Defeat the Candlemaster by the totem in the kobolds' wood north-west of the cross, and bring Ama her lamp.",
+    "waiting": "Is he very big? He's not much bigger than you, surely?",
+    "done": "Oh, look at that! He's polished it, and in forty years I never got it that bright. Isn't that funny?\n\nWould you hang it up for me? You're taller than I am. There, now they'll find us in the fog again."
   },
   "objectives": [
     {
@@ -37,18 +50,8 @@
       ]
     }
   ],
-  "rewards": {
-    "choice": [
-      {
-        "item": "heartland/hxlwa001"
-      },
-      {
-        "item": "heartland/hxlwa002"
-      },
-      {
-        "item": "heartland/hxlwa003"
-      }
-    ],
-    "xpScale": 0.5
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T21:27:37Z"
   }
 }

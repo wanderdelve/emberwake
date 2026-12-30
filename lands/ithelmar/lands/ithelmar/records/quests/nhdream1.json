@@ -5,17 +5,17 @@
   "name": "The First Dream",
   "level": 3,
   "giver": "nhaubin1",
-  "after": ["nhdroot1", "nhansel1"],
+  "after": ["nhansel1", "nhdroot1"],
   "given": [
     {
       "item": "heartland/nhdrau01"
     }
   ],
   "text": {
-    "offer": "Every Waker has a first dream. I keep a book of them... Here. Nell's draught. Drink it on the flat stone at the falls pool's edge, and sleep. Then come and tell me what you saw. Will you?",
+    "offer": "Every Waker has a first dream, and I keep a book of them all. I've kept it a long while now, and lately it seems to fill faster every year.\n\nHere is Nell's draught for you.\n\nTake it to the flat stone at the edge of the falls pool, across the lake, then drink it there and sleep. When you wake, come and tell me what you saw. Will you?",
     "summary": "Drink Nell's draught on the flat stone at the falls pool's edge, then tell Aubin what you dreamed.",
-    "waiting": "The flat stone, at the water's edge. Did you sleep?",
-    "done": "You've gone pale. Water, was it? And falling... Yes. They all dream that now, every one this year. Something listening, you say? That's new. I'll write it down. Oh, and they want you up at the Abbey. Brannick's in the yard, counting candles. And the Abbess has an errand for you, I think. Or was that yesterday?"
+    "waiting": "Did you sleep on the flat stone at the water's edge?",
+    "done": "You've gone pale. Was it water, and falling? They all dream that now, but something listening is new, so I'll write it down.\n\nBrannick wants you in the yard, where he's counting candles. I think the Abbess has an errand for you as well... or was that yesterday?"
   },
   "objectives": [
     {
@@ -28,7 +28,7 @@
       ],
       "count": 1,
       "text": "Slept on the stone by the falls pool",
-      "doneText": "You lie down on the cold stone and drink. The draught tastes of rain. Water closes over you, and you're falling, slowly, through a dark that glows. Far below, something is listening. Then the falls are loud, and you're awake, wet with spray.",
+      "doneText": "You lie down on the cold stone and drink, and the draught tastes of rain. Water closes over you, and you fall slowly through a dark that glows. Far below, something is listening. Then the falls are loud again, and you wake wet with spray.",
       "mapAreas": ["pool:stone"]
     }
   ],
@@ -61,6 +61,6 @@
   },
   "$written": {
     "build": "unknown",
-    "at": "2026-12-16T18:13:54Z"
+    "at": "2026-12-29T21:29:47Z"
   }
 }

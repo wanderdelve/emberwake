@@ -13,10 +13,10 @@
     }
   ],
   "text": {
-    "offer": "Twelve purses. Twelve farms. All round Hallam's cross. Can't send a guard. Can't write it down, or the Council will want its tenth. So. You never saw me. Give them to Wenna Hallam. She'll know every name.",
+    "offer": "There are twelve purses here from twelve farms, all of them round Hallam's cross. I can't send a guard with them. If I write it down, the Council will want its tenth.\n\nSo you never saw me. Take the purses south down the grain road to Hallam's cross and give them to Wenna Hallam, who'll know every name on them.",
     "summary": "Take the farmers' savings to Wenna Hallam at Hallam's cross, south down the grain road.",
-    "waiting": "Hallam's cross. Wenna. Don't stop to count it.",
-    "done": "That's Orla Cobb's knot. She cried for a week over this. And ours. I'd told Grandfather it was a bad harvest. Twelve, and not a coin short. I didn't think anybody up at that hall could still count for us. Thank you."
+    "waiting": "Take it to Wenna at Hallam's cross, and don't stop to count it.",
+    "done": "That's Orla Cobb's knot, and she cried a week over this! Ours is here too, and I'd told Grandfather it was a bad harvest.\n\nAll twelve are here without a coin short. I never thought anyone at that hall could still count for us. Thank you."
   },
   "objectives": [
     {
@@ -27,5 +27,9 @@
   ],
   "rewards": {
     "xpScale": 0.25
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T21:28:44Z"
   }
 }

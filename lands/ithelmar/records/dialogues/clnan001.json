@@ -3,7 +3,7 @@
   "start": "hello",
   "lines": {
     "hello": {
-      "text": "Sit by the fire, love, there's stew. There's always stew.",
+      "text": "Come and sit down, love. There's always stew in the pot and a blanket by the fire if you need one.",
       "choices": [
         {
           "text": "What's in the pot?",
@@ -24,7 +24,7 @@
       ]
     },
     "feed": {
-      "text": "OI! DELL! THE BARLEY! ...Sorry, love. Barley, onions, whatever the hunters bring, and a great deal of salt. Loggers'll eat a boot if it's hot. I've seen it.",
+      "text": "DELL MARROW, WHERE'S MY BARLEY? ...Sorry about that, love. It's barley and onions and whatever the hunters bring, with a great deal of salt. Loggers will eat a boot if it's hot enough.",
       "choices": [
         {
           "text": "I believe you.",
@@ -32,5 +32,9 @@
         }
       ]
     }
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T21:28:48Z"
   }
 }

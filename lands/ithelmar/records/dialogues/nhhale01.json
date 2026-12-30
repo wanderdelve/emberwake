@@ -3,7 +3,7 @@
   "start": "hello",
   "lines": {
     "hello": {
-      "text": "Captain Hale. The granary is the Council's. The road is the Council's. State your business.",
+      "text": "I am Captain Hale. The granary and the road both belong to the Council, so state your business.",
       "choices": [
         {
           "text": "You served the Tennelys?",
@@ -20,25 +20,25 @@
       ]
     },
     "served": {
-      "text": "I served this house. I serve it still. The house has changed hands. That is all I will say on it.",
+      "text": "I served this house and I serve it still, though the house has changed hands. That is all I will say on the matter.",
       "choices": [
         {
-          "text": "Understood.",
+          "text": "I won't ask again.",
           "next": "hello"
         }
       ]
     },
     "guard": {
-      "text": "Three bays of grain, the Council's tithe, and a summer house no one summers in. The cellars are sealed. They were sealed before I came. They stay sealed.",
+      "text": "I guard three bays of grain for the Council's tithe and a summer house where no one summers. The cellars were sealed before I came, and they stay sealed.",
       "choices": [
         {
-          "text": "Sealed.",
+          "text": "The cellars stay sealed, then.",
           "next": "hello"
         }
       ]
     },
     "slade": {
-      "text": "Slade is in the Council's hands. The book is in other hands. You and I will not discuss whose.",
+      "text": "Slade is in the Council's hands now. The book is in other hands, and you and I will not discuss whose.",
       "choices": [
         {
           "text": "What do you guard here?",
@@ -51,7 +51,7 @@
       ]
     },
     "wrote": {
-      "text": "My letter went south this morning, with Varn's ledger and the Nordish bill side by side. If the Council reads it, a carter loses his seal. If it doesn't, I shall know something about the Council.",
+      "text": "My letter went south this morning with Varn's ledger and the Nordish bill side by side. If the Council reads it, a carter loses his seal. If not, I shall know something about the Council.",
       "choices": [
         {
           "text": "What do you guard here?",
@@ -77,5 +77,9 @@
         "finished": ["thslade1"]
       }
     }
-  ]
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T21:28:51Z"
+  }
 }

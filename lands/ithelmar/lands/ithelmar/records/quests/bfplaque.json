@@ -6,10 +6,10 @@
   "level": 6,
   "giver": "nhhetti1",
   "text": {
-    "offer": "\"Raised by the people of Tennelford, to the Tennelys, who kept this ford.\" That's what it says. I know it by heart. I never loved them, mind. But this town was Tennelford for a hundred years, and Ludo Crake means to buy that plaque off the Council for the weight of its bronze. I asked Odile, and she's given leave for it to hang in the reeve's hall instead. Only my hands won't manage a crowbar. Take it down off the plinth for me, before Ludo's offer comes through.",
-    "summary": "Take the plaque down from the old lord's toppled statue in the square, with the reeve's leave, before Ludo Crake can buy it.",
-    "waiting": "Off the plinth, gently. Odile's said yes, and I won't give her the chance to change her mind.",
-    "done": "There. \"To the Tennelys, who kept this ford.\" They did keep it, whatever else they did. It'll hang in the reeve's hall. Ludo can have the statue's toes."
+    "offer": "\"Raised by the people of Tennelford, to the Tennelys, who kept this ford.\" I know it by heart. I never loved them, but this town was Tennelford for a hundred years.\n\nNow Ludo Crake means to buy the plaque off the Council for the weight of its bronze. Odile has given me leave to hang it in the reeve's hall instead. But my hands won't manage a crowbar.\n\nWould you take it down off the toppled statue's plinth in the square before Ludo's offer comes through?",
+    "summary": "Take the plaque off the toppled statue in the square, with the reeve's leave, before Ludo Crake buys it.",
+    "waiting": "Is it off the plinth yet? I won't give Odile time to change her mind.",
+    "done": "There it is. \"To the Tennelys, who kept this ford.\" And they did keep it, whatever else they did.\n\nIt will hang in the reeve's hall now. Ludo can have the statue's toes."
   },
   "objectives": [
     {
@@ -50,5 +50,9 @@
       }
     ],
     "xpScale": 0.5
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T21:27:53Z"
   }
 }

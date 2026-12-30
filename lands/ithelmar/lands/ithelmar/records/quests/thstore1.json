@@ -6,10 +6,10 @@
   "level": 10,
   "giver": "thrafe01",
   "text": {
-    "offer": "Short again. Not grain. Blankets, boots, wicks, soap. Eleven crates, off one wagon. Stamped, every one. They're in the wood west of the grain road. Robbers have a camp there, a big one. I need 8 back. I can lose three. I can't explain eleven.",
-    "summary": "Take 8 crates of garrison stores back from Slade's camp, in the wood west of the grain road, south-west of Tennely Hall.",
-    "waiting": "West of the road. Big camp. Look for the stamp. Eight.",
-    "done": "Six. Seven. Eight. Dry, too. Somebody stacked these properly. By size. Labels out. Hm. I don't like that. That's how I'd do it."
+    "offer": "We're short again, and it isn't grain this time. Somebody took eleven crates of blankets, boots, wicks and soap off one wagon. Every one of them is stamped. The robbers keep a big camp in the wood west of the grain road, which is where my crates went.\n\nI need eight of them back. I can lose three, but I can't explain eleven. Go south-west to that wood and look for the stamp.",
+    "summary": "Recover 8 stamped crates from Slade's camp in the wood west of the grain road, south-west of Tennely Hall.",
+    "waiting": "Did you find the stamp? It's eight crates I need, from west of the road.",
+    "done": "Here are all eight, and dry too. Somebody stacked these properly by size with the labels out. I don't like that, because that's how I'd do it."
   },
   "objectives": [
     {
@@ -97,5 +97,9 @@
         }
       ]
     }
-  ]
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T21:28:45Z"
+  }
 }

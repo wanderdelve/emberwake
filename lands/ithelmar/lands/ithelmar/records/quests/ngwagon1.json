@@ -5,12 +5,25 @@
   "giver": "nhsigru1",
   "name": "Ottar's Wagon",
   "level": 9,
-  "after": ["thruts01"],
+  "rewards": {
+    "choice": [
+      {
+        "item": "heartland/ngwri001"
+      },
+      {
+        "item": "heartland/ngwri002"
+      },
+      {
+        "item": "heartland/ngwri003"
+      }
+    ],
+    "xpScale": 0.5
+  },
   "text": {
-    "offer": "Ottar sells more grain north than any farm round here grows to sell. I've wondered all season. You've come from the saddle, you say. Ruts and sacks. Ask him to show you what's under the hides on his cart. He'll let you. He thinks everything's a joke.",
+    "offer": "Ottar sells more grain north than any farm round here grows to sell. I've wondered about it all season, and I still can't think of a farm that would sell him so much.\n\nAsk him to show you what's under the hides on his cart. He'll let you. He thinks everything is a joke.\n\nHis handcart stands in the yard of his trading hall, just south of Hild's.",
     "summary": "Ask Ottar for a look under the hides on his handcart, in the yard of his trading hall.",
-    "waiting": "His yard, south of Hild's. The cart with the hides on it.",
-    "done": "Brightford's tithe mark. On sacks in Ottar's yard. So that's where they go. Go and ask him where he got them. He'll laugh. Make him stop laughing."
+    "waiting": "Have you looked under the hides? His cart is in the yard south of Hild's.",
+    "done": "Brightford's tithe mark, on sacks in Ottar's yard? So that's where they go.\n\nGo and ask him where he got them. He'll laugh at you, but he keeps his bills. He's in his trading hall south of Hild's."
   },
   "objectives": [
     {
@@ -33,18 +46,8 @@
       ]
     }
   ],
-  "rewards": {
-    "choice": [
-      {
-        "item": "heartland/ngwri001"
-      },
-      {
-        "item": "heartland/ngwri002"
-      },
-      {
-        "item": "heartland/ngwri003"
-      }
-    ],
-    "xpScale": 0.5
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T21:28:18Z"
   }
 }

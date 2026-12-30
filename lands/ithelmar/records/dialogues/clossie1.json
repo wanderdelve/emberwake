@@ -3,7 +3,7 @@
   "start": "hello",
   "lines": {
     "hello": {
-      "text": "Mind the crane! It only bites sometimes. Want to learn how it works?",
+      "text": "Mind the crane, because it only bites sometimes! Would you like to learn how it works?",
       "choices": [
         {
           "text": "What have you got?",
@@ -24,16 +24,16 @@
       ]
     },
     "chute": {
-      "text": "Gravity, mostly! A log at the top wants to be at the bottom, so you give it a trough, and a brake, and a, hm, there's a pulley that... where was I? Logs. Down. Lovely.",
+      "text": "Mostly it works by gravity! A log up top wants to be at the bottom, so you give it a trough and a brake and, hm... now where was I? The logs go down beautifully.",
       "choices": [
         {
-          "text": "Lovely.",
+          "text": "That sounds lovely.",
           "next": "hello"
         }
       ]
     },
     "lamp": {
-      "text": "Hello! Yes, I'm fine. The lamp? It's... a design study. Of lamps. Lit. All night. No reason. Want to learn how the crane works?",
+      "text": "Hello there, I'm perfectly fine. The lamp is a design study of lamps, which stay lit all night for no reason at all. Would you like to learn how the crane works?",
       "choices": [
         {
           "text": "What have you got?",
@@ -61,5 +61,9 @@
         "finished": ["csshrin1"]
       }
     }
-  ]
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T21:28:49Z"
+  }
 }

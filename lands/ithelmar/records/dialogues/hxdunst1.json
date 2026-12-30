@@ -3,7 +3,7 @@
   "start": "hello",
   "lines": {
     "hello": {
-      "text": "Ash for shafts. Elm for hubs. What's yours?",
+      "text": "I use ash for the shafts and elm for the hubs. What can I do for you?",
       "choices": [
         {
           "text": "Show me what you sell.",
@@ -20,13 +20,17 @@
       ]
     },
     "wood": {
-      "text": "Wheels. Ploughs. Mend what the Hallams break. Good oak's gone for the gap's palisades. Make do with elm.",
+      "text": "I make wheels and ploughs and mend whatever the Hallams break. The good oak has all gone for the gap's palisades, so I make do with elm.",
       "choices": [
         {
-          "text": "Right.",
+          "text": "Fair enough, then.",
           "next": "hello"
         }
       ]
     }
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T21:27:41Z"
   }
 }

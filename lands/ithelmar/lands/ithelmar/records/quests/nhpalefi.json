@@ -3,14 +3,14 @@
   "zone": "3e5710y9",
   "hub": "yrm6ylej",
   "name": "Pale Fish",
-  "level": 3,
+  "level": 2,
   "giver": "nhaubin1",
-  "after": ["nhdream1"],
+  "after": ["nhfoxes1", "nhrushes"],
   "text": {
-    "offer": "There are fish in the falls pool's shallows now. Pale ones, with no eyes. There never were before... were there? I'd like four for the book, beside the first dreams. Mind your fingers. They bite.",
-    "summary": "Bring 4 pale fish from the eyeless fry in the falls pool's shallows.",
-    "waiting": "No eyes at all. Did you notice? What would need eyes, down there?",
-    "done": "Smooth where the eyes should be. Something breeds these. Something in the water. How big, I wonder?"
+    "offer": "There are fish in the shallows of the falls pool now, which there never were before... were there? They're pale little things, and they have no eyes at all.\n\nI'd like four of them for the book, where they can sit beside the first dreams the Wakers tell me. I can't quite say why that seems the right place for them.\n\nWade into the shallows below the falls, across the lake, and catch me four. Mind your fingers, because they bite.",
+    "summary": "Bring Keeper Aubin 4 pale fish from the eyeless fry in the falls pool's shallows.",
+    "waiting": "Did you notice they have no eyes at all? What would need eyes, down there?",
+    "done": "Look, they're smooth where the eyes should be. Something must be breeding them down there in the water.\n\nHow big would it have to be, I wonder?"
   },
   "objectives": [
     {
@@ -39,5 +39,9 @@
         "item": "heartland/nhgha003"
       }
     ]
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T21:27:16Z"
   }
 }

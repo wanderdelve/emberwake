@@ -5,12 +5,14 @@
   "name": "Not All of Them",
   "level": 9,
   "giver": "wrjory01",
-  "after": ["wrcorwn1"],
+  "rewards": {
+    "xpScale": 0.5
+  },
   "text": {
-    "offer": "The beach is quiet. It is, I checked. But they're not gone, not all of them. Some of them walked up past the village, inland, to the old graves in the wood. My father's there. They're standing on him. I can't go. Please. Just, put them down. As many as you can.",
-    "summary": "Put down 6 zombies and 4 skeletal warriors at the old fishers' graves, in the wood north of Wrackholm.",
-    "waiting": "In the wood, up past the road end. You'll see the crosses. Then you'll see them.",
-    "done": "You did it? All right. All right. I'll go up tomorrow and set the markers straight. In daylight. There's one still giving orders, isn't there? I heard a whistle. Last night. I heard it. Ask Marra. She knows whose it is. She won't tell me."
+    "offer": "They come up the beach, and some of them don't stop there. They walk on past the village to the old graves in the wood, where my father is buried.\n\nThey're standing on him! I can't go up there myself.\n\nPlease, would you put them down for me? There are drowned ones and bony ones both, so put down as many as you can. The graves are in the wood past the road end, north of the village.",
+    "summary": "Put down 6 zombies and 4 skeletal warriors at the old fishers' graves in the wood north of Wrackholm.",
+    "waiting": "Have you been up to the wood yet? You'll see the grave mounds first, and then them.",
+    "done": "You did it? All right... I'll go up in daylight tomorrow and straighten the markers.\n\nThere's one still giving orders up there, isn't there? I heard a whistle last night. Marra knows whose it is, but she won't tell me, so you'd better ask her."
   },
   "objectives": [
     {
@@ -28,7 +30,8 @@
       "mapAreas": ["nhcaqf01"]
     }
   ],
-  "rewards": {
-    "xpScale": 0.5
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T21:28:20Z"
   }
 }

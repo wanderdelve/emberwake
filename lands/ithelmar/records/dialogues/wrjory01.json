@@ -3,7 +3,7 @@
   "start": "hello",
   "lines": {
     "hello": {
-      "text": "Fish don't care who's dead. Want to learn, or buy?",
+      "text": "Fish don't care who's dead, so I still go out. Do you want to learn the trade or buy something?",
       "choices": [
         {
           "text": "What do you sell?",
@@ -24,16 +24,16 @@
       ]
     },
     "saw": {
-      "text": "By the wreck. They came up out of the water, slow, like men walking uphill. Didn't look at me. Didn't look at anything. Don't make me say it again. Please.",
+      "text": "It was by the wreck. They came up out of the water slowly, like men walking uphill, and they didn't look at me or at anything else. Please don't make me say it again.",
       "choices": [
         {
-          "text": "I won't.",
+          "text": "I won't ask again.",
           "next": "hello"
         }
       ]
     },
     "quiet": {
-      "text": "Beach is quiet. I went past the wreck this morning and nothing came up. Nothing! Want to learn, or buy?",
+      "text": "The beach is quiet now. I went past the wreck this morning and nothing came up at all! Do you want to learn, or buy?",
       "choices": [
         {
           "text": "What do you sell?",
@@ -57,5 +57,9 @@
         "finished": ["wrcorwn1"]
       }
     }
-  ]
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T21:28:28Z"
+  }
 }

@@ -3,7 +3,7 @@
   "start": "hello",
   "lines": {
     "hello": {
-      "text": "Sleeper. You stand like a sack of meal. Straighten up.",
+      "text": "You stand like a sack of meal, sleeper. Straighten up and tell me what you want.",
       "choices": [
         {
           "text": "What needs doing?",
@@ -20,7 +20,7 @@
       ]
     },
     "blooded": {
-      "text": "Waker. Good. Hands still on the stick.",
+      "text": "Waker, I see you've still got your hands on the stick. What do you want from me?",
       "choices": [
         {
           "text": "What needs doing?",
@@ -37,19 +37,19 @@
       ]
     },
     "work": {
-      "text": "Everything. Wood, water, hens, wall. Three keepers can't fight, I can't be in four places. You can be in one. Start there.",
+      "text": "Wood and water and hens and the wall all need doing. Three of the keepers can't fight, and I can't be in four places at once. You can be in one place, so start there.",
       "choices": [
         {
-          "text": "Right.",
+          "text": "Right, I'll get started.",
           "next": "hello"
         }
       ]
     },
     "sneaks": {
-      "text": "Kobold sneaks. Burrows in the north end. Small, quick, mean, and they steal anything that burns. Don't go in after them alone, until you can.",
+      "text": "They're kobold sneaks, out of the burrows in the north end. They're small and quick and mean, and they steal anything that burns. Don't go in after them alone until you're ready.",
       "choices": [
         {
-          "text": "Understood.",
+          "text": "Understood, I'll be careful.",
           "next": "hello"
         }
       ]
@@ -62,5 +62,9 @@
         "finished": ["nhfoxes1"]
       }
     }
-  ]
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T21:27:23Z"
+  }
 }

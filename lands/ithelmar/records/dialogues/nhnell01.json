@@ -3,7 +3,7 @@
   "start": "hello",
   "lines": {
     "hello": {
-      "text": "Mind the comfrey. No, that's tansy, mind it too. Hello! Did you want something, or are you just lost? Everyone's a bit lost here.",
+      "text": "Mind the comfrey! No, that's tansy, but mind it all the same. Did you want something, or have you just got lost? Everyone gets a bit lost here.",
       "choices": [
         {
           "text": "Teach me about herbs.",
@@ -24,25 +24,25 @@
       ]
     },
     "making": {
-      "text": "Rushlights. Rush, peel, fat, dip. Then the sleeping draught for Aubin: dreamroot, lemon balm, a pinch of valerian so you don't lie there thinking. Then supper. Then more rushlights.",
+      "text": "I make rushlights by peeling rush and dipping it in fat. Then there's Aubin's draught of dreamroot and lemon balm, with a pinch of valerian so you don't lie awake. After supper I make more.",
       "choices": [
         {
-          "text": "Busy.",
+          "text": "You sound busy.",
           "next": "hello"
         }
       ]
     },
     "garden": {
-      "text": "Cabbages, pumpkins, sage, feverfew, and something Aubin planted that nobody can name and nothing eats. I leave it alone. It leaves me alone. We get on.",
+      "text": "I grow cabbages, pumpkins, sage and feverfew. There's also something Aubin planted that nobody can name and nothing eats. We get on well because I leave it alone.",
       "choices": [
         {
-          "text": "Sounds peaceful.",
+          "text": "That sounds peaceful enough.",
           "next": "hello"
         }
       ]
     },
     "slept": {
-      "text": "You're up! Head clear? The valerian does that, a bit of fog for an hour. Sit on the bench if you like. Not on the chamomile.",
+      "text": "Look who's up and about! I hope your head's clear, because the valerian leaves a bit of fog for an hour. Sit on the bench if you like, only not on the chamomile.",
       "choices": [
         {
           "text": "Teach me about herbs.",
@@ -70,5 +70,9 @@
         "finished": ["nhdream1"]
       }
     }
-  ]
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T21:27:28Z"
+  }
 }

@@ -13,10 +13,10 @@
     }
   ],
   "text": {
-    "offer": "If I send this to the Council, it goes in a drawer. If I take it where it belongs myself, I'm hanged. So you'll take it. There's a hunting lodge in the woods south-east of here, off the road. The Tennelys' once. Burned in the revolution. Someone camps there who'll know what to do with this. Tell her Wystan sent it. And don't tell anyone where you went.",
-    "summary": "Take Slade's tally book to Captain Elsbet Rook at the burned hunting lodge, in the woods south-east of Tennely Hall.",
-    "waiting": "South-east, in the trees, off the road. Go quietly.",
-    "done": "Wystan sent this? Then he hasn't forgotten. Every Greycoat cleared, in a robber's own hand. Thank you. I've carried something for a long time that I can't keep any longer. This letter names the Tennelys' heir. The Council would burn it, and whoever holds it. Keep it safe for me. Keep it hidden."
+    "offer": "If I send this book to the Council, it goes in a drawer. Should I take it where it belongs myself, I shall hang. So you will take it.\n\nThere is a hunting lodge in the woods south-east of here, off the road. It was the Tennelys' once, until it burned in the revolution. Someone camps there now who will know what to do with this, so tell her Wystan sent it and tell no one where you went.",
+    "summary": "Take Slade's tally book to Elsbet Rook at the burned hunting lodge in the woods south-east of Tennely Hall.",
+    "waiting": "The lodge is south-east in the trees, off the road. Go quietly.",
+    "done": "Wystan sent this? Then he hasn't forgotten us after all. It's in a robber's own hand with no Greycoat named, though the Council will never read it.\n\nThis letter names the Tennelys' heir, and the Council would burn it with whoever holds it. Keep it hidden."
   },
   "objectives": [
     {
@@ -32,5 +32,9 @@
         "item": "heartland/thlettr1"
       }
     ]
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T21:28:42Z"
   }
 }

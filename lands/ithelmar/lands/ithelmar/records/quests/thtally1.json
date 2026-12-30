@@ -5,12 +5,24 @@
   "name": "Slade's Tally",
   "level": 8,
   "giver": "nhhale01",
-  "after": ["bfjory01"],
+  "rewards": {
+    "choice": [
+      {
+        "item": "heartland/thgha001"
+      },
+      {
+        "item": "heartland/thgha002"
+      },
+      {
+        "item": "heartland/thgha003"
+      }
+    ]
+  },
   "text": {
-    "offer": "Robbers in grey coats have taken two of my wagons this month. Grey coats. The Council says Greycoats, and I've been told to say the same. I'd rather have proof. There's a watch post in the hills east of here, above the grain road, and the man who keeps it counts every wagon that's taken. Kill him and bring me what he counts on.",
-    "summary": "Kill Slade's tallyman at the watch post in the hills east of Tennely Hall, above the grain road, and bring back his tally board.",
-    "waiting": "East, up in the hills over the grain road. Look for the lookout.",
-    "done": "A notch for every wagon. And this, burned in the back: a shelf in the hills, with a tent. Slade. I knew the name. I didn't know where he slept."
+    "offer": "Robbers in grey coats have taken two of my wagons this month. The Council calls them Greycoats, and I have been told to say the same. I would rather have proof.\n\nThere is a watch post in the hills east of here, above the grain road, and the man who keeps it counts every wagon that is taken. Kill him and bring me whatever he keeps his count on.",
+    "summary": "Kill Slade's tallyman at the watch post in the hills east of Tennely Hall and bring his tally board.",
+    "waiting": "Have you found the lookout? He is east, in the hills over the grain road.",
+    "done": "Every wagon has its notch here. Burned into the back is a shelf in the hills with a tent on it, and that tent must be Slade's. I knew the name already, but not where he slept."
   },
   "objectives": [
     {
@@ -37,17 +49,8 @@
       ]
     }
   ],
-  "rewards": {
-    "choice": [
-      {
-        "item": "heartland/thgha001"
-      },
-      {
-        "item": "heartland/thgha002"
-      },
-      {
-        "item": "heartland/thgha003"
-      }
-    ]
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T21:28:45Z"
   }
 }

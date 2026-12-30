@@ -13,10 +13,10 @@
     }
   ],
   "text": {
-    "offer": "I'd rather know what they want than lose a man finding out. I've written it down. Take it up to the chute's head and wait. If they're watching the stumps, they'll see you.",
+    "offer": "I'd rather know what they want than lose a man finding out, so I've written them a message. My hand's no good, but it's plain enough.\n\nIf they're watching the stumps, they'll be watching you as well. Take this up the slope to the chute's head north of camp, and wait there for whoever comes down. Hold it up high.",
     "summary": "Take Foreman Tarrant's message to the chute's head, north of the camp, and wait for whoever comes down.",
-    "waiting": "Up to the chute's head. Hold it up where they can see it, I suppose.",
-    "done": "\"No man of mine will lift a bow.\" He writes like a man who means it. I am Ithriel. I keep the high forest, and I have watched your foreman's people cut it for two summers. I did not come down to bargain. I came down to show you something."
+    "waiting": "Go up to the chute's head and hold it where they can see it.",
+    "done": "\"No man of mine will lift a bow.\" He writes like a man who means it. I am Ithriel, and I keep the high forest your foreman's people have been cutting for two summers.\n\nI did not come down to bargain, but to show you something."
   },
   "objectives": [
     {
@@ -27,5 +27,9 @@
   ],
   "rewards": {
     "xpScale": 0.5
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T21:28:32Z"
   }
 }

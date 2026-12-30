@@ -8,6 +8,10 @@
   "giver": "Foreman Gus Tarrant",
   "handIn": "Foreman Gus Tarrant",
   "chain": "glowdiggers",
-  "after": ["csshrin1"],
-  "zone": "3e5710y9"
+  "after": ["csdigs01"],
+  "zone": "3e5710y9",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T20:14:53Z"
+  }
 }

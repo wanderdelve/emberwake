@@ -6,17 +6,17 @@
   "level": 4,
   "giver": "nhbranni",
   "turnIn": "nhaubin1",
-  "after": ["nhcandle"],
+  "after": ["nhdream1"],
   "given": [
     {
       "item": "heartland/nhshrd01"
     }
   ],
   "text": {
-    "offer": "This was in with the candles you brought back. Glows on its own. Kobolds don't make glass like that. Kobolds don't make glass. Take it to Aubin. He knows old things.",
-    "summary": "Take the glowing shard to Keeper Aubin.",
-    "waiting": "Aubin's down by the dock. Usually.",
-    "done": "Oh. Oh, this is old. Elves' glass, from the Age of Light... Kobolds didn't make it. They found it. Somewhere deep in the cliff, carried out... Where are they digging?"
+    "offer": "The sneaks drop these shards when they run off with our candles. This glass glows all on its own.\n\nKobolds don't make glass like that. Come to think of it, kobolds don't make glass at all.\n\nGet one of those shards off the sneaks and take it down the trail to Aubin at the dock below the Abbey. He knows old things.",
+    "summary": "Take a glowing shard from the kobold sneaks to Keeper Aubin at the dock below the Abbey.",
+    "waiting": "Aubin's down by the dock, usually. Have you been yet?",
+    "done": "Oh... oh, this is old. It's elves' glass from the Age of Light, and the kobolds didn't make it.\n\nThey found it somewhere deep in the cliff and carried it out. So where are they digging?"
   },
   "objectives": [
     {
@@ -24,5 +24,9 @@
       "bring": "heartland/nhshrd01",
       "count": 1
     }
-  ]
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T21:27:16Z"
+  }
 }

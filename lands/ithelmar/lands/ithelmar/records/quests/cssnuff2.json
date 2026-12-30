@@ -5,12 +5,12 @@
   "name": "Overseer Snuff",
   "level": 10,
   "giver": "nhtarra1",
-  "after": ["cswickb1"],
+  "after": ["csrock01"],
   "text": {
-    "offer": "Ossie's been lying with his ear to the cliff. He's got a name for the shouting one. Snuff. Overseer Snuff, if you please! Sits in the store at the top of the ramp and tells them when to dig. It wasn't the Glowmother's dig at all, was it? She only wanted the glass. This one wants them going down. Put a stop to him, and bring me that candle of his.",
-    "summary": "Kill Overseer Snuff in the store at the head of the ramp, on the upper level of the diggings, and bring Foreman Tarrant his candle.",
-    "waiting": "Top of the ramp, at the back. Listen for the shouting.",
-    "done": "Put it out, will you? ...No. No, I can't either. Right. It's going in a bucket, and the bucket's going in the brook. But listen. No picks! First quiet night since spring. Go and get some stew."
+    "offer": "Ossie's been lying with his ear to the cliff, and he's heard what they call the shouting one. It's Overseer Snuff, if you please! He sits in the store at the top of the ramp and tells them when to dig.\n\nIt was never the Glowmother's dig at all, was it? She only wanted the glass, but this one wants them going down. Go up to the head of the ramp, put a stop to him and bring me that candle of his.",
+    "summary": "Kill Overseer Snuff in the store at the ramp's head, on the diggings' upper level, and bring Tarrant his candle.",
+    "waiting": "He's at the top of the ramp at the back. Can you hear the shouting?",
+    "done": "Put it out, will you? ...No, I can't either. It's going in a bucket and the bucket's going in the brook.\n\nListen to that quiet, because it's the first night without picks since spring. It won't last, so go and get some stew while it does."
   },
   "objectives": [
     {
@@ -49,5 +49,9 @@
         "item": "heartland/csghe003"
       }
     ]
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T21:28:39Z"
   }
 }

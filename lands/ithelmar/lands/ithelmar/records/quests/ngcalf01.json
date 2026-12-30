@@ -5,12 +5,24 @@
   "giver": "nhsigru1",
   "name": "Taken Calves",
   "level": 8,
-  "after": ["ngstone1"],
+  "rewards": {
+    "choice": [
+      {
+        "item": "heartland/ngsho001"
+      },
+      {
+        "item": "heartland/ngsho002"
+      },
+      {
+        "item": "heartland/ngsho003"
+      }
+    ]
+  },
   "text": {
-    "offer": "The hill wolves take calves. Ours and the farmers'. They don't care whose. They drag them up into the hills and leave the bells behind. Kill the wolves along the north road and the meadow, and bring me five bells. The Angean ones I'll take back to their farms myself.",
-    "summary": "Kill wolves along the north road, in the north meadow and the western hills, and bring Sigrun 5 calf bells.",
-    "waiting": "Wolves on the road east, and in the meadow. Bells on the wolves, mostly. Don't ask how.",
-    "done": "Five. Two of ours, three of theirs. I'll walk the three down to the farms tomorrow. Let them say the wolves only take Nordish calves now."
+    "offer": "The hill wolves take calves from both herds, ours and the farmers' alike. They drag them up into the hills and leave only the bells behind.\n\nEvery bell is a calf lost.\n\nKill the wolves along the north road and in the meadow, and bring me five bells. I'll take the Angean ones back to their farms myself, so the farmers can see the wolves don't care whose herd it is.",
+    "summary": "Kill wolves along the north road, the north meadow and the western hills, and bring Sigrun 5 calf bells.",
+    "waiting": "Have you found the bells yet? The wolves carry most of them, somehow.",
+    "done": "Five bells, two of ours and three of theirs. I'll walk the three down to the farms tomorrow.\n\nLet them say the wolves only take Nordish calves now."
   },
   "objectives": [
     {
@@ -47,17 +59,8 @@
       "mapAreas": ["nhca000h", "nhca001z", "nhca002d", "nhca001o", "nhca000o"]
     }
   ],
-  "rewards": {
-    "choice": [
-      {
-        "item": "heartland/ngsho001"
-      },
-      {
-        "item": "heartland/ngsho002"
-      },
-      {
-        "item": "heartland/ngsho003"
-      }
-    ]
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T21:28:14Z"
   }
 }

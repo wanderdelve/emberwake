@@ -7,10 +7,10 @@
   "giver": "nhtarra1",
   "after": ["csdigs01"],
   "text": {
-    "offer": "Ossie went in after a stolen saw. Came out white as flour. Says in the upper workings they've built little heaps of the glass, with our lamps and axes and saws piled round them, and they bow to them. Bow! To our tools! And they fought him hardest right there. Pull those shrines apart and fetch our gear back. Kobolds with nothing to bow to might just lose heart and keep to their holes.",
-    "summary": "Pull apart 3 shrines in the upper workings of the diggings, and take back the camp's stolen tools.",
-    "waiting": "The upper workings, Ossie says. There's a second hole, higher up the cliff, that goes straight in. Bring the saws if you can carry them.",
-    "done": "My good saw! And Nan's lamp, and three axes I'd written off. Ossie'll be glad. He's been sleeping with a lamp lit."
+    "offer": "Ossie went in after a stolen saw and came out white as flour. He says they've built little heaps of the glass in the upper workings, with our lamps and axes and saws piled round them. And they bow to our tools!\n\nThey fought him hardest right there, so I reckon kobolds with nothing to bow to might lose heart and keep to their holes. Climb to the high hole east of camp, then pull those shrines apart and fetch our gear back.",
+    "summary": "Pull apart 3 shrines in the upper workings of the diggings and take back the camp's stolen tools.",
+    "waiting": "The upper workings are through the higher hole. Bring the saws if you can.",
+    "done": "My good saw! You've brought Nan's lamp as well, and three axes I'd written off. Ossie will be glad, because he's been sleeping with a lamp lit."
   },
   "objectives": [
     {
@@ -75,5 +75,9 @@
         "item": "heartland/csglg003"
       }
     ]
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T21:28:38Z"
   }
 }

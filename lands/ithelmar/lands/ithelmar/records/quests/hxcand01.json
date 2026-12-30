@@ -6,10 +6,10 @@
   "level": 6,
   "giver": "hxama001",
   "text": {
-    "offer": "Can you see your supper? No? Do you know why? Candles! Every one in the house, gone, and the Cobbs' too, and who eats candles? Kobolds, that's who. There's a nest of them in the wood north-west of here. Would you fetch some back? Would 8 be too many?",
-    "summary": "Take 8 stolen candles back from the kobolds in the wood north-west of Hallam's cross.",
-    "waiting": "Did you find the wood? Did you see any light in it? That'll be my candles, won't it?",
-    "done": "Are those teeth marks? Never mind. Sit by this one. Isn't that better? Now, did you happen to see a lamp? Brass, with a hook?"
+    "offer": "Can you see your supper, or are you eating it by feel? There isn't a candle left in the house, and the Cobbs have lost every one of theirs too.\n\nIt's kobolds, of all things! Who else would eat a candle?\n\nThere's a nest of them in the wood north-west of here past the Cobbs' farm. Would you go and fetch some of my candles back? Would eight be too many?",
+    "summary": "Bring Ama Rusk 8 stolen candles from the kobolds' wood camp north-west of Hallam's cross.",
+    "waiting": "Was there light in that wood? That'll be my candles, won't it?",
+    "done": "Are those teeth marks? Never mind, since a chewed candle still burns. Sit by this one and tell me if that isn't better.\n\nNow, did you happen to see a lamp in there? It's a brass one with a hook."
   },
   "objectives": [
     {
@@ -48,5 +48,9 @@
   ],
   "rewards": {
     "xpScale": 0.5
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T21:27:37Z"
   }
 }

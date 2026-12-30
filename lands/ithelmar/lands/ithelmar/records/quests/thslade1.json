@@ -5,12 +5,24 @@
   "name": "Slade",
   "level": 10,
   "giver": "nhhale01",
-  "after": ["thcamp01"],
+  "rewards": {
+    "choice": [
+      {
+        "item": "heartland/thgwp001"
+      },
+      {
+        "item": "heartland/thgwp002"
+      },
+      {
+        "item": "heartland/thgwp003"
+      }
+    ]
+  },
   "text": {
-    "offer": "Slade keeps his own tally, in a book, and the book on him. Every wagon, every sack, and who bought them. Beat him. His sort give up once the fight's out of them, and my men will take him off your hands. Bring me that book, and I'll have proof of who's been wearing grey.",
-    "summary": "Defeat Slade at his command tent, at the east end of his camp in the hills, and bring Captain Hale his tally book.",
-    "waiting": "His tent's at the east end of the shelf. He'll have guards. Bring him down alive if you can.",
-    "done": "My men brought him in on a rope, still swearing. And this. Every wagon. Every sack. Sold on to Northgate, and to a carter with a Council seal. And not one Greycoat named in it. Not one. They've been blamed for all of it."
+    "offer": "Slade keeps his own tally in a book, and he keeps the book on him. It records every wagon and every sack, and who bought them.\n\nBeat him. His sort run once the fight is out of them. His tent is at the east end of the shelf in the hills. Bring me that book, and I will finally have proof of who has been wearing grey coats on my road.",
+    "summary": "Defeat Slade at his command tent, at the east end of his hill camp, and bring Hale his tally book.",
+    "waiting": "His tent is at the east end of the shelf. He will have guards.",
+    "done": "He ran, did he? He will be back by the week's end. This book has every wagon and every sack sold on to Northgate and to a carter with a Council seal.\n\nIt names not one Greycoat, though they have been blamed for all of it."
   },
   "objectives": [
     {
@@ -37,17 +49,8 @@
       ]
     }
   ],
-  "rewards": {
-    "choice": [
-      {
-        "item": "heartland/thgwp001"
-      },
-      {
-        "item": "heartland/thgwp002"
-      },
-      {
-        "item": "heartland/thgwp003"
-      }
-    ]
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T21:28:44Z"
   }
 }

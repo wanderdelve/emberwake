@@ -8,10 +8,10 @@
   "turnIn": "cswat001",
   "after": ["csdigs01"],
   "text": {
-    "offer": "I put out a bowl for every logger, and two nights now there's been one left over. Wat Sorrel. He went up to the diggings after his axe, the daft lump. Dell heard someone swearing in there last night, in the room where they keep what they steal, so he's alive, and he'll be hungry. Take him this. It's hot, so be quick, love.",
-    "summary": "Find Wat Sorrel in the stolen stores, on the lower level of the diggings, north off the rift, and give him Nan Brewis's stew.",
-    "waiting": "Is that... is that barley? Pass it here. Quietly.",
-    "done": "Oh, that's Nan's. That's Nan's, that is. I'll stop here till my ankle holds, they never look behind the crates. You go careful. There's new ones about. They carry grey candles, and the others are scared of them."
+    "offer": "I put out a bowl for every logger, and for two nights now there's been one left over. It's Wat Sorrel's. He went up to the diggings after his axe, the daft lump. Dell heard someone swearing last night in the room where they keep what they steal, so he's alive and he'll be hungry.\n\nTake him this stew, love. The room's on the lower level, north off the rift. Be quick while it's hot!",
+    "summary": "Take Nan Brewis's stew to Wat Sorrel in the stolen stores on the diggings' lower level, north off the rift.",
+    "waiting": "Is that barley I can smell? Pass it here, and do it quietly.",
+    "done": "Oh, that's Nan's stew! I'll stop here till my ankle holds because they never look behind the crates. You go careful out there. There are new ones about who carry grey candles, and the others are scared of them."
   },
   "given": [
     {
@@ -40,5 +40,9 @@
   ],
   "rewards": {
     "xpScale": 0.5
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T21:28:36Z"
   }
 }

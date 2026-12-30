@@ -7,6 +7,10 @@
   "areas": ["the barley fields", "the rise"],
   "giver": "Wenna Hallam",
   "handIn": "Wenna Hallam",
-  "after": ["hcboars1"],
-  "zone": "3e5710y9"
+  "after": [],
+  "zone": "3e5710y9",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T20:14:39Z"
+  }
 }

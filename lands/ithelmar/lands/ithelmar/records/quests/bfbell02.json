@@ -13,10 +13,10 @@
     }
   ],
   "text": {
-    "offer": "Here's your bell. Glad to see the back of it, honestly. Gives me the eye. Take it back to the Hallams, at the cross up the road north-east. The old man, Tobin. He'll know it.",
+    "offer": "Here's your bell, and I'm glad to see the back of it. Every farmer who comes through this square stops and stares at it as though I'd stolen it myself. Honestly, the thing gives me the eye.\n\nTake it back to the Hallams at the cross up the road to the north-east. You want the old man, Tobin. He'll know it the moment he sees it, because he must have rung it a thousand times.",
     "summary": "Take the shrine bell back to Grandsire Tobin Hallam at Hallam's cross, north-east up the Brightford road.",
-    "waiting": "Hallam's cross, up the road. The old man.",
-    "done": "Well, I never. That's our bell. I rang it for the old lord's wedding, you know, before you were born, before your mother was born. Rang it so hard the rope broke. Back on the shrine it goes, and I'll ring it gently this time."
+    "waiting": "Hallam's cross is up the road to the north-east. Ask for old Tobin.",
+    "done": "Well, I never! That's our bell. I rang it for the old lord's wedding before your mother was born, and I rang it so hard the rope broke.\n\nBack on the shrine it goes. I'll ring it gently this time."
   },
   "objectives": [
     {
@@ -38,5 +38,9 @@
       }
     ],
     "xpScale": 0.5
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T21:27:49Z"
   }
 }

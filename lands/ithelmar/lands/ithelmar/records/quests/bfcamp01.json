@@ -7,10 +7,10 @@
   "giver": "nhmoll01",
   "turnIn": "nhtarra1",
   "text": {
-    "offer": "Petal, the loggers drinking in my corner say Cliffside camp needs hands. The Council's timber quota's due, and somebody's shooting arrows at them off the cliff top. They're a good lot, loggers. Drink like fish. Go east past Hallam's cross to the camp under the cliffs, and ask for Gus Tarrant, the foreman.",
-    "summary": "Go east past Hallam's cross to Cliffside camp, under the cliffs, and talk to Foreman Gus Tarrant.",
-    "waiting": "East past the cross, under the cliffs. Gus Tarrant, big fellow, shouts a lot.",
-    "done": "Moll sent you? Bless her. Yes, we need hands. Badly."
+    "offer": "Petal, the loggers drinking in my corner say Cliffside camp needs hands. The Council's timber quota is due and somebody has been shooting arrows at them off the cliff top. They're a good lot, and they drink like fish, which keeps a roof over my head.\n\nGo east past Hallam's cross to the camp under the cliffs and ask for Gus Tarrant. He's the foreman.",
+    "summary": "Go east past Hallam's cross to Cliffside camp under the cliffs, and talk to Foreman Gus Tarrant.",
+    "waiting": "Have you found Gus, love? He's the big shouting fellow under the cliffs.",
+    "done": "Moll sent you, did she? Bless that woman! We need hands badly, because nobody will work the ledge while those arrows keep coming down off the cliff."
   },
   "objectives": [
     {
@@ -21,5 +21,9 @@
   ],
   "rewards": {
     "xpScale": 0.5
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T21:27:49Z"
   }
 }

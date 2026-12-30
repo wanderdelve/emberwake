@@ -3,7 +3,7 @@
   "start": "hello",
   "lines": {
     "hello": {
-      "text": "Hello! You've got the arms for a pick. Not a good pick, ha! An ordinary one. Sorry. That was better in my head.",
+      "text": "Hello there! You've got the arms for a pick. I don't mean a good pick, ha, just an ordinary one... Sorry, it was funnier in my head.",
       "choices": [
         {
           "text": "Teach me to mine.",
@@ -20,13 +20,17 @@
       ]
     },
     "dig": {
-      "text": "Stone and a bit of iron, out of the bank by the stream. Dunstan says it's poor iron. I say it's iron. Ha! He doesn't laugh either.",
+      "text": "I dig stone and iron out of the stream bank for Dunstan's forge. He calls it poor iron but I always tell him that iron is iron, and I'm laughing before I've finished saying it.",
       "choices": [
         {
-          "text": "I laughed.",
+          "text": "Well, I laughed at it.",
           "next": "hello"
         }
       ]
     }
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T21:27:40Z"
   }
 }

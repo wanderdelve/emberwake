@@ -6,10 +6,10 @@
   "level": 10,
   "giver": "nhhale01",
   "text": {
-    "offer": "There are fires in the wood above the north road. Every night a wagon leaves, one more is lit. That is a signal, and someone is reading it. My men may not leave the hall. You may. Put out 3 of them.",
+    "offer": "There are fires in the wood above the north road. Every night a wagon leaves, one more of them is lit. That is a signal, and someone is reading it.\n\nMy men may not leave the hall. You may. Go west to the north road, then south of Northgate into the trees east of it, and put out 3 of those fires.",
     "summary": "Put out 3 of the robbers' signal fires in the wood east of the north road, south of Northgate.",
-    "waiting": "West to the north road, then south of Northgate, in the trees. You will see the smoke.",
-    "done": "The wood was dark last night. Two wagons came in full, and on time. I have written it down as good weather."
+    "waiting": "Have you seen the smoke? It rises from the trees south of Northgate.",
+    "done": "The wood was dark last night, and two wagons came in full and on time. I have written it down as good weather."
   },
   "objectives": [
     {
@@ -63,5 +63,9 @@
         }
       ]
     }
-  ]
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T21:28:42Z"
+  }
 }

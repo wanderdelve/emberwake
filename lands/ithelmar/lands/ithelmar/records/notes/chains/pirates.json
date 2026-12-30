@@ -1,6 +1,10 @@
 {
   "name": "The pirates (10)",
   "zone": "3e5710y9",
-  "summary": "Captain Gullet's amphen pirates have landed at the north stream's mouth, and Northgate has run out of ale.",
-  "quests": ["ngale001", "ngflags1", "nggull01"]
+  "summary": "Captain Gullet's amphen pirates hold the north stream's mouth. One batch at their camp: Hild's ale, the camp's pirates and Gullet's hat. They stay.",
+  "quests": ["ngale001", "ngflags1", "nggull01"],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T20:13:53Z"
+  }
 }

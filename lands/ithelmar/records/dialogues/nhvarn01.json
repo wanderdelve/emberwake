@@ -3,7 +3,7 @@
   "start": "hello",
   "lines": {
     "hello": {
-      "text": "Sorry, sorry, I'm in the middle of... Forty-one sacks, less the tenth, four point one... You're not from the Council? You're not. Good. Not good. Sorry. Was there something?",
+      "text": "I'm sorry, I'm in the middle of the figures... Forty-one sacks less the tenth is four point one. You're not from the Council, are you? I suppose that's good. Was there something you wanted?",
       "choices": [
         {
           "text": "What are you working on?",
@@ -16,7 +16,7 @@
       ]
     },
     "figures": {
-      "text": "The tithe. Every farm, every sack, every ounce, all in the ledger, all exactly as the scales say. I'm very careful. Nobody can say I'm not careful. Has somebody said I'm not careful?",
+      "text": "It's the tithe, with every farm and every sack written in the ledger exactly as the scales say. I'm very careful and nobody can say otherwise. Has somebody said I'm not careful?",
       "choices": [
         {
           "text": "Nobody's said so.",
@@ -25,7 +25,7 @@
       ]
     },
     "moved": {
-      "text": "I'm packing. The Abbey's books! Duvane says their barrels agree to the barrel. Imagine that. I've never been anywhere where things agree. Sorry. Thank you. Sorry.",
+      "text": "Someone has been at my ledger, though everything is still in it exactly as the scales say. I'm sure it's nothing and I'm sorry to go on about it. It is nothing, isn't it?",
       "choices": [
         {
           "text": "Goodbye.",
@@ -38,8 +38,12 @@
     {
       "line": "moved",
       "when": {
-        "finished": ["bfvarn01"]
+        "finished": ["bfledger"]
       }
     }
-  ]
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T21:28:11Z"
+  }
 }

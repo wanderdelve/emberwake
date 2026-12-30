@@ -5,12 +5,25 @@
   "giver": "wrmarra1",
   "name": "Where They Come From",
   "level": 7,
-  "after": ["wrbeach1"],
+  "rewards": {
+    "xpScale": 0.5,
+    "choice": [
+      {
+        "item": "heartland/wrgwa001"
+      },
+      {
+        "item": "heartland/wrgwa002"
+      },
+      {
+        "item": "heartland/wrgwa003"
+      }
+    ]
+  },
   "text": {
-    "offer": "Tam Fenn says he saw them walk up out of the sea by the Old Wreck, on the south shore of Gull Head. Tam says a lot of things. But he said this one white as a sheet. Go and look. If they're coming out of that wreck, I want to know what's bringing them.",
+    "offer": "Tam Fenn says he saw them walk up out of the sea by the Old Wreck. Tam says a lot of things, I'll grant you, but he was white as a sheet when he said this one.\n\nIf they're coming out of that wreck, I want to know what's bringing them.\n\nGo and look for me. The wreck lies on the south shore of Gull Head, and you'll see her ribs standing out of the water at low tide.",
     "summary": "Go to the Old Wreck on Gull Head's south shore and see what comes out of it.",
-    "waiting": "Over Gull Head, on the south side. You'll see her ribs at low tide.",
-    "done": "Into Gull Head. There's a sea-cave under it. My husband used to say it went right through the headland, and I told him that was the ale talking. So something in there is calling them."
+    "waiting": "Have you been over Gull Head yet? She lies on the south side.",
+    "done": "Into Gull Head, are they? There's a sea-cave under it, and my husband used to say it went right through the headland. I told him that was the ale talking.\n\nSo something in there is calling them."
   },
   "objectives": [
     {
@@ -52,18 +65,8 @@
       ]
     }
   ],
-  "rewards": {
-    "xpScale": 0.5,
-    "choice": [
-      {
-        "item": "heartland/wrgwa001"
-      },
-      {
-        "item": "heartland/wrgwa002"
-      },
-      {
-        "item": "heartland/wrgwa003"
-      }
-    ]
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T21:28:22Z"
   }
 }

@@ -5,17 +5,24 @@
   "name": "The Granary's Count",
   "level": 8,
   "giver": "nhhale01",
-  "after": ["bfvarn01"],
+  "rewards": {
+    "xpScale": 0.5,
+    "items": [
+      {
+        "item": "heartland/thgfi001"
+      }
+    ]
+  },
   "given": [
     {
       "item": "heartland/thwagon1"
     }
   ],
   "text": {
-    "offer": "Varn's ledger says a tenth extra came up the grain road to me. It didn't. I keep my count to the sack, and I'll not be called a thief by a clerk's column. Here's my wagon book. The granary is across the courtyard, three bays. Count them against the book yourself, and then tell me I'm lying.",
+    "offer": "Brightford's books say that a tenth extra comes up the grain road to me. It does not. I keep my count to the sack, and I will not be called a thief by a clerk's column.\n\nHere is my wagon book. The granary stands across the courtyard, and it has three bays. Count them against the book yourself, and then come and tell me I am lying.",
     "summary": "Count the sacks in the granary's 3 bays, across the courtyard, against Captain Hale's wagon book.",
-    "waiting": "Up the steps, three bays. Take your time. I have.",
-    "done": "To the sack. What the Council asked, and not one more. So the tenth left Brightford, and it never got here. Somewhere on that road, it went somewhere else."
+    "waiting": "The bays are up the steps. Take your time, as I have.",
+    "done": "It matches to the sack? So the granary holds what the Council asks and not a sack more. The tenth leaves Brightford and never gets here, and it has been that way since the Council came. Somewhere on that road, it goes astray."
   },
   "objectives": [
     {
@@ -23,7 +30,7 @@
       "use": "obj01c4g",
       "time": 3,
       "text": "The north bay counted",
-      "doneText": "You count the north bay twice. It matches the wagon book to the sack.",
+      "doneText": "You count the north bay twice, and it matches the wagon book to the sack.",
       "mapAreas": [
         [
           [10363, 18321],
@@ -61,7 +68,7 @@
       "use": "objteoal",
       "time": 3,
       "text": "The south bay counted",
-      "doneText": "The south bay matches. Every sack the Council asked for is here, and not one more.",
+      "doneText": "The south bay matches as well. Every sack the Council asked for is here, and not one more.",
       "mapAreas": [
         [
           [10364, 18338],
@@ -76,12 +83,8 @@
       ]
     }
   ],
-  "rewards": {
-    "xpScale": 0.5,
-    "items": [
-      {
-        "item": "heartland/thgfi001"
-      }
-    ]
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T21:29:48Z"
   }
 }

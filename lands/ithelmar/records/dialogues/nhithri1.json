@@ -3,7 +3,7 @@
   "start": "hello",
   "lines": {
     "hello": {
-      "text": "You are not one of the cutters. Your boots are wrong for it. Why have you climbed to the ledge?",
+      "text": "You are not one of the cutters, for your boots are wrong for it. Why have you climbed to the ledge?",
       "choices": [
         {
           "text": "Who are you?",
@@ -16,16 +16,16 @@
       ]
     },
     "who": {
-      "text": "A warden. That is all you need of me, until you have done something worth more.",
+      "text": "I am a warden. That is all you need of me until you have done something worth more.",
       "choices": [
         {
-          "text": "Fair.",
+          "text": "That seems fair enough.",
           "next": "hello"
         }
       ]
     },
     "heard": {
-      "text": "You came with the foreman's letter. I remember you. Say what you came to say.",
+      "text": "You came with the foreman's letter, and I remember you. Say what you came to say.",
       "choices": [
         {
           "text": "What do you keep?",
@@ -42,25 +42,25 @@
       ]
     },
     "keep": {
-      "text": "The high forest, from the cliff's lip to the snow. My people have kept it since before your people had a word for keeping.",
+      "text": "I keep the high forest, from the cliff's lip to the snow. My people have kept it since before your people had a word for keeping.",
       "choices": [
         {
-          "text": "I see.",
+          "text": "That is a long time.",
           "next": "hello"
         }
       ]
     },
     "abbey": {
-      "text": "The house by the falls? It is built on the doorstep of a wound. Do not ask me which wound. I have said more than I should.",
+      "text": "The house by the falls? It is built on the doorstep of a wound. Do not ask me which wound, for I have said more than I should.",
       "choices": [
         {
-          "text": "A wound?",
+          "text": "What do you mean, a wound?",
           "next": "hello"
         }
       ]
     },
     "kept": {
-      "text": "The line holds. The marks on the trunks are mine, and the foreman's people step round them. Few of your kind would have carried that cord. Fewer would have looked. Thank you, Waker.",
+      "text": "You have seen the slumped ground. The cutters will cut as the quota bids them, and the cliff will fall more each spring. So I will go on shooting at the chute. Thank you, Waker.",
       "choices": [
         {
           "text": "What do you keep?",
@@ -81,7 +81,7 @@
     {
       "line": "kept",
       "when": {
-        "finished": ["csline01"]
+        "finished": ["csroots1"]
       }
     },
     {
@@ -90,5 +90,9 @@
         "finished": ["csanswe1"]
       }
     }
-  ]
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T21:28:54Z"
+  }
 }
