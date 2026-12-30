@@ -1,0 +1,18 @@
+{
+  "id": "swglg003",
+  "name": "Stubble Legguards",
+  "quality": "uncommon",
+  "itemLevel": 70,
+  "slot": "legs",
+  "armorType": "chain",
+  "icon": "leg-armor",
+  "requiredLevel": 13,
+  "stats": {
+    "primary": 2.0,
+    "stamina": 1.0
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:05:56Z"
+  }
+}

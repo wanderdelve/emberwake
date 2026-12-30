@@ -1,0 +1,27 @@
+{
+  "creatureType": "beast",
+  "look": {
+    "body": "boar",
+    "coloration": "wild"
+  },
+  "reaction": "hostile",
+  "name": "Hill Boar",
+  "id": "tbboar01",
+  "family": "boars",
+  "levels": [12, 16],
+  "skinnable": true,
+  "attack": {
+    "speed": 1.4
+  },
+  "abilities": ["stock-gameplay:beast/bite"],
+  "tags": ["melee"],
+  "health": 0.85,
+  "damage": 1.15,
+  "armor": 0.85,
+  "variants": 3,
+  "notes": "Lives in: the East Hills and the river banks round Wenn Falls, coming down to the bridge road at night. Lean, bristly and red-brown, and they root up anything soft.",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T01:43:32Z"
+  }
+}

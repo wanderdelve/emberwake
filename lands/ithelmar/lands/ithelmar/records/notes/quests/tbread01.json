@@ -1,13 +1,17 @@
 {
-  "name": "Read out",
-  "summary": "The hamlet names a new keeper, and Pratt leaves.",
-  "objectives": "Read the two ledgers aloud on the bridge to the barge-folk.",
-  "why": "The Council never answered the hamlet's letters. Edda says Tollbridge can settle it itself.",
+  "name": "Edda's due",
+  "summary": "Edda shows Pratt the copy, and he pays back what he took from her to keep her quiet. He goes on doubling the toll for everyone else.",
+  "objectives": "Show Dunstan Pratt the copy of his second ledger.",
+  "why": "Edda wants her own money back. Setting the toll right is the Council's business, and it's slow.",
   "level": "15",
   "areas": ["Tollbridge"],
   "giver": "Edda Rook",
   "handIn": "Edda Rook",
   "after": ["tbledgr1"],
   "zone": "s6b02igy",
-  "chain": "tbtoll"
+  "chain": "tbtoll",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T22:32:36Z"
+  }
 }

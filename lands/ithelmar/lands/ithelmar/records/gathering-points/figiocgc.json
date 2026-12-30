@@ -1,0 +1,11 @@
+{
+  "id": "figiocgc",
+  "profession": "mining",
+  "at": [13068.0, 24818.3],
+  "nodes": ["tin-vein"],
+  "filled": true,
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T04:23:59Z"
+  }
+}

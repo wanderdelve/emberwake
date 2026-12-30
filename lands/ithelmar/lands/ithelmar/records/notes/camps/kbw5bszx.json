@@ -3,5 +3,10 @@
   "zone": "s6b02igy",
   "levels": "11-12",
   "why": "More straw men, out toward the river meadows.",
-  "quests": ["hostraw1", "hoheart1"]
+  "quests": ["hostraw1", "hoheart1", "0xirffr2"],
+  "scene": "Empty scarecrow crosses and trampled sheaves where Grisel's straw men walked off their posts.",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T04:01:57Z"
+  }
 }

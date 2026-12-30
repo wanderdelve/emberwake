@@ -1,0 +1,21 @@
+{
+  "id": "tbcrat01",
+  "name": "Smuggled Crate",
+  "quality": "common",
+  "itemLevel": 75,
+  "slot": "chest",
+  "armorType": "leather",
+  "kind": "quest",
+  "description": "A small crate from the reed camp, branded on the lid with a sluice gate.",
+  "icon": "swap-bag",
+  "iconColors": ["#8a6a3a", "#3a4a5a"],
+  "stack": 20,
+  "stats": {
+    "primary": 1.0,
+    "stamina": 1.0
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T01:45:53Z"
+  }
+}

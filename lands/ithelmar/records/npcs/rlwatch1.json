@@ -1,0 +1,54 @@
+{
+  "creatureType": "humanoid",
+  "look": {
+    "body": "humanoid",
+    "height": [5.6, 6.2],
+    "build": [0.4, 0.7],
+    "hair": ["short", "ponytail", "braids"],
+    "beard": ["none", "goatee"],
+    "expression": ["neutral", "frown"],
+    "colors": {
+      "primary": ["#3a5a6a"],
+      "secondary": ["#4a4038"]
+    },
+    "loadouts": [
+      {
+        "weapon": "crossbow",
+        "weaponStyle": "plain",
+        "armor": {
+          "chest": {
+            "type": "leather",
+            "style": "plain",
+            "colors": [
+              ["#3a5a6a"],
+              ["#4a4038"]
+            ]
+          },
+          "legs": {
+            "type": "leather",
+            "style": "plain",
+            "colors": [
+              ["#4a4038"],
+              ["#3a3028"]
+            ]
+          },
+          "feet": {
+            "type": "leather",
+            "style": "plain"
+          }
+        }
+      }
+    ]
+  },
+  "reaction": "friendly",
+  "name": "Wyeford Watch",
+  "id": "rlwatch1",
+  "title": "Watcher",
+  "levels": [18, 18],
+  "says": ["Barges go missing below Wyeford, and the river rises at night for no reason.", "We watch the road and the river both, and neither tells us much."],
+  "notes": "Watchers paid by Wyeford's barge-masters to keep an eye on the river road and the old weir fort. Placed for Tollbridge's breadcrumb before the Riverlands are built.",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T01:50:26Z"
+  }
+}

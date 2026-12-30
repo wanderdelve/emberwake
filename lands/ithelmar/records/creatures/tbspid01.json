@@ -1,0 +1,26 @@
+{
+  "creatureType": "beast",
+  "look": {
+    "body": "wolf-spider",
+    "scale": 1.1
+  },
+  "reaction": "hostile",
+  "name": "Cliff Spider",
+  "id": "tbspid01",
+  "family": "spiders",
+  "levels": [13, 16],
+  "attack": {
+    "speed": 1.4
+  },
+  "abilities": ["stock-gameplay:beast/bite", "stock-gameplay:beast/rend"],
+  "tags": ["melee"],
+  "health": 0.85,
+  "damage": 1.15,
+  "armor": 0.85,
+  "variants": 1,
+  "notes": "Lives in: the plateau cliff above Wenn Falls, coming down onto the falls path, into the reeds and over the East Hills. Grey and long in the leg, the colour of wet rock, and always back by spring.",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T04:12:56Z"
+  }
+}

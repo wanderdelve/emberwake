@@ -1,0 +1,15 @@
+{
+  "id": "swcrane1",
+  "npc": "nhfarmer",
+  "at": [7700.0, null, 27700.0],
+  "yaw": 225.0,
+  "respawn": 300.0,
+  "name": "Abel Crane",
+  "title": "Farmer",
+  "levels": [12, 12],
+  "dialogue": "qo3lg51o",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:22:56Z"
+  }
+}

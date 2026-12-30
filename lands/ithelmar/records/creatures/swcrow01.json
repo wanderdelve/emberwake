@@ -1,0 +1,26 @@
+{
+  "creatureType": "beast",
+  "look": {
+    "body": "crow",
+    "scale": 2
+  },
+  "reaction": "hostile",
+  "name": "Carrion Crow",
+  "id": "swcrow01",
+  "family": "birds",
+  "levels": [10, 12],
+  "attack": {
+    "speed": 1.6
+  },
+  "abilities": ["stock-gameplay:beast/bite"],
+  "tags": ["melee"],
+  "health": 0.7,
+  "damage": 1.1,
+  "armor": 0.6,
+  "variants": 1,
+  "notes": "Lives in: the grain fields of the Southern heartland, in noisy flocks, bold enough now there are few hands to drive them off.",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:03:30Z"
+  }
+}

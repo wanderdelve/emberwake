@@ -1,0 +1,13 @@
+{
+  "id": "qu9n8go2",
+  "creature": "stock-gameplay:black-boar",
+  "at": [8996.4, null, 27648.2],
+  "yaw": 290.0,
+  "levels": [14, 15],
+  "respawn": 300.0,
+  "spawnArea": "pjrrt9jz",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T04:13:42Z"
+  }
+}

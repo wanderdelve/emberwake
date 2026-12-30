@@ -1,0 +1,40 @@
+{
+  "id": "bmsnake1",
+  "name": "Mill-pond snakes",
+  "level": 15,
+  "zone": "s6b02igy",
+  "giver": "bmtamsin",
+  "text": {
+    "offer": "Water snakes have come up the brook into my pond, and two of the crowd's children were bitten paddling at the edge yesterday. The children are fine. Their mothers blame me, which I suppose is fair, since it's my pond.\n\nI'd like them gone before anyone else goes wading.\n\nKill eight along the pond's far bank, and in the brook's shallow pools down the ravine north-west of the mill.",
+    "summary": "Kill 8 water snakes on the mill pond's far bank and in the brook's pools north-west of the mill, for Miller Tamsin.",
+    "waiting": "Mind where you put your feet. They're the same colour as the mud.",
+    "done": "Eight snakes! I'll tell the mothers, though they'll find something else to blame me for by supper. Take something for your trouble. A miller always has more gear lying about than she can use."
+  },
+  "turnIn": "bmtamsin",
+  "rewards": {
+    "choice": [
+      {
+        "item": "southern/bmgwr001"
+      },
+      {
+        "item": "southern/bmgwr002"
+      },
+      {
+        "item": "southern/bmgwr003"
+      }
+    ]
+  },
+  "objectives": [
+    {
+      "id": "snakes",
+      "kill": "bmsnake1",
+      "count": 8,
+      "mapAreas": ["o9ult7b6", "r4p5u8oy"]
+    }
+  ],
+  "hub": "s1tobk6p",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T02:49:37Z"
+  }
+}

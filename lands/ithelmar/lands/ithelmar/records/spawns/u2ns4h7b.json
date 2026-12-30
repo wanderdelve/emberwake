@@ -1,0 +1,13 @@
+{
+  "id": "u2ns4h7b",
+  "creature": "stock-gameplay:sheep",
+  "at": [7667.2, null, 26617.2],
+  "yaw": 271.0,
+  "levels": [13, 13],
+  "respawn": 120.0,
+  "spawnArea": "5zfglfzf",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:48:57Z"
+  }
+}

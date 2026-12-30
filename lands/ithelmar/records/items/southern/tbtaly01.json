@@ -1,0 +1,21 @@
+{
+  "id": "tbtaly01",
+  "name": "Market Tally",
+  "quality": "common",
+  "itemLevel": 75,
+  "slot": "chest",
+  "armorType": "leather",
+  "kind": "quest",
+  "description": "Warden Orr's tally of river goods sold at Sowerby's market without a toll mark, in her small square hand.",
+  "icon": "scroll-unfurled",
+  "iconColors": ["#e8dcb8", "#6a5a3a"],
+  "stack": 1,
+  "stats": {
+    "primary": 1.0,
+    "stamina": 1.0
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T01:45:52Z"
+  }
+}

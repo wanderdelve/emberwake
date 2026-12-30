@@ -1,0 +1,13 @@
+{
+  "id": "kbetx643",
+  "area": "kbetx643",
+  "spawns": [
+    {
+      "creature": "tbboar01",
+      "density": 60.0,
+      "levels": [12, 13],
+      "respawn": 300.0
+    }
+  ],
+  "notes": "Hill boars, the East Hills"
+}

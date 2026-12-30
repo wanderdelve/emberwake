@@ -1,0 +1,17 @@
+{
+  "id": "tbgwp006",
+  "name": "Mooring-post Mace",
+  "quality": "uncommon",
+  "itemLevel": 85,
+  "slot": "oneHand",
+  "requiredLevel": 16,
+  "weaponType": "mace",
+  "icon": "mace-head",
+  "stats": {
+    "primary": 1.0
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T01:46:11Z"
+  }
+}

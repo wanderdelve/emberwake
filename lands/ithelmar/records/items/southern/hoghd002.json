@@ -1,0 +1,18 @@
+{
+  "id": "hoghd002",
+  "name": "Thatcher's Cap",
+  "quality": "uncommon",
+  "itemLevel": 70,
+  "slot": "head",
+  "armorType": "leather",
+  "icon": "hood",
+  "requiredLevel": 13,
+  "stats": {
+    "primary": 1.0,
+    "stamina": 2.0
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:46:04Z"
+  }
+}

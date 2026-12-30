@@ -1,0 +1,32 @@
+{
+  "id": "bmhaven1",
+  "name": "To Haven",
+  "level": 15,
+  "zone": "s6b02igy",
+  "giver": "bmtamsin",
+  "text": {
+    "offer": "The auditors have sent their claim to Haven, and the Abbey has sent Sister Ysolde after it to speak for the fields. She'll need this grant more than I do, and she'll know what to do with it.\n\nI only grind the corn.\n\nTake it to her tent at the west end of the green. Hand it to her yourself, and not to anyone in the crowd who offers to carry it.",
+    "summary": "Take the Tennely grant to Sister Ysolde at her tent at the west end of Brennock green.",
+    "waiting": "She's at the tent with all the herbs hanging outside it.",
+    "done": "Is this the grant itself? Then why has nobody in Haven ever seen it? I'll send it to the Council sealed, by the Abbey's own rider, and speak for it when they call the hearing. What they decide, I can't promise you."
+  },
+  "turnIn": "bmysolde",
+  "after": ["bmchart1"],
+  "given": [
+    {
+      "item": "southern/bmchrt01"
+    }
+  ],
+  "objectives": [
+    {
+      "id": "grant",
+      "bring": "southern/bmchrt01",
+      "count": 1
+    }
+  ],
+  "hub": "s1tobk6p",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T02:49:37Z"
+  }
+}

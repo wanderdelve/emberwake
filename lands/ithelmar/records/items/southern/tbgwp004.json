@@ -1,0 +1,18 @@
+{
+  "id": "tbgwp004",
+  "name": "Punt-pole Staff",
+  "quality": "uncommon",
+  "itemLevel": 85,
+  "slot": "twoHand",
+  "requiredLevel": 16,
+  "weaponType": "staff",
+  "icon": "wizard-staff",
+  "stats": {
+    "primary": 2.0,
+    "stamina": 2.0
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T01:46:09Z"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "mcgwp001",
+  "name": "Salvager's Pick-axe",
+  "quality": "uncommon",
+  "itemLevel": 90,
+  "slot": "oneHand",
+  "requiredLevel": 17,
+  "weaponType": "axe",
+  "icon": "battle-axe",
+  "stats": {
+    "primary": 1.0,
+    "stamina": 1.0
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T03:42:03Z"
+  }
+}

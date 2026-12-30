@@ -1,0 +1,17 @@
+{
+  "id": "tbgwp002",
+  "name": "Smuggler's Gutting Knife",
+  "quality": "uncommon",
+  "itemLevel": 85,
+  "slot": "oneHand",
+  "requiredLevel": 16,
+  "weaponType": "dagger",
+  "icon": "bone-knife",
+  "stats": {
+    "stamina": 1.0
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T01:46:06Z"
+  }
+}

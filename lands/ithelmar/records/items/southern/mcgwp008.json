@@ -1,0 +1,19 @@
+{
+  "id": "mcgwp008",
+  "name": "Old Guard Greatsword",
+  "quality": "uncommon",
+  "itemLevel": 95,
+  "slot": "twoHand",
+  "requiredLevel": 18,
+  "weaponType": "greatsword",
+  "icon": "two-handed-sword",
+  "stats": {
+    "hasteRating": 1.0,
+    "primary": 2.0,
+    "stamina": 2.0
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T03:42:11Z"
+  }
+}

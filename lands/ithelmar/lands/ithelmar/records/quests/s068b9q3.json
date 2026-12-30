@@ -1,0 +1,72 @@
+{
+  "id": "s068b9q3",
+  "name": "The sluice",
+  "level": 16,
+  "zone": "s6b02igy",
+  "giver": "bmtamsin",
+  "text": {
+    "offer": "The wheel has stopped again, and I can't grind a sack until it turns. The crowd throws everything into my pond, so the sluice gate where the pond spills into the race is choked with their rubbish.\n\nMy back won't stand it today.\n\nClear the gate at the head of the race, just north-east of the mill. Then let off the brake by the wheel, and it should start turning on its own.",
+    "summary": "Clear the sluice gate at the head of the mill race and let off the wheel's brake, for Miller Tamsin.",
+    "waiting": "Is it turning yet? I'd hear it from here if it were.",
+    "done": "There it goes! You can feel the whole mill shake when the wheel catches. I fished a boot and a broken pot out of that gate only last week, so I expect I'll see you again."
+  },
+  "turnIn": "bmtamsin",
+  "rewards": {
+    "choice": [
+      {
+        "item": "southern/bmglg001"
+      },
+      {
+        "item": "southern/bmglg002"
+      },
+      {
+        "item": "southern/bmglg003"
+      }
+    ]
+  },
+  "objectives": [
+    {
+      "id": "sluice",
+      "use": "objhtizz",
+      "time": 4,
+      "text": "The sluice gate at the head of the race",
+      "doneText": "You haul out an armful of rags, a sodden basket and a hymn sheet. The gate drops into its slot, and the pond runs into the race.",
+      "mapAreas": [
+        [
+          [10194, 28741],
+          [10192, 28747],
+          [10186, 28749],
+          [10180, 28747],
+          [10178, 28741],
+          [10180, 28735],
+          [10186, 28733],
+          [10192, 28735]
+        ]
+      ]
+    },
+    {
+      "id": "brake",
+      "use": "objxbbll",
+      "time": 2,
+      "text": "The brake by the mill wheel",
+      "doneText": "You knock the brake back with the heel of your hand. The wheel shudders and creaks, then begins to turn.",
+      "mapAreas": [
+        [
+          [10159, 28786],
+          [10157, 28790],
+          [10153, 28792],
+          [10149, 28790],
+          [10147, 28786],
+          [10149, 28782],
+          [10153, 28780],
+          [10157, 28782]
+        ]
+      ]
+    }
+  ],
+  "hub": "s1tobk6p",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T02:49:37Z"
+  }
+}

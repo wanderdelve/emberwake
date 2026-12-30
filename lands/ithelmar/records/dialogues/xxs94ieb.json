@@ -1,0 +1,100 @@
+{
+  "id": "xxs94ieb",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "Rain by evening, I'd say, and the river road will turn to soup. If something of yours is worn through, I can mend it before it gets worse.",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "Teach me engineering.",
+          "do": "train"
+        },
+        {
+          "text": "Show me what you sell.",
+          "do": "vendor"
+        },
+        {
+          "text": "Is the road that bad?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line2": {
+      "text": "Every cart that comes over the bridge breaks something on the way up the terrace. Then they blame my axles, as if I dug the holes myself.",
+      "at": [300.0, 0.0],
+      "choices": [
+        {
+          "text": "Fair enough.",
+          "next": "hello"
+        }
+      ]
+    },
+    "line3": {
+      "text": "Not one broken axle this week, which worries me. When the boars come back down off the hills, they'll come back hungry.",
+      "at": [600.0, 0.0],
+      "choices": [
+        {
+          "text": "Teach me engineering.",
+          "do": "train"
+        },
+        {
+          "text": "Show me what you sell.",
+          "do": "vendor"
+        },
+        {
+          "text": "Is the road that bad?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line4": {
+      "text": "I've told every carter since what the board says, and they all say the same thing about Pratt. It won't change anything, mind you.",
+      "at": [900.0, 0.0],
+      "choices": [
+        {
+          "text": "Teach me engineering.",
+          "do": "train"
+        },
+        {
+          "text": "Show me what you sell.",
+          "do": "vendor"
+        },
+        {
+          "text": "Is the road that bad?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  },
+  "openings": [
+    {
+      "line": "line3",
+      "when": {
+        "finished": ["1n3hgaxi"]
+      }
+    },
+    {
+      "line": "line4",
+      "when": {
+        "finished": ["tbtoll01"]
+      }
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T04:26:10Z"
+  }
+}

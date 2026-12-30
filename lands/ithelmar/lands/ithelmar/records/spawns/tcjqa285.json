@@ -1,0 +1,13 @@
+{
+  "id": "tcjqa285",
+  "creature": "hocrab01",
+  "at": [5332.3, null, 27118.0],
+  "yaw": 317.0,
+  "levels": [11, 12],
+  "respawn": 300.0,
+  "spawnArea": "60ksl236",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T04:13:23Z"
+  }
+}

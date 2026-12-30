@@ -1,0 +1,15 @@
+{
+  "id": "bmtimb01",
+  "name": "Mill Timber",
+  "quality": "common",
+  "itemLevel": 90,
+  "kind": "quest",
+  "icon": "wood-pile",
+  "iconColors": ["#a8804a", "#5a4028"],
+  "description": "A length of sawn timber off the mill's woodpile, heavy and smelling of pine.",
+  "stack": 6,
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T02:32:52Z"
+  }
+}

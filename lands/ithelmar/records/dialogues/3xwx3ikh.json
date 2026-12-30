@@ -1,0 +1,56 @@
+{
+  "id": "3xwx3ikh",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "Another pair of hands at last! I've four hundred logs to send down and nine men to send them, which comes to about forty days of work.",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "What do the loggers do?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line2": {
+      "text": "We fell the pines, saw them up and lower them down the cliff on Mags Wenn's ropes. The barges take them downriver from Tollbridge.",
+      "at": [300.0, 0.0],
+      "choices": [
+        {
+          "text": "I see.",
+          "next": "hello"
+        }
+      ]
+    },
+    "line3": {
+      "text": "You climbed it, which is more than most do. Come back when the wood has work ready for you, and there'll be plenty of it.",
+      "at": [600.0, 0.0],
+      "choices": [
+        {
+          "text": "What do the loggers do?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  },
+  "openings": [
+    {
+      "line": "line3",
+      "when": {
+        "finished": ["tbupriv1"]
+      }
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T02:01:07Z"
+  }
+}

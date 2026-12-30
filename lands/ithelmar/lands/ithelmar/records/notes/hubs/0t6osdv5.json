@@ -2,5 +2,14 @@
   "name": "Sowerby",
   "zone": "s6b02igy",
   "site": "A low rise just above the river's south-bank meadows, dry, with a well and flat ground for a market square.",
-  "situation": "Where the ford road down from the Northern heartland crosses the river and meets the coast road: every cart in the west of the zone passes through."
+  "situation": "Where the ford road down from the Northern heartland crosses the river and meets the coast road: every cart in the west of the zone passes through.",
+  "what": "The zone's market town, where the ford road from Brightford meets the coast road. Inn, smithy, market square and cross, the Council's land office, a shrine to the Mother, a baker's, a tanner's yard, a carrier's yard, houses, and two farms out on the fields.",
+  "mood": "Busy and cheerful on market days, a little shabby. People are glad of the land and bitter about the Council in the same breath.",
+  "people": ["Warden Sabine Orr, head of the land office", "Nan Thorley, the innkeeper", "Wynn Fallow, the baker", "Ash Merrow, the tanner", "Ned Carrow, the carrier", "Lowen Ashdown, the Tennelys' old steward, begging at the inn's door", "Abel Crane and Jenet Lowe, farmers with deeds to the same strip", "Hew Pollard, the smith", "Bet Ainsley, who keeps the general goods stall"],
+  "scene": "The ford road comes over the stone bridge from the north and runs down into a wide cobbled square, where the east road, the brook lane and the coast road leave it. A stone market cross stands in the middle among the stalls, with a well by the coast road's mouth. Nan Thorley's inn closes the square on the west, facing east across it. The smithy faces the ford road just north of the square, and the Council's land office, the biggest building in town, faces south over its own forecourt on the north-east, with the salvage contract on the notice board by its door. Ambrose Kell's empty roll-top desk stands inside, across the hall from Warden Orr's. A tall house stands east of the office, and a wide house south of the east road. Wynn Fallow's bakehouse closes the square on the south between the coast road and the brook lane, its oven out the back. Beyond it the fair green holds the bonfire heap, benches and hay bales. Ned Carrow's carrier's yard and stable face the coast road just south of town, with carts and a trough. Ash Merrow's tanner's yard lies behind the inn toward the brook, reached by a path along the inn's north side. The Mother's shrine is a little round shelter beside the ford road as it reaches the town, with the graveyard behind it. Out along the coast road south-west, Abel Crane's farm and Jenet Lowe's face the road, with the disputed strip and its four boundary stones between them.",
+  "breadcrumbs": ["To the Hollins estate: Nan's pies for the estate's hands", "To Moor's camp: the salvage contract on the land office's board", "To Tollbridge: the market's tally of untaxed goods, for Dunstan Pratt"],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T23:57:28Z"
+  }
 }

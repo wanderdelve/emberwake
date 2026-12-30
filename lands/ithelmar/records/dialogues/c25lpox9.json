@@ -1,0 +1,72 @@
+{
+  "id": "c25lpox9",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "Sorry, love, I'm counting loaves and I've lost my place again. Sit down by the carts if you're tired, and buy something warm before the crowd has it all.",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "Show me what you sell.",
+          "do": "vendor"
+        },
+        {
+          "text": "I'd like to rest here.",
+          "do": "home"
+        },
+        {
+          "text": "What's the news, then?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line2": {
+      "text": "The auditor eats alone, the preacher never eats at all, and the miller pretends she isn't feeding everyone. That halfling family by the brook has had my stale loaves, bless them.",
+      "at": [300.0, 0.0],
+      "choices": [
+        {
+          "text": "Back to the bread, then.",
+          "next": "hello"
+        }
+      ]
+    },
+    "line3": {
+      "text": "That flour you brought has kept me baking for two days straight, love. Fenwright still hasn't paid, mind, but he says the Dream will.",
+      "at": [600.0, 0.0],
+      "choices": [
+        {
+          "text": "Show me what you sell.",
+          "do": "vendor"
+        },
+        {
+          "text": "I'd like to rest here.",
+          "do": "home"
+        },
+        {
+          "text": "What's the news, then?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  },
+  "openings": [
+    {
+      "line": "line3",
+      "when": {
+        "finished": ["bmflour1"]
+      }
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T02:55:29Z"
+  }
+}

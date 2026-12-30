@@ -1,0 +1,17 @@
+{
+  "id": "hogwp101",
+  "name": "Old Estate Sword",
+  "quality": "uncommon",
+  "itemLevel": 60,
+  "slot": "oneHand",
+  "weaponType": "sword",
+  "icon": "broadsword",
+  "requiredLevel": 11,
+  "stats": {
+    "primary": 1.0
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:45:57Z"
+  }
+}

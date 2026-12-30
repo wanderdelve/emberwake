@@ -1,0 +1,15 @@
+{
+  "id": "41qbp4ru",
+  "npc": "rlwatch1",
+  "at": [10560.0, null, 30070.0],
+  "yaw": 160.0,
+  "respawn": 300.0,
+  "name": "Ivo Sedge",
+  "title": "Weir Fort Watcher",
+  "levels": [18, 18],
+  "dialogue": "y88odb1e",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T02:01:26Z"
+  }
+}

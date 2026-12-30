@@ -2,12 +2,16 @@
   "name": "The Tall Man",
   "summary": "The Tall Man, the first scarecrow.",
   "objectives": "Burn the Tall Man in the big barn.",
-  "why": "The first one she made feeds on the others, and while it stands she can't get her strength back.",
+  "why": "Grisel, drained by her own straw men, asks you to burn the first of them, which feeds on the rest.",
   "level": "14",
   "areas": ["Hollins barns"],
   "giver": "Mother Grisel",
   "handIn": "Mother Grisel",
-  "after": ["hounbind"],
+  "after": ["hogrisl1"],
   "zone": "s6b02igy",
-  "chain": "hostraw"
+  "chain": "hostraw",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T22:32:33Z"
+  }
 }

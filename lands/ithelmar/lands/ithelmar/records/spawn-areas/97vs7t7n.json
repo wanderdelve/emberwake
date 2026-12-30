@@ -1,0 +1,13 @@
+{
+  "id": "97vs7t7n",
+  "area": "97vs7t7n",
+  "spawns": [
+    {
+      "creature": "tbspid01",
+      "density": 70.0,
+      "levels": [14, 15],
+      "respawn": 300.0
+    }
+  ],
+  "notes": "Cliff spiders, the foot of the climb"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "vui31glk",
+  "creature": "tbboar01",
+  "at": [15158.8, null, 26021.2],
+  "yaw": 114.0,
+  "levels": [15, 16],
+  "respawn": 300.0,
+  "spawnArea": "1hhfd8p3",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T01:48:27Z"
+  }
+}

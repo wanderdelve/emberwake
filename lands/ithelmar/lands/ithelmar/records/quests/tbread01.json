@@ -1,0 +1,46 @@
+{
+  "id": "tbread01",
+  "name": "Edda's due",
+  "level": 15,
+  "zone": "s6b02igy",
+  "giver": "tbedda01",
+  "text": {
+    "offer": "I don't want the whole toll set right, because that's the Council's business and they're slow about it. Let them write their letters. I want back what he took from me, every penny.\n\nShow him the copy and watch his face.\n\nHe's at his booth by the bridge, where he always is. Tell him Edda Rook sent you, and that the Council would love to read what you've got.",
+    "summary": "Show Dunstan Pratt the copy of his ledger at the toll booth by the bridge, then go back to Edda Rook.",
+    "waiting": "Did he squeal? Tell me he squealed.",
+    "done": "Is that my money? I suppose he counted it out to the penny and read you a rule while he did it. He'll go on doubling the toll for everyone else, of course. Still, take one of these as my thanks."
+  },
+  "turnIn": "tbedda01",
+  "after": ["tbledgr1"],
+  "given": [
+    {
+      "item": "southern/tbcopy01"
+    }
+  ],
+  "rewards": {
+    "choice": [
+      {
+        "item": "southern/tbgch001"
+      },
+      {
+        "item": "southern/tbgch002"
+      },
+      {
+        "item": "southern/tbgch003"
+      }
+    ]
+  },
+  "hub": "r7k3g73t",
+  "objectives": [
+    {
+      "id": "pratt",
+      "talk": "tbpratt1",
+      "text": "Show Dunstan Pratt the copy of his ledger",
+      "doneText": "Pratt reads the copy twice and goes white. \"There is plainly a misunderstanding,\" he says, and counts out Edda Rook's overcharge to the penny. \"For the avoidance of doubt, this settles the matter.\""
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T01:56:13Z"
+  }
+}

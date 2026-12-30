@@ -1,0 +1,103 @@
+{
+  "id": "swfair01",
+  "name": "The fair",
+  "level": 10,
+  "zone": "s6b02igy",
+  "giver": "swnan001",
+  "text": {
+    "offer": "Have some bread before anything else. You look as if you've walked from the ford on an empty stomach.\n\nEvery year I build the bonfire for the harvest fair, while somebody else cuts the wheat for it. This year the reapers are short of hands, and there's nobody left over to cut for me.\n\nWould you gather eight bundles from the fields south of town? The sheaves stand along the coast road.",
+    "summary": "Gather 8 bundles of wheat from the sheaves in the fields south of Sowerby for Nan Thorley.",
+    "waiting": "Have you found the sheaves? They're out along the coast road.",
+    "done": "Eight good dry bundles! That will make a proper heap on the green. A heap is no use until someone lights it, though. I know who has earned that."
+  },
+  "turnIn": "swnan001",
+  "objectPools": [
+    {
+      "id": "sheaves",
+      "type": "stock-objects:bfarm018",
+      "show": 8,
+      "spots": [
+        {
+          "at": [7178, 28661],
+          "yaw": 0.0,
+          "scale": 1.0
+        },
+        {
+          "at": [7776, 28199],
+          "yaw": 1.3,
+          "scale": 1.0
+        },
+        {
+          "at": [7521, 28351],
+          "yaw": 2.6,
+          "scale": 1.0
+        },
+        {
+          "at": [7669, 28615],
+          "yaw": 3.9,
+          "scale": 1.0
+        },
+        {
+          "at": [7139, 28022],
+          "yaw": 5.2,
+          "scale": 1.0
+        },
+        {
+          "at": [7844, 28338],
+          "yaw": 0.22,
+          "scale": 1.0
+        },
+        {
+          "at": [7774, 28002],
+          "yaw": 1.52,
+          "scale": 1.0
+        },
+        {
+          "at": [7473, 28563],
+          "yaw": 2.82,
+          "scale": 1.0
+        },
+        {
+          "at": [7267, 28737],
+          "yaw": 4.12,
+          "scale": 1.0
+        },
+        {
+          "at": [7906, 28024],
+          "yaw": 5.42,
+          "scale": 1.0
+        },
+        {
+          "at": [7074, 28422],
+          "yaw": 0.44,
+          "scale": 1.0
+        },
+        {
+          "at": [7942, 28297],
+          "yaw": 1.74,
+          "scale": 1.0
+        }
+      ]
+    }
+  ],
+  "hub": "0t6osdv5",
+  "objectives": [
+    {
+      "id": "wheat",
+      "bring": "southern/swwhet01",
+      "count": 8,
+      "drops": [
+        {
+          "pool": "sheaves",
+          "chance": 1,
+          "time": 2
+        }
+      ],
+      "mapAreas": ["pool:sheaves"]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:18:03Z"
+  }
+}

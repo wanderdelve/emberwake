@@ -1,0 +1,72 @@
+{
+  "id": "6uv3g7jt",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "Mind the anvil, because it bites. If your blade's been chewing on rocks I can mend it, though I charge for the trouble. What do you want mended?",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "Show me what you sell.",
+          "do": "vendor"
+        },
+        {
+          "text": "Teach me blacksmithing.",
+          "do": "train"
+        },
+        {
+          "text": "What do you make up here?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line2": {
+      "text": "Mostly I mend what the captain's men break, which is a good deal. Iron comes up the trail a bar at a time, so every bent nail goes back in that barrel.",
+      "at": [300.0, 0.0],
+      "choices": [
+        {
+          "text": "Back to business, then.",
+          "next": "hello"
+        }
+      ]
+    },
+    "line3": {
+      "text": "You've been fighting Brask's lot, I can tell from the nicks. Those men swing as if they don't care what they hit. A blade minds that even when they don't.",
+      "at": [600.0, 0.0],
+      "choices": [
+        {
+          "text": "Show me what you sell.",
+          "do": "vendor"
+        },
+        {
+          "text": "Teach me blacksmithing.",
+          "do": "train"
+        },
+        {
+          "text": "What do you make up here?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  },
+  "openings": [
+    {
+      "line": "line3",
+      "when": {
+        "finished": ["mcwatch1"]
+      }
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T03:47:57Z"
+  }
+}

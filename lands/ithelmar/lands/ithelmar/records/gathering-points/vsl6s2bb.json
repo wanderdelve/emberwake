@@ -1,0 +1,11 @@
+{
+  "id": "vsl6s2bb",
+  "profession": "herbalism",
+  "at": [11478.2, 27620.7],
+  "nodes": ["mandrake"],
+  "filled": true,
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T04:23:56Z"
+  }
+}

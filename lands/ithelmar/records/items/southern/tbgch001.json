@@ -1,0 +1,18 @@
+{
+  "id": "tbgch001",
+  "name": "Bargewoman's Smock",
+  "quality": "uncommon",
+  "itemLevel": 80,
+  "slot": "chest",
+  "armorType": "cloth",
+  "requiredLevel": 15,
+  "icon": "robe",
+  "stats": {
+    "primary": 1.0,
+    "stamina": 2.0
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T01:45:59Z"
+  }
+}

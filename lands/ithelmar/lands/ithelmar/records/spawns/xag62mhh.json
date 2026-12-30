@@ -1,0 +1,13 @@
+{
+  "id": "xag62mhh",
+  "creature": "stock-gameplay:black-boar",
+  "at": [8944.7, null, 27051.2],
+  "yaw": 265.0,
+  "levels": [13, 14],
+  "respawn": 300.0,
+  "spawnArea": "n3hqx2co",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:05:08Z"
+  }
+}

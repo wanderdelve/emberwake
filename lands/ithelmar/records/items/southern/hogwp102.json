@@ -1,0 +1,17 @@
+{
+  "id": "hogwp102",
+  "name": "Hedger's Hatchet",
+  "quality": "uncommon",
+  "itemLevel": 60,
+  "slot": "oneHand",
+  "weaponType": "axe",
+  "icon": "battle-axe",
+  "requiredLevel": 11,
+  "stats": {
+    "stamina": 1.0
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:45:58Z"
+  }
+}

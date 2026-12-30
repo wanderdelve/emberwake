@@ -1,0 +1,15 @@
+{
+  "id": "mcrept1",
+  "name": "Captain Moor's Report",
+  "quality": "common",
+  "itemLevel": 90,
+  "description": "Captain Moor's account of the false wall under Crownhill, sealed with plain grey wax.",
+  "stack": 1,
+  "kind": "quest",
+  "icon": "tied-scroll",
+  "iconColors": ["#e8e0c8", "#6b6b66"],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T03:42:02Z"
+  }
+}

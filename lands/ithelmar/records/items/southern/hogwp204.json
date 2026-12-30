@@ -1,0 +1,19 @@
+{
+  "id": "hogwp204",
+  "name": "Tinderbranch Wand",
+  "quality": "uncommon",
+  "itemLevel": 75,
+  "slot": "oneHand",
+  "weaponType": "wand",
+  "caster": true,
+  "icon": "crystal-wand",
+  "requiredLevel": 14,
+  "stats": {
+    "primary": 1.0,
+    "stamina": 1.0
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:46:12Z"
+  }
+}

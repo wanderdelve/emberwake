@@ -1,0 +1,56 @@
+{
+  "id": "bfttq2vl",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "Keep your voice down near the water, if you would. The rangers are sleeping badly up here, and I'd rather not wake them. What brings you up the cliff?",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "Who are the rangers?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line2": {
+      "text": "We're the colony's foresters, so we mark the timber and keep the peace in the wood. Our lodge stands up by the falls pool, past the sawpits.",
+      "at": [300.0, 0.0],
+      "choices": [
+        {
+          "text": "I see. Thank you.",
+          "next": "hello"
+        }
+      ]
+    },
+    "line3": {
+      "text": "I've sent a ranger up the side stream with Wren's letter. She's stubborn, from what I hear, so it may take her a while to stop and read it.",
+      "at": [600.0, 0.0],
+      "choices": [
+        {
+          "text": "Who are the rangers?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  },
+  "openings": [
+    {
+      "line": "line3",
+      "when": {
+        "finished": ["bmwren01"]
+      }
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T02:55:29Z"
+  }
+}

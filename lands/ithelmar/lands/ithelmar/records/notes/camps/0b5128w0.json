@@ -3,5 +3,11 @@
   "zone": "s6b02igy",
   "levels": "13-14",
   "why": "More snappers where the falls pool runs out.",
-  "quests": ["tbsnap01"]
+  "quests": ["tbsnap01"],
+  "site": "In the shallows where the falls pool runs out, below the east end of Tollbridge terrace.",
+  "scene": "A muddy bank by the water, with wrack, driftwood and the shells the snappers crack.",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T03:59:26Z"
+  }
 }

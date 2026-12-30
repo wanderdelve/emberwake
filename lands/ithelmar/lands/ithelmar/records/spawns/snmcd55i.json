@@ -1,0 +1,13 @@
+{
+  "id": "snmcd55i",
+  "creature": "mcfox001",
+  "at": [9482.2, null, 27370.6],
+  "yaw": 16.0,
+  "levels": [14, 15],
+  "respawn": 300.0,
+  "spawnArea": "pjrrt9jz",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T04:13:42Z"
+  }
+}

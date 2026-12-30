@@ -1,0 +1,27 @@
+{
+  "creatureType": "beast",
+  "look": {
+    "body": "boar",
+    "coloration": "wild",
+    "scale": 1.6
+  },
+  "reaction": "hostile",
+  "name": "Old Tusk",
+  "id": "swtusk01",
+  "family": "boars",
+  "levels": [14, 14],
+  "skinnable": true,
+  "attack": {
+    "speed": 2.8
+  },
+  "abilities": ["stock-gameplay:beast/bite", "stock-gameplay:beast/rend", "stock-gameplay:beast/frenzy"],
+  "tags": ["melee"],
+  "health": 1.8,
+  "damage": 1.0,
+  "armor": 1.0,
+  "notes": "Lives in: his wallow in Brook Vale, south-east of Sowerby. A huge old boar, grey about the snout, who leads the younger boars down into the barley. The farmers named him.",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:02:50Z"
+  }
+}

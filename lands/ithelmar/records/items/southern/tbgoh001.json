@@ -1,0 +1,18 @@
+{
+  "id": "tbgoh001",
+  "name": "Reed-cutter's Buckler",
+  "quality": "uncommon",
+  "itemLevel": 80,
+  "slot": "offHand",
+  "requiredLevel": 15,
+  "weaponType": "shield",
+  "icon": "round-shield",
+  "stats": {
+    "primary": 1.0,
+    "stamina": 1.0
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T01:46:03Z"
+  }
+}

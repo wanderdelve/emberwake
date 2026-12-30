@@ -1,0 +1,18 @@
+{
+  "id": "bmgsh001",
+  "name": "Mill-dust Mantle",
+  "quality": "uncommon",
+  "itemLevel": 95,
+  "slot": "shoulders",
+  "armorType": "cloth",
+  "requiredLevel": 18,
+  "icon": "shoulder-armor",
+  "stats": {
+    "primary": 1.0,
+    "stamina": 2.0
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T02:33:12Z"
+  }
+}

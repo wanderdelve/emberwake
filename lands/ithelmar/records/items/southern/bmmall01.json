@@ -1,0 +1,15 @@
+{
+  "id": "bmmall01",
+  "name": "Cooper's Mallet",
+  "quality": "common",
+  "itemLevel": 85,
+  "kind": "quest",
+  "icon": "gavel",
+  "iconColors": ["#8a6a3a", "#4a3a28"],
+  "description": "A heavy wooden mallet for driving hoops, or for staving in a cask.",
+  "stack": 1,
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T02:32:49Z"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "sqemlnew",
+  "creature": "swstraw1",
+  "at": [6789.1, null, 25876.3],
+  "yaw": 107.0,
+  "levels": [11, 12],
+  "respawn": 300.0,
+  "spawnArea": "0rd6s1az",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:43:08Z"
+  }
+}

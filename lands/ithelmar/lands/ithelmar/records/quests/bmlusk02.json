@@ -1,0 +1,55 @@
+{
+  "id": "bmlusk02",
+  "name": "Cade Lusk",
+  "level": 17,
+  "zone": "s6b02igy",
+  "giver": "bmauditr",
+  "text": {
+    "offer": "There's a man behind this hall with a torch, and he's been there since dawn. His name is Cade Lusk and he follows the preacher, though I don't believe the preacher knows what he means to do.\n\nI'd rather nobody burned.\n\nPlease go round to the back of the hall and stop him. I think he's angry rather than wicked, so he may give up once he's beaten.",
+    "summary": "Defeat Cade Lusk behind the records hall before he sets it alight, for Auditor Calloway.",
+    "waiting": "Is he still out there? I can hear him pacing.",
+    "done": "He gave up? I'll write it down as a disturbance of the peace under section eleven, which is the gentlest the Act allows. I'm sorry to say he'll be back by tomorrow. Hollis Fenwright is asking for you, out on his cart on the green."
+  },
+  "turnIn": "bmauditr",
+  "after": ["bmgreen1"],
+  "rewards": {
+    "choice": [
+      {
+        "item": "southern/bmgwp001"
+      },
+      {
+        "item": "southern/bmgwp002"
+      },
+      {
+        "item": "southern/bmgwp003"
+      },
+      {
+        "item": "southern/bmgwp004"
+      }
+    ]
+  },
+  "objectives": [
+    {
+      "id": "lusk",
+      "kill": "bmluskc1",
+      "count": 1,
+      "mapAreas": [
+        [
+          [10233, 28909],
+          [10229, 28917],
+          [10221, 28921],
+          [10213, 28917],
+          [10209, 28909],
+          [10213, 28901],
+          [10221, 28897],
+          [10229, 28901]
+        ]
+      ]
+    }
+  ],
+  "hub": "s1tobk6p",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T02:53:56Z"
+  }
+}

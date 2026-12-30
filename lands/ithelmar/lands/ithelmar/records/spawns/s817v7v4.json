@@ -1,0 +1,15 @@
+{
+  "id": "s817v7v4",
+  "npc": "hohand01",
+  "at": [5890.0, null, 26431.0],
+  "yaw": 180.0,
+  "respawn": 300.0,
+  "name": "Annis Hobb",
+  "title": "Shepherd",
+  "levels": [12, 12],
+  "dialogue": "o88w9ext",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:58:57Z"
+  }
+}

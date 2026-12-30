@@ -1,0 +1,112 @@
+{
+  "id": "aki3x3wi",
+  "name": "Egg sacs",
+  "level": 15,
+  "zone": "s6b02igy",
+  "giver": "w0f0o74r",
+  "text": {
+    "offer": "Hold this end a moment while I talk, would you? The cliff spiders hang their egg sacs in the rocks of the East Hills, and every sac left there is a hundred more spiders by spring. I'd go myself, but this rope won't twist itself.\n\nBurn them with these.\n\nWalk west over the low hills to the East Hills, and climb to the rocks on the high ground. Put a torch to six of the sacs.",
+    "summary": "Burn 6 spider egg sacs in the rocks high on the East Hills, west of Tollbridge, with Mags Wenn's torches.",
+    "waiting": "Did the torches light? I tarred them myself.",
+    "done": "Six! That's six hundred spiders the falls path won't see. There'll be more next year, but fewer, and that's how the job goes. Take a pair of these, since I made too many."
+  },
+  "turnIn": "w0f0o74r",
+  "given": [
+    {
+      "item": "southern/tbtrch01",
+      "count": 6
+    }
+  ],
+  "rewards": {
+    "choice": [
+      {
+        "item": "southern/tbgha001"
+      },
+      {
+        "item": "southern/tbgha002"
+      },
+      {
+        "item": "southern/tbgha003"
+      }
+    ]
+  },
+  "objectPools": [
+    {
+      "id": "sacs",
+      "type": "stock-objects:bwood014",
+      "show": 8,
+      "spots": [
+        {
+          "at": [12560, 25400],
+          "yaw": 0.0,
+          "scale": 1.0
+        },
+        {
+          "at": [12600, 25378],
+          "yaw": 2.1,
+          "scale": 1.0
+        },
+        {
+          "at": [12650, 25410],
+          "yaw": 4.2,
+          "scale": 1.0
+        },
+        {
+          "at": [12682, 25452],
+          "yaw": 0.02,
+          "scale": 1.0
+        },
+        {
+          "at": [12640, 25482],
+          "yaw": 2.12,
+          "scale": 1.0
+        },
+        {
+          "at": [12580, 25480],
+          "yaw": 4.22,
+          "scale": 1.0
+        },
+        {
+          "at": [12548, 25440],
+          "yaw": 0.04,
+          "scale": 1.0
+        },
+        {
+          "at": [12620, 25432],
+          "yaw": 2.14,
+          "scale": 1.0
+        },
+        {
+          "at": [12662, 25372],
+          "yaw": 4.24,
+          "scale": 1.0
+        },
+        {
+          "at": [12596, 25520],
+          "yaw": 0.06,
+          "scale": 1.0
+        }
+      ]
+    }
+  ],
+  "hub": "r7k3g73t",
+  "objectives": [
+    {
+      "id": "sacs",
+      "act": [
+        {
+          "item": "southern/tbtrch01",
+          "pool": "sacs",
+          "time": 2
+        }
+      ],
+      "count": 6,
+      "text": "Egg sacs burned",
+      "mapAreas": ["pool:sacs"]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T01:56:50Z"
+  }
+}

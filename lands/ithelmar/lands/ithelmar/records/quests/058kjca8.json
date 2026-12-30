@@ -1,0 +1,94 @@
+{
+  "id": "058kjca8",
+  "name": "Watch posts",
+  "level": 18,
+  "zone": "s6b02igy",
+  "giver": "x5imxqiq",
+  "text": {
+    "offer": "We keep three watch posts round the park, with a man at each through the night. Last night all three went quiet at once. Two of my men came back at dawn bitten to the bone, but the third hasn't come back at all.\n\nI can't leave the gate.\n\nGo round to the north post, the west post facing the house and the south post above the farms. Look at each, and tell me what you find.",
+    "summary": "Check the north, west and south watch posts round Crownhill's park, then report to Sergeant Ashby.",
+    "waiting": "What did you find at the posts? Start with the west one.",
+    "done": "He folded his coat and walked up to the house? That isn't desertion, whatever it looks like. Something called him. I'll double the posts tonight and keep the fires high, and I'll tell the captain myself."
+  },
+  "turnIn": "x5imxqiq",
+  "hub": "2gr1aqiw",
+  "rewards": {
+    "choice": [
+      {
+        "item": "southern/mcgwp005"
+      },
+      {
+        "item": "southern/mcgwp006"
+      },
+      {
+        "item": "southern/mcgwp007"
+      },
+      {
+        "item": "southern/mcgwp008"
+      }
+    ]
+  },
+  "objectives": [
+    {
+      "id": "north",
+      "use": "objr83bl",
+      "time": 2,
+      "text": "The north watch post",
+      "doneText": "The north post's fire has been kicked out. Grey fur is caught on the ladder, and the ground below is churned with small, heavy tracks.",
+      "mapAreas": [
+        [
+          [11908, 27650],
+          [11906, 27656],
+          [11900, 27658],
+          [11894, 27656],
+          [11892, 27650],
+          [11894, 27644],
+          [11900, 27642],
+          [11906, 27644]
+        ]
+      ]
+    },
+    {
+      "id": "west",
+      "use": "obj6vujy",
+      "time": 2,
+      "text": "The west watch post",
+      "doneText": "The west post is empty. A Greycoat's coat lies folded on the bedroll, and bootprints lead off through the bracken toward the burned house.",
+      "mapAreas": [
+        [
+          [11758, 28200],
+          [11756, 28206],
+          [11750, 28208],
+          [11744, 28206],
+          [11742, 28200],
+          [11744, 28194],
+          [11750, 28192],
+          [11756, 28194]
+        ]
+      ]
+    },
+    {
+      "id": "south",
+      "use": "objl45mo",
+      "time": 2,
+      "text": "The south watch post",
+      "doneText": "At the south post the lantern is smashed. Something has dug under the post's legs, deep enough to tilt it.",
+      "mapAreas": [
+        [
+          [12458, 28450],
+          [12456, 28456],
+          [12450, 28458],
+          [12444, 28456],
+          [12442, 28450],
+          [12444, 28444],
+          [12450, 28442],
+          [12456, 28444]
+        ]
+      ]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T03:43:07Z"
+  }
+}

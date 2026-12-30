@@ -1,0 +1,11 @@
+{
+  "id": "g3vntk80",
+  "npc": "bmsleep1",
+  "at": [10078.0, null, 28822.0],
+  "yaw": 265.0,
+  "respawn": 300.0,
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T02:28:32Z"
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "id": "horowan1",
+  "name": "Rowan and salt",
+  "level": 12,
+  "zone": "s6b02igy",
+  "giver": "hogrisel",
+  "text": {
+    "offer": "I can unbind what I made, but not with my hands shaking like this. I'll need rowan for it, because straw remembers rowan and fears it. I have salt enough already.\n\nI'll owe you for this, and I always pay my debts in the end.\n\nThe hedges along the hills' foot are full of it, north-east of the estate past the fields. Bring me eight good sprigs with the berries on.",
+    "summary": "Gather 8 rowan sprigs from the hedges along the hills' foot, north-east of the estate, for Mother Grisel.",
+    "waiting": "Eight sprigs, with the berries left on. Don't bruise them.",
+    "done": "Red berries, and not one bruised! You've a gentle hand for someone who carries a blade. I'll bind these with salted thread while I still have the strength to tie a knot."
+  },
+  "turnIn": "hogrisel",
+  "after": ["hogrisl1"],
+  "objectPools": [
+    {
+      "id": "rowan",
+      "type": "stock-objects:bwood005",
+      "show": 8,
+      "spots": [
+        {
+          "at": [6450, 25560],
+          "yaw": 0.0,
+          "scale": 1.0
+        },
+        {
+          "at": [6520, 25540],
+          "yaw": 2.1,
+          "scale": 1.0
+        },
+        {
+          "at": [6580, 25600],
+          "yaw": 4.2,
+          "scale": 1.0
+        },
+        {
+          "at": [6640, 25580],
+          "yaw": 0.02,
+          "scale": 1.0
+        },
+        {
+          "at": [6700, 25620],
+          "yaw": 2.12,
+          "scale": 1.0
+        },
+        {
+          "at": [6760, 25600],
+          "yaw": 4.22,
+          "scale": 1.0
+        },
+        {
+          "at": [6820, 25640],
+          "yaw": 0.04,
+          "scale": 1.0
+        },
+        {
+          "at": [6870, 25680],
+          "yaw": 2.14,
+          "scale": 1.0
+        },
+        {
+          "at": [6500, 25480],
+          "yaw": 4.24,
+          "scale": 1.0
+        },
+        {
+          "at": [6600, 25520],
+          "yaw": 0.06,
+          "scale": 1.0
+        },
+        {
+          "at": [6720, 25560],
+          "yaw": 2.16,
+          "scale": 1.0
+        },
+        {
+          "at": [6900, 25740],
+          "yaw": 4.26,
+          "scale": 1.0
+        }
+      ]
+    }
+  ],
+  "hub": "mswuo9jr",
+  "objectives": [
+    {
+      "id": "rowan",
+      "bring": "southern/horspr01",
+      "count": 8,
+      "drops": [
+        {
+          "pool": "rowan",
+          "chance": 1,
+          "time": 2
+        }
+      ],
+      "mapAreas": ["pool:rowan"]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:54:24Z"
+  }
+}

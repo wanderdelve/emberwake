@@ -5,8 +5,12 @@
   "why": "The flock bolted the night the scarecrows walked.",
   "level": "13",
   "areas": ["The river meadows"],
-  "giver": "Steward Harl Bede",
-  "handIn": "Steward Harl Bede",
+  "giver": "Annis Hobb",
+  "handIn": "Annis Hobb",
   "after": [],
-  "zone": "s6b02igy"
+  "zone": "s6b02igy",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T22:32:35Z"
+  }
 }

@@ -1,0 +1,11 @@
+{
+  "id": "kmtpwtq9",
+  "profession": "herbalism",
+  "at": [7612.8, 27216.6],
+  "nodes": ["comfrey", "mandrake"],
+  "filled": true,
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T04:23:56Z"
+  }
+}

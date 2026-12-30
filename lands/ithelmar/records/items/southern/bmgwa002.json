@@ -1,0 +1,19 @@
+{
+  "id": "bmgwa002",
+  "name": "Carpenter's Belt",
+  "quality": "uncommon",
+  "itemLevel": 90,
+  "slot": "waist",
+  "requiredLevel": 17,
+  "icon": "belt-buckles",
+  "armorType": "leather",
+  "stats": {
+    "hasteRating": 1.0,
+    "primary": 1.0,
+    "stamina": 1.0
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T02:33:10Z"
+  }
+}

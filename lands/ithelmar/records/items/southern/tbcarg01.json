@@ -1,0 +1,21 @@
+{
+  "id": "tbcarg01",
+  "name": "Edda's Crate",
+  "quality": "common",
+  "itemLevel": 75,
+  "slot": "chest",
+  "armorType": "leather",
+  "kind": "quest",
+  "description": "A waterlogged crate with ROOK burned into its side. Something inside still clinks.",
+  "icon": "swap-bag",
+  "iconColors": ["#6a5a3a", "#2e4a5a"],
+  "stack": 20,
+  "stats": {
+    "primary": 1.0,
+    "stamina": 1.0
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T01:45:53Z"
+  }
+}

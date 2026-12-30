@@ -1,0 +1,15 @@
+{
+  "id": "horchm01",
+  "name": "Rowan Charm",
+  "quality": "common",
+  "itemLevel": 60,
+  "iconColors": ["#c83a2a", "#6a4a2a"],
+  "description": "Rowan twigs bound with salted thread on a sharpened stake, made by Mother Grisel.",
+  "kind": "quest",
+  "stack": 20,
+  "icon": "charm",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:45:28Z"
+  }
+}

@@ -3,5 +3,11 @@
   "zone": "s6b02igy",
   "levels": "15",
   "why": "Water snakes in the mill pond and the brook's pools.",
-  "quests": ["bmsnake1"]
+  "quests": ["bmsnake1"],
+  "site": "The brook's shallow pools below the ravine, north-west of the mill, where the brook spreads out wide enough to ford, with a second nest on the pond's east bank.",
+  "scene": "Shed skins and wrack along the pond's edge where the snakes bask.",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T04:01:12Z"
+  }
 }

@@ -1,0 +1,15 @@
+{
+  "id": "tbpratt1",
+  "npc": "cnclerk1",
+  "at": [14264.0, null, 25806.0],
+  "yaw": 15.0,
+  "respawn": 300.0,
+  "name": "Dunstan Pratt",
+  "title": "Toll-keeper",
+  "levels": [16, 16],
+  "dialogue": "6fpw13bh",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T02:00:42Z"
+  }
+}

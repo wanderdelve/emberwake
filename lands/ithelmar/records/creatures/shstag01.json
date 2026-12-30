@@ -1,0 +1,23 @@
+{
+  "creatureType": "beast",
+  "look": {
+    "body": "stag"
+  },
+  "reaction": "neutral",
+  "name": "Red Stag",
+  "id": "shstag01",
+  "family": "deer",
+  "skinnable": true,
+  "variants": 3,
+  "levels": [10, 20],
+  "attack": {
+    "speed": 2
+  },
+  "abilities": ["stock-gameplay:beast/bite"],
+  "tags": ["melee"],
+  "notes": "Lives in: the Southern heartland's fields, heaths, hills and Crownhill's old deer park. The stock stag at the zone's levels.",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T04:12:55Z"
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "id": "o2ozj451",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "Good day to you, and welcome to our fire. You'll forgive how low it's kept, since sound and smoke both carry up that hill. What can I do for you?",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "Who are the Greycoats?",
+          "next": "line2"
+        },
+        {
+          "text": "What's wrong on the hill?",
+          "next": "line3"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line2": {
+      "text": "We were the house guard before the Council came. Some of us kept our coats when the house burned, and we look after the farms as best we can. The Council calls us bandits, which I find hard to forgive.",
+      "at": [300.0, 0.0],
+      "choices": [
+        {
+          "text": "Tell me about the hill.",
+          "next": "line3"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line3": {
+      "text": "Brask's crew went down into the cellars in spring and never came out. Now there are lights in the ruins at night, and the farms hear grinding under their fields. I have an uneasy feeling it has only begun.",
+      "at": [600.0, 0.0],
+      "choices": [
+        {
+          "text": "Who are you, then?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line4": {
+      "text": "Those coins sit on my table, and I find I can't stop looking at them. Every face on them wears the same crown. I'd be obliged if you kept clear of that cellar on your own.",
+      "at": [900.0, 0.0],
+      "choices": [
+        {
+          "text": "Who are the Greycoats?",
+          "next": "line2"
+        },
+        {
+          "text": "What's wrong on the hill?",
+          "next": "line3"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line5": {
+      "text": "I've read the old lord's journal twice now, and I wish I could unread it. Forty years of that house were paid for by whatever lies under it. I served it gladly all the same.",
+      "at": [1200.0, 0.0],
+      "choices": [
+        {
+          "text": "Who are the Greycoats?",
+          "next": "line2"
+        },
+        {
+          "text": "What's wrong on the hill?",
+          "next": "line3"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line6": {
+      "text": "Warden Orr has written to the Council, which is more than I expected of anyone in that office. Until they answer my men and I keep the door. Somebody must, and it may as well be the old guard.",
+      "at": [1500.0, 0.0],
+      "choices": [
+        {
+          "text": "Who are the Greycoats?",
+          "next": "line2"
+        },
+        {
+          "text": "What's wrong on the hill?",
+          "next": "line3"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  },
+  "openings": [
+    {
+      "line": "line6",
+      "when": {
+        "finished": ["mcdoor01"]
+      }
+    },
+    {
+      "line": "line5",
+      "when": {
+        "finished": ["mcjournl"]
+      }
+    },
+    {
+      "line": "line4",
+      "when": {
+        "finished": ["mcwatch1"]
+      }
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T03:47:42Z"
+  }
+}

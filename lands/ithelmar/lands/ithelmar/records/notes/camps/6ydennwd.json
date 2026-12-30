@@ -3,5 +3,10 @@
   "zone": "s6b02igy",
   "levels": "13",
   "why": "Snappers in the shallows below the falls, drawn by the smugglers' leavings.",
-  "quests": ["tbsnap01"]
+  "quests": ["tbsnap01"],
+  "scene": "A muddy bank by the water, with wrack, driftwood and the shells the snappers crack.",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T04:00:36Z"
+  }
 }

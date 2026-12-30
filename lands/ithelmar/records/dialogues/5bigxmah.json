@@ -1,0 +1,64 @@
+{
+  "id": "5bigxmah",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "Rope, thread, vials and good boots! Whatever you need, I've got it or I know who has, and I'll give you a fair price.",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "Let me see your goods.",
+          "do": "vendor"
+        },
+        {
+          "text": "Heard anything interesting lately?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line2": {
+      "text": "They say Ambrose Kell left the land office in a hurry with the rent money in his coat. I'd never repeat that, of course.",
+      "at": [300.0, 0.0],
+      "choices": [
+        {
+          "text": "Your secret is safe with me.",
+          "next": "hello"
+        }
+      ]
+    },
+    "line3": {
+      "text": "I hear you found Kell camped on the coast road. Is it true he wept when he yielded? I won't tell a soul.",
+      "at": [600.0, 0.0],
+      "choices": [
+        {
+          "text": "Let me see your goods.",
+          "do": "vendor"
+        },
+        {
+          "text": "Heard anything interesting lately?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  },
+  "openings": [
+    {
+      "line": "line3",
+      "when": {
+        "finished": ["swkell02"]
+      }
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:23:25Z"
+  }
+}

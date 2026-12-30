@@ -1,0 +1,18 @@
+{
+  "at": [7881.56, 15.0, 27461.51],
+  "turn": [135.0, -18.43, 0],
+  "outline": [
+    [0, 0],
+    [10, 0],
+    [10, -12.65],
+    [0, -12.65]
+  ],
+  "thickness": 1,
+  "surface": "floorboards",
+  "id": "ypdsxbaq",
+  "template": "stock-objects:bstru096",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T23:10:18Z"
+  }
+}

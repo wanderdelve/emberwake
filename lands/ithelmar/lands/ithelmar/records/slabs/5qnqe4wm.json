@@ -1,0 +1,18 @@
+{
+  "at": [7903.49, -1.0, 27437.32],
+  "turn": [-45.0, -90, 0],
+  "outline": [
+    [0, 0],
+    [1.2, 0],
+    [1.2, 15],
+    [0, 15]
+  ],
+  "thickness": 1.2,
+  "surface": "logs",
+  "id": "5qnqe4wm",
+  "template": "stock-objects:bstru096",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T23:10:18Z"
+  }
+}

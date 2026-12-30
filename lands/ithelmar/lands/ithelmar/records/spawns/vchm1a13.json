@@ -1,0 +1,13 @@
+{
+  "id": "vchm1a13",
+  "creature": "hocrab01",
+  "at": [5016.7, null, 27820.8],
+  "yaw": 302.0,
+  "levels": [10, 11],
+  "respawn": 300.0,
+  "spawnArea": "69ed3z89",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T04:00:04Z"
+  }
+}

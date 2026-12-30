@@ -1,0 +1,13 @@
+{
+  "id": "ghkv4noi",
+  "creature": "stock-gameplay:black-vulture",
+  "at": [14272.0, null, 28188.7],
+  "yaw": 344.0,
+  "levels": [16, 17],
+  "respawn": 300.0,
+  "spawnArea": "4sxsdb1r",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T04:13:10Z"
+  }
+}

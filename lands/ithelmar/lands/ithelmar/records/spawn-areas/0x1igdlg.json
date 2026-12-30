@@ -1,0 +1,19 @@
+{
+  "id": "0x1igdlg",
+  "area": "0x1igdlg",
+  "spawns": [
+    {
+      "creature": "tbsmug01",
+      "density": 70.0,
+      "levels": [15, 16],
+      "respawn": 300.0
+    },
+    {
+      "creature": "tbsmug02",
+      "density": 30.0,
+      "levels": [15, 16],
+      "respawn": 300.0
+    }
+  ],
+  "notes": "The reed camp, smugglers"
+}

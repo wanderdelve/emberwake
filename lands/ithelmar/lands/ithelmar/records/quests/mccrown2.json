@@ -1,0 +1,46 @@
+{
+  "id": "mccrown2",
+  "name": "Crown-touched",
+  "level": 19,
+  "zone": "s6b02igy",
+  "giver": "x5imxqiq",
+  "text": {
+    "offer": "Something under the hill has got into the animals. The foxes in the park are grey all over, twice the size they ought to be. The badgers by Crown Ford come out in daylight now, which badgers never do.\n\nThey're getting bolder.\n\nThin them out for me, if you would. Kill four foxes in the park's woods south and west of camp, and four badgers down by Crown Ford on the hill's north side.",
+    "summary": "Kill 4 crown-touched foxes in Crownhill's park and 4 crown-touched badgers by Crown Ford, for Sergeant Ashby.",
+    "waiting": "How many have you got? The foxes go for the legs.",
+    "done": "That's eight fewer, then. There'll be more by next week if it goes like last month. Still, I'll sleep better tonight, and so will the men on watch. You've a steady hand for this work."
+  },
+  "turnIn": "x5imxqiq",
+  "hub": "2gr1aqiw",
+  "rewards": {
+    "choice": [
+      {
+        "item": "southern/mcglg001"
+      },
+      {
+        "item": "southern/mcglg002"
+      },
+      {
+        "item": "southern/mcglg003"
+      }
+    ]
+  },
+  "objectives": [
+    {
+      "id": "foxes",
+      "kill": "mcfox001",
+      "count": 4,
+      "mapAreas": ["rky28979", "reo488pk", "f6k8p3th"]
+    },
+    {
+      "id": "badgers",
+      "kill": "bmbadgr1",
+      "count": 4,
+      "mapAreas": ["dzran9od", "869hno34", "wp2le34k"]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T03:43:58Z"
+  }
+}

@@ -1,7 +1,11 @@
 {
   "id": "wcz1r9ha",
   "name": "Crown-touched foxes, Crownhill Park",
+  "at": [12350.0, 27820.0],
+  "shown": false,
   "theme": "crown-touched foxes",
-  "at": [12509, 27781],
-  "shown": false
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T23:04:16Z"
+  }
 }

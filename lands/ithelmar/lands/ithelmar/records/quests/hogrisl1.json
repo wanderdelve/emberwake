@@ -1,0 +1,21 @@
+{
+  "id": "hogrisl1",
+  "name": "Mother Grisel",
+  "level": 12,
+  "zone": "s6b02igy",
+  "giver": "hobede01",
+  "text": {
+    "offer": "The charms are Mother Grisel's work. I paid her for the straw men in the spring out of the estate's seed money, and the Council doesn't know it yet.\n\nShe hasn't come down to the yard in a week. I'd rather not go up there myself, if I'm honest.\n\nHer cottage is north of the yard, up the path past the wheat. Find out what she knows about all this.",
+    "summary": "Find Mother Grisel at her cottage, north of the estate's yard up the path past the wheat.",
+    "waiting": "Her cottage is up the path past the wheat. Have you seen her?",
+    "done": "So Bede sent you up at last. Sit where I can see you, dear. The straw men were mine, and they've been drinking me dry since the night they walked. I'll tell you how to stop it, for a price."
+  },
+  "turnIn": "hogrisel",
+  "after": ["hoheart1"],
+  "hub": "mswuo9jr",
+  "objectives": [],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:52:51Z"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "swgft002",
+  "name": "Reaper's Boots",
+  "quality": "uncommon",
+  "itemLevel": 55,
+  "slot": "feet",
+  "armorType": "leather",
+  "icon": "boots",
+  "requiredLevel": 10,
+  "stats": {
+    "primary": 1.0,
+    "stamina": 1.0
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:05:52Z"
+  }
+}

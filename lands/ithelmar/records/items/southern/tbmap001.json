@@ -1,0 +1,21 @@
+{
+  "id": "tbmap001",
+  "name": "Boatmaster's Map",
+  "quality": "common",
+  "itemLevel": 75,
+  "slot": "chest",
+  "armorType": "leather",
+  "kind": "quest",
+  "description": "Joss Varley's river chart, greasy with handling. An old fort on a weir is marked far downriver, in the Riverlands.",
+  "icon": "scroll-unfurled",
+  "iconColors": ["#d8c898", "#2e4a6a"],
+  "stack": 1,
+  "stats": {
+    "primary": 1.0,
+    "stamina": 1.0
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T01:45:55Z"
+  }
+}

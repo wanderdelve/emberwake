@@ -1,0 +1,15 @@
+{
+  "id": "bmtamsin",
+  "npc": "bmfolk01",
+  "at": [10120.0, null, 28802.0],
+  "yaw": -0.0,
+  "respawn": 300.0,
+  "name": "Miller Tamsin Brennock",
+  "title": "Miller",
+  "levels": [17, 17],
+  "dialogue": "1q6v50p2",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T02:54:46Z"
+  }
+}

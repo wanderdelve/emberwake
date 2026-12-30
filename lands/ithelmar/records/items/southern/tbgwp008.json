@@ -1,0 +1,19 @@
+{
+  "id": "tbgwp008",
+  "name": "Drowned Willow Wand",
+  "quality": "uncommon",
+  "itemLevel": 85,
+  "slot": "oneHand",
+  "requiredLevel": 16,
+  "weaponType": "wand",
+  "icon": "crystal-wand",
+  "stats": {
+    "primary": 1.0,
+    "stamina": 1.0
+  },
+  "caster": true,
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T01:46:14Z"
+  }
+}

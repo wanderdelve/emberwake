@@ -1,0 +1,13 @@
+{
+  "id": "fvotmol0",
+  "creature": "bmsnake1",
+  "at": [10363.3, null, 28800.4],
+  "yaw": 151.0,
+  "levels": [15, 16],
+  "respawn": 300.0,
+  "spawnArea": "o9ult7b6",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T02:34:11Z"
+  }
+}

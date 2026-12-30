@@ -1,0 +1,21 @@
+{
+  "id": "tbsilk01",
+  "name": "Bundle of Spider Silk",
+  "quality": "common",
+  "itemLevel": 75,
+  "slot": "chest",
+  "armorType": "leather",
+  "kind": "quest",
+  "description": "A grey hank of cliff spider silk, sticky and stronger than it looks.",
+  "icon": "sewing-string",
+  "iconColors": ["#c8c8c0", "#7a7a80"],
+  "stack": 20,
+  "stats": {
+    "primary": 1.0,
+    "stamina": 1.0
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T01:45:54Z"
+  }
+}

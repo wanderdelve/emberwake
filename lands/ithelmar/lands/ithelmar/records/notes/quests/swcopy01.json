@@ -1,13 +1,17 @@
 {
   "name": "The copy-book",
-  "summary": "The office's copy-book holds a second deed for every disputed field, in Kell's hand.",
-  "objectives": "With the warden's leave, copy the second set of deeds from the office's copy-book in Ambrose Kell's desk.",
+  "summary": "Kell's own copy-book shows him selling fields twice, so Orr wants the copies before she writes to the Council.",
+  "objectives": "Copy the second set of deeds from the copy-book in Ambrose Kell's desk, and show them to Warden Orr.",
   "why": "The office keeps a copy of every deed it sells. If there are two copies for one field, the clerk who wrote them knows why.",
   "level": "12",
   "areas": ["Sowerby"],
   "giver": "Warden Sabine Orr",
   "handIn": "Warden Sabine Orr",
-  "after": ["swstone1"],
+  "after": ["swdeeds1"],
   "zone": "s6b02igy",
-  "chain": "swdeeds"
+  "chain": "swdeeds",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T22:32:29Z"
+  }
 }

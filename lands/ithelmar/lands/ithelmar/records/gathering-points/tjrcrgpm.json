@@ -1,0 +1,11 @@
+{
+  "id": "tjrcrgpm",
+  "profession": "herbalism",
+  "at": [6675.3, 28231.6],
+  "nodes": ["yarrow"],
+  "filled": true,
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T04:23:56Z"
+  }
+}

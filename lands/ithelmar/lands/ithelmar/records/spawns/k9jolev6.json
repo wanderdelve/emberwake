@@ -1,0 +1,13 @@
+{
+  "id": "k9jolev6",
+  "creature": "tbspid01",
+  "at": [15324.9, null, 23178.3],
+  "yaw": 57.0,
+  "levels": [14, 15],
+  "respawn": 300.0,
+  "spawnArea": "mctbmmua",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T04:01:16Z"
+  }
+}

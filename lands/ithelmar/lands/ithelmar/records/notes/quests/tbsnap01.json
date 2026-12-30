@@ -5,8 +5,12 @@
   "why": "The smugglers' leavings draw them, and they take the bargemen's lines.",
   "level": "13",
   "areas": ["The cliff-foot shallows"],
-  "giver": "Edda Rook",
-  "handIn": "Edda Rook",
+  "giver": "Dunstan Pratt",
+  "handIn": "Dunstan Pratt",
   "after": [],
-  "zone": "s6b02igy"
+  "zone": "s6b02igy",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T22:32:36Z"
+  }
 }

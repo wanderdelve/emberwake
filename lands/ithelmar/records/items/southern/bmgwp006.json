@@ -1,0 +1,18 @@
+{
+  "id": "bmgwp006",
+  "name": "Goatherd's Long Gun",
+  "quality": "uncommon",
+  "itemLevel": 90,
+  "slot": "twoHand",
+  "weaponType": "gun",
+  "requiredLevel": 17,
+  "icon": "musket",
+  "stats": {
+    "primary": 2.0,
+    "stamina": 2.0
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T02:33:07Z"
+  }
+}

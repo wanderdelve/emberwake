@@ -1,0 +1,11 @@
+{
+  "id": "tccftqdf",
+  "profession": "herbalism",
+  "at": [15479.7, 24225.1],
+  "nodes": ["ironwort"],
+  "filled": true,
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T04:23:56Z"
+  }
+}

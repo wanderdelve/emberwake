@@ -1,8 +1,12 @@
 {
   "name": "Miller Tamsin Brennock",
   "hub": "s1tobk6p",
-  "traits": ["patient", "wry"],
+  "traits": ["patient", "wry", "hard-working"],
   "voice": "Wants everyone off her green.",
   "notes": "The miller, who keeps the Abbey's charter in her strongroom.",
-  "zone": "s6b02igy"
+  "zone": "s6b02igy",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T02:27:11Z"
+  }
 }

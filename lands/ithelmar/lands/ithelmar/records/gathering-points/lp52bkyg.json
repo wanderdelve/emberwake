@@ -1,0 +1,11 @@
+{
+  "id": "lp52bkyg",
+  "profession": "herbalism",
+  "at": [9436.1, 28732.6],
+  "nodes": ["yarrow", "blackthorn", "ironwort"],
+  "filled": true,
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T04:23:56Z"
+  }
+}

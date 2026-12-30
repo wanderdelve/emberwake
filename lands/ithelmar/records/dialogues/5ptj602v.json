@@ -1,0 +1,76 @@
+{
+  "id": "5ptj602v",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "Oh, you gave me a start! Don't mind Tilly if she says we're fine. We're not fine but we're alive, and that's something.",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "What happened to you?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line2": {
+      "text": "Orcs came down past the gap and burned the homestead while we hid in the orchard. Tilly saved the preserves and I saved the cart, and we lost the rest.",
+      "at": [300.0, 0.0],
+      "choices": [
+        {
+          "text": "I'm sorry to hear it.",
+          "next": "hello"
+        }
+      ]
+    },
+    "line3": {
+      "text": "I slept the whole night through, the first time since the fire. Thank you, thank you, and thank you again for it.",
+      "at": [600.0, 0.0],
+      "choices": [
+        {
+          "text": "What happened to you?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line4": {
+      "text": "The timbers are stacked by the cart, ready for when my hand is better. Tilly says it never will be, but she's wrong about that.",
+      "at": [900.0, 0.0],
+      "choices": [
+        {
+          "text": "What happened to you?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  },
+  "openings": [
+    {
+      "line": "line3",
+      "when": {
+        "finished": ["bmgoats1"]
+      }
+    },
+    {
+      "line": "line4",
+      "when": {
+        "finished": ["bmroof01"]
+      }
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T02:55:29Z"
+  }
+}

@@ -2,12 +2,16 @@
   "name": "Straw-men's hearts",
   "summary": "The charms that bind the straw men.",
   "objectives": "Bring 6 knotted charms from the scarecrows.",
-  "why": "Each one has a knot of something at its heart, and Bede wants to know whose work it is.",
+  "why": "Bede wants to know what's in them before he admits what he paid for.",
   "level": "11",
   "areas": ["Hollins fields"],
   "giver": "Steward Harl Bede",
   "handIn": "Steward Harl Bede",
   "after": [],
   "zone": "s6b02igy",
-  "chain": "hostraw"
+  "chain": "hostraw",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T22:32:32Z"
+  }
 }

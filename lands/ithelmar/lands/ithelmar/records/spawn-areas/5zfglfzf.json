@@ -1,0 +1,19 @@
+{
+  "id": "5zfglfzf",
+  "area": "5zfglfzf",
+  "spawns": [
+    {
+      "creature": "stock-gameplay:sheep",
+      "density": 50.0,
+      "levels": [13, 13],
+      "respawn": 120.0
+    },
+    {
+      "creature": "stock-gameplay:timber-wolf",
+      "density": 15.0,
+      "levels": [12, 13],
+      "respawn": 300.0
+    }
+  ],
+  "notes": "Scattered sheep"
+}

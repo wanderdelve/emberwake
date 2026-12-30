@@ -1,0 +1,41 @@
+{
+  "id": "1n3hgaxi",
+  "name": "Hill boars",
+  "level": 13,
+  "zone": "s6b02igy",
+  "giver": "o01b6m80",
+  "text": {
+    "offer": "Boars come down off the East Hills at night and root up the bridge road. Two carts broke an axle in their holes this week, and Wat Kember is busy enough as it is. I've sat up for them, but they come when I'm out on the falls path.\n\nI'd like fewer of them.\n\nWalk west from the terrace over the low hills for about half a mile. Kill eight boars on the low ground at the foot of the East Hills.",
+    "summary": "Kill 8 hill boars on the low ground at the foot of the East Hills, west of Tollbridge, for Garth Tolley.",
+    "waiting": "The road had fresh holes in it again this morning.",
+    "done": "Eight boars. The road should keep its surface for a week or so, and then they'll be back down. Wat had boots left over from carters who never paid, so take a pair."
+  },
+  "turnIn": "o01b6m80",
+  "rewards": {
+    "choice": [
+      {
+        "item": "southern/tbgft001"
+      },
+      {
+        "item": "southern/tbgft002"
+      },
+      {
+        "item": "southern/tbgft003"
+      }
+    ]
+  },
+  "hub": "r7k3g73t",
+  "objectives": [
+    {
+      "id": "boars",
+      "kill": "tbboar01",
+      "count": 8,
+      "area": "kbetx643",
+      "mapAreas": ["kbetx643"]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T01:56:38Z"
+  }
+}

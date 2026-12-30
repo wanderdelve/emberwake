@@ -1,0 +1,40 @@
+{
+  "id": "hostraw1",
+  "name": "Wandering straw",
+  "level": 11,
+  "zone": "s6b02igy",
+  "giver": "hobede01",
+  "text": {
+    "offer": "They were good workers, those straw men. They never tired, and they never asked for wages or a day off for the fair. A week ago they walked off the work, and now they wander the fields at night and stand in the stable doors.\n\nThe stock won't settle!\n\nGo east along the lane into Hollins Fields and put eight of them down. Then come back and tell me it's done.",
+    "summary": "Put down 8 straw men loose in Hollins Fields, east of the estate along the lane, for Steward Bede.",
+    "waiting": "Are they still out in the fields? They never used to wander.",
+    "done": "Eight of them down? Then the stock might settle tonight. I won't hear a word against the ones that worked, mind you. They brought in last year's harvest when the levy had taken every young man on the estate."
+  },
+  "turnIn": "hobede01",
+  "rewards": {
+    "choice": [
+      {
+        "item": "southern/hogwr001"
+      },
+      {
+        "item": "southern/hogwr002"
+      },
+      {
+        "item": "southern/hogwr003"
+      }
+    ]
+  },
+  "hub": "mswuo9jr",
+  "objectives": [
+    {
+      "id": "straw",
+      "kill": "swstraw1",
+      "count": 8,
+      "mapAreas": ["0rd6s1az", "gt5he1oe"]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:54:18Z"
+  }
+}

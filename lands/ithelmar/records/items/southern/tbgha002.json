@@ -1,0 +1,18 @@
+{
+  "id": "tbgha002",
+  "name": "Pitch-stained Gloves",
+  "quality": "uncommon",
+  "itemLevel": 80,
+  "slot": "hands",
+  "armorType": "leather",
+  "requiredLevel": 15,
+  "icon": "gloves",
+  "stats": {
+    "primary": 1.0,
+    "stamina": 1.0
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T01:45:57Z"
+  }
+}

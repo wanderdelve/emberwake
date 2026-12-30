@@ -1,0 +1,13 @@
+{
+  "id": "apenotg4",
+  "creature": "stock-gameplay:bear",
+  "at": [10201.5, null, 25855.6],
+  "yaw": 282.0,
+  "levels": [13, 14],
+  "respawn": 300.0,
+  "spawnArea": "uyerksvi",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:05:15Z"
+  }
+}

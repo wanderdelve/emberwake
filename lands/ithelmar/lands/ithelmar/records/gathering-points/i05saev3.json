@@ -1,0 +1,11 @@
+{
+  "id": "i05saev3",
+  "profession": "herbalism",
+  "at": [11123.0, 27588.8],
+  "nodes": ["blackthorn", "mandrake"],
+  "filled": true,
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T04:23:56Z"
+  }
+}

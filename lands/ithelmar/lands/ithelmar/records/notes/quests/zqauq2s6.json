@@ -1,0 +1,16 @@
+{
+  "name": "Crows in the Hanger",
+  "zone": "s6b02igy",
+  "handIn": "Wynn Fallow",
+  "level": "10",
+  "giver": "Wynn Fallow",
+  "areas": ["The Hanger"],
+  "objectives": "Kill 10 crows in the Hanger.",
+  "why": "The crows strip the grain Wynn buys from the Hanger's farms before it's cut.",
+  "summary": "Kill 10 crows in the Hanger.",
+  "after": [],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T22:32:43Z"
+  }
+}

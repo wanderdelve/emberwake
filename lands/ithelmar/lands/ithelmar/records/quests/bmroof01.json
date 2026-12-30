@@ -1,0 +1,97 @@
+{
+  "id": "bmroof01",
+  "name": "A roof",
+  "level": 17,
+  "zone": "s6b02igy",
+  "giver": "bmhob001",
+  "text": {
+    "offer": "Tilly says I fuss, but the rain's coming and we've no roof but the sky. The miller says we can have timber off her woodpile for a lean-to by the cart if somebody carries it.\n\nMy hand's been bad since the fire.\n\nThe woodpile is in the mill's yard along its west wall. Bring me six lengths of sawn timber, and I'll do the building myself.",
+    "summary": "Bring Hob Burrage 6 lengths of sawn timber from the woodpile in the mill's yard.",
+    "waiting": "The long ones, if there are any. Thank you.",
+    "done": "Six good timbers! Thank you, thank you, and thank you again. I'll stack them by the cart where Tilly can't tell me how to build with them. Please take this, since it's all we have that fits you."
+  },
+  "turnIn": "bmhob001",
+  "after": ["bmpres01"],
+  "rewards": {
+    "choice": [
+      {
+        "item": "southern/bmgwa001"
+      },
+      {
+        "item": "southern/bmgwa002"
+      },
+      {
+        "item": "southern/bmgwa003"
+      }
+    ]
+  },
+  "objectPools": [
+    {
+      "id": "timber",
+      "type": "stock-objects:bmill002",
+      "show": 6,
+      "spots": [
+        {
+          "at": [10070, 28750],
+          "yaw": 5.55,
+          "scale": 1.0
+        },
+        {
+          "at": [10064, 28766],
+          "yaw": 5.15,
+          "scale": 1.0
+        },
+        {
+          "at": [10068, 28790],
+          "yaw": 5.43,
+          "scale": 1.0
+        },
+        {
+          "at": [10078, 28802],
+          "yaw": 1.75,
+          "scale": 1.0
+        },
+        {
+          "at": [10058, 28780],
+          "yaw": 2.61,
+          "scale": 1.0
+        },
+        {
+          "at": [10088, 28738],
+          "yaw": 2.25,
+          "scale": 1.0
+        },
+        {
+          "at": [10074, 28812],
+          "yaw": 5.55,
+          "scale": 1.0
+        },
+        {
+          "at": [10060, 28800],
+          "yaw": 6.01,
+          "scale": 1.0
+        }
+      ]
+    }
+  ],
+  "objectives": [
+    {
+      "id": "timber",
+      "bring": "southern/bmtimb01",
+      "count": 6,
+      "drops": [
+        {
+          "pool": "timber",
+          "chance": 1,
+          "time": 2
+        }
+      ],
+      "mapAreas": ["pool:timber"]
+    }
+  ],
+  "hub": "s1tobk6p",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T02:49:37Z"
+  }
+}

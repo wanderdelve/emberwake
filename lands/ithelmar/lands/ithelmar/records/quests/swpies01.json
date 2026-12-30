@@ -1,0 +1,31 @@
+{
+  "id": "swpies01",
+  "name": "Pies for Hollins",
+  "level": 12,
+  "zone": "s6b02igy",
+  "giver": "swnan001",
+  "text": {
+    "offer": "Sit and have a pie before you go, because you'll want your strength. The hands up at Hollins haven't had a hot meal brought out since the straw men started wandering. Goody Marl does her best, but she can't cook for the whole estate alone.\n\nI've baked a basket for them.\n\nTake it to Steward Bede at the Hollins estate. Cross the bridge north, then follow the Hollins lane west to its end.",
+    "summary": "Take Nan Thorley's basket of pies to Steward Bede at the Hollins estate, west along the Hollins lane.",
+    "waiting": "The Hollins lane is just over the bridge. Mind the pies don't go cold.",
+    "done": "Pies from Nan Thorley? The hands will think the fair has come early. Goody Marl will sulk, of course, since she thinks nobody cooks but her. While you're here, I could use a hand with the fields."
+  },
+  "turnIn": "hobede01",
+  "given": [
+    {
+      "item": "southern/hopies01"
+    }
+  ],
+  "hub": "0t6osdv5",
+  "objectives": [
+    {
+      "id": "pies",
+      "bring": "southern/hopies01",
+      "count": 1
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:53:39Z"
+  }
+}

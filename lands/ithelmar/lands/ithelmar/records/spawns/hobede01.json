@@ -1,0 +1,15 @@
+{
+  "id": "hobede01",
+  "npc": "cnclerk1",
+  "at": [5941.0, null, 26304.0],
+  "yaw": 90.0,
+  "respawn": 300.0,
+  "name": "Steward Harl Bede",
+  "title": "Steward",
+  "levels": [13, 13],
+  "dialogue": "an2twhyt",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:58:36Z"
+  }
+}

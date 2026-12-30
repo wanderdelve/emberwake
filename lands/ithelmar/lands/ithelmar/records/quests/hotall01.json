@@ -1,0 +1,55 @@
+{
+  "id": "hotall01",
+  "name": "The Tall Man",
+  "level": 14,
+  "zone": "s6b02igy",
+  "giver": "hogrisel",
+  "text": {
+    "offer": "The first one I made still stands in the big barn, and it was the best work I ever did with straw and thread. I called it the Tall Man. It feeds on the others, and through them it feeds on me.\n\nBurn it, and I may see the spring.\n\nIt keeps to the back of the big barn, on the north side of the yard. Take it down and put its straw to the fire. I'll make it worth your while, if I'm able.",
+    "summary": "Destroy the Tall Man at the back of the big barn, on the north side of the estate's yard, for Mother Grisel.",
+    "waiting": "Is it still standing? I can feel it in my knees.",
+    "done": "It's gone. I felt it go, like a cold draught leaving the room. The others will raise another from their own straw in time, but I'll mend now. Take one of the arms from Bede's granary, and tell him it was my price."
+  },
+  "turnIn": "hogrisel",
+  "after": ["hogrisl1"],
+  "rewards": {
+    "choice": [
+      {
+        "item": "southern/hogwp201"
+      },
+      {
+        "item": "southern/hogwp202"
+      },
+      {
+        "item": "southern/hogwp203"
+      },
+      {
+        "item": "southern/hogwp204"
+      }
+    ]
+  },
+  "hub": "mswuo9jr",
+  "objectives": [
+    {
+      "id": "tall",
+      "kill": "hotallmn",
+      "count": 1,
+      "mapAreas": [
+        [
+          [6265, 26072],
+          [6259, 26086],
+          [6245, 26092],
+          [6231, 26086],
+          [6225, 26072],
+          [6231, 26058],
+          [6245, 26052],
+          [6259, 26058]
+        ]
+      ]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:54:32Z"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "hogwp203",
+  "name": "Flail-head Maul",
+  "quality": "uncommon",
+  "itemLevel": 75,
+  "slot": "twoHand",
+  "weaponType": "maul",
+  "icon": "hammer-drop",
+  "requiredLevel": 14,
+  "stats": {
+    "primary": 2.0,
+    "stamina": 2.0
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:46:11Z"
+  }
+}

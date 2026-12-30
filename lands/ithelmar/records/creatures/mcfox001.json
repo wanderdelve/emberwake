@@ -1,0 +1,28 @@
+{
+  "creatureType": "beast",
+  "look": {
+    "body": "wolf",
+    "coloration": "grey",
+    "scale": 0.65
+  },
+  "reaction": "hostile",
+  "name": "Crown-touched Fox",
+  "id": "mcfox001",
+  "family": "crown-touched",
+  "levels": [14, 19],
+  "variants": 3,
+  "skinnable": true,
+  "attack": {
+    "speed": 1.6
+  },
+  "abilities": ["stock-gameplay:beast/bite"],
+  "tags": ["melee"],
+  "health": 0.9,
+  "damage": 1.15,
+  "armor": 0.8,
+  "notes": "Lives in: Crownhill's park. A fox the pull under the hill has changed: twice its size, grey all over, and out by day. A stand-in look, on a wolf's body, till there's a fox's.",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T04:12:56Z"
+  }
+}

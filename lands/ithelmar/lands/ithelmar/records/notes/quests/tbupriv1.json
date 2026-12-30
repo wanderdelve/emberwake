@@ -1,12 +1,16 @@
 {
   "name": "Up the cliff",
   "summary": "A breadcrumb to the Cascade wood.",
-  "objectives": "Report to the Cascade wood's sawyer-master, up the cliff.",
+  "objectives": "Climb the cliff at the end of the falls path and report to Jonas Thale, the Cascade wood's sawyer-master, at the head of the climb.",
   "why": "The loggers up top want hands, and pay better than the fields.",
   "level": "15",
   "areas": ["Tollbridge"],
-  "giver": "Edda Rook",
+  "giver": "Garth Tolley",
   "handIn": "Jonas Thale",
-  "after": [],
-  "zone": "s6b02igy"
+  "after": ["96f1j1ks"],
+  "zone": "s6b02igy",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T01:58:49Z"
+  }
 }

@@ -1,0 +1,23 @@
+{
+  "id": "fwomh6t4",
+  "npc": "tbfolk01",
+  "at": [14626.0, null, 25456.0],
+  "yaw": 90.0,
+  "respawn": 300.0,
+  "name": "Wat Kember",
+  "title": "Smith",
+  "levels": [15, 15],
+  "vendor": {
+    "repairs": true,
+    "sells": ["stock-gameplay:steel-hatchet", "stock-gameplay:steel-dagger", "stock-gameplay:steel-mace", "stock-gameplay:sabre", "stock-gameplay:steel-spear", "stock-gameplay:steel-greatsword", "stock-gameplay:steel-greataxe", "stock-gameplay:steel-maul", "stock-gameplay:oak-staff", "stock-gameplay:matchlock", "stock-gameplay:round-shield", "stock-gameplay:war-axe", "stock-gameplay:arming-sword", "stock-gameplay:halberd", "stock-gameplay:ironbound-shield", "stock-gameplay:linked-coif", "stock-gameplay:linked-spaulders", "stock-gameplay:linked-hauberk", "stock-gameplay:linked-bracers", "stock-gameplay:linked-gloves", "stock-gameplay:linked-belt", "stock-gameplay:linked-leggings", "stock-gameplay:linked-boots", "stock-gameplay:banded-coif", "stock-gameplay:banded-spaulders", "stock-gameplay:banded-hauberk", "stock-gameplay:banded-bracers", "stock-gameplay:banded-gloves", "stock-gameplay:banded-belt", "stock-gameplay:banded-leggings", "stock-gameplay:banded-boots", "stock-gameplay:smithing-hammer", "stock-gameplay:mining-pick", "stock-gameplay:coal", "stock-gameplay:iron-bar"]
+  },
+  "dialogue": "xxs94ieb",
+  "trains": {
+    "profession": "engineering",
+    "upTo": "Journeyman"
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T04:26:07Z"
+  }
+}

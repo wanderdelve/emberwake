@@ -1,0 +1,13 @@
+{
+  "id": "gpnumgpk",
+  "creature": "swstraw1",
+  "at": [7271.9, null, 25528.4],
+  "yaw": 149.0,
+  "levels": [11, 12],
+  "respawn": 300.0,
+  "spawnArea": "bwntfyjj",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T04:13:12Z"
+  }
+}

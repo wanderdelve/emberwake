@@ -2,5 +2,14 @@
   "name": "Hollins estate",
   "zone": "s6b02igy",
   "site": "Sheltered coast plain under the hills' west end, with a brook off the hills for the barns and stock.",
-  "situation": "The edge between the hills and the wheat land, the best ground on the coast, which is why the Tennelys kept it and the Council kept it after them."
+  "situation": "The edge between the hills and the wheat land, the best ground on the coast, which is why the Tennelys kept it and the Council kept it after them.",
+  "what": "The Council's best estate, a working farm on the coast plain: the steward's house, the big barn and a granary round an earth yard, the cookhouse where the hands eat, a cottage for the hands, a sheepfold, and Mother Grisel's cottage up the field edge.",
+  "mood": "Quiet and uneasy. The yard is half empty, since the levy took the young men and the straw men that did their work have wandered off. The old hands left eat well, because Goody Marl sees to that.",
+  "people": ["Steward Harl Bede, the Council's steward, who hired the hedge-mage", "Goody Marl, the estate's cook, who keeps the cookhouse and lets the hands' cottage to travellers", "Annis Hobb, the shepherd, at the sheepfold", "Mother Grisel, the hedge-mage who raised the straw men, drained and recovering in her cottage", "A few old estate hands about the yard"],
+  "scene": "The Hollins lane comes in from the east and ends in a wide earth yard. The steward's house closes the yard on the west, facing east down the lane, with a bench and a milk churn by its door and a hen coop to the north. The big barn, where the Tall Man stands, faces south over the yard on the north-east, and the granary stands beside it to the west, with hay, carts, sacks and tools in front of both. A well and a trough stand in the yard's middle. South of the lane's end, Goody Marl's cookhouse and the hands' cottage face north across it, with a trestle table and benches, a cook-pot on its tripod, a butcher's block and a woodshed with its woodpile. A small field of wheat, half cut and stooked, lies north-west of the barns. A trodden path runs north past it to Mother Grisel's cottage, which faces south over a herb and cabbage plot with drying herbs, a cauldron and two skeps. Another path runs south from the house to Annis Hobb's sheepfold, a rail-fenced square with a gate on its north side, a feed trough and hay inside. The graveyard lies west of the barns at the dunes' edge.",
+  "breadcrumbs": ["To Sowerby: Bede's report on the straw men, for Warden Orr"],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:40:48Z"
+  }
 }

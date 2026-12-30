@@ -1,0 +1,15 @@
+{
+  "id": "bmherb01",
+  "name": "Bunch of Heath Herbs",
+  "quality": "common",
+  "itemLevel": 80,
+  "kind": "quest",
+  "icon": "herbs-bundle",
+  "iconColors": ["#8a6aa8", "#4a6a3a"],
+  "description": "A bunch of heather and thyme off Brennock Heath, warm and sweet-smelling.",
+  "stack": 20,
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T02:32:51Z"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "l43vdoi4",
+  "creature": "hocrab01",
+  "at": [4909.5, null, 28292.9],
+  "yaw": 357.0,
+  "levels": [10, 11],
+  "respawn": 300.0,
+  "spawnArea": "fen6vawt",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T04:03:09Z"
+  }
+}

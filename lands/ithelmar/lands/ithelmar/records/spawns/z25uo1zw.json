@@ -1,0 +1,13 @@
+{
+  "id": "z25uo1zw",
+  "creature": "hocrab01",
+  "at": [5403.6, null, 27474.3],
+  "yaw": 228.0,
+  "levels": [11, 12],
+  "respawn": 300.0,
+  "spawnArea": "60ksl236",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T04:13:23Z"
+  }
+}

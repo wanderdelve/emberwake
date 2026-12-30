@@ -1,0 +1,12 @@
+{
+  "name": "Old Tusk",
+  "zone": "s6b02igy",
+  "levels": "14",
+  "why": "The great boar of Brook Vale, who leads the rest into the fields.",
+  "quests": ["c2jt8yyz"],
+  "scene": "Rooted-up ground round a hollow log, where the boars wallow and leave their scraps.",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T04:00:38Z"
+  }
+}

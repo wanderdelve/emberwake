@@ -1,0 +1,13 @@
+{
+  "id": "3u3u0xuh",
+  "creature": "stock-gameplay:rabbit",
+  "at": [5831.1, null, 27189.3],
+  "yaw": 234.0,
+  "levels": [11, 12],
+  "respawn": 300.0,
+  "spawnArea": "60ksl236",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T04:13:23Z"
+  }
+}

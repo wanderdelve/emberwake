@@ -1,0 +1,13 @@
+{
+  "id": "kact6klj",
+  "creature": "stock-gameplay:timber-wolf",
+  "at": [8959.2, null, 26518.5],
+  "yaw": 306.0,
+  "levels": [10, 11],
+  "respawn": 300.0,
+  "spawnArea": "sem46vcf",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T04:13:20Z"
+  }
+}

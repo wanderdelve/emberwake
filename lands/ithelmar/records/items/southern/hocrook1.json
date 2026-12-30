@@ -1,0 +1,15 @@
+{
+  "id": "hocrook1",
+  "name": "Annis's Crook",
+  "quality": "common",
+  "itemLevel": 60,
+  "iconColors": ["#a88a5a", "#5a4a30"],
+  "description": "A shepherd's crook worn smooth by Annis Hobb's hands.",
+  "kind": "quest",
+  "stack": 20,
+  "icon": "wizard-staff",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:45:29Z"
+  }
+}

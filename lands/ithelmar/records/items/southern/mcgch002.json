@@ -1,0 +1,19 @@
+{
+  "id": "mcgch002",
+  "name": "Ash-stained Jerkin",
+  "quality": "uncommon",
+  "itemLevel": 100,
+  "slot": "chest",
+  "armorType": "leather",
+  "requiredLevel": 19,
+  "icon": "leather-vest",
+  "stats": {
+    "hasteRating": 1.0,
+    "primary": 2.0,
+    "stamina": 2.0
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T03:42:13Z"
+  }
+}

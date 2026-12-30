@@ -1,0 +1,13 @@
+{
+  "id": "t9dnauc7",
+  "creature": "tbsmug02",
+  "at": [13205.6, null, 26422.9],
+  "yaw": 192.0,
+  "levels": [15, 16],
+  "respawn": 300.0,
+  "spawnArea": "0x1igdlg",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T01:47:36Z"
+  }
+}

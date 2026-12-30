@@ -1,0 +1,96 @@
+{
+  "id": "c28ivgzc",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "Have you dreamed lately, my friend? Every one of us came out of the Dream, and the Wakers most of all! Sit down on the grass and listen...",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "Why are they all here?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line2": {
+      "text": "They've heard the Council means to take the Abbey's fields, which feed the Wakers' house! A crowd is a hard thing to hold, though... and sometimes I'm frightened of them.",
+      "at": [300.0, 0.0],
+      "choices": [
+        {
+          "text": "I see. Tell me more another time.",
+          "next": "hello"
+        }
+      ]
+    },
+    "line3": {
+      "text": "I haven't slept since I told you about the dreamers. When I close my eyes I see that hall under the falls... and something in it, waiting.",
+      "at": [600.0, 0.0],
+      "choices": [
+        {
+          "text": "Why are they all here?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line4": {
+      "text": "Cade sits at the back now and doesn't sing. I'd rather he shouted at me than that, but I don't know how to reach him.",
+      "at": [900.0, 0.0],
+      "choices": [
+        {
+          "text": "Why are they all here?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line5": {
+      "text": "Ada's bread went round the whole green last night, and nobody fought over it! A fed crowd is a gentle crowd, nearly always.",
+      "at": [1200.0, 0.0],
+      "choices": [
+        {
+          "text": "Why are they all here?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  },
+  "openings": [
+    {
+      "line": "line3",
+      "when": {
+        "finished": ["bmdream1"]
+      }
+    },
+    {
+      "line": "line4",
+      "when": {
+        "finished": ["bmlusk02"]
+      }
+    },
+    {
+      "line": "line5",
+      "when": {
+        "finished": ["bmflour1"]
+      }
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T02:55:28Z"
+  }
+}

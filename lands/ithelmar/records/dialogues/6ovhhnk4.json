@@ -1,0 +1,54 @@
+{
+  "id": "6ovhhnk4",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "Mind the vats. I sell leather that's been cured properly, and I teach the trade to anyone willing to learn it slowly.",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "Show me your leather.",
+          "do": "vendor"
+        },
+        {
+          "text": "Teach me leatherworking, please.",
+          "do": "train"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line2": {
+      "text": "Your bear hides are curing in the vats now. They'll make the best rugs at the fair.",
+      "at": [300.0, 0.0],
+      "choices": [
+        {
+          "text": "Show me your leather.",
+          "do": "vendor"
+        },
+        {
+          "text": "Teach me leatherworking, please.",
+          "do": "train"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  },
+  "openings": [
+    {
+      "line": "line2",
+      "when": {
+        "finished": ["xbsbyevs"]
+      }
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:22:09Z"
+  }
+}

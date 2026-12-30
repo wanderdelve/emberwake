@@ -1,0 +1,15 @@
+{
+  "id": "bmlett01",
+  "name": "Letter for Wren Burrage",
+  "quality": "common",
+  "itemLevel": 85,
+  "kind": "quest",
+  "icon": "stabbed-note",
+  "iconColors": ["#e8dcb8", "#4a6a3a"],
+  "description": "A letter folded small, addressed in a round hand to Wren Burrage, on her wandertrail.",
+  "stack": 1,
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T02:32:53Z"
+  }
+}

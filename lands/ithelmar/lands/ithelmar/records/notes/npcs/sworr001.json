@@ -3,6 +3,10 @@
   "hub": "0t6osdv5",
   "traits": ["upright", "dry", "overworked"],
   "voice": "Precise. Apologizes for the Council when it deserves it.",
-  "notes": "Head of the land office. Honest; puts the double-sold fields right and has Kell taken.",
-  "zone": "s6b02igy"
+  "notes": "Head of the land office. Honest and overworked: she puts one strip right and writes to the Council, which is slow. Kell is never taken.",
+  "zone": "s6b02igy",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T22:33:14Z"
+  }
 }

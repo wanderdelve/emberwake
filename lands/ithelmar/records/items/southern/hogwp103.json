@@ -1,0 +1,17 @@
+{
+  "id": "hogwp103",
+  "name": "Crab-cracker Mace",
+  "quality": "uncommon",
+  "itemLevel": 60,
+  "slot": "oneHand",
+  "weaponType": "mace",
+  "icon": "mace-head",
+  "requiredLevel": 11,
+  "stats": {
+    "primary": 1.0
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:45:59Z"
+  }
+}

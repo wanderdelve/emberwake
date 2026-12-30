@@ -3,5 +3,10 @@
   "zone": "s6b02igy",
   "levels": "10-11",
   "why": "Wolves come down off the hills into the standing wheat south of Sowerby.",
-  "quests": ["swwolve1"]
+  "quests": ["swwolve1"],
+  "scene": "A wolf den dug under a bank, with gnawed bones and a sheep's leavings round its mouth.",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T04:03:05Z"
+  }
 }

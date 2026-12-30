@@ -1,0 +1,13 @@
+{
+  "id": "2uyz56fw",
+  "area": "2uyz56fw",
+  "spawns": [
+    {
+      "creature": "stock-gameplay:timber-wolf",
+      "density": 50.0,
+      "levels": [10, 11],
+      "respawn": 300.0
+    }
+  ],
+  "notes": "Wolves, the Coast Road south"
+}

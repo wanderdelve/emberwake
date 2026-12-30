@@ -1,0 +1,27 @@
+{
+  "id": "6gf4j2qr",
+  "name": "Rooting at the falls",
+  "level": 15,
+  "zone": "s6b02igy",
+  "giver": "o01b6m80",
+  "text": {
+    "offer": "The boars have gone down to the river now, and they're tearing up the banks where the barges tie up. A bargeman fell in at the falls yesterday because the bank went out from under him. He was lucky the pike was elsewhere.\n\nThey root on both sides of the bridge.\n\nCross the bridge and follow the south bank east toward Wenn Falls, then go back west past the bridge to the Reeds. Kill eight boars between the two.",
+    "summary": "Kill 8 boars rooting on the river's south bank by Wenn Falls and in the Reeds, for Garth Tolley.",
+    "waiting": "Did you find them on the banks? They're hard to miss.",
+    "done": "Eight more. The bargemen will tie up without falling in for a while. I'll put it in my report, though I'm not sure anyone reads my reports."
+  },
+  "turnIn": "o01b6m80",
+  "hub": "r7k3g73t",
+  "objectives": [
+    {
+      "id": "boars",
+      "kill": "tbboar01",
+      "count": 8,
+      "mapAreas": ["1hhfd8p3", "lqk5bxah"]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T01:56:42Z"
+  }
+}

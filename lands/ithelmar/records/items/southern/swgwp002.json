@@ -1,0 +1,18 @@
+{
+  "id": "swgwp002",
+  "name": "Tuskbone Knuckles",
+  "quality": "uncommon",
+  "itemLevel": 75,
+  "slot": "oneHand",
+  "requiredLevel": 14,
+  "icon": "fist",
+  "weaponType": "fist",
+  "stats": {
+    "primary": 1.0,
+    "stamina": 1.0
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:05:57Z"
+  }
+}

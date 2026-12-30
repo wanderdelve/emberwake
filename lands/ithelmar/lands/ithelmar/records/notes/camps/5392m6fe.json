@@ -3,5 +3,10 @@
   "zone": "s6b02igy",
   "levels": "15-16",
   "why": "Boars on the high ground near the Reeds.",
-  "quests": []
+  "quests": ["6gf4j2qr"],
+  "scene": "Rooted-up ground round a hollow log, where the boars wallow and leave their scraps.",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T04:00:19Z"
+  }
 }

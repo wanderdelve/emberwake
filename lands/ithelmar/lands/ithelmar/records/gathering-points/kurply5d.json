@@ -1,0 +1,11 @@
+{
+  "id": "kurply5d",
+  "profession": "herbalism",
+  "at": [5682.1, 25904.2],
+  "nodes": ["bladderwrack"],
+  "filled": true,
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T04:23:56Z"
+  }
+}

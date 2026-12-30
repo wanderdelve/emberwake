@@ -1,0 +1,76 @@
+{
+  "id": "fw874zdi",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "Mind where you step, because the children leave their tools everywhere. Is this about the strip again? I've told the office twice already.",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "Tell me about the strip.",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line2": {
+      "text": "I paid three silver a year for four years. That makes twelve, and I have the receipts to prove every one of them.",
+      "at": [300.0, 0.0],
+      "choices": [
+        {
+          "text": "I'll remember that.",
+          "next": "hello"
+        }
+      ]
+    },
+    "line3": {
+      "text": "The children are gleaning again, and nobody has been bitten since. That's one sack of grain saved, or maybe two.",
+      "at": [600.0, 0.0],
+      "choices": [
+        {
+          "text": "Tell me about the strip.",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line4": {
+      "text": "One field, written plain with the line on the good stones. Abel glares at me over the hedge, but I have a deed of my own now.",
+      "at": [900.0, 0.0],
+      "choices": [
+        {
+          "text": "Tell me about the strip.",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  },
+  "openings": [
+    {
+      "line": "line3",
+      "when": {
+        "finished": ["5yr9j0qs"]
+      }
+    },
+    {
+      "line": "line4",
+      "when": {
+        "finished": ["swright1"]
+      }
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:23:05Z"
+  }
+}

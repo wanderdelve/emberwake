@@ -1,0 +1,13 @@
+{
+  "id": "crd5p9yw",
+  "area": "crd5p9yw",
+  "spawns": [
+    {
+      "creature": "swcrow01",
+      "density": 60.0,
+      "levels": [10, 11],
+      "respawn": 300.0
+    }
+  ],
+  "notes": "Crows, the Hanger"
+}

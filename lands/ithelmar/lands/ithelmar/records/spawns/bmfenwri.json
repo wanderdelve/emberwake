@@ -1,0 +1,15 @@
+{
+  "id": "bmfenwri",
+  "npc": "bmsleep1",
+  "at": [10052.0, null, 28828.0],
+  "yaw": 90.0,
+  "respawn": 300.0,
+  "name": "Hollis Fenwright",
+  "title": "Preacher",
+  "levels": [16, 16],
+  "dialogue": "c28ivgzc",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T02:54:49Z"
+  }
+}

@@ -1,7 +1,7 @@
 {
   "name": "The captain",
-  "summary": "The Greycoats' captain.",
-  "objectives": "Find Captain Moor in the woods on Crownhill.",
+  "summary": "Find Captain Moor watching the ruins. The salvage contract at Sowerby sends players here, but anyone can walk in.",
+  "objectives": "Look at the ruins from Moor's lookout, and ask Sergeant Ashby about Brask's crew.",
   "why": "Someone's watching the ruins, and he's expecting you.",
   "level": "16",
   "areas": ["Moor's camp"],
@@ -9,5 +9,9 @@
   "handIn": "Captain Aldric Moor",
   "after": [],
   "zone": "s6b02igy",
-  "chain": "mccrown"
+  "chain": "mccrown",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T03:41:57Z"
+  }
 }

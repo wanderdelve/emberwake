@@ -1,0 +1,103 @@
+{
+  "id": "bmgrit01",
+  "name": "Millstone grit",
+  "level": 16,
+  "zone": "s6b02igy",
+  "giver": "bmtamsin",
+  "text": {
+    "offer": "My millstones are worn smooth, because the wheel has been grinding night and day for half the south since the crowd came. A smooth stone won't bite the grain, and the flour comes out like chalk.\n\nI dress them with brook stone.\n\nThe good stones are hard and grey, and they lie flat in the brook bed. Follow the brook down its ravine north-west of the mill, and bring me eight.",
+    "summary": "Gather 8 good stones from the brook bed down the ravine north-west of the mill, for Miller Tamsin.",
+    "waiting": "Flat and grey, mind. The brown ones crumble in your hand.",
+    "done": "These will do nicely. I'll chip them in tonight and tomorrow the flour will come out like flour again. Nobody on the green will notice, but I will."
+  },
+  "turnIn": "bmtamsin",
+  "objectPools": [
+    {
+      "id": "stones",
+      "type": "stock-objects:b0foktt0",
+      "show": 8,
+      "spots": [
+        {
+          "at": [9975, 28640],
+          "yaw": 2.03,
+          "scale": 1.0
+        },
+        {
+          "at": [9950, 28628],
+          "yaw": 0.95,
+          "scale": 1.0
+        },
+        {
+          "at": [9925, 28612],
+          "yaw": 4.09,
+          "scale": 1.0
+        },
+        {
+          "at": [9900, 28600],
+          "yaw": 0.45,
+          "scale": 1.0
+        },
+        {
+          "at": [9875, 28588],
+          "yaw": 3.37,
+          "scale": 1.0
+        },
+        {
+          "at": [9850, 28575],
+          "yaw": 2.3,
+          "scale": 1.0
+        },
+        {
+          "at": [9830, 28556],
+          "yaw": 0.36,
+          "scale": 1.0
+        },
+        {
+          "at": [9812, 28540],
+          "yaw": 3.19,
+          "scale": 1.0
+        },
+        {
+          "at": [9792, 28522],
+          "yaw": 0.24,
+          "scale": 1.0
+        },
+        {
+          "at": [9772, 28508],
+          "yaw": 2.72,
+          "scale": 1.0
+        },
+        {
+          "at": [9752, 28500],
+          "yaw": 0.44,
+          "scale": 1.0
+        },
+        {
+          "at": [9732, 28497],
+          "yaw": 0.57,
+          "scale": 1.0
+        }
+      ]
+    }
+  ],
+  "objectives": [
+    {
+      "id": "stones",
+      "bring": "southern/bmgrit01",
+      "count": 8,
+      "drops": [
+        {
+          "pool": "stones",
+          "chance": 1,
+          "time": 2
+        }
+      ],
+      "mapAreas": ["pool:stones"]
+    }
+  ],
+  "hub": "s1tobk6p",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T02:49:37Z"
+  }
+}

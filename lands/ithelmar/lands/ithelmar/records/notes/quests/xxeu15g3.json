@@ -1,0 +1,16 @@
+{
+  "name": "Badgers at the mill",
+  "zone": "s6b02igy",
+  "handIn": "Miller Tamsin Brennock",
+  "level": "18",
+  "giver": "Miller Tamsin Brennock",
+  "areas": ["Brennock mill"],
+  "objectives": "Kill 8 crown-touched badgers round the mill.",
+  "why": "Something under Crownhill has changed them, and they've come as far as her mill.",
+  "summary": "Kill 8 crown-touched badgers round the mill.",
+  "after": [],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T22:33:04Z"
+  }
+}

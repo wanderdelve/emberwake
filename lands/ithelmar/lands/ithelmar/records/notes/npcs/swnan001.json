@@ -1,8 +1,12 @@
 {
   "name": "Nan Thorley",
   "hub": "0t6osdv5",
-  "traits": ["brisk", "kind"],
+  "traits": ["brisk", "kind", "observant"],
   "voice": "Feeds you first.",
   "notes": "The innkeeper, who runs the harvest fair's bonfire and sends pies to Hollins.",
-  "zone": "s6b02igy"
+  "zone": "s6b02igy",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T23:58:59Z"
+  }
 }

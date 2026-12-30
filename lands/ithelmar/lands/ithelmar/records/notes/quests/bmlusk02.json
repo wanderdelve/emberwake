@@ -5,9 +5,13 @@
   "why": "He's at the door with a torch, and the auditors are inside.",
   "level": "17",
   "areas": ["Brennock records hall"],
-  "giver": "Miller Tamsin Brennock",
-  "handIn": "Miller Tamsin Brennock",
-  "after": ["bmoil001"],
+  "giver": "Auditor Piers Calloway",
+  "handIn": "Auditor Piers Calloway",
+  "after": ["bmgreen1"],
   "zone": "s6b02igy",
-  "chain": "bmfields"
+  "chain": "bmfields",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T22:32:40Z"
+  }
 }

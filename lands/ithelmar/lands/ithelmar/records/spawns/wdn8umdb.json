@@ -1,0 +1,11 @@
+{
+  "id": "wdn8umdb",
+  "npc": "bmsleep1",
+  "at": [10074.0, null, 28840.0],
+  "yaw": 250.0,
+  "respawn": 300.0,
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T02:28:37Z"
+  }
+}

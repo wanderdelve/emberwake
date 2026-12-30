@@ -1,0 +1,40 @@
+{
+  "id": "b4erxs9f",
+  "name": "Wolves at the fold",
+  "level": 11,
+  "zone": "s6b02igy",
+  "giver": "s817v7v4",
+  "text": {
+    "offer": "The ewes are afraid. They stand in the middle of the fold at night and won't lie down, because the wolves come up off the river bank now. The straw men used to keep them off.\n\nThey don't do that any more.\n\nGo south past the fold to the bank above the river. If you kill six of the wolves there, the ewes might sleep again.",
+    "summary": "Kill 6 wolves on the river bank south of the sheepfold, then go back to Annis Hobb at the fold.",
+    "waiting": "The ewes are still standing up at night. Are the wolves gone?",
+    "done": "Six of them. The ewes will know it before I do, I expect. Take one of these, since my father kept them for the wolves. I never could shoot, and the sheep know it."
+  },
+  "turnIn": "s817v7v4",
+  "rewards": {
+    "choice": [
+      {
+        "item": "southern/hogwp104"
+      },
+      {
+        "item": "southern/hogwp105"
+      },
+      {
+        "item": "southern/hogwp106"
+      }
+    ]
+  },
+  "hub": "mswuo9jr",
+  "objectives": [
+    {
+      "id": "wolves",
+      "kill": "stock-gameplay:timber-wolf",
+      "count": 6,
+      "mapAreas": ["nwgehp0w"]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:53:26Z"
+  }
+}

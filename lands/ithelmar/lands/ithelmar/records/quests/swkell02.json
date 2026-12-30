@@ -1,0 +1,59 @@
+{
+  "id": "swkell02",
+  "name": "Kell runs",
+  "level": 13,
+  "zone": "s6b02igy",
+  "giver": "sworr001",
+  "text": {
+    "offer": "Ned Carrow saw Ambrose Kell camped on the coast road with a band of hired men! He's waiting for a boat to take him down the coast while his men rob the carts on the road.\n\nNobody here can bring him in.\n\nFollow the coast road south-west past the farms to his camp. Deal with the six men he hired, then make Kell answer for himself.",
+    "summary": "Defeat the 6 hired thugs at Ambrose Kell's camp on the coast road, and Kell himself, for Warden Orr.",
+    "waiting": "Is Kell still waiting for his boat? I doubt it will come.",
+    "done": "He yielded, and swore he'd come in on his own? Ambrose has always promised easily. I'll send the Council your account, and they'll decide what he owes. Until they do, he'll sit in that camp and wait for his boat."
+  },
+  "turnIn": "sworr001",
+  "after": ["swcopy01"],
+  "rewards": {
+    "choice": [
+      {
+        "item": "southern/swgch001"
+      },
+      {
+        "item": "southern/swgch002"
+      },
+      {
+        "item": "southern/swgch003"
+      }
+    ]
+  },
+  "hub": "0t6osdv5",
+  "objectives": [
+    {
+      "id": "thugs",
+      "kill": "swthug01",
+      "count": 6,
+      "area": "n5wvs6cv",
+      "mapAreas": ["n5wvs6cv"]
+    },
+    {
+      "id": "kell",
+      "kill": "swkellc1",
+      "count": 1,
+      "mapAreas": [
+        [
+          [6212, 29040],
+          [6203, 29061],
+          [6182, 29070],
+          [6161, 29061],
+          [6152, 29040],
+          [6161, 29019],
+          [6182, 29010],
+          [6203, 29019]
+        ]
+      ]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:15:41Z"
+  }
+}

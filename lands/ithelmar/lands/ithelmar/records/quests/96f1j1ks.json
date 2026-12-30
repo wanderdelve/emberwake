@@ -1,0 +1,27 @@
+{
+  "id": "96f1j1ks",
+  "name": "Spiders on the falls path",
+  "level": 14,
+  "zone": "s6b02igy",
+  "giver": "o01b6m80",
+  "text": {
+    "offer": "The cliff spiders come down the plateau cliff onto the falls path, which is the only way up to the Cascade wood. The loggers won't use it after dark, and I don't blame them. I burned two at the gate last night.\n\nThe path needs clearing again.\n\nGo out through the palisade gate east of the green and follow the path toward Wenn Falls. Kill eight spiders between here and the foot of the climb.",
+    "summary": "Kill 8 cliff spiders on the falls path between the palisade gate and the foot of the climb, for Garth Tolley.",
+    "waiting": "Is the path clear yet? I'd like to sleep tonight.",
+    "done": "Eight spiders, and the path clear to the climb. They'll be back by the end of the month, because they always are. While it's clear, you could go up it yourself. The loggers up top want hands."
+  },
+  "turnIn": "o01b6m80",
+  "hub": "r7k3g73t",
+  "objectives": [
+    {
+      "id": "spiders",
+      "kill": "tbspid01",
+      "count": 8,
+      "mapAreas": ["awhkiq1c", "97vs7t7n"]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T01:56:47Z"
+  }
+}

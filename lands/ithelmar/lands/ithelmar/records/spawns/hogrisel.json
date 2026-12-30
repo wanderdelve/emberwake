@@ -1,0 +1,19 @@
+{
+  "id": "hogrisel",
+  "npc": "hohedge1",
+  "at": [5957.0, null, 26013.0],
+  "yaw": -0.0,
+  "respawn": 300.0,
+  "name": "Mother Grisel",
+  "title": "Hedge-mage",
+  "levels": [13, 13],
+  "dialogue": "t81edks1",
+  "trains": {
+    "profession": "enchanting",
+    "upTo": "Journeyman"
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T04:26:17Z"
+  }
+}

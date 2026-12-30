@@ -1,0 +1,103 @@
+{
+  "id": "hothatch",
+  "name": "Thatch",
+  "level": 12,
+  "zone": "s6b02igy",
+  "giver": "8rz1e6jn",
+  "text": {
+    "offer": "The straw men tore holes in the barn roofs, duck, and the rain will be in off the sea by the end of the week. Steward Bede says the Council will send thatch. I'll believe that when I see it.\n\nWe'll cut our own.\n\nThe reed grows thick where the river runs out into the sea, south-west of here past the dunes. Cut eight good bundles and bring them back to me.",
+    "summary": "Cut 8 bundles of reed at the river mouth, south-west of the estate, and bring them to Goody Marl.",
+    "waiting": "Have you got the reed? The sky out to sea looks black.",
+    "done": "Eight good long bundles! The old men can patch the barns with that if I keep them off the cider. The Council's thatch will come next spring, I expect, and we'll use it for bedding."
+  },
+  "turnIn": "8rz1e6jn",
+  "objectPools": [
+    {
+      "id": "reeds",
+      "type": "stock-objects:bwood006",
+      "show": 8,
+      "spots": [
+        {
+          "at": [5070, 26850],
+          "yaw": 0.0,
+          "scale": 1.0
+        },
+        {
+          "at": [5070, 26890],
+          "yaw": 2.1,
+          "scale": 1.0
+        },
+        {
+          "at": [5075, 26925],
+          "yaw": 4.2,
+          "scale": 1.0
+        },
+        {
+          "at": [5110, 26800],
+          "yaw": 0.02,
+          "scale": 1.0
+        },
+        {
+          "at": [5110, 26760],
+          "yaw": 2.12,
+          "scale": 1.0
+        },
+        {
+          "at": [5115, 26730],
+          "yaw": 4.22,
+          "scale": 1.0
+        },
+        {
+          "at": [5150, 26690],
+          "yaw": 0.04,
+          "scale": 1.0
+        },
+        {
+          "at": [5150, 26655],
+          "yaw": 2.14,
+          "scale": 1.0
+        },
+        {
+          "at": [5110, 26935],
+          "yaw": 4.24,
+          "scale": 1.0
+        },
+        {
+          "at": [5190, 26925],
+          "yaw": 0.06,
+          "scale": 1.0
+        },
+        {
+          "at": [5030, 27060],
+          "yaw": 2.16,
+          "scale": 1.0
+        },
+        {
+          "at": [5070, 27060],
+          "yaw": 4.26,
+          "scale": 1.0
+        }
+      ]
+    }
+  ],
+  "hub": "mswuo9jr",
+  "objectives": [
+    {
+      "id": "reed",
+      "bring": "southern/horeed01",
+      "count": 8,
+      "drops": [
+        {
+          "pool": "reeds",
+          "chance": 1,
+          "time": 2
+        }
+      ],
+      "mapAreas": ["pool:reeds"]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:54:41Z"
+  }
+}

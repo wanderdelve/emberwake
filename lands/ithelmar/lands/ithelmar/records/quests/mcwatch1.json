@@ -1,0 +1,44 @@
+{
+  "id": "mcwatch1",
+  "name": "Brask's watch",
+  "level": 17,
+  "zone": "s6b02igy",
+  "giver": "mcmoor01",
+  "text": {
+    "offer": "Brask's crew keeps a watch round the burned house day and night, so nobody gets near it. My men have tried to talk to them twice. The second time, one of mine came back with a broken arm.\n\nI won't send them again.\n\nYou aren't bound by our oath to keep out of sight, which is why I'd ask this of you instead. Climb the old drive to the top of the hill, then put down eight of the crew who stand guard there.",
+    "summary": "Kill 8 of Brask's crew guarding the burned house on Crownhill's top, for Captain Moor.",
+    "waiting": "Are they still standing at the walls? I can see them from the lookout, I'm afraid.",
+    "done": "Eight of them, and not one cried out? Then it's as Ashby said, or worse. Men don't fight like that for wages. Whatever they found under that house holds them now, and there are more of them in the cellar."
+  },
+  "turnIn": "mcmoor01",
+  "hub": "2gr1aqiw",
+  "after": ["mcmoor02"],
+  "rewards": {
+    "choice": [
+      {
+        "item": "southern/mcgwp001"
+      },
+      {
+        "item": "southern/mcgwp002"
+      },
+      {
+        "item": "southern/mcgwp003"
+      },
+      {
+        "item": "southern/mcgwp004"
+      }
+    ]
+  },
+  "objectives": [
+    {
+      "id": "crew",
+      "kill": "mccrew01",
+      "count": 8,
+      "mapAreas": ["qe41s31g", "j9sqfrw8"]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T03:43:56Z"
+  }
+}

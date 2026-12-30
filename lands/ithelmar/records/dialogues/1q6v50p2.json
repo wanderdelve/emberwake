@@ -1,0 +1,96 @@
+{
+  "id": "1q6v50p2",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "If you've come to stand on my green, there's room at the back. If you've come to buy flour, you're the first all week.",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "What's going on here?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line2": {
+      "text": "Fenwright preaches, the crowd listens, and the auditors count. Somebody has to grind the corn while they all do it, and that somebody is me.",
+      "at": [300.0, 0.0],
+      "choices": [
+        {
+          "text": "I see. Back to the mill, then.",
+          "next": "hello"
+        }
+      ]
+    },
+    "line3": {
+      "text": "There's a badger sitting on my woodpile again this morning, and it's watching me. I suppose that one is yours to see to as well.",
+      "at": [600.0, 0.0],
+      "choices": [
+        {
+          "text": "What's going on here?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line4": {
+      "text": "I sleep better with that grant out of my strongbox and on its way to Haven. Whatever the hearing says, nobody can tell me it burned in my mill.",
+      "at": [900.0, 0.0],
+      "choices": [
+        {
+          "text": "What's going on here?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line5": {
+      "text": "The wheel hasn't stopped since you cleared the gate, though the crowd's already filling it again. I've put up a sign, which none of them read.",
+      "at": [1200.0, 0.0],
+      "choices": [
+        {
+          "text": "What's going on here?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  },
+  "openings": [
+    {
+      "line": "line3",
+      "when": {
+        "finished": ["xxeu15g3"]
+      }
+    },
+    {
+      "line": "line4",
+      "when": {
+        "finished": ["bmhaven1"]
+      }
+    },
+    {
+      "line": "line5",
+      "when": {
+        "finished": ["s068b9q3"]
+      }
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T02:55:28Z"
+  }
+}

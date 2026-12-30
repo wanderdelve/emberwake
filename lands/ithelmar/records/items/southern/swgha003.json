@@ -1,0 +1,18 @@
+{
+  "id": "swgha003",
+  "name": "Coast Road Gauntlets",
+  "quality": "uncommon",
+  "itemLevel": 60,
+  "slot": "hands",
+  "armorType": "chain",
+  "icon": "gauntlet",
+  "requiredLevel": 11,
+  "stats": {
+    "primary": 1.0,
+    "stamina": 1.0
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:05:53Z"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "tbpike01",
+  "name": "The bridge pike",
+  "level": 16,
+  "zone": "s6b02igy",
+  "giver": "tbedda01",
+  "text": {
+    "offer": "The pike under the bridge took my dog off the deck in broad daylight. Biscuit was a good dog, and she barked at Pratt, which made her a better judge than most. I've wanted that fish dead every day since!\n\nIt lives in the deep water under the arch.\n\nWade in just downstream of the bridge, where the river runs deepest, and it'll come for you. Kill it for me, and for Biscuit.",
+    "summary": "Kill the huge pike in the deep water just downstream of the bridge, for Edda Rook.",
+    "waiting": "Is it dead? Is that big ugly fish finally dead?",
+    "done": "It's dead? Then Biscuit can rest, and so can I. There'll be another pike in that hole in ten years, because there always is. I cut these out of its belly, so take your pick."
+  },
+  "turnIn": "tbedda01",
+  "rewards": {
+    "choice": [
+      {
+        "item": "southern/tbgwp005"
+      },
+      {
+        "item": "southern/tbgwp006"
+      },
+      {
+        "item": "southern/tbgwp007"
+      },
+      {
+        "item": "southern/tbgwp008"
+      }
+    ]
+  },
+  "hub": "r7k3g73t",
+  "objectives": [
+    {
+      "id": "pike",
+      "kill": "tbpike02",
+      "count": 1,
+      "mapAreas": [
+        [
+          [14205, 25884],
+          [14198, 25902],
+          [14180, 25909],
+          [14162, 25902],
+          [14155, 25884],
+          [14162, 25866],
+          [14180, 25859],
+          [14198, 25866]
+        ]
+      ]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T01:57:07Z"
+  }
+}

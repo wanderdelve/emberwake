@@ -1,0 +1,13 @@
+{
+  "id": "ezmexbub",
+  "creature": "hocrab01",
+  "at": [4952.0, null, 28292.9],
+  "yaw": 107.0,
+  "levels": [10, 11],
+  "respawn": 300.0,
+  "spawnArea": "fen6vawt",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T04:03:09Z"
+  }
+}

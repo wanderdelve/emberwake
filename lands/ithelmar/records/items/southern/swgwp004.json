@@ -1,0 +1,17 @@
+{
+  "id": "swgwp004",
+  "name": "Reaping Hook",
+  "quality": "uncommon",
+  "itemLevel": 70,
+  "slot": "oneHand",
+  "requiredLevel": 13,
+  "icon": "curvy-knife",
+  "weaponType": "dagger",
+  "stats": {
+    "stamina": 1.0
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:10:18Z"
+  }
+}

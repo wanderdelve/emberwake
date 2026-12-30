@@ -1,0 +1,40 @@
+{
+  "id": "swwolve1",
+  "name": "Wolves in the wheat",
+  "level": 10,
+  "zone": "s6b02igy",
+  "giver": "swcrane1",
+  "text": {
+    "offer": "My grandfather laid every hedge on this farm, but not one of them keeps a wolf out. They come down off the hills at dusk to lie up in the standing wheat. The reapers won't go in after them. I can't say I blame them.\n\nI'd go myself, but I've a farm to run!\n\nGet into the wheat south of here and kill eight of them. Start along the coast road.",
+    "summary": "Kill 8 wolves in the wheat fields south of Sowerby, then go back to Abel Crane at his farm.",
+    "waiting": "Are they still lying up in the wheat? I can hear them at night.",
+    "done": "Eight of them? Then the reapers can go back in tomorrow, if they don't find some other excuse. My grandfather would have hung their pelts on the hedge. I'll just be glad of a quiet night."
+  },
+  "turnIn": "swcrane1",
+  "rewards": {
+    "choice": [
+      {
+        "item": "southern/swgft001"
+      },
+      {
+        "item": "southern/swgft002"
+      },
+      {
+        "item": "southern/swgft003"
+      }
+    ]
+  },
+  "hub": "0t6osdv5",
+  "objectives": [
+    {
+      "id": "wolves",
+      "kill": "stock-gameplay:timber-wolf",
+      "count": 8,
+      "mapAreas": ["fw4zipf6", "1fmmrdjq", "4c1ffdrg"]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:15:05Z"
+  }
+}

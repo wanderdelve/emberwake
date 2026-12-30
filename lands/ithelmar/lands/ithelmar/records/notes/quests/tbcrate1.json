@@ -5,9 +5,13 @@
   "why": "Half of it was stolen off honest barges, and their owners want it back.",
   "level": "15",
   "areas": ["The reed camp"],
-  "giver": "Edda Rook",
-  "handIn": "Edda Rook",
+  "giver": "Garth Tolley",
+  "handIn": "Garth Tolley",
   "after": [],
   "zone": "s6b02igy",
-  "chain": "tbtoll"
+  "chain": "tbtoll",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T22:32:37Z"
+  }
 }

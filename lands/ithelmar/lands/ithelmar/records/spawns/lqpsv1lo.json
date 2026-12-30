@@ -1,0 +1,20 @@
+{
+  "id": "lqpsv1lo",
+  "npc": "tbfolk01",
+  "at": [14660.0, null, 25500.0],
+  "yaw": 270.0,
+  "respawn": 300.0,
+  "name": "Prue Dallow",
+  "title": "Innkeeper",
+  "levels": [13, 13],
+  "innkeeper": true,
+  "restArea": "8yoi6uwd",
+  "vendor": {
+    "sells": ["stock-gameplay:oat-cake", "stock-gameplay:smoked-sausage", "stock-gameplay:roast-fowl", "stock-gameplay:spiced-venison", "stock-gameplay:hearty-meat-pie", "stock-gameplay:well-water", "stock-gameplay:mint-tea", "stock-gameplay:mountain-cider", "stock-gameplay:berry-cordial"]
+  },
+  "dialogue": "0w988hut",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T02:01:05Z"
+  }
+}

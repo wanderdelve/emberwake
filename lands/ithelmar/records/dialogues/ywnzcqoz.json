@@ -1,0 +1,112 @@
+{
+  "id": "ywnzcqoz",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "Whatever Hob's told you, we're managing. We've a cart, a fire and each other, which is more than some folk have.",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "Teach me alchemy.",
+          "do": "train"
+        },
+        {
+          "text": "Who is Wren?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line2": {
+      "text": "Wren is our eldest, off on her wandertrail as halflings do at her age. She'll come back expecting a pear tree and a warm kitchen, and she'll find a cart.",
+      "at": [300.0, 0.0],
+      "choices": [
+        {
+          "text": "I hope she comes home soon.",
+          "next": "hello"
+        }
+      ]
+    },
+    "line3": {
+      "text": "So the rangers have my letter? Then she'll know before she comes down, and that's all I wanted. Hob cried all evening, of course.",
+      "at": [600.0, 0.0],
+      "choices": [
+        {
+          "text": "Teach me alchemy.",
+          "do": "train"
+        },
+        {
+          "text": "Who is Wren?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line4": {
+      "text": "The goats came back to the cart and ate Hob's hat. I've never been so glad to see anything chew anything.",
+      "at": [900.0, 0.0],
+      "choices": [
+        {
+          "text": "Teach me alchemy.",
+          "do": "train"
+        },
+        {
+          "text": "Who is Wren?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line5": {
+      "text": "Six jars of plum and bramble saved, and they're worth a pot and a blanket in Wyeford. I never thought we'd get any of them back.",
+      "at": [1200.0, 0.0],
+      "choices": [
+        {
+          "text": "Teach me alchemy.",
+          "do": "train"
+        },
+        {
+          "text": "Who is Wren?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  },
+  "openings": [
+    {
+      "line": "line3",
+      "when": {
+        "finished": ["bmwren01"]
+      }
+    },
+    {
+      "line": "line4",
+      "when": {
+        "finished": ["ab5m9zsr"]
+      }
+    },
+    {
+      "line": "line5",
+      "when": {
+        "finished": ["bmpres01"]
+      }
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T04:26:25Z"
+  }
+}

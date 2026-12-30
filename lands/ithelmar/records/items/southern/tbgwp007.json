@@ -1,0 +1,18 @@
+{
+  "id": "tbgwp007",
+  "name": "Pike-tooth Knuckles",
+  "quality": "uncommon",
+  "itemLevel": 85,
+  "slot": "oneHand",
+  "requiredLevel": 16,
+  "weaponType": "fist",
+  "icon": "fist",
+  "stats": {
+    "primary": 1.0,
+    "stamina": 1.0
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T01:46:13Z"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "tbgft002",
+  "name": "Boar-hunter's Boots",
+  "quality": "uncommon",
+  "itemLevel": 70,
+  "slot": "feet",
+  "armorType": "leather",
+  "requiredLevel": 13,
+  "icon": "boots",
+  "stats": {
+    "primary": 1.0,
+    "stamina": 1.0
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T01:45:56Z"
+  }
+}

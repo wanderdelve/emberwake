@@ -1,0 +1,12 @@
+{
+  "id": "swkell01",
+  "creature": "swkellc1",
+  "at": [6182.0, null, 29040.0],
+  "yaw": 45.0,
+  "respawn": 300,
+  "levels": [13, 13],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:00:42Z"
+  }
+}

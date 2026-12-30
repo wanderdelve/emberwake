@@ -1,0 +1,15 @@
+{
+  "id": "swlowe01",
+  "npc": "nhfarmer",
+  "at": [7482.0, null, 27856.0],
+  "yaw": 225.0,
+  "respawn": 300.0,
+  "name": "Jenet Lowe",
+  "title": "Farmer",
+  "levels": [12, 12],
+  "dialogue": "fw874zdi",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:23:09Z"
+  }
+}

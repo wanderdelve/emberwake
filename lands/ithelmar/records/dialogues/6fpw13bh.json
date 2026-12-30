@@ -1,0 +1,76 @@
+{
+  "id": "6fpw13bh",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "Halt there, if you please. By section four of the Council's schedule, a walker crosses for one penny, and I'll thank you not to argue the sum.",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "Why do some carts pay double?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line2": {
+      "text": "Some carts carry more than they declare, and the schedule permits me to assess them. I assess them at double, which is entirely regular.",
+      "at": [300.0, 0.0],
+      "choices": [
+        {
+          "text": "I see.",
+          "next": "hello"
+        }
+      ]
+    },
+    "line3": {
+      "text": "So it's you again, is it? I have reviewed my accounts and found them in excellent order, so there is nothing further to discuss with you.",
+      "at": [600.0, 0.0],
+      "choices": [
+        {
+          "text": "Why do some carts pay double?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line4": {
+      "text": "The water at the bridge is clear of snappers, as the schedule requires. I've entered it in the book as river upkeep, and the Council will be satisfied.",
+      "at": [900.0, 0.0],
+      "choices": [
+        {
+          "text": "Why do some carts pay double?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  },
+  "openings": [
+    {
+      "line": "line3",
+      "when": {
+        "finished": ["tbread01"]
+      }
+    },
+    {
+      "line": "line4",
+      "when": {
+        "finished": ["tbsnap01"]
+      }
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T02:00:38Z"
+  }
+}

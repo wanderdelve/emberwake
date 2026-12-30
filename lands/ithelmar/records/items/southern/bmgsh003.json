@@ -1,0 +1,18 @@
+{
+  "id": "bmgsh003",
+  "name": "Brook-stone Spaulders",
+  "quality": "uncommon",
+  "itemLevel": 95,
+  "slot": "shoulders",
+  "armorType": "chain",
+  "requiredLevel": 18,
+  "icon": "shoulder-armor",
+  "stats": {
+    "primary": 2.0,
+    "stamina": 1.0
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T02:33:14Z"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "exsy0moe",
+  "name": "Bede's report",
+  "level": 14,
+  "zone": "s6b02igy",
+  "giver": "hobede01",
+  "text": {
+    "offer": "I've written it all down. I paid a hedge-mage out of the seed money for workers that wouldn't need wages, and they turned on the stock. If the Council is going to hear about it, I'd rather it heard from me.\n\nWarden Orr is honest, at least.\n\nTake this to her at the land office in Sowerby. Follow the lane east to the bridge, then cross south into the town.",
+    "summary": "Take Steward Bede's report on the straw men to Warden Orr at the land office in Sowerby.",
+    "waiting": "Warden Orr keeps the land office in Sowerby. Did she read it?",
+    "done": "Bede's own hand, and he's put down every copper of the seed money. That's more honesty than I usually get from a steward. I'll send it on to the Council, though I'm sorry to say they'll take their time over it."
+  },
+  "turnIn": "sworr001",
+  "after": ["hoheart1"],
+  "given": [
+    {
+      "item": "southern/horept01"
+    }
+  ],
+  "hub": "mswuo9jr",
+  "objectives": [
+    {
+      "id": "report",
+      "bring": "southern/horept01",
+      "count": 1
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:53:36Z"
+  }
+}

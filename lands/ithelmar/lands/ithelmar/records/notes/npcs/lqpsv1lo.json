@@ -1,0 +1,12 @@
+{
+  "name": "Prue Dallow",
+  "zone": "s6b02igy",
+  "hub": "r7k3g73t",
+  "traits": ["warm", "nosy", "quick"],
+  "voice": "Asks two questions for every one she answers, and remembers what you said.",
+  "notes": "Keeps the roadside inn on the terrace, where carters wait out the toll queue. Sells food and drink, and lets beds to travellers.",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T01:38:00Z"
+  }
+}

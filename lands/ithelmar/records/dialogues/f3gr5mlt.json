@@ -1,0 +1,96 @@
+{
+  "id": "f3gr5mlt",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "Under section four of the Settlement Act, these records are open to any free resident. I'm sorry, that's how I greet everyone now. How may I help you?",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "What are you auditing?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line2": {
+      "text": "I'm auditing the Tennelys' old grants field by field for the Council's register. The Abbey's fields were the old lord's gift, so they lapsed with him. I'm sorry, but that is the law.",
+      "at": [300.0, 0.0],
+      "choices": [
+        {
+          "text": "I see. Back to business.",
+          "next": "hello"
+        }
+      ]
+    },
+    "line3": {
+      "text": "I hear Sister Ysolde has a grant of her own to show the Council. If it's genuine, I shall have to read the Act again, which I'd rather enjoy.",
+      "at": [600.0, 0.0],
+      "choices": [
+        {
+          "text": "What are you auditing?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line4": {
+      "text": "Lusk was back at the door this morning, without his torch this time. I've written to Haven for a constable of our own, and apologised to everyone in advance.",
+      "at": [900.0, 0.0],
+      "choices": [
+        {
+          "text": "What are you auditing?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line5": {
+      "text": "The whole hall smells of lamp oil, and I can't open the shutters because of the crowd. Section nine says nothing about fresh air, I'm afraid.",
+      "at": [1200.0, 0.0],
+      "choices": [
+        {
+          "text": "What are you auditing?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  },
+  "openings": [
+    {
+      "line": "line3",
+      "when": {
+        "finished": ["bmhaven1"]
+      }
+    },
+    {
+      "line": "line4",
+      "when": {
+        "finished": ["bmlusk02"]
+      }
+    },
+    {
+      "line": "line5",
+      "when": {
+        "finished": ["bmoil001"]
+      }
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T02:55:29Z"
+  }
+}

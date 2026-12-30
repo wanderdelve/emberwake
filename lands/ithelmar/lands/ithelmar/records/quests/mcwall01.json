@@ -1,0 +1,41 @@
+{
+  "id": "mcwall01",
+  "name": "The false wall",
+  "level": 19,
+  "zone": "s6b02igy",
+  "giver": "mcmoor01",
+  "text": {
+    "offer": "Now the crew are fewer, there's a chance to see what they were guarding. Behind the house the floor has burned right through into the old cellars, which is where they dig now. The old family kept those cellars locked, but I never asked why.\n\nPerhaps I should have.\n\nGo down into the open cellar behind the house to find whatever wall they broke. Look at it closely, then tell me what's carved on it.",
+    "summary": "Find the broken wall in the open cellar behind the burned house, and tell Captain Moor what's on it.",
+    "waiting": "Did you find the wall? Mind the crew down there.",
+    "done": "The family's own seal, on a false wall? Then they built it to hide something, and they knew what it was. I served that house for twenty years without hearing a word of it. I'm ashamed to say I'm not surprised."
+  },
+  "turnIn": "mcmoor01",
+  "hub": "2gr1aqiw",
+  "after": ["mcwatch1", "mccoins1"],
+  "objectives": [
+    {
+      "id": "wall",
+      "use": "objvnfcw",
+      "time": 3,
+      "text": "The broken wall in the cellar",
+      "doneText": "The wall was built to look like the cellar's own stone, and it was broken from this side. On a fallen block you find the Tennelys' seal, cut deep and painted over. Cold air breathes out of the dark behind it.",
+      "mapAreas": [
+        [
+          [11298, 28090],
+          [11296, 28096],
+          [11290, 28098],
+          [11284, 28096],
+          [11282, 28090],
+          [11284, 28084],
+          [11290, 28082],
+          [11296, 28084]
+        ]
+      ]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T03:42:57Z"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "bmgwa003",
+  "name": "Timber-hauler's Girdle",
+  "quality": "uncommon",
+  "itemLevel": 90,
+  "slot": "waist",
+  "requiredLevel": 17,
+  "icon": "belt-buckles",
+  "armorType": "chain",
+  "stats": {
+    "critRating": 1.0,
+    "primary": 1.0,
+    "stamina": 1.0
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T02:33:11Z"
+  }
+}

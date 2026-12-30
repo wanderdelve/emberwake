@@ -1,0 +1,41 @@
+{
+  "creatureType": "humanoid",
+  "look": {
+    "body": "humanoid",
+    "height": [5.3, 6.0],
+    "build": [0.3, 0.7],
+    "hair": ["short", "long", "bun", "receding", "bald"],
+    "beard": ["none", "none", "full"],
+    "expression": ["neutral", "frown", "smile"],
+    "colors": {
+      "hair": ["#9a9a9a", "#c0c0c0", "#7a6a5a", "#d8d8d8"],
+      "primary": ["#8a7a5a", "#7a6a4a", "#6a7a5a", "#9a8a6a"],
+      "secondary": ["#4a3a28", "#3a3028", "#5a4a30"]
+    },
+    "armor": {
+      "chest": {
+        "type": "cloth",
+        "style": "plain"
+      },
+      "legs": {
+        "type": "cloth",
+        "style": "plain"
+      },
+      "feet": {
+        "type": "leather",
+        "style": "plain"
+      }
+    }
+  },
+  "reaction": "friendly",
+  "name": "Hollins Estate Hand",
+  "id": "hohand01",
+  "title": "Estate Hand",
+  "levels": [11, 14],
+  "says": ["The young ones went to the gap, so the old ones bring the harvest in.", "Mind the barn after dark. Something tall still stands in there.", "Goody Marl will feed you if you stand still long enough."],
+  "notes": "The Hollins estate's hands: the old men and women the levy left, in faded field browns, patched and sunburned.",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:41:28Z"
+  }
+}

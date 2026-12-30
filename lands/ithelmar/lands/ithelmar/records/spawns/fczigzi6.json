@@ -1,0 +1,13 @@
+{
+  "id": "fczigzi6",
+  "creature": "tbspid01",
+  "at": [12583.3, null, 25379.4],
+  "yaw": 249.0,
+  "levels": [15, 15],
+  "respawn": 300.0,
+  "spawnArea": "698m0hst",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T01:47:31Z"
+  }
+}

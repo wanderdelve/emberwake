@@ -1,0 +1,13 @@
+{
+  "id": "kxydj4fm",
+  "creature": "tbsmug02",
+  "at": [13177.0, null, 26527.9],
+  "yaw": 94.0,
+  "levels": [15, 16],
+  "respawn": 300.0,
+  "spawnArea": "0x1igdlg",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T01:47:36Z"
+  }
+}

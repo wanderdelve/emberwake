@@ -1,0 +1,11 @@
+{
+  "id": "sytbctk6",
+  "profession": "herbalism",
+  "at": [14313.5, 27739.1],
+  "nodes": ["yarrow", "blackthorn", "ironwort"],
+  "filled": true,
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T04:23:56Z"
+  }
+}

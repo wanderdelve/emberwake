@@ -1,0 +1,40 @@
+{
+  "id": "mccoins1",
+  "name": "What they carry",
+  "level": 17,
+  "zone": "s6b02igy",
+  "giver": "mcmoor01",
+  "text": {
+    "offer": "A salvage crew works for wages, which most men carry about with them. I'd like to know what that pay looks like now, because none of Brask's men has gone down for wages since spring.\n\nSomething else is paying them.\n\nWhen you fight the crew on the hilltop, search their pockets for coin. Bring me six pieces of whatever they carry, and I'll tell you if I know the face on it.",
+    "summary": "Bring Captain Moor 6 old coins from Brask's crew on Crownhill's top.",
+    "waiting": "Any coin yet? Even a bent one would tell me something.",
+    "done": "These were struck long before the colony landed. There's a crowned head on every one of them, and it isn't any king I know of. So they're being paid out of the hill itself. I'd rather they were thieves."
+  },
+  "turnIn": "mcmoor01",
+  "hub": "2gr1aqiw",
+  "after": ["mcmoor02"],
+  "objectives": [
+    {
+      "id": "coins",
+      "bring": "southern/mccoin01",
+      "count": 6,
+      "drops": [
+        {
+          "creature": "mccrew01",
+          "area": "qe41s31g",
+          "chance": 0.6
+        },
+        {
+          "creature": "mccrew01",
+          "area": "j9sqfrw8",
+          "chance": 0.6
+        }
+      ],
+      "mapAreas": ["qe41s31g", "j9sqfrw8"]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T03:43:56Z"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "8xfrpke1",
+  "creature": "tbspid01",
+  "at": [15637.7, null, 26622.0],
+  "yaw": 182.0,
+  "levels": [14, 15],
+  "respawn": 300.0,
+  "spawnArea": "ul13oeb4",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T03:59:40Z"
+  }
+}

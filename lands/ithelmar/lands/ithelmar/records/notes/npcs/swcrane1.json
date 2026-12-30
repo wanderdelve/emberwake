@@ -1,8 +1,12 @@
 {
   "name": "Abel Crane",
   "hub": "0t6osdv5",
-  "traits": ["stubborn", "proud"],
+  "traits": ["stubborn", "proud", "quick-tempered"],
   "voice": "Talks about his grandfather's hedges.",
   "notes": "A farmer whose strip has two deeds.",
-  "zone": "s6b02igy"
+  "zone": "s6b02igy",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T23:58:58Z"
+  }
 }

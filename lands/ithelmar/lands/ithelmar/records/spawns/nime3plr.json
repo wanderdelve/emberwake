@@ -1,0 +1,13 @@
+{
+  "id": "nime3plr",
+  "creature": "tbspid01",
+  "at": [13290.4, null, 24598.0],
+  "yaw": 225.0,
+  "levels": [14, 15],
+  "respawn": 300.0,
+  "spawnArea": "nt244wrm",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T04:00:51Z"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "bmgwr001",
+  "name": "Brook-wader's Cuffs",
+  "quality": "uncommon",
+  "itemLevel": 80,
+  "slot": "wrists",
+  "armorType": "cloth",
+  "requiredLevel": 15,
+  "icon": "bracer",
+  "stats": {
+    "primary": 1.0,
+    "stamina": 1.0
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T02:32:20Z"
+  }
+}

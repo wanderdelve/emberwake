@@ -1,0 +1,31 @@
+{
+  "id": "t6f5mjx0",
+  "name": "Untaxed goods",
+  "level": 14,
+  "zone": "s6b02igy",
+  "giver": "sworr001",
+  "text": {
+    "offer": "Bet Ainsley counted the river goods sold on our market this month, and a third of them carry no toll mark from the bridge. Either the toll-keeper at Tollbridge is careless, or someone is running goods past him on the river. I'm afraid the Council will blame this office either way.\n\nHe ought to see the tally.\n\nTake it to Dunstan Pratt at his toll booth. Follow the river road east past Crown Ford to the bridge at Tollbridge.",
+    "summary": "Take Warden Orr's tally of untaxed goods east along the river road to Dunstan Pratt at Tollbridge's toll booth.",
+    "waiting": "The river road runs east from the square. Pratt keeps the booth at the bridge.",
+    "done": "Goods without my mark? Then they never crossed my bridge, and by the Council's schedule that makes them the warden's problem. It will be the smugglers, no doubt. They run past at night in the reeds while honest people sleep."
+  },
+  "turnIn": "tbpratt1",
+  "hub": "0t6osdv5",
+  "given": [
+    {
+      "item": "southern/tbtaly01"
+    }
+  ],
+  "objectives": [
+    {
+      "id": "tally",
+      "bring": "southern/tbtaly01",
+      "count": 1
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T01:57:13Z"
+  }
+}

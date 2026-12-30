@@ -1,0 +1,19 @@
+{
+  "id": "mcglg003",
+  "name": "Old Park Legguards",
+  "quality": "uncommon",
+  "itemLevel": 100,
+  "slot": "legs",
+  "armorType": "chain",
+  "requiredLevel": 19,
+  "icon": "leg-armor",
+  "stats": {
+    "critRating": 1.0,
+    "primary": 2.0,
+    "stamina": 2.0
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T03:42:12Z"
+  }
+}

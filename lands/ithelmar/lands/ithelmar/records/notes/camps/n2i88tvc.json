@@ -3,5 +3,10 @@
   "zone": "s6b02igy",
   "levels": "10",
   "why": "Gulls nesting on the bluff south of the river mouth.",
-  "quests": ["swgull01"]
+  "quests": ["swgull01"],
+  "scene": "The gulls' ledges on the bluff, crusted with old nests and broken eggshell.",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T04:02:30Z"
+  }
 }

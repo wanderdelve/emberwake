@@ -1,0 +1,11 @@
+{
+  "id": "rcbvnwhh",
+  "profession": "herbalism",
+  "at": [13129.2, 26269.4],
+  "nodes": ["comfrey"],
+  "filled": true,
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T04:23:56Z"
+  }
+}

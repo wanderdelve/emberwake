@@ -1,0 +1,16 @@
+{
+  "name": "Rooting at the falls",
+  "zone": "s6b02igy",
+  "handIn": "Garth Tolley",
+  "level": "15",
+  "giver": "Garth Tolley",
+  "areas": ["Wenn Falls", "The Reeds"],
+  "objectives": "Kill 8 boars rooting along the river by the falls and the reeds.",
+  "why": "They tear up the river bank where the barges tie up.",
+  "summary": "Kill 8 boars rooting along the river by the falls and the reeds.",
+  "after": [],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T22:32:58Z"
+  }
+}

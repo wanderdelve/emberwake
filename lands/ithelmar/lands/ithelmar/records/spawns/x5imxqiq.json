@@ -1,0 +1,19 @@
+{
+  "id": "x5imxqiq",
+  "npc": "mcgrey01",
+  "at": [12780.0, null, 27512.0],
+  "yaw": 225.0,
+  "respawn": 300.0,
+  "name": "Sergeant Wyll Ashby",
+  "title": "Sergeant",
+  "levels": [19, 19],
+  "dialogue": "93im60uz",
+  "trains": {
+    "profession": "first-aid",
+    "upTo": "Journeyman"
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T04:26:11Z"
+  }
+}

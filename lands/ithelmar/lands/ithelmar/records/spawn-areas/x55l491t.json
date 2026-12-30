@@ -1,0 +1,13 @@
+{
+  "id": "x55l491t",
+  "area": "x55l491t",
+  "spawns": [
+    {
+      "creature": "swcrow01",
+      "density": 60.0,
+      "levels": [10, 11],
+      "respawn": 300.0
+    }
+  ],
+  "notes": "Crows, the Hanger south"
+}

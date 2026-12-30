@@ -1,0 +1,54 @@
+{
+  "id": "odva0e7z",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "Good iron bends before it breaks, and so do good people. I sell blades and mail, and I'll mend whatever you've worn through.",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "Teach me mining.",
+          "do": "train"
+        },
+        {
+          "text": "Show me what you've made.",
+          "do": "vendor"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line2": {
+      "text": "So Ambrose Kell yielded to you. I'd have said he was tin under the polish, and it seems I was right.",
+      "at": [300.0, 0.0],
+      "choices": [
+        {
+          "text": "Teach me mining.",
+          "do": "train"
+        },
+        {
+          "text": "Show me what you've made.",
+          "do": "vendor"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  },
+  "openings": [
+    {
+      "line": "line2",
+      "when": {
+        "finished": ["swkell02"]
+      }
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T04:26:04Z"
+  }
+}

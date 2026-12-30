@@ -1,0 +1,11 @@
+{
+  "name": "Ivo Sedge",
+  "zone": "csiyfu5v",
+  "traits": ["careful", "suspicious", "patient"],
+  "voice": "Quiet and slow, and asks where you came by things.",
+  "notes": "One of the watchers Wyeford's barge-masters pay to keep an eye on the weir fort, posted where the Wyeford road comes over the fords. Takes the boatmaster's map from The weir fort. Placed early for that breadcrumb: the Riverlands' builder may move or replace him.",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T01:50:41Z"
+  }
+}

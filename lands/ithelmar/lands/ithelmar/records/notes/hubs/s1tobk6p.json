@@ -2,5 +2,14 @@
   "name": "Brennock mill",
   "zone": "s6b02igy",
   "site": "A green beside the brook where it drops off the south rise, with a mill pond above the drop.",
-  "situation": "The brook's fall, the only head of water for a mill in the flat south, and the crossroads of the Wyeford road and the lane to Sowerby."
+  "situation": "The brook's fall, the only head of water for a mill in the flat south, and the crossroads of the Wyeford road and the lane to Sowerby.",
+  "what": "An outpost at the head of the mill brook, where the brook lane from Sowerby meets the Wyeford road: Miller Tamsin Brennock's watermill on its pond, a trodden green in front of it where Hollis Fenwright preaches to a crowd of farmhands, the bakers' carts, Sister Ysolde's tent, the stone records hall the Council's auditors have taken, and the Burrages' camp by the brook.",
+  "mood": "Crowded and uneasy. The green is never empty, the wheel never quite keeps up, and the miller wants everyone gone. The crowd sings in the evenings, the auditors work with the shutters closed, and the halflings by the brook jump at every noise.",
+  "people": ["Miller Tamsin Brennock, at her mill door on the green", "Hollis Fenwright, the Sleeper preacher, on his cart at the green's west end, with his crowd", "Auditor Piers Calloway, inside the records hall at his desk", "Sister Ysolde, a Wakers' sister from the Abbey, at her tent on the green, who teaches herbalism", "Ada Furlong, at the bakers' carts on the green, who sells food and drink, and lets you rest round the green", "Hob and Tilly Burrage, halflings burned out of their homestead, at their camp by the brook west of the mill", "Cade Lusk, Fenwright's angriest follower, with a torch behind the records hall"],
+  "scene": "The brook lane comes in from the west along the foot of the brook's bank and bends south-east at the green to become the Wyeford road. North of the bend, the mill stands on the bank at the pond's outflow, facing south over the green, with its great wheel on the race beside its east wall and a sluice gate where the pond spills into the race. A log pile, plank stacks and a woodpile fill its yard to the west, with old millstones and flour sacks at its door, and its strongbox is inside. The green is trodden earth and grass between the mill and the road. Fenwright's cart stands at its west end, with his crowd round it facing him, and Sister Ysolde's tent pitched behind them with her herbs drying. At the green's east end, Ada Furlong's two bakers' carts stand with their bread. South-east of the bend, the stone records hall faces the Wyeford road, with the auditors' notice board at its door. West of the mill along the brook's bank, the Burrages' handcart, campfire and cots make their camp. The graveyard lies south-west, off the lane. No palisade or forge: Brennock is a mill and a green, not a fort, and nobody here mends gear.",
+  "breadcrumbs": ["Word for Wren: up the cliff to the Cascade wood's rangers, with a letter for Wren Burrage", "The dreamers: Fenwright's word points toward the Underfall"],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T02:18:13Z"
+  }
 }

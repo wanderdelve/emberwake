@@ -5,8 +5,12 @@
   "why": "With the scarecrows gone, the crows have the wheat.",
   "level": "11",
   "areas": ["Hollins fields"],
-  "giver": "Steward Harl Bede",
-  "handIn": "Steward Harl Bede",
+  "giver": "Goody Marl",
+  "handIn": "Goody Marl",
   "after": [],
-  "zone": "s6b02igy"
+  "zone": "s6b02igy",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T22:32:34Z"
+  }
 }

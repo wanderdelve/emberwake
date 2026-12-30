@@ -1,0 +1,18 @@
+{
+  "id": "mcgwp004",
+  "name": "Crownhill Ash Staff",
+  "quality": "uncommon",
+  "itemLevel": 90,
+  "slot": "twoHand",
+  "requiredLevel": 17,
+  "weaponType": "staff",
+  "icon": "wizard-staff",
+  "stats": {
+    "primary": 2.0,
+    "stamina": 2.0
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T03:42:06Z"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "swgoh001",
+  "name": "Hedge-warden's Shield",
+  "quality": "uncommon",
+  "itemLevel": 70,
+  "slot": "offHand",
+  "requiredLevel": 13,
+  "icon": "templar-shield",
+  "weaponType": "shield",
+  "stats": {
+    "primary": 1.0,
+    "stamina": 1.0
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:10:17Z"
+  }
+}

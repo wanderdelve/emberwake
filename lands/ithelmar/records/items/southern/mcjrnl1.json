@@ -1,0 +1,15 @@
+{
+  "id": "mcjrnl1",
+  "name": "The Builders' Journal",
+  "quality": "common",
+  "itemLevel": 90,
+  "description": "A scorched journal of the house's building, forty years old, in the old lord's hand. The last pages tell of a vault.",
+  "stack": 1,
+  "kind": "quest",
+  "icon": "open-book",
+  "iconColors": ["#5a3a28", "#c8b890"],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T03:42:01Z"
+  }
+}

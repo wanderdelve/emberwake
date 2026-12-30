@@ -1,0 +1,47 @@
+{
+  "id": "xmn66hja",
+  "name": "Wolves on the heath",
+  "level": 17,
+  "zone": "s6b02igy",
+  "giver": "x5imxqiq",
+  "text": {
+    "offer": "Our scouts cross East Heath to reach the river road without being seen. The wolves have learned when they cross, and they wait for them now. I lost a good scout's coat to them last week, though not the scout.\n\nThe boars are another matter.\n\nThey root through our stores every night, right under the sentries' noses. Kill ten wolves out on the heath east of camp, and six of the boars in the woods to the west.",
+    "summary": "Kill 10 wolves on East Heath and 6 boars in the woods west of Moor's camp, for Sergeant Ashby.",
+    "waiting": "Still at it? Mind the heath after dark.",
+    "done": "Ten wolves and six boars? Dena will want the boars, I expect. The wolves will be back once the snow comes, but the scouts can cross for now. I'm grateful to you."
+  },
+  "turnIn": "x5imxqiq",
+  "hub": "2gr1aqiw",
+  "rewards": {
+    "choice": [
+      {
+        "item": "southern/mcgwr001"
+      },
+      {
+        "item": "southern/mcgwr002"
+      },
+      {
+        "item": "southern/mcgwr003"
+      }
+    ]
+  },
+  "objectives": [
+    {
+      "id": "wolves",
+      "kill": "stock-gameplay:timber-wolf",
+      "count": 10,
+      "mapAreas": ["mxy6jgxj", "ily020b8", "p07e4fm5"]
+    },
+    {
+      "id": "boars",
+      "kill": "stock-gameplay:black-boar",
+      "count": 6,
+      "area": "tir1o51i",
+      "mapAreas": ["tir1o51i"]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T03:43:59Z"
+  }
+}

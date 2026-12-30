@@ -1,0 +1,18 @@
+{
+  "id": "tbgoh002",
+  "name": "River-glass Orb",
+  "quality": "uncommon",
+  "itemLevel": 80,
+  "slot": "offHand",
+  "requiredLevel": 15,
+  "weaponType": "orb",
+  "icon": "crystal-ball",
+  "stats": {
+    "primary": 1.0,
+    "stamina": 1.0
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T01:46:04Z"
+  }
+}

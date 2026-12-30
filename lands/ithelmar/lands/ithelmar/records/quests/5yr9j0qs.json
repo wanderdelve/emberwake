@@ -1,0 +1,40 @@
+{
+  "id": "5yr9j0qs",
+  "name": "Adders in the fields",
+  "level": 13,
+  "zone": "s6b02igy",
+  "giver": "swlowe01",
+  "text": {
+    "offer": "My children glean the stubble after the reapers. That's one sack of grain or two in a good year, and we need every one. But the adders have come down off Brennock Heath into the stubble, where little Wat was nearly bitten yesterday.\n\nI won't send them out again.\n\nThe heath starts south of our fields past the last hedge. Kill eight adders there and along its edge.",
+    "summary": "Kill 8 heath adders in the stubble and on the edge of Brennock Heath, south of the farms, for Jenet Lowe.",
+    "waiting": "One, two... how many have you killed so far? I'm counting.",
+    "done": "Eight adders! That's eight fewer in the stubble, and one sack of grain we won't lose. The children can glean again tomorrow. There will be more snakes when the heath warms, but I'll keep counting."
+  },
+  "turnIn": "swlowe01",
+  "rewards": {
+    "choice": [
+      {
+        "item": "southern/swgoh001"
+      },
+      {
+        "item": "southern/swgoh002"
+      },
+      {
+        "item": "southern/swgwp004"
+      }
+    ]
+  },
+  "hub": "0t6osdv5",
+  "objectives": [
+    {
+      "id": "adders",
+      "kill": "swadder1",
+      "count": 8,
+      "mapAreas": ["9x394541", "f2vuutlw", "z9n0sjt4"]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:15:47Z"
+  }
+}

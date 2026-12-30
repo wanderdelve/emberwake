@@ -3,5 +3,10 @@
   "zone": "s6b02igy",
   "levels": "18-19",
   "why": "Crown-touched badgers on the high ground near Brennock mill.",
-  "quests": []
+  "quests": ["xxeu15g3"],
+  "scene": "A badgers' sett dug far too deep, its spoil heaps full of old stone and scraps.",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T04:03:54Z"
+  }
 }

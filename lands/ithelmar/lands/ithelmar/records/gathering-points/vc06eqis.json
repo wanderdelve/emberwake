@@ -1,0 +1,11 @@
+{
+  "id": "vc06eqis",
+  "profession": "herbalism",
+  "at": [11419.2, 28946.6],
+  "nodes": ["yarrow"],
+  "filled": true,
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T04:23:56Z"
+  }
+}

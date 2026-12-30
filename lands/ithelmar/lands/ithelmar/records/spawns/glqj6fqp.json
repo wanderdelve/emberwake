@@ -1,0 +1,13 @@
+{
+  "id": "glqj6fqp",
+  "creature": "tbspid01",
+  "at": [13247.9, null, 24587.4],
+  "yaw": 298.0,
+  "levels": [14, 15],
+  "respawn": 300.0,
+  "spawnArea": "nt244wrm",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T04:00:51Z"
+  }
+}

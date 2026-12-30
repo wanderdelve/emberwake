@@ -1,0 +1,56 @@
+{
+  "id": "s6g1f47z",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "Good day to you. Forgive me for not rising, but these steps have been my office for a year now.",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "Who are you?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line2": {
+      "text": "I'm Lowen Ashdown, once steward to the Tennely house. I kept its books for thirty years, until they decided they'd rather not hear what I knew.",
+      "at": [300.0, 0.0],
+      "choices": [
+        {
+          "text": "I see.",
+          "next": "hello"
+        }
+      ]
+    },
+    "line3": {
+      "text": "So you heard it from Nan as well. The undercroft is still there, and nobody at the house will go down to it.",
+      "at": [600.0, 0.0],
+      "choices": [
+        {
+          "text": "Who are you?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  },
+  "openings": [
+    {
+      "line": "line3",
+      "when": {
+        "finished": ["swashdn2"]
+      }
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:22:35Z"
+  }
+}

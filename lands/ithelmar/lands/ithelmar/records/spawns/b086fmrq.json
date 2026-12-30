@@ -1,0 +1,13 @@
+{
+  "id": "b086fmrq",
+  "creature": "shstag01",
+  "at": [15595.2, null, 23048.0],
+  "yaw": 3.0,
+  "levels": [13, 15],
+  "respawn": 300.0,
+  "spawnArea": "i3royppl",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T04:13:21Z"
+  }
+}

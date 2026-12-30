@@ -1,0 +1,15 @@
+{
+  "id": "m5xkg8hc",
+  "npc": "cwsawyr1",
+  "at": [16175.0, null, 25930.0],
+  "yaw": 270.0,
+  "respawn": 300.0,
+  "name": "Jonas Thale",
+  "title": "Sawyer-master",
+  "levels": [18, 18],
+  "dialogue": "3xwx3ikh",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T02:01:14Z"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "tbmusl01",
+  "name": "River Mussel",
+  "quality": "common",
+  "itemLevel": 75,
+  "slot": "chest",
+  "armorType": "leather",
+  "kind": "quest",
+  "description": "A fat blue-black mussel off the bridge piers, still shut tight.",
+  "icon": "stone-sphere",
+  "iconColors": ["#2a2e3a", "#6a7a8a"],
+  "stack": 20,
+  "stats": {
+    "primary": 1.0,
+    "stamina": 1.0
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T01:45:53Z"
+  }
+}

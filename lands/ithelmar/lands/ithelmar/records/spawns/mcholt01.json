@@ -1,0 +1,24 @@
+{
+  "id": "mcholt01",
+  "npc": "mcgrey01",
+  "at": [12846.0, null, 27574.0],
+  "yaw": 290.0,
+  "respawn": 300.0,
+  "name": "Dena Holt",
+  "title": "Cook",
+  "levels": [18, 18],
+  "innkeeper": true,
+  "restArea": "snuztm5n",
+  "vendor": {
+    "sells": ["stock-gameplay:oat-cake", "stock-gameplay:smoked-sausage", "stock-gameplay:roast-fowl", "stock-gameplay:spiced-venison", "stock-gameplay:hearty-meat-pie", "stock-gameplay:well-water", "stock-gameplay:honeyed-milk", "stock-gameplay:mountain-cider", "stock-gameplay:berry-cordial"]
+  },
+  "trains": {
+    "profession": "skinning",
+    "upTo": "Journeyman"
+  },
+  "dialogue": "buhdg3gu",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T03:48:07Z"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "tbgwp005",
+  "name": "Pier-iron Sword",
+  "quality": "uncommon",
+  "itemLevel": 85,
+  "slot": "oneHand",
+  "requiredLevel": 16,
+  "weaponType": "sword",
+  "icon": "broadsword",
+  "stats": {
+    "primary": 1.0
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T01:46:10Z"
+  }
+}

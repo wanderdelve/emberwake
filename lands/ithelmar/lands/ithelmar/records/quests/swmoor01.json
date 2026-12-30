@@ -1,0 +1,35 @@
+{
+  "id": "swmoor01",
+  "name": "Grey coats in the woods",
+  "level": 15,
+  "zone": "s6b02igy",
+  "giver": "sworr001",
+  "text": {
+    "offer": "Ned says the carters weren't the only ones on that hill. There are men in grey coats living in the woods on Crownhill's east side, though the Council calls them bandits. I've never had a complaint about them from a farm.\n\nTheir captain is a man called Moor.\n\nIf anyone knows what became of Brask's crew, it will be him. Take him this note so he knows the office sent you. Follow the river road east to Crown Ford, then climb the trail up the hill's north side to his camp.",
+    "summary": "Take Warden Orr's note east to Captain Moor at his camp in the woods on Crownhill.",
+    "waiting": "Crown Ford is east along the river road. The trail to Moor's camp climbs from there.",
+    "done": "The warden sent you? Then the Council has one honest clerk after all. I'm glad of her note, and gladder of you. Brask's crew are still up on that hill, I'm afraid, but they haven't come down in a long while."
+  },
+  "turnIn": "mcmoor01",
+  "hub": "0t6osdv5",
+  "after": ["swsalvag"],
+  "rewards": {
+    "xpScale": 0.5
+  },
+  "given": [
+    {
+      "item": "southern/mcornt1"
+    }
+  ],
+  "objectives": [
+    {
+      "id": "note",
+      "bring": "southern/mcornt1",
+      "count": 1
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T03:42:46Z"
+  }
+}

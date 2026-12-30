@@ -1,0 +1,19 @@
+{
+  "id": "mcgwp007",
+  "name": "Lookout's Long Gun",
+  "quality": "uncommon",
+  "itemLevel": 95,
+  "slot": "twoHand",
+  "requiredLevel": 18,
+  "weaponType": "gun",
+  "icon": "musket",
+  "stats": {
+    "hasteRating": 1.0,
+    "primary": 2.0,
+    "stamina": 2.0
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T03:42:10Z"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "at": [7906.81, 14.0, 27435.41],
+  "turn": [-45.0, -90, 0],
+  "outline": [
+    [0, 0],
+    [0.6, 0],
+    [0.6, 4.5],
+    [0, 4.5]
+  ],
+  "thickness": 0.6,
+  "surface": "woodgrain",
+  "id": "vp906m0s",
+  "template": "stock-objects:bstru096",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T23:10:18Z"
+  }
+}

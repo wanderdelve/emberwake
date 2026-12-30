@@ -1,0 +1,93 @@
+{
+  "id": "swgull01",
+  "name": "Gull eggs",
+  "level": 10,
+  "zone": "s6b02igy",
+  "giver": "swbaker1",
+  "text": {
+    "offer": "Hmm... the fair wants cakes, but my hens have gone off laying in the heat. I can't bake a fair's worth of cakes on four eggs!\n\nThe gulls nest up on the bluff west of here where the river finally runs out into the sea. Their eggs are bigger than a hen's and just as good in a batter.\n\nWould you follow the coast road south-west and climb up onto Gull Bluff? Six eggs would see me through.",
+    "summary": "Collect 6 gull eggs from the nests on Gull Bluff, west of Sowerby, for Wynn Fallow at his bakehouse.",
+    "waiting": "Mind the gulls up there. They don't like company at all.",
+    "done": "Six, and not one cracked! These will make a fine batter. Here, take a cake from the first batch while it's still warm. I'll want more eggs next year, if the hens don't mend their ways."
+  },
+  "turnIn": "swbaker1",
+  "objectPools": [
+    {
+      "id": "nests",
+      "type": "stock-objects:3so6iuq9",
+      "show": 6,
+      "spots": [
+        {
+          "at": [5917, 28739],
+          "yaw": 0.0,
+          "scale": 1.0
+        },
+        {
+          "at": [5242, 28066],
+          "yaw": 2.1,
+          "scale": 1.0
+        },
+        {
+          "at": [5827, 28574],
+          "yaw": 4.2,
+          "scale": 1.0
+        },
+        {
+          "at": [5702, 28240],
+          "yaw": 0.02,
+          "scale": 1.0
+        },
+        {
+          "at": [5654, 28473],
+          "yaw": 2.12,
+          "scale": 1.0
+        },
+        {
+          "at": [5636, 28124],
+          "yaw": 4.22,
+          "scale": 1.0
+        },
+        {
+          "at": [5523, 28307],
+          "yaw": 0.04,
+          "scale": 1.0
+        },
+        {
+          "at": [5742, 28776],
+          "yaw": 2.14,
+          "scale": 1.0
+        },
+        {
+          "at": [5912, 28424],
+          "yaw": 4.24,
+          "scale": 1.0
+        },
+        {
+          "at": [5534, 28209],
+          "yaw": 0.06,
+          "scale": 1.0
+        }
+      ]
+    }
+  ],
+  "hub": "0t6osdv5",
+  "objectives": [
+    {
+      "id": "eggs",
+      "bring": "southern/swegg001",
+      "count": 6,
+      "drops": [
+        {
+          "pool": "nests",
+          "chance": 1,
+          "time": 2
+        }
+      ],
+      "mapAreas": ["pool:nests"]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:15:24Z"
+  }
+}

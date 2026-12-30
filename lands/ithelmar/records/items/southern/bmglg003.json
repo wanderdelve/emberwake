@@ -1,0 +1,18 @@
+{
+  "id": "bmglg003",
+  "name": "Wheelwright's Legguards",
+  "quality": "uncommon",
+  "itemLevel": 85,
+  "slot": "legs",
+  "armorType": "chain",
+  "requiredLevel": 16,
+  "icon": "leg-armor",
+  "stats": {
+    "primary": 2.0,
+    "stamina": 2.0
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T02:33:00Z"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Wolves on the heath",
+  "zone": "s6b02igy",
+  "handIn": "Sergeant Wyll Ashby",
+  "level": "17",
+  "giver": "Sergeant Wyll Ashby",
+  "areas": ["East Heath", "Moor's camp"],
+  "objectives": "Kill 10 wolves on East Heath and 6 boars round Moor's camp.",
+  "why": "The Greycoats' scouts cross the heath, and the wolves have learned it. The boars dig up the camp's stores.",
+  "summary": "Kill 10 wolves on East Heath and 6 boars round Moor's camp.",
+  "after": [],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T22:34:54Z"
+  }
+}

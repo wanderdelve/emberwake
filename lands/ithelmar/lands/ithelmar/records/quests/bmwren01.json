@@ -1,0 +1,32 @@
+{
+  "id": "bmwren01",
+  "name": "Word for Wren",
+  "level": 16,
+  "zone": "s6b02igy",
+  "giver": "bmtilly1",
+  "text": {
+    "offer": "Our eldest, Wren, is on her wandertrail, and she doesn't know the house is gone. She wrote that she'd climb to the top pool of the cascade before she came home.\n\nShe'll come home to nothing.\n\nTake this letter to the rangers in the Cascade wood. Follow the brook lane to the river and the river road east past Crown Ford to Tollbridge, then climb the cliff at the end of the falls path.",
+    "summary": "Take Tilly Burrage's letter for Wren to Ione Hart, the rangers' captain at the top of the cliff climb above Tollbridge.",
+    "waiting": "Will the rangers find her? She's small for her age.",
+    "done": "A letter for Wren Burrage? A halfling girl came through asking the way to the top pool, and I'd guess that's her. I'll put it in her hands myself if I have to climb after her. She isn't lost yet."
+  },
+  "turnIn": "cwionehr",
+  "after": ["bmpres01"],
+  "given": [
+    {
+      "item": "southern/bmlett01"
+    }
+  ],
+  "objectives": [
+    {
+      "id": "letter",
+      "bring": "southern/bmlett01",
+      "count": 1
+    }
+  ],
+  "hub": "s1tobk6p",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T02:49:37Z"
+  }
+}

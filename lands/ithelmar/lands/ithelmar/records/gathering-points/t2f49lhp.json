@@ -1,0 +1,11 @@
+{
+  "id": "t2f49lhp",
+  "profession": "herbalism",
+  "at": [10336.7, 28872.8],
+  "nodes": ["yarrow", "blackthorn", "ironwort"],
+  "filled": true,
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T04:23:56Z"
+  }
+}

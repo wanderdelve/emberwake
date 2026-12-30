@@ -1,0 +1,41 @@
+{
+  "id": "tbledgr1",
+  "name": "Pratt's other ledger",
+  "level": 14,
+  "zone": "s6b02igy",
+  "giver": "tbedda01",
+  "text": {
+    "offer": "If Pratt doubles the toll, he has to keep the difference somewhere. A man that fussy writes everything down, though he'd never put it in the book the Council reads. There's a second ledger in that toll-house, and I'd bet my boat on it.\n\nI'll keep him talking at the booth.\n\nSlip into the toll-house at the bridgehead while I complain to him about the weather. Find his other ledger and copy what's in it.",
+    "summary": "Copy Dunstan Pratt's second ledger in the toll-house at the bridgehead while Edda Rook keeps him talking.",
+    "waiting": "Be quick about it. I'm running out of weather to complain about.",
+    "done": "Every cart is entered twice with his initials over the difference! He's a careful thief, I'll give him that. Hold on to your copy because Pratt won't like what we do with it."
+  },
+  "turnIn": "tbedda01",
+  "after": ["tbtoll01"],
+  "hub": "r7k3g73t",
+  "objectives": [
+    {
+      "id": "ledger",
+      "use": "objvsjxo",
+      "time": 4,
+      "text": "Pratt's second ledger in the toll-house",
+      "doneText": "The second ledger lies on the strongbox, in a tidier hand than the first. Every cart is entered twice, at the posted toll and at double, and the difference sits in a column headed D.P. You copy out the pages.",
+      "mapAreas": [
+        [
+          [14278, 25750],
+          [14274, 25758],
+          [14266, 25762],
+          [14258, 25758],
+          [14254, 25750],
+          [14258, 25742],
+          [14266, 25738],
+          [14274, 25742]
+        ]
+      ]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T01:56:06Z"
+  }
+}

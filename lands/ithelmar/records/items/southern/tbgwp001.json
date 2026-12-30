@@ -1,0 +1,18 @@
+{
+  "id": "tbgwp001",
+  "name": "Varley's Boat-hook",
+  "quality": "uncommon",
+  "itemLevel": 85,
+  "slot": "twoHand",
+  "requiredLevel": 16,
+  "weaponType": "polearm",
+  "icon": "halberd",
+  "stats": {
+    "primary": 2.0,
+    "stamina": 2.0
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T01:46:05Z"
+  }
+}

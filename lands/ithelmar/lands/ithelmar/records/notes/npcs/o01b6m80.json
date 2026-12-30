@@ -1,0 +1,12 @@
+{
+  "name": "Garth Tolley",
+  "zone": "s6b02igy",
+  "hub": "r7k3g73t",
+  "traits": ["dutiful", "dry", "tired", "watchful"],
+  "voice": "Plain and level, a watchman's report.",
+  "notes": "Tollbridge's watchman, who keeps the bridge road and the falls path.",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T01:38:01Z"
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "id": "fh1ziyb4",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "Keep to the road after dark, and shut the gate behind you. The spiders come down the cliff whenever they like, and I can't watch both sides at once.",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "Where does the falls path go?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line2": {
+      "text": "It runs east past Wenn Falls to the foot of the cliff, then straight up to the Cascade wood. The loggers use it, and so do the spiders.",
+      "at": [300.0, 0.0],
+      "choices": [
+        {
+          "text": "Thanks.",
+          "next": "hello"
+        }
+      ]
+    },
+    "line3": {
+      "text": "Those crates had a sluice gate burned into every lid. I've written to Sowerby about it, but I don't expect an answer before spring.",
+      "at": [600.0, 0.0],
+      "choices": [
+        {
+          "text": "Where does the falls path go?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line4": {
+      "text": "The falls path has been quiet for three nights now. I've had a proper sleep, and I'd forgotten how much I liked it.",
+      "at": [900.0, 0.0],
+      "choices": [
+        {
+          "text": "Where does the falls path go?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line5": {
+      "text": "The road has kept its surface all week, and Wat hasn't mended a single axle. He says he misses the work, but I don't believe him.",
+      "at": [1200.0, 0.0],
+      "choices": [
+        {
+          "text": "Where does the falls path go?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  },
+  "openings": [
+    {
+      "line": "line3",
+      "when": {
+        "finished": ["tbcrate1"]
+      }
+    },
+    {
+      "line": "line4",
+      "when": {
+        "finished": ["96f1j1ks"]
+      }
+    },
+    {
+      "line": "line5",
+      "when": {
+        "finished": ["1n3hgaxi"]
+      }
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T02:00:49Z"
+  }
+}

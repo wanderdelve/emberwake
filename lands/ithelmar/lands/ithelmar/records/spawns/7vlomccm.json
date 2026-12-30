@@ -1,0 +1,13 @@
+{
+  "id": "7vlomccm",
+  "creature": "tbspid01",
+  "at": [13908.9, null, 24014.2],
+  "yaw": 107.0,
+  "levels": [14, 15],
+  "respawn": 300.0,
+  "spawnArea": "coa1u8ov",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T04:01:30Z"
+  }
+}

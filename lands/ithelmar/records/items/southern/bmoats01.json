@@ -1,0 +1,15 @@
+{
+  "id": "bmoats01",
+  "name": "Pouch of Oats",
+  "quality": "common",
+  "itemLevel": 90,
+  "kind": "quest",
+  "icon": "knapsack",
+  "iconColors": ["#c8a860", "#6a5030"],
+  "description": "A pouch of oats that the Burrages' goats come running for.",
+  "stack": 1,
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T02:32:54Z"
+  }
+}

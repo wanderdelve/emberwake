@@ -1,0 +1,18 @@
+{
+  "id": "bmgwp004",
+  "name": "Millwright's Maul",
+  "quality": "uncommon",
+  "itemLevel": 90,
+  "slot": "twoHand",
+  "weaponType": "maul",
+  "requiredLevel": 17,
+  "icon": "thor-hammer",
+  "stats": {
+    "primary": 2.0,
+    "stamina": 2.0
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T02:33:05Z"
+  }
+}

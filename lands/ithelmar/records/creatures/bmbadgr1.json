@@ -1,0 +1,28 @@
+{
+  "creatureType": "beast",
+  "look": {
+    "body": "rat",
+    "coloration": "grey",
+    "scale": 1.8
+  },
+  "reaction": "hostile",
+  "name": "Crown-touched Badger",
+  "id": "bmbadgr1",
+  "family": "crown-touched",
+  "levels": [14, 19],
+  "attack": {
+    "speed": 1.8
+  },
+  "abilities": ["stock-gameplay:beast/bite", "stock-gameplay:beast/rend"],
+  "tags": ["melee"],
+  "health": 1.05,
+  "damage": 1.1,
+  "armor": 1.1,
+  "variants": 3,
+  "skinnable": true,
+  "notes": "Lives in: the woods and banks round Crownhill and as far as Brennock mill. A badger the pull under Crownhill has changed: too big, too bold, out by day, and grey all over. A stand-in look, on a rat's body, till there's a badger's. Moor's camp can use it too.",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T04:12:56Z"
+  }
+}

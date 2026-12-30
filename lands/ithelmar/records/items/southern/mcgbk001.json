@@ -1,0 +1,18 @@
+{
+  "id": "mcgbk001",
+  "name": "Greycoat Cloak",
+  "quality": "uncommon",
+  "itemLevel": 105,
+  "slot": "back",
+  "requiredLevel": 20,
+  "icon": "cape",
+  "stats": {
+    "hasteRating": 1.0,
+    "primary": 1.0,
+    "stamina": 1.0
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T03:42:13Z"
+  }
+}

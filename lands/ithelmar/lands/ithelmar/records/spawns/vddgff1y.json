@@ -1,0 +1,13 @@
+{
+  "id": "vddgff1y",
+  "creature": "tbspid01",
+  "at": [13975.0, null, 25051.3],
+  "yaw": 19.0,
+  "levels": [14, 15],
+  "respawn": 300.0,
+  "spawnArea": "fgz5umn2",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T04:00:07Z"
+  }
+}

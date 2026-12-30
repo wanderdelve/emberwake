@@ -1,0 +1,19 @@
+{
+  "id": "mcgoh002",
+  "name": "Crown-glass Orb",
+  "quality": "uncommon",
+  "itemLevel": 105,
+  "slot": "offHand",
+  "requiredLevel": 20,
+  "weaponType": "orb",
+  "icon": "crystal-ball",
+  "stats": {
+    "hasteRating": 1.0,
+    "primary": 1.0,
+    "stamina": 1.0
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T03:42:15Z"
+  }
+}

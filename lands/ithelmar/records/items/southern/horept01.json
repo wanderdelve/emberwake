@@ -1,0 +1,15 @@
+{
+  "id": "horept01",
+  "name": "Bede's Report",
+  "quality": "common",
+  "itemLevel": 60,
+  "iconColors": ["#e0d8c0", "#8a7a5a"],
+  "description": "Steward Bede's account of the straw men, sealed for the land office.",
+  "kind": "quest",
+  "stack": 20,
+  "icon": "tied-scroll",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:45:30Z"
+  }
+}

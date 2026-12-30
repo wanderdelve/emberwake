@@ -1,0 +1,13 @@
+{
+  "id": "1fmmrdjq",
+  "area": "1fmmrdjq",
+  "spawns": [
+    {
+      "creature": "stock-gameplay:timber-wolf",
+      "density": 50.0,
+      "levels": [10, 11],
+      "respawn": 300.0
+    }
+  ],
+  "notes": "Wolves, Sowerby Fields"
+}

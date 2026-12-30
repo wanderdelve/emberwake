@@ -1,0 +1,18 @@
+{
+  "id": "mcgwr001",
+  "name": "Heath-scout's Cuffs",
+  "quality": "uncommon",
+  "itemLevel": 90,
+  "slot": "wrists",
+  "requiredLevel": 17,
+  "icon": "bracer",
+  "armorType": "cloth",
+  "stats": {
+    "primary": 1.0,
+    "stamina": 1.0
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T03:42:06Z"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "hochrm01",
+  "name": "Knotted Charm",
+  "quality": "common",
+  "itemLevel": 60,
+  "iconColors": ["#d4b26a", "#8a6a3a"],
+  "description": "A twist of straw knotted round a scrap of red thread. It is still faintly warm.",
+  "kind": "quest",
+  "stack": 20,
+  "icon": "charm",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:45:16Z"
+  }
+}

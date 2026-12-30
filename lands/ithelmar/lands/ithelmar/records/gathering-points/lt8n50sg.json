@@ -1,0 +1,11 @@
+{
+  "id": "lt8n50sg",
+  "profession": "mining",
+  "at": [12114.0, 26061.8],
+  "nodes": ["tin-vein"],
+  "filled": true,
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T04:23:59Z"
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "id": "mcwells1",
+  "name": "Under the fields",
+  "level": 18,
+  "zone": "s6b02igy",
+  "giver": "mcmoor01",
+  "text": {
+    "offer": "The farms round the hill say the ground grinds at night, under their beds as well as their barns. I'd put it down to nerves if the farmers didn't say it so plainly. Farmers don't make things up.\n\nI want to know how far it reaches.\n\nGo round the hill to listen at four wells. There's one at the ford farm on the north slope, and one at the hen farm to the west. The others are the old park well to the south-east and the Pells' well on the south slope.",
+    "summary": "Listen at 4 wells on the farms round Crownhill, then tell Captain Moor what you heard.",
+    "waiting": "How far does it go? Did they hear it at the ford farm?",
+    "done": "Loudest at the Pells', and faint at the ford? Then it runs south under the hill, which puts it right beneath the house. The Pells sleep in their barn now, and they can't afford to leave. That troubles me most of all."
+  },
+  "turnIn": "mcmoor01",
+  "hub": "2gr1aqiw",
+  "after": ["mcmoor02"],
+  "rewards": {
+    "choice": [
+      {
+        "item": "southern/mcgft001"
+      },
+      {
+        "item": "southern/mcgft002"
+      },
+      {
+        "item": "southern/mcgft003"
+      }
+    ]
+  },
+  "objectives": [
+    {
+      "id": "ford",
+      "use": "objrxtp2",
+      "time": 2,
+      "text": "The well at the ford farm",
+      "doneText": "You lean over the well at the ford farm and listen. Far below the water, something grinds faintly, like a millstone two fields away.",
+      "mapAreas": [
+        [
+          [11434, 27306],
+          [11432, 27312],
+          [11426, 27314],
+          [11420, 27312],
+          [11418, 27306],
+          [11420, 27300],
+          [11426, 27298],
+          [11432, 27300]
+        ]
+      ]
+    },
+    {
+      "id": "hens",
+      "use": "obj4k7sm",
+      "time": 2,
+      "text": "The well at the hen farm",
+      "doneText": "The hen farm's well is cold and quiet at first. Then a slow scraping comes up the shaft, as if stone were dragged over stone.",
+      "mapAreas": [
+        [
+          [10730, 28160],
+          [10728, 28166],
+          [10722, 28168],
+          [10716, 28166],
+          [10714, 28160],
+          [10716, 28154],
+          [10722, 28152],
+          [10728, 28154]
+        ]
+      ]
+    },
+    {
+      "id": "park",
+      "use": "obj5d1bu",
+      "time": 2,
+      "text": "The old park well",
+      "doneText": "The old park well is half full of leaves. Deep under them, the grinding comes and goes in long, patient strokes.",
+      "mapAreas": [
+        [
+          [11808, 28550],
+          [11806, 28556],
+          [11800, 28558],
+          [11794, 28556],
+          [11792, 28550],
+          [11794, 28544],
+          [11800, 28542],
+          [11806, 28544]
+        ]
+      ]
+    },
+    {
+      "id": "pells",
+      "use": "objf3dmp",
+      "time": 2,
+      "text": "The Pells' well",
+      "doneText": "At the Pells' well the grinding is loud enough to ripple the water. It stops for a moment, and then it starts again, closer.",
+      "mapAreas": [
+        [
+          [11338, 28600],
+          [11336, 28606],
+          [11330, 28608],
+          [11324, 28606],
+          [11322, 28600],
+          [11324, 28594],
+          [11330, 28592],
+          [11336, 28594]
+        ]
+      ]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T03:42:54Z"
+  }
+}

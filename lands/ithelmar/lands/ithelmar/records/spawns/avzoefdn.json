@@ -1,0 +1,13 @@
+{
+  "id": "avzoefdn",
+  "creature": "tbsmug01",
+  "at": [13148.4, null, 26480.2],
+  "yaw": 21.0,
+  "levels": [15, 16],
+  "respawn": 300.0,
+  "spawnArea": "0x1igdlg",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T01:47:36Z"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "wltmpci5",
+  "creature": "tbboar01",
+  "at": [13691.2, null, 26228.3],
+  "yaw": 6.0,
+  "levels": [15, 16],
+  "respawn": 300.0,
+  "spawnArea": "lqk5bxah",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T01:48:28Z"
+  }
+}

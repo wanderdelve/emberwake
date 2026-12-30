@@ -1,0 +1,12 @@
+{
+  "name": "Bet Ainsley",
+  "zone": "s6b02igy",
+  "hub": "0t6osdv5",
+  "traits": ["shrewd", "gossiping", "sharp-eyed"],
+  "voice": "Haggles in a friendly way, and passes on whatever she has heard.",
+  "notes": "Keeps the general goods stall on the market square, by the inn.",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T23:58:58Z"
+  }
+}

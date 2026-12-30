@@ -1,0 +1,34 @@
+{
+  "id": "swover01",
+  "name": "Over the ford",
+  "level": 10,
+  "zone": "s6b02igy",
+  "giver": "nhodile1",
+  "text": {
+    "offer": "You're going south over the ford, aren't you? Then you could save me a rider. The land office at Sowerby wants my report on our farms every season, and this one is late because I couldn't spare anyone to carry it.\n\nWarden Orr keeps the office. She'll want it in her own hands.\n\nTake this letter down the ford road, south over the bridge to Sowerby. The land office is the big building on the square.",
+    "summary": "Take Reeve Marchbank's letter south over the ford to Warden Orr at the land office in Sowerby.",
+    "waiting": "Sowerby is south over the bridge. Warden Orr will be at her desk.",
+    "done": "Marchbank's report, and only a season late! I've had worse from the Council's own riders. Thank you for carrying it down. While you're here, I could use another pair of hands, if you'll stay a while."
+  },
+  "turnIn": "sworr001",
+  "given": [
+    {
+      "item": "southern/swlett01"
+    }
+  ],
+  "rewards": {
+    "xpScale": 0.5
+  },
+  "hub": "0t6osdv5",
+  "objectives": [
+    {
+      "id": "letter",
+      "bring": "southern/swlett01",
+      "count": 1
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:14:59Z"
+  }
+}

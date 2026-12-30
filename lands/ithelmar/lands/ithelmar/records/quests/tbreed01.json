@@ -1,0 +1,38 @@
+{
+  "id": "tbreed01",
+  "name": "The reed camp",
+  "level": 15,
+  "zone": "s6b02igy",
+  "giver": "tbedda01",
+  "text": {
+    "offer": "There's a camp of smugglers in the reeds downriver, and they shoot at anyone who comes near, bargemen included. They put two bolts in my hull last week! I'd rather pay Pratt than drown, and that's saying something.\n\nThin them out for me.\n\nCross the bridge and follow the river's south bank west. The camp is in the reeds where the river bends, about a quarter of a mile down.",
+    "summary": "Kill 8 river smugglers at the reed camp, west along the river's south bank from the bridge, for Edda Rook.",
+    "waiting": "Have they stopped shooting yet? My hull would like to know.",
+    "done": "Eight of them! They'll be back, since there's good money in it while Pratt doubles the toll. Still, I'll float past tonight with my head up. Take one of these, which a grateful bargeman left with me."
+  },
+  "turnIn": "tbedda01",
+  "rewards": {
+    "choice": [
+      {
+        "item": "southern/tbgoh001"
+      },
+      {
+        "item": "southern/tbgoh002"
+      }
+    ]
+  },
+  "hub": "r7k3g73t",
+  "objectives": [
+    {
+      "id": "smugglers",
+      "kill": "tbsmug01",
+      "count": 8,
+      "area": "0x1igdlg",
+      "mapAreas": ["0x1igdlg"]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T01:56:17Z"
+  }
+}

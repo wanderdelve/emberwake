@@ -1,0 +1,76 @@
+{
+  "id": "o88w9ext",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "The sheep don't like strangers. They'll get used to you, though, if you stand still for a while and don't wave your arms about.",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "How is the flock?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line2": {
+      "text": "The ewes are uneasy. They miss the straw men, I think, because the straw men stood round the fold at night and kept the wolves off.",
+      "at": [300.0, 0.0],
+      "choices": [
+        {
+          "text": "I'll leave them be.",
+          "next": "hello"
+        }
+      ]
+    },
+    "line3": {
+      "text": "The ewes lay down last night for the first time in a week. They think you did that, and they're right.",
+      "at": [600.0, 0.0],
+      "choices": [
+        {
+          "text": "How is the flock?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line4": {
+      "text": "The strays are back, and they've told the others all about the river meadows. I expect I'll be fetching them again before the winter.",
+      "at": [900.0, 0.0],
+      "choices": [
+        {
+          "text": "How is the flock?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  },
+  "openings": [
+    {
+      "line": "line4",
+      "when": {
+        "finished": ["hosheep1"]
+      }
+    },
+    {
+      "line": "line3",
+      "when": {
+        "finished": ["b4erxs9f"]
+      }
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:58:55Z"
+  }
+}

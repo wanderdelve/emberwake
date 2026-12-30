@@ -1,0 +1,12 @@
+{
+  "name": "Abner Stoke",
+  "traits": ["gruff", "thrifty", "patient"],
+  "voice": "Slow and grudging. Talks about blades and buckles as if they had feelings, and counts every nail.",
+  "notes": "Moor's camp's armourer, at his anvil on the camp's north-east side. Sells arms and armour, mends gear and teaches blacksmithing.",
+  "zone": "s6b02igy",
+  "hub": "2gr1aqiw",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T03:28:46Z"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "u09ngrcg",
+  "creature": "bmgoat01",
+  "at": [9066.0, null, 29116.9],
+  "yaw": 174.0,
+  "levels": [16, 16],
+  "respawn": 240.0,
+  "spawnArea": "2dbdsztj",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T02:35:19Z"
+  }
+}

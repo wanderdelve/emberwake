@@ -1,0 +1,27 @@
+{
+  "id": "zqauq2s6",
+  "name": "Crows in the Hanger",
+  "level": 10,
+  "zone": "s6b02igy",
+  "giver": "swbaker1",
+  "text": {
+    "offer": "I buy my grain from the farms up in the Hanger, across the river. The crows get to it first now. They come down in clouds to strip the ears before anyone can cut them!\n\nHmm... I'd rather pay for grain than for crows.\n\nCross the bridge to the north, then head east up into the Hanger where its woods meet the fields. Kill ten of them, and the rest may think twice.",
+    "summary": "Kill 10 carrion crows in the Hanger, across the bridge north-east of Sowerby, for Wynn Fallow.",
+    "waiting": "Are the crows thinning out yet? I can't hear any from here.",
+    "done": "Ten crows! The farmers up there will be glad of you, and so will my oven. There will be more next season, of course. Crows never learn, but neither do bakers."
+  },
+  "turnIn": "swbaker1",
+  "hub": "0t6osdv5",
+  "objectives": [
+    {
+      "id": "crows",
+      "kill": "swcrow01",
+      "count": 10,
+      "mapAreas": ["crd5p9yw", "x55l491t", "zf98oc4p"]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:15:26Z"
+  }
+}

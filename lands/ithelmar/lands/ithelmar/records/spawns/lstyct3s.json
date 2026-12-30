@@ -1,0 +1,13 @@
+{
+  "id": "lstyct3s",
+  "creature": "tbspid01",
+  "at": [13964.4, null, 25093.8],
+  "yaw": 79.0,
+  "levels": [14, 15],
+  "respawn": 300.0,
+  "spawnArea": "fgz5umn2",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T04:00:07Z"
+  }
+}

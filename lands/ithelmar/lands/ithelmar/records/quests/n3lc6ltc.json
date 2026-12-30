@@ -1,0 +1,46 @@
+{
+  "id": "n3lc6ltc",
+  "name": "Spider silk",
+  "level": 15,
+  "zone": "s6b02igy",
+  "giver": "w0f0o74r",
+  "text": {
+    "offer": "The best rope on this river is spider silk laid in with hemp. It's light and it never rots, so the bargemen pay double for it. Pratt can't toll what I sell from my own rope walk!\n\nThe reeds' spiders spin it thickest.\n\nGo down past the toll-house and follow the river's north bank west from the bridge to the reeds. Bring me six bundles of silk from the spiders there.",
+    "summary": "Bring Mags Wenn 6 bundles of silk from the cliff spiders in the reeds on the river's north bank, west of the bridge.",
+    "waiting": "Any silk yet? I've a barge-rope half laid.",
+    "done": "Look at the shine on that! It'll make a hawser for the biggest barge on the river. I lined a cloak with the last lot I had, and you can have it."
+  },
+  "turnIn": "w0f0o74r",
+  "rewards": {
+    "items": [
+      {
+        "item": "southern/tbgbk001"
+      }
+    ]
+  },
+  "hub": "r7k3g73t",
+  "objectives": [
+    {
+      "id": "silk",
+      "bring": "southern/tbsilk01",
+      "count": 6,
+      "drops": [
+        {
+          "creature": "tbspid01",
+          "area": "r4kpcn4t",
+          "chance": 0.6
+        },
+        {
+          "creature": "tbspid01",
+          "area": "i2xwyyy8",
+          "chance": 0.6
+        }
+      ],
+      "mapAreas": ["r4kpcn4t", "i2xwyyy8"]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T01:56:53Z"
+  }
+}

@@ -3,5 +3,11 @@
   "zone": "s6b02igy",
   "levels": "17-18",
   "why": "Brask's crew, silent and sleepless, guarding the ruins on Crownhill.",
-  "quests": ["mcwatch1", "mccoins1"]
+  "quests": ["mcwatch1", "mccoins1"],
+  "site": "The burned house's forecourt at the old drive's end, and round its walls.",
+  "scene": "Spoil from the diggings: a dropped sack, a split crate and a log rolled for a seat.",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T03:59:54Z"
+  }
 }

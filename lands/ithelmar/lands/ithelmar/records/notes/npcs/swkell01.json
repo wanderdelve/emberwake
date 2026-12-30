@@ -1,8 +1,12 @@
 {
   "name": "Ambrose Kell",
   "hub": "0t6osdv5",
-  "traits": ["charming", "careless"],
+  "traits": ["charming", "careless", "vain"],
   "voice": "Warm, quick, and changes the subject.",
-  "notes": "The land clerk who sold fields twice. Runs for a boat on the coast road, and yields when beaten.",
-  "zone": "s6b02igy"
+  "notes": "The land clerk who sold fields twice. He fled the office, and camps on the coast road with hired thugs, waiting for a boat that never comes. Yields when beaten.",
+  "zone": "s6b02igy",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T23:59:00Z"
+  }
 }

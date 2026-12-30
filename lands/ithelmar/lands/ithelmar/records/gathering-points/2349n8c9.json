@@ -1,0 +1,11 @@
+{
+  "id": "2349n8c9",
+  "profession": "herbalism",
+  "at": [11655.1, 27857.0],
+  "nodes": ["mandrake"],
+  "filled": true,
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T04:23:56Z"
+  }
+}

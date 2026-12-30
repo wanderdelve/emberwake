@@ -1,0 +1,13 @@
+{
+  "id": "bml2kdwc",
+  "creature": "tbspid01",
+  "at": [15658.9, null, 26537.1],
+  "yaw": 80.0,
+  "levels": [14, 15],
+  "respawn": 300.0,
+  "spawnArea": "ul13oeb4",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T03:59:40Z"
+  }
+}

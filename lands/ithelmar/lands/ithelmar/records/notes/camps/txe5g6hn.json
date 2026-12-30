@@ -3,5 +3,10 @@
   "zone": "s6b02igy",
   "levels": "10-11",
   "why": "Crabs on the low ground near Gull Bluff.",
-  "quests": []
+  "quests": ["1au6teyc"],
+  "scene": "A stretch of shore littered with cracked shells, driftwood, wrack and a lost crab pot.",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T04:03:08Z"
+  }
 }

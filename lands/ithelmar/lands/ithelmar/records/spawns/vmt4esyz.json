@@ -1,0 +1,13 @@
+{
+  "id": "vmt4esyz",
+  "creature": "stock-gameplay:sheep",
+  "at": [7713.0, null, 26559.9],
+  "yaw": 71.0,
+  "levels": [13, 13],
+  "respawn": 120.0,
+  "spawnArea": "5zfglfzf",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:48:57Z"
+  }
+}

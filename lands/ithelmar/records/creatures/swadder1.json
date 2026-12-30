@@ -1,0 +1,27 @@
+{
+  "creatureType": "beast",
+  "look": {
+    "body": "snake",
+    "scale": 0.5
+  },
+  "reaction": "hostile",
+  "name": "Heath Adder",
+  "id": "swadder1",
+  "family": "serpents",
+  "levels": [13, 16],
+  "attack": {
+    "speed": 1.6
+  },
+  "abilities": ["stock-gameplay:beast/bite", "stock-gameplay:beast/rend"],
+  "tags": ["melee"],
+  "health": 0.85,
+  "damage": 1.15,
+  "armor": 0.8,
+  "variants": 1,
+  "skinnable": true,
+  "notes": "Lives in: the heath on the south rise, coming down into the stubble fields in the warm. A short, thick snake with a zigzag back.",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:03:30Z"
+  }
+}

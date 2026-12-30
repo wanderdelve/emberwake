@@ -1,9 +1,13 @@
 {
   "id": "0t6osdv5",
   "name": "Sowerby",
+  "at": [8100.0, 27170.0],
+  "shown": true,
   "type": "town",
-  "at": [8100, 27250],
   "goal": 2.1,
   "levels": [10, 15],
-  "shown": true
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T23:02:38Z"
+  }
 }

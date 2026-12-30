@@ -1,0 +1,15 @@
+{
+  "id": "hopies01",
+  "name": "Basket of Pies",
+  "quality": "common",
+  "itemLevel": 60,
+  "iconColors": ["#d8a050", "#8a5a2a"],
+  "description": "Mutton pies from the inn at Sowerby, wrapped in a cloth and still warm.",
+  "kind": "quest",
+  "stack": 20,
+  "icon": "pie-slice",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:45:26Z"
+  }
+}

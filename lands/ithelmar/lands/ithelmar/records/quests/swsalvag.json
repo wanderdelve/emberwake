@@ -1,0 +1,35 @@
+{
+  "id": "swsalvag",
+  "name": "The salvage contract",
+  "level": 15,
+  "zone": "s6b02igy",
+  "giver": "sworr001",
+  "text": {
+    "offer": "There's a salvage contract on the board by my door that pays better than anything else in this town. Brask's carters haul salvage for the Council from the burned house on Crownhill, and they collect their pay here. Nobody has come for it in weeks.\n\nThat isn't like them at all.\n\nRead the contract on the board outside, then ask Ned Carrow in the carrier's yard why they stopped coming. He knows everyone on the roads.",
+    "summary": "Read the salvage contract on the land office's board, then ask Ned Carrow why Brask's carters stopped coming.",
+    "waiting": "Has Ned heard anything about Brask's carters? He usually has.",
+    "done": "Nobody has come down off Crownhill in a month? Then something is wrong at that house, and the Council will be the last to hear of it. Ned says there are soldiers camped in the woods up there, though. I'd like a word with whoever leads them."
+  },
+  "hub": "0t6osdv5",
+  "turnIn": "sworr001",
+  "after": ["swashdn2"],
+  "objectives": [
+    {
+      "id": "notice",
+      "use": "objjrs8f",
+      "time": 2,
+      "text": "The salvage contract on the land office's board",
+      "doneText": "The Council's contract pays well for every load of salvage hauled down from the burned house on Crownhill. Below it, a neat hand has marked each week's pay that nobody came to collect."
+    },
+    {
+      "id": "ned",
+      "talk": "14cfa2c0",
+      "text": "Ask Ned Carrow about Brask's carters",
+      "doneText": "Ned Carrow scratches his head. \"Brask's lot? I haven't passed one of their carts in a month. Last I heard, they'd stopped coming down off Crownhill at all. There's soldiers in grey coats camped in the woods up there, mind.\""
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T03:43:09Z"
+  }
+}

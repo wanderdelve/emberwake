@@ -1,0 +1,56 @@
+{
+  "id": "oxgldi1q",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "Would you mind speaking quietly? It's foolish of me, but I feel the ground listening. This is our farm, and we're not leaving it whatever anyone says.",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "What's the grinding?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line2": {
+      "text": "It started in spring, the same week those salvage men went up the hill. At night the floor shakes under the beds, so we sleep in the barn now. The hens have stopped laying altogether.",
+      "at": [300.0, 0.0],
+      "choices": [
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line3": {
+      "text": "We've had bread on the table every day since the grain came. Tell the captain I've swept the house for when we can sleep in it again.",
+      "at": [600.0, 0.0],
+      "choices": [
+        {
+          "text": "What's the grinding?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  },
+  "openings": [
+    {
+      "line": "line3",
+      "when": {
+        "finished": ["mcgrain1"]
+      }
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T03:48:11Z"
+  }
+}

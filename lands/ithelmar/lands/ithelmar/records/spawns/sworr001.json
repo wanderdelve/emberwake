@@ -1,0 +1,15 @@
+{
+  "id": "sworr001",
+  "npc": "cnclerk1",
+  "at": [8162.0, 36.0, 27052.0],
+  "yaw": -0.0,
+  "respawn": 300.0,
+  "name": "Warden Sabine Orr",
+  "title": "Warden",
+  "levels": [14, 14],
+  "dialogue": "x7ityjiy",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:21:36Z"
+  }
+}

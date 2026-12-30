@@ -1,8 +1,12 @@
 {
   "name": "Wynn Fallow",
   "hub": "0t6osdv5",
-  "traits": ["cheerful", "flour-covered"],
+  "traits": ["cheerful", "flour-covered", "generous"],
   "voice": "Hums while he talks.",
   "notes": "Sowerby's baker, short of eggs for the fair.",
-  "zone": "s6b02igy"
+  "zone": "s6b02igy",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T23:58:59Z"
+  }
 }

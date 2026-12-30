@@ -1,0 +1,16 @@
+{
+  "name": "Old Tusk",
+  "zone": "s6b02igy",
+  "handIn": "Abel Crane",
+  "level": "14",
+  "giver": "Abel Crane",
+  "areas": ["Brook Vale"],
+  "objectives": "Kill Old Tusk, the great boar of Brook Vale.",
+  "why": "The farmers name him, and he leads the rest down into the fields.",
+  "summary": "Kill Old Tusk, the great boar of Brook Vale.",
+  "after": [],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T22:32:46Z"
+  }
+}

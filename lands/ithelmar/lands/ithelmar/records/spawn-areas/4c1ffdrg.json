@@ -1,0 +1,13 @@
+{
+  "id": "4c1ffdrg",
+  "area": "4c1ffdrg",
+  "spawns": [
+    {
+      "creature": "stock-gameplay:timber-wolf",
+      "density": 50.0,
+      "levels": [10, 11],
+      "respawn": 300.0
+    }
+  ],
+  "notes": "Wheat wolves, the barley"
+}

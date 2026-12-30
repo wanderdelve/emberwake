@@ -1,0 +1,83 @@
+{
+  "id": "bmflour1",
+  "name": "Bread for the crowd",
+  "level": 16,
+  "zone": "s6b02igy",
+  "giver": "bmtamsin",
+  "text": {
+    "offer": "The bakers on the green have run out of flour again, and a hungry crowd is a worse crowd. I'd sooner feed them than have them knock my door down for it.\n\nFenwright promised to pay.\n\nThe sacks are stacked round the mill door and along its west wall. Take six of them to Hollis Fenwright on his cart at the green's west end. He'll see them to the bakers, and he'll thank you at length.",
+    "summary": "Take 6 sacks of flour from round the mill door to Hollis Fenwright on his cart, for the bakers on the green.",
+    "waiting": "Six sacks, and mind you don't let them tip into the race.",
+    "done": "Flour from the mill! The Dream provides, my friend, and so does Miller Tamsin, though she'd rather it didn't. Ada will have loaves out by dusk... and I'll find the money somewhere."
+  },
+  "turnIn": "bmfenwri",
+  "objectPools": [
+    {
+      "id": "flour",
+      "type": "stock-objects:bvill006",
+      "show": 6,
+      "spots": [
+        {
+          "at": [10112, 28805],
+          "yaw": 2.67,
+          "scale": 1.0
+        },
+        {
+          "at": [10126, 28806],
+          "yaw": 5.19,
+          "scale": 1.0
+        },
+        {
+          "at": [10142, 28803],
+          "yaw": 0.78,
+          "scale": 1.0
+        },
+        {
+          "at": [10097, 28795],
+          "yaw": 1.4,
+          "scale": 1.0
+        },
+        {
+          "at": [10097, 28782],
+          "yaw": 3.94,
+          "scale": 1.0
+        },
+        {
+          "at": [10097, 28768],
+          "yaw": 5.95,
+          "scale": 1.0
+        },
+        {
+          "at": [10144, 28796],
+          "yaw": 3.62,
+          "scale": 1.0
+        },
+        {
+          "at": [10108, 28806],
+          "yaw": 2.49,
+          "scale": 1.0
+        }
+      ]
+    }
+  ],
+  "objectives": [
+    {
+      "id": "flour",
+      "bring": "southern/bmflour1",
+      "count": 6,
+      "drops": [
+        {
+          "pool": "flour",
+          "chance": 1,
+          "time": 2
+        }
+      ],
+      "mapAreas": ["pool:flour"]
+    }
+  ],
+  "hub": "s1tobk6p",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T02:49:37Z"
+  }
+}

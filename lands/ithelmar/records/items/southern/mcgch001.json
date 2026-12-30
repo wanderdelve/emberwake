@@ -1,0 +1,19 @@
+{
+  "id": "mcgch001",
+  "name": "Study-scorched Robe",
+  "quality": "uncommon",
+  "itemLevel": 100,
+  "slot": "chest",
+  "armorType": "cloth",
+  "requiredLevel": 19,
+  "icon": "robe",
+  "stats": {
+    "hasteRating": 1.0,
+    "primary": 2.0,
+    "stamina": 2.0
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T03:42:12Z"
+  }
+}

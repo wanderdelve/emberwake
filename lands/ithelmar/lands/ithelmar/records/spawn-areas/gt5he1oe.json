@@ -1,0 +1,13 @@
+{
+  "id": "gt5he1oe",
+  "area": "gt5he1oe",
+  "spawns": [
+    {
+      "creature": "swstraw1",
+      "density": 50.0,
+      "levels": [11, 12],
+      "respawn": 300.0
+    }
+  ],
+  "notes": "Hollins straw men, the east fields"
+}

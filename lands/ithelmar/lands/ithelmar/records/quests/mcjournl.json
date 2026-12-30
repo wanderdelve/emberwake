@@ -1,0 +1,63 @@
+{
+  "id": "mcjournl",
+  "name": "The diggers' journal",
+  "level": 19,
+  "zone": "s6b02igy",
+  "giver": "mcmoor01",
+  "text": {
+    "offer": "A false wall means builders, and builders keep accounts. The old lord's study was in the west wing, where some of his papers may have lived through the fire. I remember a journal on his desk that nobody else was allowed to touch.\n\nFetch it, if it's there.\n\nThe west wing is the burned floor on your right as you come up the drive. Search the desk in the study, then bring me whatever you find.",
+    "summary": "Bring Captain Moor the builders' journal from the desk in the burned house's west wing.",
+    "waiting": "Was the journal there? I'd half hoped it had burned.",
+    "done": "This is his diggers' tally, forty years old, and here is the night they broke into a vault. They carried out cart after cart of gold, then walled it up again. Every penny of that house came out of this hill. I wish I hadn't read it."
+  },
+  "turnIn": "mcmoor01",
+  "hub": "2gr1aqiw",
+  "after": ["mcwall01"],
+  "rewards": {
+    "choice": [
+      {
+        "item": "southern/mcgch001"
+      },
+      {
+        "item": "southern/mcgch002"
+      },
+      {
+        "item": "southern/mcgch003"
+      }
+    ]
+  },
+  "objectPools": [
+    {
+      "id": "journal",
+      "type": "stock-objects:b1atjlmi",
+      "show": 1,
+      "spots": [
+        {
+          "at": [11210, 28012],
+          "y": 262.2,
+          "yaw": 0.4,
+          "scale": 1.0
+        }
+      ]
+    }
+  ],
+  "objectives": [
+    {
+      "id": "journal",
+      "bring": "southern/mcjrnl1",
+      "count": 1,
+      "drops": [
+        {
+          "pool": "journal",
+          "chance": 1,
+          "time": 2
+        }
+      ],
+      "mapAreas": ["pool:journal"]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T03:42:59Z"
+  }
+}

@@ -3,5 +3,10 @@
   "zone": "s6b02igy",
   "levels": "13-14",
   "why": "Heath adders on the high ground near Brennock Heath.",
-  "quests": []
+  "quests": ["5yr9j0qs"],
+  "scene": "A warm, stony patch among the heather, with an old burrow and the shells of hatched eggs.",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T04:01:43Z"
+  }
 }

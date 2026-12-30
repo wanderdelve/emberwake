@@ -2,6 +2,12 @@
   "name": "Boars, Moor's camp",
   "zone": "s6b02igy",
   "levels": "15-16",
-  "why": "Boars on the low ground near Moor's camp.",
-  "quests": []
+  "why": "Boars that root through Moor's camp's stores at night.",
+  "quests": ["xmn66hja"],
+  "site": "In the park's woods just west of Moor's camp, where the boars root for the camp's stores.",
+  "scene": "Rooted-up ground round a hollow log, where the boars wallow and leave their scraps.",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T04:02:00Z"
+  }
 }

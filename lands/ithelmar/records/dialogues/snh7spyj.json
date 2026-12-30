@@ -1,0 +1,72 @@
+{
+  "id": "snh7spyj",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "Come in out of the road and sit down! There's stew on the fire, and there's a bed upstairs if you want one.",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "What have you got to eat?",
+          "do": "vendor"
+        },
+        {
+          "text": "I'd like a bed here.",
+          "do": "home"
+        },
+        {
+          "text": "How is the town these days?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line2": {
+      "text": "Busy, with the fair coming. People grumble about the Council over their beer, then thank the Mother for the land in the next breath.",
+      "at": [300.0, 0.0],
+      "choices": [
+        {
+          "text": "Back to the food, then.",
+          "next": "hello"
+        }
+      ]
+    },
+    "line3": {
+      "text": "Here's the one who lit my bonfire! The whole green is still talking about it tonight. Sit yourself down, and I'll bring you something hot.",
+      "at": [600.0, 0.0],
+      "choices": [
+        {
+          "text": "What have you got to eat?",
+          "do": "vendor"
+        },
+        {
+          "text": "I'd like a bed here.",
+          "do": "home"
+        },
+        {
+          "text": "How is the town these days?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  },
+  "openings": [
+    {
+      "line": "line3",
+      "when": {
+        "finished": ["swfire01"]
+      }
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:23:49Z"
+  }
+}

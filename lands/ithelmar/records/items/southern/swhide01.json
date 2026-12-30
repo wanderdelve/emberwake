@@ -1,0 +1,14 @@
+{
+  "id": "swhide01",
+  "name": "Bear Hide",
+  "quality": "common",
+  "itemLevel": 55,
+  "description": "A heavy brown bear hide, thick enough for a rug.",
+  "stack": 20,
+  "icon": "shaggy-hide",
+  "kind": "quest",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:05:49Z"
+  }
+}

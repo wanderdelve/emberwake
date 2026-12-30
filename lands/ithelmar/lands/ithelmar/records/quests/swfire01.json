@@ -1,0 +1,54 @@
+{
+  "id": "swfire01",
+  "name": "The bonfire",
+  "level": 11,
+  "zone": "s6b02igy",
+  "giver": "swnan001",
+  "text": {
+    "offer": "The fair starts tonight, so the heap is ready on the green behind Wynn's bakehouse. By old custom the one who brought in the wheat puts the first flame to it, which means you.\n\nDon't look so worried. It's only straw and old timber.\n\nTake a brand from my hearth to light the heap. Then come back in, and I'll find you a hot supper.",
+    "summary": "Light the bonfire heap on the fair green behind the bakehouse, then go back to Nan Thorley at her inn.",
+    "waiting": "The heap is on the green past Wynn's bakehouse. Did it catch?",
+    "done": "Did you hear them cheer? I could see it from the door! Sit down and eat now, because you've earned it. The fair runs till the wheat's all in, if the Council's men don't spoil it."
+  },
+  "turnIn": "swnan001",
+  "after": ["swfair01"],
+  "rewards": {
+    "choice": [
+      {
+        "item": "southern/swgha001"
+      },
+      {
+        "item": "southern/swgha002"
+      },
+      {
+        "item": "southern/swgha003"
+      }
+    ]
+  },
+  "hub": "0t6osdv5",
+  "objectives": [
+    {
+      "id": "fire",
+      "use": "obj2vnan",
+      "time": 3,
+      "text": "The bonfire heap on the fair green",
+      "doneText": "You push the brand into the straw at the heap's foot. It catches and climbs. Within a minute the whole heap is roaring, and someone on the green starts a song.",
+      "mapAreas": [
+        [
+          [8190, 27358],
+          [8183, 27376],
+          [8165, 27383],
+          [8147, 27376],
+          [8140, 27358],
+          [8147, 27340],
+          [8165, 27333],
+          [8183, 27340]
+        ]
+      ]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:15:18Z"
+  }
+}

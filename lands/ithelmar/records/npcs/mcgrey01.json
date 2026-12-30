@@ -1,0 +1,88 @@
+{
+  "creatureType": "humanoid",
+  "look": {
+    "body": "humanoid",
+    "height": [5.6, 6.3],
+    "build": [0.4, 0.75],
+    "hair": ["short", "ponytail", "braids", "receding"],
+    "beard": ["none", "none", "full"],
+    "expression": ["neutral", "frown"],
+    "colors": {
+      "hair": ["#2a1e16", "#4a3020", "#6b6b6b", "#8a8a84"],
+      "primary": ["#6b6b66", "#5e605c", "#74726c"],
+      "secondary": ["#4a3a28", "#3a3028"]
+    },
+    "loadouts": [
+      {
+        "weapon": "sword",
+        "weaponStyle": "plain",
+        "armor": {
+          "chest": {
+            "type": "leather",
+            "style": "plain",
+            "colors": [
+              ["#6b6b66", "#5e605c", "#74726c"],
+              ["#4a3a28", "#3a3028"]
+            ]
+          },
+          "legs": {
+            "type": "leather",
+            "style": "plain",
+            "colors": [
+              ["#4a3a28", "#3a3028"],
+              ["#4a3a28", "#3a3028"]
+            ]
+          },
+          "feet": {
+            "type": "leather",
+            "style": "plain"
+          }
+        }
+      },
+      {
+        "weapon": "polearm",
+        "weaponStyle": "plain",
+        "armor": {
+          "chest": {
+            "type": "chain",
+            "style": "plain",
+            "colors": [
+              ["#6a6a6a"],
+              ["#6b6b66", "#5e605c", "#74726c"]
+            ]
+          },
+          "legs": {
+            "type": "leather",
+            "style": "plain",
+            "colors": [
+              ["#4a3a28", "#3a3028"],
+              ["#4a3a28", "#3a3028"]
+            ]
+          },
+          "head": {
+            "type": "leather",
+            "style": "plain",
+            "colors": [
+              ["#6b6b66", "#5e605c", "#74726c"],
+              ["#4a3a28", "#3a3028"]
+            ]
+          },
+          "feet": {
+            "type": "leather",
+            "style": "plain"
+          }
+        }
+      }
+    ]
+  },
+  "reaction": "friendly",
+  "name": "Greycoat",
+  "id": "mcgrey01",
+  "levels": [18, 20],
+  "says": ["Keep your voice down near the fire. Sound carries up the hill at night.", "The lights went round the ruins three times last night, and nobody carried them.", "We don't rob anyone, whatever the Council tells you in Sowerby."],
+  "notes": "The Greycoats who watch Crownhill with Captain Moor: old guard soldiers in grey Tennely coats gone dull with weather, living rough in the park's woods.",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T03:28:42Z"
+  }
+}

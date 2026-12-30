@@ -1,0 +1,16 @@
+{
+  "name": "Bede's report",
+  "zone": "s6b02igy",
+  "handIn": "Warden Sabine Orr",
+  "level": "14",
+  "giver": "Steward Harl Bede",
+  "areas": ["Sowerby"],
+  "objectives": "Take Steward Bede's report on the straw men to Warden Orr in Sowerby.",
+  "why": "Bede wrote down the truth about what he hired, and wants it on the Council's books.",
+  "summary": "Take Steward Bede's report on the straw men to Warden Orr in Sowerby.",
+  "after": ["hoheart1"],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:57:15Z"
+  }
+}

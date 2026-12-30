@@ -1,0 +1,13 @@
+{
+  "id": "n5wvs6cv",
+  "area": "n5wvs6cv",
+  "spawns": [
+    {
+      "creature": "swthug01",
+      "density": 110.0,
+      "levels": [13, 13],
+      "respawn": 300.0
+    }
+  ],
+  "notes": "Kell's thugs"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "nwgehp0w",
+  "area": "nwgehp0w",
+  "spawns": [
+    {
+      "creature": "stock-gameplay:timber-wolf",
+      "density": 50.0,
+      "levels": [10, 11],
+      "respawn": 300.0
+    }
+  ],
+  "notes": "Wolves, Hollins estate"
+}

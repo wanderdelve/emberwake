@@ -1,0 +1,19 @@
+{
+  "id": "2dbdsztj",
+  "area": "2dbdsztj",
+  "spawns": [
+    {
+      "creature": "stock-gameplay:timber-wolf",
+      "density": 55.0,
+      "levels": [16, 17],
+      "respawn": 300.0
+    },
+    {
+      "creature": "bmgoat01",
+      "density": 40.0,
+      "levels": [16, 16],
+      "respawn": 240.0
+    }
+  ],
+  "notes": "Heath wolves, the south rise"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "bmdream1",
+  "name": "The dreamers",
+  "level": 17,
+  "zone": "s6b02igy",
+  "giver": "bmfenwri",
+  "text": {
+    "offer": "Cade was going to burn them in my name. In my name! I preach the Dream and the Wakers, not fire, and still he heard fire.\n\nI need to tell someone, my friend.\n\nSome nights I dream of a hall full of light under the falls, and of Wakers who came out of the Dream but never woke. I call them the dreamers... Sit with me on the cart a while, and hear the rest.",
+    "summary": "Sit with Hollis Fenwright on his cart and hear him out about the dreamers.",
+    "waiting": "Sit, please. I'll keep my voice down.",
+    "done": "Thank you for listening. The Sleepers whisper about the dreamers, but nobody at the Abbey will say the word aloud. If they're anywhere, they're under the falls above the Cascade wood... and I'm afraid to look."
+  },
+  "turnIn": "bmfenwri",
+  "after": ["bmlusk02"],
+  "rewards": {
+    "items": [
+      {
+        "item": "southern/bmgbk001"
+      }
+    ]
+  },
+  "objectives": [],
+  "hub": "s1tobk6p",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T02:49:37Z"
+  }
+}

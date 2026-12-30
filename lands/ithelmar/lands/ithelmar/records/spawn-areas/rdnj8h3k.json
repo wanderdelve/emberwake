@@ -1,0 +1,13 @@
+{
+  "id": "rdnj8h3k",
+  "area": "rdnj8h3k",
+  "spawns": [
+    {
+      "creature": "stock-gameplay:bear",
+      "density": 30.0,
+      "levels": [13, 14],
+      "respawn": 300.0
+    }
+  ],
+  "notes": "Brown bears, Stepping Vale"
+}

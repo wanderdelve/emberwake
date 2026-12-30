@@ -1,0 +1,13 @@
+{
+  "id": "r4p5u8oy",
+  "area": "r4p5u8oy",
+  "spawns": [
+    {
+      "creature": "bmsnake1",
+      "density": 90.0,
+      "levels": [15, 16],
+      "respawn": 300.0
+    }
+  ],
+  "notes": "Mill-pond snakes, the brook pools"
+}

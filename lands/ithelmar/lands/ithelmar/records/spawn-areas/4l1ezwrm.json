@@ -1,0 +1,13 @@
+{
+  "id": "4l1ezwrm",
+  "area": "4l1ezwrm",
+  "spawns": [
+    {
+      "creature": "stock-gameplay:snapping-turtle",
+      "density": 75.0,
+      "levels": [13, 13],
+      "respawn": 300.0
+    }
+  ],
+  "notes": "Falls snappers, Wenn Falls pool"
+}

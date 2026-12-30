@@ -1,0 +1,46 @@
+{
+  "id": "mcmoor02",
+  "name": "The captain",
+  "level": 16,
+  "zone": "s6b02igy",
+  "giver": "mcmoor01",
+  "text": {
+    "offer": "Good day to you. I'm Aldric Moor, and these few are what's left of the house guard who kept their coats. Since the salvage crew came we've watched that hill, so I'd be glad of fresh eyes on it.\n\nSomething is wrong up there.\n\nBe so good as to climb the lookout beside my tent to see the ruins for yourself. Then ask Sergeant Ashby at the gate what he's seen of Brask's crew.",
+    "summary": "Look at the ruins from Captain Moor's lookout, then ask Sergeant Ashby at the gate about Brask's crew.",
+    "waiting": "Have you had a look at the house yet? Ashby has seen more of it than I have.",
+    "done": "Silent, and digging all night? I had hoped Ashby was making too much of it, though I should have known better. A salvage crew that won't come down for its pay has found something worth more than pay. I mean to learn what it is."
+  },
+  "turnIn": "mcmoor01",
+  "hub": "2gr1aqiw",
+  "objectives": [
+    {
+      "id": "lookout",
+      "use": "obj1xsd2",
+      "time": 2,
+      "text": "The ruins from Captain Moor's lookout",
+      "doneText": "Through a gap in the trees you can see the burned house on the hilltop. Grey figures stand at its broken walls without moving, and dust rises from somewhere behind them.",
+      "mapAreas": [
+        [
+          [12766, 27560],
+          [12764, 27566],
+          [12758, 27568],
+          [12752, 27566],
+          [12750, 27560],
+          [12752, 27554],
+          [12758, 27552],
+          [12764, 27554]
+        ]
+      ]
+    },
+    {
+      "id": "ashby",
+      "talk": "x5imxqiq",
+      "text": "Ask Sergeant Ashby about Brask's crew",
+      "doneText": "Sergeant Ashby keeps his eyes on the trail. \"There were twenty of them when they came. They dig all night and stand guard all day, and not one of them has spoken to us since spring.\""
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T03:42:48Z"
+  }
+}

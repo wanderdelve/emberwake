@@ -1,0 +1,13 @@
+{
+  "id": "4fmoe4qj",
+  "creature": "stock-gameplay:snapping-turtle",
+  "at": [15143.9, null, 25892.4],
+  "yaw": 264.0,
+  "levels": [13, 13],
+  "respawn": 300.0,
+  "spawnArea": "4l1ezwrm",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T01:48:16Z"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "uolf807u",
+  "area": "uolf807u",
+  "spawns": [
+    {
+      "creature": "hocrab01",
+      "density": 50.0,
+      "levels": [10, 11],
+      "respawn": 300.0
+    }
+  ],
+  "notes": "Crabs, Hollins estate, the north beach"
+}

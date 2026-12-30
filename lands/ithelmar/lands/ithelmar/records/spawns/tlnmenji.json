@@ -1,0 +1,13 @@
+{
+  "id": "tlnmenji",
+  "creature": "swadder1",
+  "at": [9531.6, null, 29588.6],
+  "yaw": 44.0,
+  "levels": [15, 16],
+  "respawn": 300.0,
+  "spawnArea": "ldxhenum",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T02:35:02Z"
+  }
+}

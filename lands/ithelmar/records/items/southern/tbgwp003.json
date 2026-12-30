@@ -1,0 +1,19 @@
+{
+  "id": "tbgwp003",
+  "name": "Reed Camp Crossbow",
+  "quality": "uncommon",
+  "itemLevel": 85,
+  "slot": "twoHand",
+  "requiredLevel": 16,
+  "weaponType": "crossbow",
+  "icon": "crossbow",
+  "stats": {
+    "hasteRating": 1.0,
+    "primary": 1.0,
+    "stamina": 1.0
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T01:46:08Z"
+  }
+}

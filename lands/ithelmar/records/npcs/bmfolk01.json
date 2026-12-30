@@ -1,0 +1,48 @@
+{
+  "creatureType": "humanoid",
+  "look": {
+    "body": "humanoid",
+    "height": [5.4, 6.1],
+    "build": [0.4, 0.8],
+    "hair": ["short", "bun", "braids", "receding", "long"],
+    "beard": ["none", "none", "full"],
+    "expression": ["neutral", "smile", "frown"],
+    "colors": {
+      "primary": ["#e0d8c0", "#c8b890", "#a89870"],
+      "secondary": ["#5a4a38", "#4a3e30"]
+    },
+    "armor": {
+      "chest": {
+        "type": "cloth",
+        "style": "plain",
+        "colors": [
+          ["#e0d8c0", "#c8b890", "#a89870"],
+          ["#5a4a38"]
+        ]
+      },
+      "legs": {
+        "type": "cloth",
+        "style": "plain",
+        "colors": [
+          ["#6a5a48", "#5a5040"],
+          ["#4a3e30"]
+        ]
+      },
+      "feet": {
+        "type": "leather",
+        "style": "plain"
+      }
+    }
+  },
+  "reaction": "friendly",
+  "name": "Brennock Folk",
+  "id": "bmfolk01",
+  "title": "Brennock",
+  "levels": [14, 17],
+  "says": ["The wheel turns all night now. You stop hearing it after a week.", "Flour gets into everything here, even the bread."],
+  "notes": "The people of Brennock mill: the miller, her hands and the bakers on the green, floury to the elbows, in pale aprons over mill browns.",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T02:23:15Z"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "mcgrn01",
+  "name": "Sack of Camp Grain",
+  "quality": "common",
+  "itemLevel": 90,
+  "description": "A sack of oats from Moor's camp's stores, tied with a strip of grey cloth.",
+  "stack": 1,
+  "kind": "quest",
+  "icon": "wheat",
+  "iconColors": ["#d8c078", "#8a6a3a"],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T03:42:00Z"
+  }
+}

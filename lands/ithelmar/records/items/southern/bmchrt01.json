@@ -1,0 +1,15 @@
+{
+  "id": "bmchrt01",
+  "name": "The Tennely Grant",
+  "quality": "common",
+  "itemLevel": 80,
+  "kind": "quest",
+  "icon": "tied-scroll",
+  "iconColors": ["#e8dcb8", "#8a2a2a"],
+  "description": "The old lord's grant of the fields to the Abbey, on stiff vellum under a cracked red seal.",
+  "stack": 1,
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T02:32:28Z"
+  }
+}

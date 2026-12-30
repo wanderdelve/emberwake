@@ -1,0 +1,12 @@
+{
+  "id": "9upycaer",
+  "creature": "hotallmn",
+  "at": [6245.0, 14.0, 26072.0],
+  "yaw": -0.0,
+  "respawn": 180,
+  "levels": [14, 14],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:49:40Z"
+  }
+}

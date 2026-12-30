@@ -1,0 +1,13 @@
+{
+  "id": "1xw7y9s9",
+  "area": "1xw7y9s9",
+  "spawns": [
+    {
+      "creature": "stock-gameplay:timber-wolf",
+      "density": 50.0,
+      "levels": [10, 11],
+      "respawn": 300.0
+    }
+  ],
+  "notes": "Wolves, the Coast Road"
+}

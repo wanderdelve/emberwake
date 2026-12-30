@@ -1,0 +1,72 @@
+{
+  "creatureType": "humanoid",
+  "look": {
+    "body": "humanoid",
+    "height": [6.1, 6.1],
+    "build": [0.7, 0.7],
+    "hair": ["receding"],
+    "beard": ["full"],
+    "expression": ["smirk"],
+    "colors": {
+      "skin": ["#d1a077"],
+      "hair": ["#4a3020"],
+      "primary": ["#2e3a4a"],
+      "secondary": ["#6a5a3a"]
+    },
+    "loadouts": [
+      {
+        "weapon": "polearm",
+        "weaponStyle": "plain",
+        "armor": {
+          "chest": {
+            "type": "leather",
+            "style": "fine",
+            "colors": [
+              ["#2e3a4a"],
+              ["#6a5a3a"]
+            ]
+          },
+          "legs": {
+            "type": "leather",
+            "style": "plain",
+            "colors": [
+              ["#3a3028"],
+              ["#3a3028"]
+            ]
+          },
+          "feet": {
+            "type": "leather",
+            "style": "plain"
+          },
+          "head": {
+            "type": "cloth",
+            "style": "plain",
+            "colors": [
+              ["#6a5a3a"],
+              ["#2e3a4a"]
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "reaction": "hostile",
+  "name": "Joss Varley",
+  "id": "tbvarly1",
+  "family": "bandits",
+  "levels": [16, 16],
+  "attack": {
+    "speed": 2.2
+  },
+  "abilities": ["stock-gameplay:humanoid/strike", "stock-gameplay:humanoid/anchorHook"],
+  "tags": ["melee"],
+  "health": 1.8,
+  "damage": 1.0,
+  "armor": 1.0,
+  "yields": true,
+  "notes": "Lives in: the reed camp below Tollbridge's bridge, which he runs. The smugglers' boatmaster, a big bargeman with a boat-hook, who knows the river down to the weir fort and yields when beaten.",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T01:43:35Z"
+  }
+}

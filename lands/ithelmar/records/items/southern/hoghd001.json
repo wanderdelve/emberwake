@@ -1,0 +1,18 @@
+{
+  "id": "hoghd001",
+  "name": "Rowan-bound Hood",
+  "quality": "uncommon",
+  "itemLevel": 70,
+  "slot": "head",
+  "armorType": "cloth",
+  "icon": "hood",
+  "requiredLevel": 13,
+  "stats": {
+    "primary": 2.0,
+    "stamina": 1.0
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:46:03Z"
+  }
+}

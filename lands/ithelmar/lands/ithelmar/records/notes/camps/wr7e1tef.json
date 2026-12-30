@@ -3,5 +3,10 @@
   "zone": "s6b02igy",
   "levels": "13-14",
   "why": "Brown bears on the high ground near Stepping Vale.",
-  "quests": []
+  "quests": ["xbsbyevs"],
+  "scene": "A bear's haunt: a hollow log torn open for grubs, a half-eaten carcass and claw-raked rock.",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T04:03:28Z"
+  }
 }

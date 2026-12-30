@@ -1,0 +1,13 @@
+{
+  "id": "fw4zipf6",
+  "area": "fw4zipf6",
+  "spawns": [
+    {
+      "creature": "stock-gameplay:timber-wolf",
+      "density": 50.0,
+      "levels": [10, 11],
+      "respawn": 300.0
+    }
+  ],
+  "notes": "Wheat wolves"
+}

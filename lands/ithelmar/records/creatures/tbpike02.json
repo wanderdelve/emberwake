@@ -1,0 +1,25 @@
+{
+  "creatureType": "beast",
+  "look": {
+    "body": "barracuda",
+    "scale": 1.6
+  },
+  "reaction": "hostile",
+  "name": "The Bridge Pike",
+  "id": "tbpike02",
+  "family": "fish",
+  "levels": [16, 16],
+  "attack": {
+    "speed": 2.0
+  },
+  "abilities": ["stock-gameplay:beast/bite", "stock-gameplay:beast/rend"],
+  "tags": ["melee"],
+  "health": 2.0,
+  "damage": 1.1,
+  "armor": 0.9,
+  "notes": "Lives in: the deep water under Tollbridge's bridge. A huge old pike, green and barred, that took Edda Rook's dog off her boat in broad daylight. The bargemen won't swim near the piers.",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T01:43:36Z"
+  }
+}

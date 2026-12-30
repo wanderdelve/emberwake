@@ -1,0 +1,13 @@
+{
+  "id": "ozdonnhp",
+  "creature": "mcfox001",
+  "at": [11430.1, null, 29158.2],
+  "yaw": 106.0,
+  "levels": [18, 19],
+  "respawn": 300.0,
+  "spawnArea": "x7imhpfj",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T04:00:01Z"
+  }
+}

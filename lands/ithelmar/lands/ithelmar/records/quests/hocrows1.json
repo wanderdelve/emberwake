@@ -1,0 +1,27 @@
+{
+  "id": "hocrows1",
+  "name": "Crows",
+  "level": 11,
+  "zone": "s6b02igy",
+  "giver": "8rz1e6jn",
+  "text": {
+    "offer": "Eat something first, duck, because you're all bones. There, that's better.\n\nThe crows have the wheat now that there's no straw man in the field to shout at them. If they strip it, there'll be no bread on this table come winter. The hands can't live on my good looks.\n\nGo east into Hollins Fields and knock down ten of them. They feed on the stubble under the hills and down by the river.",
+    "summary": "Kill 10 crows in Hollins Fields, east of the estate under the hills and by the river, for Goody Marl.",
+    "waiting": "Ten crows, duck. Are they still at the wheat?",
+    "done": "Ten of them! I'd bake them in a pie, but the hands would never let me hear the end of it. There'll be more by next week, so don't go far."
+  },
+  "turnIn": "8rz1e6jn",
+  "hub": "mswuo9jr",
+  "objectives": [
+    {
+      "id": "crows",
+      "kill": "swcrow01",
+      "count": 10,
+      "mapAreas": ["30p1n3xj", "hl92awqr"]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:54:38Z"
+  }
+}

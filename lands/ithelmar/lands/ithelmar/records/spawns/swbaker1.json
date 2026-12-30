@@ -1,0 +1,22 @@
+{
+  "id": "swbaker1",
+  "npc": "swtownfk",
+  "at": [8110.0, 31.0, 27287.0],
+  "yaw": 180.0,
+  "respawn": 300.0,
+  "name": "Wynn Fallow",
+  "title": "Baker",
+  "levels": [11, 11],
+  "trains": {
+    "profession": "cooking",
+    "upTo": "Journeyman"
+  },
+  "vendor": {
+    "sells": ["stock-gameplay:oat-cake", "stock-gameplay:hearty-meat-pie", "stock-gameplay:flour", "stock-gameplay:salt", "stock-gameplay:mild-spices", "stock-gameplay:hot-spices", "stock-gameplay:cooking-oil", "stock-gameplay:well-water", "stock-gameplay:honeyed-milk"]
+  },
+  "dialogue": "jm3fqe7m",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:22:02Z"
+  }
+}

@@ -3,5 +3,10 @@
   "zone": "s6b02igy",
   "levels": "18-19",
   "why": "Crown-touched foxes on the high ground near Crownhill Park.",
-  "quests": []
+  "quests": ["mccrown2"],
+  "scene": "A fox's earth gone wrong: too wide, gnawed bones heaped at its mouth, and nothing growing round it.",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T04:03:42Z"
+  }
 }

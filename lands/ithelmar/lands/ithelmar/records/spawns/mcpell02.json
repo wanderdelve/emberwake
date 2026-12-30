@@ -1,0 +1,13 @@
+{
+  "id": "mcpell02",
+  "npc": "mcfarm01",
+  "at": [11274.0, null, 28606.0],
+  "yaw": 160.0,
+  "respawn": 300.0,
+  "name": "Amos Pell",
+  "dialogue": "p2vu2n89",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T03:48:17Z"
+  }
+}

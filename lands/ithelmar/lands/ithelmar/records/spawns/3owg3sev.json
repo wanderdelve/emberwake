@@ -1,0 +1,13 @@
+{
+  "id": "3owg3sev",
+  "creature": "stock-gameplay:eagle",
+  "at": [14376.9, null, 26134.5],
+  "yaw": 139.0,
+  "levels": [13, 15],
+  "respawn": 300.0,
+  "spawnArea": "i3royppl",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T04:13:21Z"
+  }
+}

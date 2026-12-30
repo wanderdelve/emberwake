@@ -1,0 +1,33 @@
+{
+  "id": "swdeeds1",
+  "name": "Two deeds, one field",
+  "level": 11,
+  "zone": "s6b02igy",
+  "giver": "sworr001",
+  "text": {
+    "offer": "I'm afraid you've arrived in the middle of a quarrel. Abel Crane and Jenet Lowe came to blows in the road over one strip of land, and each swears this office sold it to them. If that's true, the Council owes them both an apology.\n\nI'd like to see both deeds.\n\nTheir farms face the coast road south-west of the square. Ask each of them for their deed, then bring both to me.",
+    "summary": "Get the deeds to the disputed strip from Abel Crane and Jenet Lowe, then bring them to Warden Orr.",
+    "waiting": "Have Abel and Jenet shown you their deeds? Neither is shy, I'm told.",
+    "done": "Both deeds are in Kell's hand, and both name the same strip. I'd hoped one was a forgery. Before I accuse anyone, I want to know where the boundary stones stand."
+  },
+  "turnIn": "sworr001",
+  "hub": "0t6osdv5",
+  "objectives": [
+    {
+      "id": "abel",
+      "talk": "swcrane1",
+      "text": "Ask Abel Crane for his deed",
+      "doneText": "Abel Crane pulls a folded deed from his coat. \"There. Signed and sealed by your office, and paid for in silver. Show me where it says Lowe.\""
+    },
+    {
+      "id": "jenet",
+      "talk": "swlowe01",
+      "text": "Ask Jenet Lowe for her deed",
+      "doneText": "Jenet Lowe counts the folds of her deed before she hands it over. \"Three silver a year for four years. That's twelve, and I have the receipts.\""
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:15:30Z"
+  }
+}

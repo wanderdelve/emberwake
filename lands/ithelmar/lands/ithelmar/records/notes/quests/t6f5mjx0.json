@@ -1,0 +1,16 @@
+{
+  "name": "Untaxed goods",
+  "zone": "s6b02igy",
+  "handIn": "Dunstan Pratt",
+  "level": "14",
+  "giver": "Warden Sabine Orr",
+  "areas": ["Tollbridge"],
+  "objectives": "Take the market's tally of goods without toll marks to Dunstan Pratt at Tollbridge.",
+  "why": "River goods reach Sowerby's market without a toll mark, and the bridge is Pratt's to keep.",
+  "summary": "Take the market's tally of goods without toll marks to Dunstan Pratt at Tollbridge.",
+  "after": [],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T22:32:51Z"
+  }
+}

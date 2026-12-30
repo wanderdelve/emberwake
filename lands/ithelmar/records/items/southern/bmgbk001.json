@@ -1,0 +1,17 @@
+{
+  "id": "bmgbk001",
+  "name": "Dreamer's Grey Cloak",
+  "quality": "uncommon",
+  "itemLevel": 90,
+  "slot": "back",
+  "requiredLevel": 17,
+  "icon": "cape",
+  "stats": {
+    "primary": 1.0,
+    "stamina": 1.0
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T02:33:15Z"
+  }
+}

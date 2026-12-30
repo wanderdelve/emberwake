@@ -1,0 +1,51 @@
+{
+  "id": "c2jt8yyz",
+  "name": "Old Tusk",
+  "level": 14,
+  "zone": "s6b02igy",
+  "giver": "swcrane1",
+  "text": {
+    "offer": "Every boar in Brook Vale follows one old tusker down into my fields. We call him Old Tusk because he's been rooting in this valley since my grandfather's day, or near enough. He's broken three of my gates and one of my ribs!\n\nI want him gone.\n\nHis wallow is in Brook Vale, south-east of town down the brook lane. Kill him so the rest scatter.",
+    "summary": "Kill Old Tusk, the great boar who wallows in Brook Vale south-east of Sowerby, for Abel Crane.",
+    "waiting": "Watch his tusks. He'll come at you low and fast.",
+    "done": "Old Tusk is dead at last! I'll drink to you tonight, and to my ribs as well. One of his sons will take the vale in a year or two. He won't have it this harvest, though."
+  },
+  "turnIn": "swcrane1",
+  "rewards": {
+    "choice": [
+      {
+        "item": "southern/swgwp001"
+      },
+      {
+        "item": "southern/swgwp002"
+      },
+      {
+        "item": "southern/swgwp003"
+      }
+    ]
+  },
+  "hub": "0t6osdv5",
+  "objectives": [
+    {
+      "id": "tusk",
+      "kill": "swtusk01",
+      "count": 1,
+      "mapAreas": [
+        [
+          [9190, 28100],
+          [9178, 28128],
+          [9150, 28140],
+          [9122, 28128],
+          [9110, 28100],
+          [9122, 28072],
+          [9150, 28060],
+          [9178, 28072]
+        ]
+      ]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:18:19Z"
+  }
+}

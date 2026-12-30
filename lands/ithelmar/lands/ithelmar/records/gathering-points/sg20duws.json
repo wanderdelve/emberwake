@@ -1,0 +1,11 @@
+{
+  "id": "sg20duws",
+  "profession": "herbalism",
+  "at": [4853.0, 29152.5],
+  "nodes": ["bladderwrack"],
+  "filled": true,
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T04:23:56Z"
+  }
+}

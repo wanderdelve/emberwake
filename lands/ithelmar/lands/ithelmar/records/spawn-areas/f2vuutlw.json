@@ -1,0 +1,13 @@
+{
+  "id": "f2vuutlw",
+  "area": "f2vuutlw",
+  "spawns": [
+    {
+      "creature": "swadder1",
+      "density": 50.0,
+      "levels": [13, 14],
+      "respawn": 300.0
+    }
+  ],
+  "notes": "Heath adders, Brennock Heath"
+}

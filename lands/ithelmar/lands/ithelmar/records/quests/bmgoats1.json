@@ -1,0 +1,39 @@
+{
+  "id": "bmgoats1",
+  "name": "Goats and wolves",
+  "level": 17,
+  "zone": "s6b02igy",
+  "giver": "bmhob001",
+  "text": {
+    "offer": "We had twenty goats, and there's only a handful left, because the wolves on the rise have been at them every night since we came. I hear them from my cot and can't sleep for it. Tilly can't either, though she says she can.\n\nWill you drive them off?\n\nThe wolves hunt the open heath south of the brook lane, west of here on the rise. Kill eight of them, and the goats might have a chance.",
+    "summary": "Kill 8 wolves hunting the Burrages' goats on the south rise, west of the mill, for Hob Burrage.",
+    "waiting": "Did you see the goats? Are they still out there?",
+    "done": "Eight wolves! Thank you, thank you, and thank you again. More will come down off the rise, but tonight I might sleep through. Please take one of these. They were on the cart when it burned and I'm no shot."
+  },
+  "turnIn": "bmhob001",
+  "after": ["bmpres01"],
+  "rewards": {
+    "choice": [
+      {
+        "item": "southern/bmgwp005"
+      },
+      {
+        "item": "southern/bmgwp006"
+      }
+    ]
+  },
+  "objectives": [
+    {
+      "id": "wolves",
+      "kill": "stock-gameplay:timber-wolf",
+      "count": 8,
+      "area": "2dbdsztj",
+      "mapAreas": ["2dbdsztj"]
+    }
+  ],
+  "hub": "s1tobk6p",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T02:49:37Z"
+  }
+}

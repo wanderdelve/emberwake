@@ -6,7 +6,11 @@
   "level": "15",
   "areas": ["Sowerby"],
   "giver": "Warden Sabine Orr",
-  "handIn": "Captain Aldric Moor",
+  "handIn": "Warden Sabine Orr",
   "after": ["swashdn2"],
-  "zone": "s6b02igy"
+  "zone": "s6b02igy",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T03:41:55Z"
+  }
 }

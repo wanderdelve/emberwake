@@ -1,0 +1,18 @@
+{
+  "id": "mcgwr002",
+  "name": "Wolf-hide Bracers",
+  "quality": "uncommon",
+  "itemLevel": 90,
+  "slot": "wrists",
+  "requiredLevel": 17,
+  "icon": "bracer",
+  "armorType": "leather",
+  "stats": {
+    "primary": 1.0,
+    "stamina": 1.0
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T03:42:07Z"
+  }
+}

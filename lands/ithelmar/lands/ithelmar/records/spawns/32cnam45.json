@@ -1,0 +1,13 @@
+{
+  "id": "32cnam45",
+  "creature": "tbspid01",
+  "at": [15174.4, null, 25611.9],
+  "yaw": 95.0,
+  "levels": [14, 15],
+  "respawn": 300.0,
+  "spawnArea": "awhkiq1c",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T01:48:20Z"
+  }
+}

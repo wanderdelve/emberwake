@@ -1,8 +1,12 @@
 {
   "name": "Dunstan Pratt",
   "hub": "r7k3g73t",
-  "traits": ["smug", "petty"],
+  "traits": ["smug", "petty", "fussy"],
   "voice": "Reads the rules aloud.",
   "notes": "The toll-keeper, who doubles the toll for anyone without friends on the Council.",
-  "zone": "s6b02igy"
+  "zone": "s6b02igy",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T01:38:02Z"
+  }
 }

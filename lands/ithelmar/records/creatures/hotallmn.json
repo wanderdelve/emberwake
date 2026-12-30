@@ -1,0 +1,68 @@
+{
+  "creatureType": "aberration",
+  "look": {
+    "body": "humanoid",
+    "height": [9.5, 9.5],
+    "build": [0.1, 0.1],
+    "hair": ["long"],
+    "beard": ["none"],
+    "expression": ["neutral"],
+    "colors": {
+      "skin": ["#a8853e"],
+      "hair": ["#a8853e"],
+      "primary": ["#5a4a30"],
+      "secondary": ["#3a2a1a"]
+    },
+    "loadouts": [
+      {
+        "weapon": "staff",
+        "weaponStyle": "crude",
+        "armor": {
+          "chest": {
+            "type": "cloth",
+            "style": "tattered",
+            "colors": [
+              ["#5a4a30"],
+              ["#3a2a1a"]
+            ]
+          },
+          "legs": {
+            "type": "cloth",
+            "style": "tattered",
+            "colors": [
+              ["#5a4a30"],
+              ["#3a2a1a"]
+            ]
+          },
+          "head": {
+            "type": "cloth",
+            "style": "tattered",
+            "colors": [
+              ["#5a4a30"],
+              ["#3a2a1a"]
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "reaction": "hostile",
+  "name": "The Tall Man",
+  "id": "hotallmn",
+  "family": "scarecrows",
+  "levels": [14, 14],
+  "aggroRadius": 30,
+  "attack": {
+    "speed": 3.0
+  },
+  "abilities": ["stock-gameplay:humanoid/strike"],
+  "tags": ["melee"],
+  "health": 2.0,
+  "damage": 1.1,
+  "armor": 0.7,
+  "notes": "Lives in: the big barn at the Hollins estate. The first scarecrow Mother Grisel raised, taller than the rest and dark with old straw. It stands at the back of the barn and draws on the straw men in the fields.",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:46:27Z"
+  }
+}

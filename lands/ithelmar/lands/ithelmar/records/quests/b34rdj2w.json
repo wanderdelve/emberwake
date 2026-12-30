@@ -1,0 +1,44 @@
+{
+  "id": "b34rdj2w",
+  "name": "Wolves on the coast road",
+  "level": 11,
+  "zone": "s6b02igy",
+  "giver": "14cfa2c0",
+  "text": {
+    "offer": "Bramble and Sorrel won't go a step past the second milestone on the coast road. I don't blame them either. There's a pack of wolves that follows the carts down to the coast, and Sorrel has been nipped twice already!\n\nIf you bring me six of their pelts, I'll know they're dealt with. The pack runs out along the coast road beyond the two farms.",
+    "summary": "Bring Ned Carrow 6 wolf pelts from the wolves on the coast road, south-west of Sowerby.",
+    "waiting": "Bramble asked after you this morning. Any luck with the pelts?",
+    "done": "Six pelts! Bramble will be so pleased, and Sorrel might even forgive me. I'll have the carts on the coast road again tomorrow. There's always another pack, but this one will learn to keep its distance."
+  },
+  "turnIn": "14cfa2c0",
+  "hub": "0t6osdv5",
+  "objectives": [
+    {
+      "id": "pelts",
+      "bring": "southern/swpelt01",
+      "count": 6,
+      "drops": [
+        {
+          "creature": "stock-gameplay:timber-wolf",
+          "area": "1xw7y9s9",
+          "chance": 0.6
+        },
+        {
+          "creature": "stock-gameplay:timber-wolf",
+          "area": "2uyz56fw",
+          "chance": 0.6
+        },
+        {
+          "creature": "stock-gameplay:timber-wolf",
+          "area": "ojz045h4",
+          "chance": 0.6
+        }
+      ],
+      "mapAreas": ["1xw7y9s9", "2uyz56fw", "ojz045h4"]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:15:28Z"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "bmglg001",
+  "name": "Miller's Breeches",
+  "quality": "uncommon",
+  "itemLevel": 85,
+  "slot": "legs",
+  "armorType": "cloth",
+  "requiredLevel": 16,
+  "icon": "trousers",
+  "stats": {
+    "primary": 2.0,
+    "stamina": 2.0
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T02:32:59Z"
+  }
+}

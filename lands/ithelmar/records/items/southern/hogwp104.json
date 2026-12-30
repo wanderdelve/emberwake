@@ -1,0 +1,19 @@
+{
+  "id": "hogwp104",
+  "name": "Shepherd's Bow",
+  "quality": "uncommon",
+  "itemLevel": 60,
+  "slot": "twoHand",
+  "weaponType": "bow",
+  "icon": "bow-arrow",
+  "requiredLevel": 11,
+  "stats": {
+    "hasteRating": 1.0,
+    "primary": 1.0,
+    "stamina": 1.0
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:46:00Z"
+  }
+}

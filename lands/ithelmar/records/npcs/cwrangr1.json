@@ -1,0 +1,62 @@
+{
+  "creatureType": "humanoid",
+  "look": {
+    "body": "humanoid",
+    "height": [5.6, 6.2],
+    "build": [0.35, 0.65],
+    "hair": ["short", "braids", "ponytail", "bun"],
+    "beard": ["none", "none", "goatee"],
+    "expression": ["neutral"],
+    "colors": {
+      "primary": ["#3a5a3a", "#4a5a3a"],
+      "secondary": ["#5a4a30", "#3a3028"]
+    },
+    "loadouts": [
+      {
+        "weapon": "bow",
+        "weaponStyle": "plain",
+        "armor": {
+          "chest": {
+            "type": "leather",
+            "style": "plain",
+            "colors": [
+              ["#3a5a3a", "#4a5a3a"],
+              ["#5a4a30"]
+            ]
+          },
+          "legs": {
+            "type": "leather",
+            "style": "plain",
+            "colors": [
+              ["#3a3028"],
+              ["#3a3028"]
+            ]
+          },
+          "feet": {
+            "type": "leather",
+            "style": "plain"
+          },
+          "head": {
+            "type": "cloth",
+            "style": "plain",
+            "colors": [
+              ["#3a5a3a"],
+              ["#5a4a30"]
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "reaction": "friendly",
+  "name": "Cascade Wood Ranger",
+  "id": "cwrangr1",
+  "title": "Ranger",
+  "levels": [17, 19],
+  "says": ["Keep to the marked paths up here. The rest belongs to the wood."],
+  "notes": "The colony's foresters in the Cascade wood, who mark trees and keep the peace, in green hoods and leather. Placed for Brennock's breadcrumb before the Cascade wood is built.",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T02:23:18Z"
+  }
+}

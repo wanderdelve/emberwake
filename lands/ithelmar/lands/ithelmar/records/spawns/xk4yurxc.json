@@ -1,0 +1,22 @@
+{
+  "id": "xk4yurxc",
+  "npc": "swtownfk",
+  "at": [7890.0, null, 27150.0],
+  "yaw": 90.0,
+  "respawn": 300.0,
+  "name": "Ash Merrow",
+  "title": "Tanner",
+  "levels": [13, 13],
+  "trains": {
+    "profession": "leatherworking",
+    "upTo": "Journeyman"
+  },
+  "vendor": {
+    "sells": ["stock-gameplay:boiled-cap", "stock-gameplay:boiled-shoulderpads", "stock-gameplay:boiled-jerkin", "stock-gameplay:boiled-bracers", "stock-gameplay:boiled-gloves", "stock-gameplay:boiled-belt", "stock-gameplay:boiled-leggings", "stock-gameplay:boiled-boots", "stock-gameplay:riveted-cap", "stock-gameplay:riveted-shoulderpads", "stock-gameplay:riveted-jerkin", "stock-gameplay:riveted-bracers", "stock-gameplay:riveted-gloves", "stock-gameplay:riveted-belt", "stock-gameplay:riveted-leggings", "stock-gameplay:riveted-boots", "stock-gameplay:lined-cloak", "stock-gameplay:fur-trimmed-cloak", "stock-gameplay:recurve-bow", "stock-gameplay:composite-bow", "stock-gameplay:steel-crossbow", "stock-gameplay:windlass-crossbow", "stock-gameplay:skinning-knife", "stock-gameplay:light-leather", "stock-gameplay:medium-leather", "stock-gameplay:coarse-thread", "stock-gameplay:fine-thread"]
+  },
+  "dialogue": "6ovhhnk4",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:22:12Z"
+  }
+}

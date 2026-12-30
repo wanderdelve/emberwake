@@ -3,5 +3,10 @@
   "zone": "s6b02igy",
   "levels": "12-13",
   "why": "Hill boars on the low ground near the East Hills.",
-  "quests": []
+  "quests": ["1n3hgaxi"],
+  "scene": "Torn-up turf on the hillside round a hollow log, where the hill boars root and sleep.",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T04:03:34Z"
+  }
 }

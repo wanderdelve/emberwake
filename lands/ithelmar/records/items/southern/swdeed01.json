@@ -1,0 +1,14 @@
+{
+  "id": "swdeed01",
+  "name": "Corrected Deeds",
+  "quality": "common",
+  "itemLevel": 55,
+  "description": "Two deeds to the strip between the Crane and Lowe farms, written again in Warden Orr's hand.",
+  "stack": 1,
+  "icon": "tied-scroll",
+  "kind": "quest",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:05:51Z"
+  }
+}

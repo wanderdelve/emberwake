@@ -1,0 +1,40 @@
+{
+  "id": "t2n6htrk",
+  "name": "Boars in the barley",
+  "level": 13,
+  "zone": "s6b02igy",
+  "giver": "swcrane1",
+  "text": {
+    "offer": "The boars come down at night and root up my barley like they own it. My grandfather kept them out with a thorn hedge and a good dog. I've the hedge still, but the dog died last winter.\n\nI can't spare another field!\n\nGo east along the road out of town, then down into Brook Vale where they wallow by the brook. Kill eight of them before they ruin the lot.",
+    "summary": "Kill 8 black boars in the barley east of Sowerby and down in Brook Vale for Abel Crane.",
+    "waiting": "Did you find them by the brook? They'll be wallowing at this hour.",
+    "done": "Eight boars, and my barley still standing! There will be more next spring as there always are. But there's one old devil down there you haven't met yet. He's the worst of them."
+  },
+  "turnIn": "swcrane1",
+  "rewards": {
+    "choice": [
+      {
+        "item": "southern/swglg001"
+      },
+      {
+        "item": "southern/swglg002"
+      },
+      {
+        "item": "southern/swglg003"
+      }
+    ]
+  },
+  "hub": "0t6osdv5",
+  "objectives": [
+    {
+      "id": "boars",
+      "kill": "stock-gameplay:black-boar",
+      "count": 8,
+      "mapAreas": ["n3hqx2co", "svjwxd8f", "qz2f52pp"]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:18:16Z"
+  }
+}

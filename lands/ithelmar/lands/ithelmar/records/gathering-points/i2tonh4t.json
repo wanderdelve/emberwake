@@ -1,0 +1,11 @@
+{
+  "id": "i2tonh4t",
+  "profession": "herbalism",
+  "at": [5237.1, 26990.6],
+  "nodes": ["bladderwrack", "comfrey", "mandrake"],
+  "filled": true,
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T04:23:56Z"
+  }
+}

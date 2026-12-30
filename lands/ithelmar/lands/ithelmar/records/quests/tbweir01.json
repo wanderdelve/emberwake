@@ -1,0 +1,32 @@
+{
+  "id": "tbweir01",
+  "name": "The weir fort",
+  "level": 16,
+  "zone": "s6b02igy",
+  "giver": "tbedda01",
+  "text": {
+    "offer": "Look at Varley's map. There's an old fort marked on a weir far downriver, and every channel he uses runs toward it. That's where the goods go, and I'd swear it on my boat!\n\nWyeford's barge-masters pay watchers to keep an eye on that fort.\n\nTake the map to Ivo Sedge, who watches the Wyeford road where it leaves the heartland. Follow the river road west, go up the mill brook to Brennock mill, then take the Wyeford road south.",
+    "summary": "Take Joss Varley's map to Ivo Sedge, who watches the Wyeford road south of Brennock mill.",
+    "waiting": "Still here? Wyeford is a long walk, so you'd best start walking.",
+    "done": "Where did you come by this? It's Varley's chart, and that's the weir fort marked as plain as day. Wyeford's barge-masters will want to see it. The river has been rising at night down there, and nobody can say why."
+  },
+  "turnIn": "41qbp4ru",
+  "after": ["tbboat01"],
+  "given": [
+    {
+      "item": "southern/tbmap001"
+    }
+  ],
+  "hub": "r7k3g73t",
+  "objectives": [
+    {
+      "id": "map",
+      "bring": "southern/tbmap001",
+      "count": 1
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T01:56:34Z"
+  }
+}

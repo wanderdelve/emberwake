@@ -1,0 +1,13 @@
+{
+  "id": "ldxhenum",
+  "area": "ldxhenum",
+  "spawns": [
+    {
+      "creature": "swadder1",
+      "density": 85.0,
+      "levels": [15, 16],
+      "respawn": 300.0
+    }
+  ],
+  "notes": "Heath adders, Brennock mill"
+}

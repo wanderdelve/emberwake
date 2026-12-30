@@ -1,0 +1,56 @@
+{
+  "id": "y88odb1e",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "You're a long way from the heartland road. Where did you come by those boots? Nobody walks down this far without a reason.",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "What are you watching?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line2": {
+      "text": "The weir fort downriver, for Wyeford's barge-masters. Something there takes barges and gives nothing back, and the river rises at night for no reason.",
+      "at": [300.0, 0.0],
+      "choices": [
+        {
+          "text": "Strange.",
+          "next": "hello"
+        }
+      ]
+    },
+    "line3": {
+      "text": "I sent Varley's map on to Wyeford with a rider. Where did he get a chart that good? That's what the barge-masters will ask me.",
+      "at": [600.0, 0.0],
+      "choices": [
+        {
+          "text": "What are you watching?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  },
+  "openings": [
+    {
+      "line": "line3",
+      "when": {
+        "finished": ["tbweir01"]
+      }
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T02:01:16Z"
+  }
+}

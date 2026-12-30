@@ -1,0 +1,13 @@
+{
+  "id": "i2xwyyy8",
+  "area": "i2xwyyy8",
+  "spawns": [
+    {
+      "creature": "tbspid01",
+      "density": 75.0,
+      "levels": [15, 15],
+      "respawn": 300.0
+    }
+  ],
+  "notes": "Cliff spiders, the Reeds above the bend"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "efaq35ly",
+  "creature": "tbspid01",
+  "at": [15026.6, null, 23372.9],
+  "yaw": 194.0,
+  "levels": [13, 15],
+  "respawn": 300.0,
+  "spawnArea": "i3royppl",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T04:13:21Z"
+  }
+}

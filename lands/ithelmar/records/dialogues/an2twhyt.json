@@ -1,0 +1,76 @@
+{
+  "id": "an2twhyt",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "You've found the Hollins estate, the best wheat land on the coast. I'm Steward Bede, and I keep it for the Council. What brings you out this far?",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "What happened to the straw men?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line2": {
+      "text": "They were working scarecrows, and they did the work of ten men while the levy had our young ones. Something went wrong with them a week ago, that's all.",
+      "at": [300.0, 0.0],
+      "choices": [
+        {
+          "text": "I see.",
+          "next": "hello"
+        }
+      ]
+    },
+    "line3": {
+      "text": "I've stopped pretending the straw men were harmless. I paid for them out of the seed money, and I'll answer for it when the Council asks. They still walk the fields at night.",
+      "at": [600.0, 0.0],
+      "choices": [
+        {
+          "text": "What happened to the straw men?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line4": {
+      "text": "Warden Orr has my report, so the Council will know what I did with the seed money. I sleep better for it. I don't expect anyone to thank me, though.",
+      "at": [900.0, 0.0],
+      "choices": [
+        {
+          "text": "What happened to the straw men?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  },
+  "openings": [
+    {
+      "line": "line4",
+      "when": {
+        "finished": ["exsy0moe"]
+      }
+    },
+    {
+      "line": "line3",
+      "when": {
+        "finished": ["hoheart1"]
+      }
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:59:30Z"
+  }
+}

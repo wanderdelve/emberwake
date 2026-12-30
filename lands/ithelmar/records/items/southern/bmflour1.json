@@ -1,0 +1,15 @@
+{
+  "id": "bmflour1",
+  "name": "Sack of Brennock Flour",
+  "quality": "common",
+  "itemLevel": 85,
+  "kind": "quest",
+  "icon": "flour",
+  "iconColors": ["#e8e0c8", "#a08a5a"],
+  "description": "A sack of fresh flour from Brennock mill, tied at the neck with string.",
+  "stack": 6,
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T02:32:49Z"
+  }
+}

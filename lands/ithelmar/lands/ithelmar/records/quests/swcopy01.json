@@ -1,0 +1,41 @@
+{
+  "id": "swcopy01",
+  "name": "The copy-book",
+  "level": 12,
+  "zone": "s6b02igy",
+  "giver": "sworr001",
+  "text": {
+    "offer": "The office keeps a copy-book of every deed it writes in the clerk's own hand. Ambrose Kell kept ours until three weeks ago, when he walked out of this office without a word to anyone. His desk stands across the hall from mine, and nobody has opened it since.\n\nI'd like a witness when it's opened.\n\nThe copy-book should be in his desk. Find the second set of deeds in it, then copy them out for me.",
+    "summary": "Search Ambrose Kell's desk in the land office for his copy-book, and show Warden Orr the second set of deeds.",
+    "waiting": "His desk is across the hall. Have you found the copy-book?",
+    "done": "Eleven pairs? Eleven fields sold twice, and the silver gone with him. I'll write to the Council tonight, though I don't expect a quick answer. Ned Carrow may know where he went, since he hears everything on the roads."
+  },
+  "turnIn": "sworr001",
+  "after": ["swdeeds1"],
+  "hub": "0t6osdv5",
+  "objectives": [
+    {
+      "id": "desk",
+      "use": "objnwco4",
+      "time": 4,
+      "text": "Kell's desk in the land office",
+      "doneText": "The copy-book lies under a heap of unpaid bills. Halfway through, the Crane strip appears twice, a month apart. There are other pairs too. You copy them out.",
+      "mapAreas": [
+        [
+          [8220, 27056],
+          [8216, 27064],
+          [8208, 27068],
+          [8200, 27064],
+          [8196, 27056],
+          [8200, 27048],
+          [8208, 27044],
+          [8216, 27048]
+        ]
+      ]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:15:36Z"
+  }
+}

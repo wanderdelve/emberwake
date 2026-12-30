@@ -1,7 +1,11 @@
 {
   "id": "kk3mo3qy",
   "name": "Boars, Moor's camp",
+  "at": [12560.0, 27540.0],
+  "shown": false,
   "theme": "boars",
-  "at": [12559, 26541],
-  "shown": false
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T03:38:29Z"
+  }
 }

@@ -1,0 +1,29 @@
+{
+  "creatureType": "beast",
+  "look": {
+    "body": "snake",
+    "coloration": "olive",
+    "scale": 0.55
+  },
+  "reaction": "hostile",
+  "name": "Water Snake",
+  "id": "bmsnake1",
+  "family": "serpents",
+  "levels": [15, 16],
+  "aggroRadius": 15,
+  "attack": {
+    "speed": 1.6
+  },
+  "abilities": ["stock-gameplay:beast/bite"],
+  "tags": ["melee"],
+  "health": 0.8,
+  "damage": 1.1,
+  "armor": 0.75,
+  "variants": 1,
+  "skinnable": true,
+  "notes": "Lives in: the mill pond at Brennock and the brook's pools below it. A long olive snake that swims with its head up, and bites what wades.",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T02:31:55Z"
+  }
+}

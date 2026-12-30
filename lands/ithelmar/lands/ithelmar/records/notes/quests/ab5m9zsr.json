@@ -1,0 +1,16 @@
+{
+  "name": "The last goats",
+  "zone": "s6b02igy",
+  "summary": "Round up the Burrages' strayed goats on the south rise.",
+  "objectives": "Call 5 of the Burrages' goats home with a pouch of oats, on the south rise among the wolves.",
+  "why": "Their goats ran when the homestead burned, and the few left are all the Burrages have to sell.",
+  "level": "17",
+  "areas": ["The south rise"],
+  "giver": "Tilly Burrage",
+  "handIn": "Tilly Burrage",
+  "after": ["bmpres01"],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T02:35:44Z"
+  }
+}

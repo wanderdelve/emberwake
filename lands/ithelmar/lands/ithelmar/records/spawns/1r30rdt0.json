@@ -1,0 +1,12 @@
+{
+  "id": "1r30rdt0",
+  "creature": "tbvarly1",
+  "at": [13240.0, null, 26485.0],
+  "yaw": 340.0,
+  "respawn": 300.0,
+  "levels": [16, 16],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T01:57:33Z"
+  }
+}

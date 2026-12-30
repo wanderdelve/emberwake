@@ -1,0 +1,19 @@
+{
+  "id": "hogsh001",
+  "name": "Fleece-lined Mantle",
+  "quality": "uncommon",
+  "itemLevel": 70,
+  "slot": "shoulders",
+  "armorType": "cloth",
+  "icon": "shoulder-armor",
+  "requiredLevel": 13,
+  "stats": {
+    "critRating": 1.0,
+    "primary": 1.0,
+    "stamina": 1.0
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:46:06Z"
+  }
+}

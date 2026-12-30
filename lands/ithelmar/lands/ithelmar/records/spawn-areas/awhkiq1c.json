@@ -1,0 +1,13 @@
+{
+  "id": "awhkiq1c",
+  "area": "awhkiq1c",
+  "spawns": [
+    {
+      "creature": "tbspid01",
+      "density": 70.0,
+      "levels": [14, 15],
+      "respawn": 300.0
+    }
+  ],
+  "notes": "Cliff spiders, the falls path"
+}

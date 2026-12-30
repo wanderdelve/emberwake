@@ -1,8 +1,12 @@
 {
   "name": "Sister Ysolde",
   "hub": "s1tobk6p",
-  "traits": ["calm", "stubborn"],
+  "traits": ["calm", "stubborn", "kind"],
   "voice": "Answers questions with questions.",
   "notes": "A Wakers' sister from the Abbey, who takes the charter to Haven after the auditors' claim.",
-  "zone": "s6b02igy"
+  "zone": "s6b02igy",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T02:27:12Z"
+  }
 }

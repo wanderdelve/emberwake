@@ -1,13 +1,17 @@
 {
   "name": "The weir fort",
   "summary": "A breadcrumb to the Riverlands and Weir Fort.",
-  "objectives": "Take the boatmaster's map to the Riverlands.",
+  "objectives": "Take the boatmaster's map to Ivo Sedge on the Wyeford road.",
   "why": "It marks an old weir fort downriver where the goods go.",
   "level": "16",
   "areas": ["Tollbridge"],
   "giver": "Edda Rook",
-  "handIn": "the Weir Fort watchers, in the Riverlands",
+  "handIn": "Ivo Sedge, a Weir Fort watcher where the Wyeford road leaves the heartland, in the Riverlands",
   "after": ["tbboat01"],
   "zone": "s6b02igy",
-  "chain": "tbtoll"
+  "chain": "tbtoll",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T01:58:48Z"
+  }
 }

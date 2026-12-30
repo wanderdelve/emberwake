@@ -1,0 +1,15 @@
+{
+  "id": "bmjar001",
+  "name": "Jar of Preserves",
+  "quality": "common",
+  "itemLevel": 80,
+  "kind": "quest",
+  "icon": "honey-jar",
+  "iconColors": ["#a84a3a", "#d8c8a0"],
+  "description": "A stoppered jar of plum preserves, muddy from the brook but whole.",
+  "stack": 20,
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T02:32:52Z"
+  }
+}

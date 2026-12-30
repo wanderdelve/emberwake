@@ -1,0 +1,16 @@
+{
+  "name": "Wolves on the coast road",
+  "zone": "s6b02igy",
+  "handIn": "Ned Carrow",
+  "level": "11",
+  "giver": "Ned Carrow",
+  "areas": ["The Coast Road", "Gull Bluff"],
+  "objectives": "Bring Ned Carrow 6 wolf pelts from the coast road.",
+  "why": "Wolves follow his carts down the coast road, and his horses won't go past them.",
+  "summary": "Bring Ned Carrow 6 wolf pelts from the coast road.",
+  "after": [],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T22:32:42Z"
+  }
+}

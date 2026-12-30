@@ -1,0 +1,26 @@
+{
+  "id": "pm5mrpdl",
+  "name": "Wolves, the Coast Road (camp f4m16r57)",
+  "points": [
+    [5112.0, 29793.0],
+    [5090.0, 29846.0],
+    [5037.0, 29868.0],
+    [4984.0, 29846.0],
+    [4962.0, 29793.0],
+    [4984.0, 29740.0],
+    [5037.0, 29718.0],
+    [5090.0, 29740.0]
+  ],
+  "spawns": [
+    {
+      "creature": "stock-gameplay:timber-wolf",
+      "density": 82.4,
+      "levels": [10, 11],
+      "respawn": 300.0
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T04:01:20Z"
+  }
+}

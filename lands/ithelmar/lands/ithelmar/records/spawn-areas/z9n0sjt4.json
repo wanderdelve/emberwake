@@ -1,0 +1,13 @@
+{
+  "id": "z9n0sjt4",
+  "area": "z9n0sjt4",
+  "spawns": [
+    {
+      "creature": "swadder1",
+      "density": 50.0,
+      "levels": [13, 14],
+      "respawn": 300.0
+    }
+  ],
+  "notes": "Heath adders, Brennock Heath south"
+}

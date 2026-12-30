@@ -1,0 +1,13 @@
+{
+  "id": "lqk5bxah",
+  "area": "lqk5bxah",
+  "spawns": [
+    {
+      "creature": "tbboar01",
+      "density": 80.0,
+      "levels": [15, 16],
+      "respawn": 300.0
+    }
+  ],
+  "notes": "Boars rooting in the Reeds"
+}

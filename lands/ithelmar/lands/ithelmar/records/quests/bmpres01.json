@@ -1,0 +1,93 @@
+{
+  "id": "bmpres01",
+  "name": "What they saved",
+  "level": 15,
+  "zone": "s6b02igy",
+  "giver": "bmtilly1",
+  "text": {
+    "offer": "We got out with the handcart and what we could throw in it, and most of that was preserves. Hob tipped the cart crossing the brook whatever he tells you, and half our jars went into the water! We've nothing else to trade.\n\nThey were good jars too.\n\nThe ford is where the brook spreads out shallow below the ravine north-west of the mill. Bring back six if you can find them whole.",
+    "summary": "Bring Tilly Burrage 6 jars of preserves from the brook's ford, below the ravine north-west of the mill.",
+    "waiting": "Did the snakes get you? Hob says there are snakes down there.",
+    "done": "Six jars, and the seals still good! That's plum, and that's the bramble from the hedge by our door. We'll trade them in Wyeford for a pot and a blanket. Hob will want to thank you, so brace yourself."
+  },
+  "turnIn": "bmtilly1",
+  "objectPools": [
+    {
+      "id": "jars",
+      "type": "stock-objects:b0ldoonx",
+      "show": 8,
+      "spots": [
+        {
+          "at": [9560, 28470],
+          "yaw": 0.74,
+          "scale": 1.0
+        },
+        {
+          "at": [9580, 28468],
+          "yaw": 0.37,
+          "scale": 1.0
+        },
+        {
+          "at": [9600, 28472],
+          "yaw": 4.82,
+          "scale": 1.0
+        },
+        {
+          "at": [9620, 28470],
+          "yaw": 0.81,
+          "scale": 1.0
+        },
+        {
+          "at": [9640, 28472],
+          "yaw": 1.56,
+          "scale": 1.0
+        },
+        {
+          "at": [9660, 28476],
+          "yaw": 2.46,
+          "scale": 1.0
+        },
+        {
+          "at": [9620, 28455],
+          "yaw": 5.47,
+          "scale": 1.0
+        },
+        {
+          "at": [9600, 28486],
+          "yaw": 0.51,
+          "scale": 1.0
+        },
+        {
+          "at": [9645, 28488],
+          "yaw": 2.82,
+          "scale": 1.0
+        },
+        {
+          "at": [9585, 28456],
+          "yaw": 3.45,
+          "scale": 1.0
+        }
+      ]
+    }
+  ],
+  "objectives": [
+    {
+      "id": "jars",
+      "bring": "southern/bmjar001",
+      "count": 6,
+      "drops": [
+        {
+          "pool": "jars",
+          "chance": 1,
+          "time": 2
+        }
+      ],
+      "mapAreas": ["pool:jars"]
+    }
+  ],
+  "hub": "s1tobk6p",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T02:49:37Z"
+  }
+}

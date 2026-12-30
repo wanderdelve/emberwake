@@ -1,0 +1,18 @@
+{
+  "id": "bmghd003",
+  "name": "Adder-scale Coif",
+  "quality": "uncommon",
+  "itemLevel": 80,
+  "slot": "head",
+  "armorType": "chain",
+  "requiredLevel": 15,
+  "icon": "visored-helm",
+  "stats": {
+    "primary": 2.0,
+    "stamina": 2.0
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T02:32:58Z"
+  }
+}

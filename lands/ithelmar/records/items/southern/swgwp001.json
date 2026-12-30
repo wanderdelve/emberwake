@@ -1,0 +1,18 @@
+{
+  "id": "swgwp001",
+  "name": "Tusk-hunter's Spear",
+  "quality": "uncommon",
+  "itemLevel": 75,
+  "slot": "twoHand",
+  "requiredLevel": 14,
+  "icon": "thrown-spear",
+  "weaponType": "polearm",
+  "stats": {
+    "primary": 2.0,
+    "stamina": 2.0
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:05:57Z"
+  }
+}

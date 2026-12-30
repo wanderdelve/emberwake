@@ -1,0 +1,11 @@
+{
+  "id": "wqmzopww",
+  "npc": "mcfarm01",
+  "at": [11410.0, null, 27318.0],
+  "yaw": -0.0,
+  "respawn": 300.0,
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T03:38:20Z"
+  }
+}

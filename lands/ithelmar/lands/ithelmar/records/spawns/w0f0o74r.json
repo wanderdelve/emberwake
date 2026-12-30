@@ -1,0 +1,22 @@
+{
+  "id": "w0f0o74r",
+  "npc": "tbfolk01",
+  "at": [14748.0, null, 25677.0],
+  "yaw": 180.0,
+  "respawn": 300.0,
+  "name": "Mags Wenn",
+  "title": "Ropemaker",
+  "levels": [14, 14],
+  "trains": {
+    "profession": "tailoring",
+    "upTo": "Journeyman"
+  },
+  "vendor": {
+    "sells": ["stock-gameplay:coarse-thread", "stock-gameplay:fine-thread", "stock-gameplay:silken-thread", "stock-gameplay:heavy-silken-thread", "stock-gameplay:linen-cloth", "stock-gameplay:wool-cloth"]
+  },
+  "dialogue": "u82jdwov",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T02:00:56Z"
+  }
+}

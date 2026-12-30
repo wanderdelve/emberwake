@@ -1,8 +1,12 @@
 {
   "name": "Steward Harl Bede",
   "hub": "mswuo9jr",
-  "traits": ["practical", "guilty"],
+  "traits": ["practical", "guilty", "defensive"],
   "voice": "Defends the scarecrows a little too hard.",
   "notes": "The Council's steward at the Hollins estate, who hired the hedge-mage.",
-  "zone": "s6b02igy"
+  "zone": "s6b02igy",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:42:11Z"
+  }
 }

@@ -1,0 +1,18 @@
+{
+  "id": "swgwa003",
+  "name": "Deed-holder's Girdle",
+  "quality": "uncommon",
+  "itemLevel": 65,
+  "slot": "waist",
+  "requiredLevel": 12,
+  "icon": "belt-buckles",
+  "armorType": "chain",
+  "stats": {
+    "primary": 1.0,
+    "stamina": 1.0
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:05:54Z"
+  }
+}

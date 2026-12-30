@@ -1,7 +1,11 @@
 {
   "id": "uf73bo81",
   "name": "Wolves, Hollins estate",
+  "at": [5900.0, 26700.0],
+  "shown": false,
   "theme": "wolves",
-  "at": [6257, 27236],
-  "shown": false
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:49:15Z"
+  }
 }

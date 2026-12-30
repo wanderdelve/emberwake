@@ -1,0 +1,13 @@
+{
+  "id": "leieiddz",
+  "creature": "mcfox001",
+  "at": [12192.8, null, 28252.8],
+  "yaw": 326.0,
+  "levels": [18, 19],
+  "respawn": 300.0,
+  "spawnArea": "x0s2of8d",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T03:38:33Z"
+  }
+}

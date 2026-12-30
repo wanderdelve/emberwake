@@ -1,0 +1,33 @@
+{
+  "id": "bmgreen1",
+  "name": "The green",
+  "level": 14,
+  "zone": "s6b02igy",
+  "giver": "bmtamsin",
+  "text": {
+    "offer": "Look at my green, will you? Half the farmhands in the south are standing on it to hear Hollis Fenwright preach, and the Council's auditors have taken the stone hall across the road to claim the Abbey's fields.\n\nEveryone wants me on a side.\n\nI'd rather have someone with no side in it hear them both. Fenwright is on his cart at the west end of the green, and Auditor Calloway works in the records hall by the Wyeford road.",
+    "summary": "Hear Hollis Fenwright on the green and Auditor Calloway in the records hall, then tell Miller Tamsin what they said.",
+    "waiting": "Have you heard them both yet? They'll talk your ear off, the pair of them.",
+    "done": "So the preacher says the fields are holy, and the auditor says they're the Council's. Neither of them mentioned the flour nobody on that green has paid for. Still, I'm glad someone heard them who isn't shouting."
+  },
+  "turnIn": "bmtamsin",
+  "objectives": [
+    {
+      "id": "fenwright",
+      "talk": "bmfenwri",
+      "text": "Hear Hollis Fenwright on the green",
+      "doneText": "Hollis Fenwright breaks off his sermon to grip your hand. \"The Wakers came out of the Dream, and so did you! The Abbey that shelters them stands on holy ground... and nobody in Haven can sell it.\""
+    },
+    {
+      "id": "calloway",
+      "talk": "bmauditr",
+      "text": "Hear Auditor Calloway in the records hall",
+      "doneText": "Auditor Calloway looks up from his ledgers. \"Under the Settlement Act the old lord's grants lapsed with him, so the fields are the Council's. I'm sorry. I didn't write the Act, I only read it.\""
+    }
+  ],
+  "hub": "s1tobk6p",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T02:49:37Z"
+  }
+}

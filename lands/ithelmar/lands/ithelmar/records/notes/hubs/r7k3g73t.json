@@ -2,5 +2,14 @@
   "name": "Tollbridge",
   "zone": "s6b02igy",
   "site": "The river's north bank below the falls, on a terrace above floods, at the narrows between the hills' east end and the plateau cliff.",
-  "situation": "The one bridge on the lake road south, at a narrows nobody can go round, so a toll pays; and the foot of the climb to the Cascade wood."
+  "situation": "The one bridge on the lake road south, at a narrows nobody can go round, so a toll pays; and the foot of the climb to the Cascade wood.",
+  "what": "A toll hamlet on the lake road: Dunstan Pratt's toll-house at the bridge, and up on the terrace a roadside inn, a smithy for the carts, Mags Wenn's rope walk and cottage, and Garth Tolley's watch-tower behind a short palisade on the falls path. Edda Rook's boat ties up by the bridge.",
+  "mood": "Busy and sour. Carts queue at the toll bar while Pratt reads out what they owe, and everyone grumbles about the sums. The falls roar behind the terrace, the watchman sleeps badly, and the spiders are always back.",
+  "people": ["Dunstan Pratt, the toll-keeper, at his toll bar by the bridge", "Edda Rook, a barge-woman, at her boat tied up below the toll-house", "Garth Tolley, the watchman, at the palisade gate on the falls path", "Mags Wenn, the ropemaker, at her rope walk, who teaches tailoring", "Wat Kember, the smith, who shoes the carters' horses and mends gear", "Prue Dallow, who keeps the roadside inn, where you can rest"],
+  "scene": "The lake road comes down from the north onto a flat terrace above the river and bends south-west at a trodden green, then runs down the bank to the bridge. The roadside inn faces west over the green with benches and a horse trough at its door. Wat Kember's smithy faces it across the road from the west, with a cart waiting to be shod. South of the green, Mags Wenn's cottage faces north, and her rope walk runs east from it along the terrace's edge, with posts, coils, a windlass and lines of drying silk. East of the green the falls path leaves through a gateway in a short palisade, with Garth Tolley's watch-tower inside it and a brazier at the gate. Down the bank, Pratt's stone toll-house faces the road at the bridgehead, with a booth, a raised toll bar, a tariff board and a bell, and its strongbox and counting table inside. Edda's boat is tied up on the bank just upstream, with her crates and barrels. The graveyard lies north-east of the terrace.",
+  "breadcrumbs": ["Up the cliff to the Cascade wood: the sawyer-master wants hands", "To the Riverlands: the boatmaster's map of the weir fort"],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T01:17:23Z"
+  }
 }

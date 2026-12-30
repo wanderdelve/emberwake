@@ -1,0 +1,15 @@
+{
+  "id": "horeed01",
+  "name": "Bundle of Reed",
+  "quality": "common",
+  "itemLevel": 60,
+  "iconColors": ["#c8b878", "#7a8a4a"],
+  "description": "Long reed from the river mouth, cut and tied for thatching.",
+  "kind": "quest",
+  "stack": 20,
+  "icon": "high-grass",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:45:27Z"
+  }
+}

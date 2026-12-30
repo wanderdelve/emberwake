@@ -1,0 +1,83 @@
+{
+  "id": "tbcargo1",
+  "name": "Edda's cargo",
+  "level": 16,
+  "zone": "s6b02igy",
+  "giver": "tbedda01",
+  "text": {
+    "offer": "When the pike struck my boat last month, she rolled and I lost half a load over the side. Four crates of good ironware went down by the bridge, and I've been diving for them ever since. I can't stay under long enough, and the pike is still down there!\n\nYou might be a better swimmer.\n\nThe crates are on the riverbed just downstream of the bridge, where the water runs deep. Dive down and bring up four of them.",
+    "summary": "Dive for 4 of Edda Rook's crates on the riverbed just downstream of the bridge, and bring them up to her.",
+    "waiting": "Did you see the pike down there? Did it see you?",
+    "done": "Four crates, and the ironware inside has barely rusted! The buyer in Sowerby will never know it took a swim. I burned my name into every lid years ago, and now I'm glad I did."
+  },
+  "turnIn": "tbedda01",
+  "objectPools": [
+    {
+      "id": "cargo",
+      "type": "stock-objects:bvill004",
+      "show": 5,
+      "spots": [
+        {
+          "at": [14175, 25878],
+          "yaw": 0.0,
+          "scale": 1.0
+        },
+        {
+          "at": [14190, 25893],
+          "yaw": 2.1,
+          "scale": 1.0
+        },
+        {
+          "at": [14200, 25870],
+          "yaw": 4.2,
+          "scale": 1.0
+        },
+        {
+          "at": [14214, 25882],
+          "yaw": 0.02,
+          "scale": 1.0
+        },
+        {
+          "at": [14230, 25873],
+          "yaw": 2.12,
+          "scale": 1.0
+        },
+        {
+          "at": [14160, 25890],
+          "yaw": 4.22,
+          "scale": 1.0
+        },
+        {
+          "at": [14205, 25902],
+          "yaw": 0.04,
+          "scale": 1.0
+        },
+        {
+          "at": [14244, 25866],
+          "yaw": 2.14,
+          "scale": 1.0
+        }
+      ]
+    }
+  ],
+  "hub": "r7k3g73t",
+  "objectives": [
+    {
+      "id": "cargo",
+      "bring": "southern/tbcarg01",
+      "count": 4,
+      "drops": [
+        {
+          "pool": "cargo",
+          "chance": 1,
+          "time": 3
+        }
+      ],
+      "mapAreas": ["pool:cargo"]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T01:57:04Z"
+  }
+}

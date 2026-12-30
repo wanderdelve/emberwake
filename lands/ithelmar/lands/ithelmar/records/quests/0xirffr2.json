@@ -1,0 +1,28 @@
+{
+  "id": "0xirffr2",
+  "name": "Straw on the road",
+  "level": 12,
+  "zone": "s6b02igy",
+  "giver": "14cfa2c0",
+  "text": {
+    "offer": "Something stands in the road to Hollins at dusk that isn't a man. They're straw men that walk! Bramble threw a shoe bolting from one of them, so Sorrel won't set a hoof on that road at all now.\n\nI've lost two loads this week.\n\nCross the bridge north, then follow the Hollins lane west into the estate's east fields. Put down six of them so I can take the lane again.",
+    "summary": "Put down 6 straw men in the Hollins estate's east fields, north-west of Sowerby across the bridge, for Ned Carrow.",
+    "waiting": "Sorrel is still sulking in her stall. Any luck on the lane?",
+    "done": "Six of them! I'll tell Sorrel tonight, though she won't believe me till she sees the lane herself. More will be out there by next week, I expect. Somebody up at Hollins keeps making them."
+  },
+  "turnIn": "14cfa2c0",
+  "hub": "0t6osdv5",
+  "objectives": [
+    {
+      "id": "straw",
+      "kill": "swstraw1",
+      "count": 6,
+      "area": "gt5he1oe",
+      "mapAreas": ["gt5he1oe"]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:15:51Z"
+  }
+}

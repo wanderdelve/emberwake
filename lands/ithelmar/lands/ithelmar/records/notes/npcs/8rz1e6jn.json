@@ -1,0 +1,12 @@
+{
+  "name": "Goody Marl",
+  "zone": "s6b02igy",
+  "hub": "mswuo9jr",
+  "traits": ["bossy", "warm", "busy"],
+  "voice": "Calls everyone duck, and feeds them.",
+  "notes": "The Hollins estate's cook, who keeps the cookhouse, sells food and drink, and lets travellers rest in the hands' cottage.",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:42:19Z"
+  }
+}

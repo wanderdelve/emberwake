@@ -1,0 +1,15 @@
+{
+  "id": "mcmoor01",
+  "npc": "mcgrey01",
+  "at": [12772.0, null, 27566.0],
+  "yaw": 110.0,
+  "respawn": 300.0,
+  "name": "Captain Aldric Moor",
+  "title": "Captain",
+  "levels": [20, 20],
+  "dialogue": "o2ozj451",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T03:47:44Z"
+  }
+}

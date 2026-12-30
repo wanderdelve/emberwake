@@ -1,0 +1,20 @@
+{
+  "id": "8rz1e6jn",
+  "npc": "hohand01",
+  "at": [6120.0, null, 26311.0],
+  "yaw": 180.0,
+  "respawn": 300.0,
+  "name": "Goody Marl",
+  "title": "Cook",
+  "levels": [12, 12],
+  "innkeeper": true,
+  "restArea": "pqlj3gh1",
+  "vendor": {
+    "sells": ["stock-gameplay:oat-cake", "stock-gameplay:smoked-sausage", "stock-gameplay:cured-ham", "stock-gameplay:roast-fowl", "stock-gameplay:hearty-meat-pie", "stock-gameplay:well-water", "stock-gameplay:honeyed-milk", "stock-gameplay:mountain-cider"]
+  },
+  "dialogue": "rofx8poc",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:58:48Z"
+  }
+}

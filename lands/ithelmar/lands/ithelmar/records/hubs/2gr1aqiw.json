@@ -1,9 +1,13 @@
 {
   "id": "2gr1aqiw",
   "name": "Moor's camp",
+  "at": [12830.0, 27560.0],
+  "shown": true,
   "type": "front",
-  "at": [12300, 27000],
   "goal": 0.9,
   "levels": [16, 20],
-  "shown": true
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T23:02:39Z"
+  }
 }

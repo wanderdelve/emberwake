@@ -1,0 +1,15 @@
+{
+  "id": "cwionehr",
+  "npc": "cwrangr1",
+  "at": [16165.0, null, 25945.0],
+  "yaw": 90.0,
+  "respawn": 300.0,
+  "name": "Ione Hart",
+  "title": "Ranger-captain",
+  "levels": [19, 19],
+  "dialogue": "bfttq2vl",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T02:55:21Z"
+  }
+}

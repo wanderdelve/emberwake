@@ -1,0 +1,34 @@
+{
+  "id": "tbtoll01",
+  "name": "The toll",
+  "level": 13,
+  "zone": "s6b02igy",
+  "giver": "tbedda01",
+  "text": {
+    "offer": "Pratt charged me double again this morning, and he read me a rule for it that I've never heard in twenty years on this river. A penny to cross and a penny to stand, and two for Edda because she's a barge-hand!\n\nSomebody should check his sums.\n\nRead the tariff board beside the toll booth at the bridgehead. Then go up to the terrace and ask Wat Kember at the smithy what the carters tell him they paid.",
+    "summary": "Read the tariff board by the toll booth, ask Wat Kember at the smithy what carters paid, and tell Edda Rook.",
+    "waiting": "Well? Does the board say double, or only Pratt?",
+    "done": "Four pennies on the board and eight in his hand! So it isn't only me he robs, it's anyone without a friend on the Council. Knowing it and proving it are different things, mind you."
+  },
+  "turnIn": "tbedda01",
+  "hub": "r7k3g73t",
+  "objectives": [
+    {
+      "id": "board",
+      "use": "objfscxx",
+      "time": 2,
+      "text": "The tariff board at the bridgehead",
+      "doneText": "The board is painted in the Council's blue. A cart and horse pays four pennies, a walker one, and a barge by its load as posted. Nothing on it says double."
+    },
+    {
+      "id": "wat",
+      "talk": "fwomh6t4",
+      "text": "Ask Wat Kember what the carters paid",
+      "doneText": "Wat Kember sets down his hammer. \"Eight pennies a cart, most of them say. The Council's own wagons go through for nothing, and so do Pratt's friends from Haven.\""
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T01:55:57Z"
+  }
+}

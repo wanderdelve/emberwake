@@ -1,0 +1,16 @@
+{
+  "name": "Grey coats in the woods",
+  "zone": "s6b02igy",
+  "level": "15",
+  "giver": "Warden Sabine Orr",
+  "handIn": "Captain Aldric Moor",
+  "after": ["swsalvag"],
+  "areas": ["Sowerby", "Moor's camp"],
+  "summary": "A breadcrumb from the salvage contract on to Captain Moor.",
+  "objectives": "Take Warden Orr's note to Captain Moor at his camp on Crownhill.",
+  "why": "Ned says there are Greycoats in the woods by the ruins, and their captain would know what became of Brask's crew.",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T03:41:55Z"
+  }
+}

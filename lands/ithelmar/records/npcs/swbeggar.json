@@ -1,0 +1,48 @@
+{
+  "creatureType": "humanoid",
+  "look": {
+    "body": "humanoid",
+    "height": [5.5, 6.0],
+    "build": [0.2, 0.4],
+    "hair": ["receding", "long"],
+    "beard": ["full", "none"],
+    "expression": ["frown", "neutral"],
+    "colors": {
+      "hair": ["#8a8a8a", "#b0b0b0"],
+      "primary": ["#4a5a4a"],
+      "secondary": ["#6a5a3a"]
+    },
+    "armor": {
+      "chest": {
+        "type": "cloth",
+        "style": "tattered",
+        "colors": [
+          ["#4a5a4a", "#5a5a4a"],
+          ["#6a5a3a"]
+        ]
+      },
+      "legs": {
+        "type": "cloth",
+        "style": "tattered",
+        "colors": [
+          ["#4a5a4a", "#5a5a4a"],
+          ["#6a5a3a"]
+        ]
+      },
+      "feet": {
+        "type": "leather",
+        "style": "tattered"
+      }
+    }
+  },
+  "reaction": "friendly",
+  "name": "Beggar",
+  "id": "swbeggar",
+  "levels": [8, 14],
+  "says": ["Spare a coin for an old servant of the house, if you would be so kind."],
+  "notes": "A beggar in the faded green of a great house's old livery, worn to rags.",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:03:50Z"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "7do8n8at",
+  "creature": "swadder1",
+  "at": [7918.1, null, 29038.8],
+  "yaw": 207.0,
+  "levels": [13, 14],
+  "respawn": 300.0,
+  "spawnArea": "f2vuutlw",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:05:12Z"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "tbupriv1",
+  "name": "Up the cliff",
+  "level": 15,
+  "zone": "s6b02igy",
+  "giver": "o01b6m80",
+  "text": {
+    "offer": "The loggers in the Cascade wood up top want hands, and they pay better than the fields do. Their sawyer-master is Jonas Thale. He asked me to send up anyone who looked as if they could swing an axe and climb a cliff in the same day.\n\nYou look like that.\n\nGo out through the palisade gate and follow the falls path to the foot of the climb. Climb the cliff east to the top, where Jonas waits for hands.",
+    "summary": "Climb the cliff at the end of the falls path and report to Jonas Thale, the Cascade wood's sawyer-master.",
+    "waiting": "The climb is east, at the end of the falls path.",
+    "done": "Garth sent you up? Then you're the first one this week who didn't turn back halfway. I've more logs than men up here. The Cascade wood isn't ready for you yet, but it will be."
+  },
+  "turnIn": "m5xkg8hc",
+  "after": ["96f1j1ks"],
+  "hub": "r7k3g73t",
+  "objectives": [],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T01:57:10Z"
+  }
+}

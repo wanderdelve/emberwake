@@ -1,0 +1,52 @@
+{
+  "id": "gorg1aqv",
+  "name": "Adder venom",
+  "level": 15,
+  "zone": "s6b02igy",
+  "giver": "bmysolde",
+  "text": {
+    "offer": "Do you know what a heath adder's bite does to a farmhand who walked here barefoot? It swells to the knee by evening. I make a salve for it from the adders' own venom, and I've used the last of mine.\n\nWould you fetch me more?\n\nThe adders bask on the open heath south-west of the mill, off the Wyeford road, and further west on Brennock Heath. Bring me six venom sacs.",
+    "summary": "Bring Sister Ysolde 6 venom sacs from heath adders south-west of the mill and on Brennock Heath.",
+    "waiting": "Did they bite you? Then you'll know why I need the salve.",
+    "done": "Six sacs, and none of them burst? You've a gentler hand than most. The salve takes three days to set, and by then I expect the crowd will have stepped on a few more adders."
+  },
+  "turnIn": "bmysolde",
+  "rewards": {
+    "choice": [
+      {
+        "item": "southern/bmghd001"
+      },
+      {
+        "item": "southern/bmghd002"
+      },
+      {
+        "item": "southern/bmghd003"
+      }
+    ]
+  },
+  "objectives": [
+    {
+      "id": "venom",
+      "bring": "southern/bmvenm01",
+      "count": 6,
+      "drops": [
+        {
+          "creature": "swadder1",
+          "area": "ldxhenum",
+          "chance": 0.6
+        },
+        {
+          "creature": "swadder1",
+          "area": "knd7ho4z",
+          "chance": 0.6
+        }
+      ],
+      "mapAreas": ["ldxhenum", "knd7ho4z"]
+    }
+  ],
+  "hub": "s1tobk6p",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T02:49:37Z"
+  }
+}

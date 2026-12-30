@@ -1,0 +1,13 @@
+{
+  "id": "vc2vbxro",
+  "area": "vc2vbxro",
+  "spawns": [
+    {
+      "creature": "bmbadgr1",
+      "density": 80.0,
+      "levels": [18, 19],
+      "respawn": 300.0
+    }
+  ],
+  "notes": "Crown-touched badgers, Brennock mill"
+}

@@ -1,0 +1,49 @@
+{
+  "creatureType": "humanoid",
+  "look": {
+    "body": "humanoid",
+    "height": [5.2, 5.5],
+    "build": [0.1, 0.2],
+    "hair": ["long"],
+    "beard": ["none"],
+    "expression": ["neutral"],
+    "colors": {
+      "hair": ["#d0d0d0"],
+      "primary": ["#5a5a3a"],
+      "secondary": ["#8a7a5a"]
+    },
+    "armor": {
+      "chest": {
+        "type": "cloth",
+        "style": "tattered",
+        "colors": [
+          ["#5a5a3a"],
+          ["#8a7a5a"]
+        ]
+      },
+      "legs": {
+        "type": "cloth",
+        "style": "tattered",
+        "colors": [
+          ["#5a5a3a"],
+          ["#8a7a5a"]
+        ]
+      },
+      "feet": {
+        "type": "leather",
+        "style": "tattered"
+      }
+    }
+  },
+  "reaction": "friendly",
+  "name": "Hedge-mage",
+  "id": "hohedge1",
+  "title": "Hedge-mage",
+  "levels": [13, 13],
+  "says": ["Rowan and salt, rowan and salt.", "Do not stand in my light, dear. I have little enough of it."],
+  "notes": "A hedge-mage of the coast plain, thin and grey, in a patched robe hung with charms of knotted straw.",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:41:28Z"
+  }
+}

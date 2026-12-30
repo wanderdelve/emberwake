@@ -1,0 +1,21 @@
+{
+  "id": "tbtrch01",
+  "name": "Pitch Torch",
+  "quality": "common",
+  "itemLevel": 75,
+  "slot": "chest",
+  "armorType": "leather",
+  "kind": "quest",
+  "description": "One of Mags Wenn's torches, wound with tarred rope that burns hot and slow.",
+  "icon": "powder-bag",
+  "iconColors": ["#c86a2a", "#3a2a1a"],
+  "stack": 6,
+  "stats": {
+    "primary": 1.0,
+    "stamina": 1.0
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T01:45:54Z"
+  }
+}

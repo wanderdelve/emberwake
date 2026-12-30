@@ -1,0 +1,14 @@
+{
+  "id": "bmhob001",
+  "npc": "bmhalf01",
+  "at": [9952.0, null, 28788.0],
+  "yaw": 60.0,
+  "respawn": 300.0,
+  "name": "Hob Burrage",
+  "levels": [14, 14],
+  "dialogue": "5ptj602v",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T02:55:05Z"
+  }
+}

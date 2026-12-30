@@ -1,0 +1,11 @@
+{
+  "id": "lc2jan3s",
+  "profession": "herbalism",
+  "at": [12070.5, 27173.0],
+  "nodes": ["blackthorn"],
+  "filled": true,
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T04:23:56Z"
+  }
+}

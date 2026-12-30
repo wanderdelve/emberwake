@@ -1,0 +1,15 @@
+{
+  "id": "mcornt1",
+  "name": "Warden Orr's Note",
+  "quality": "common",
+  "itemLevel": 90,
+  "description": "A short note on land office paper, signed by Warden Sabine Orr and asking the bearer be heard.",
+  "stack": 1,
+  "kind": "quest",
+  "icon": "stabbed-note",
+  "iconColors": ["#e8e0c8", "#3a4a6a"],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T03:41:59Z"
+  }
+}

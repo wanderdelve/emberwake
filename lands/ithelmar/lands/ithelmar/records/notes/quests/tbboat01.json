@@ -1,13 +1,17 @@
 {
   "name": "The boatmaster",
-  "summary": "The smugglers' boatmaster gives himself up.",
+  "summary": "The smugglers' boatmaster runs the reed camp, and yields when beaten. He's open from the first visit to the camp.",
   "objectives": "Defeat the smugglers' boatmaster, who yields.",
   "why": "He runs the camp, and the bargemen want him handed over, not floating.",
   "level": "16",
   "areas": ["The reed camp"],
   "giver": "Edda Rook",
   "handIn": "Edda Rook",
-  "after": ["tbreed01"],
+  "after": [],
   "zone": "s6b02igy",
-  "chain": "tbtoll"
+  "chain": "tbtoll",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T22:32:38Z"
+  }
 }

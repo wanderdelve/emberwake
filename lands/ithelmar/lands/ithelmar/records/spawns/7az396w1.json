@@ -1,0 +1,13 @@
+{
+  "id": "7az396w1",
+  "creature": "swadder1",
+  "at": [7450.4, null, 28917.7],
+  "yaw": 25.0,
+  "levels": [13, 14],
+  "respawn": 300.0,
+  "spawnArea": "9x394541",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:05:11Z"
+  }
+}

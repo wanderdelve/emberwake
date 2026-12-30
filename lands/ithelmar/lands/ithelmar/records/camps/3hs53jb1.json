@@ -1,7 +1,11 @@
 {
   "id": "3hs53jb1",
   "name": "The bridge pike",
+  "at": [14180.0, 25884.0],
+  "shown": false,
   "theme": "pike",
-  "at": [14150, 25950],
-  "shown": false
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T01:50:03Z"
+  }
 }

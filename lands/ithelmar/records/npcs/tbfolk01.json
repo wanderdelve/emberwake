@@ -1,0 +1,48 @@
+{
+  "creatureType": "humanoid",
+  "look": {
+    "body": "humanoid",
+    "height": [5.4, 6.2],
+    "build": [0.35, 0.8],
+    "hair": ["short", "long", "bun", "braids", "receding", "ponytail"],
+    "beard": ["none", "none", "goatee", "full"],
+    "expression": ["neutral", "frown", "smile"],
+    "colors": {
+      "primary": ["#5a6a7a", "#6a5a4a", "#7a6a4a", "#4a5a5a", "#7a5a4a"],
+      "secondary": ["#3a3028", "#2a2e36", "#4a3a28"]
+    },
+    "armor": {
+      "chest": {
+        "type": "leather",
+        "style": "plain",
+        "colors": [
+          ["#5a6a7a", "#6a5a4a", "#7a6a4a", "#4a5a5a", "#7a5a4a"],
+          ["#3a3028", "#2a2e36", "#4a3a28"]
+        ]
+      },
+      "legs": {
+        "type": "cloth",
+        "style": "plain",
+        "colors": [
+          ["#4a4038", "#3a3a32", "#4a4a4a"],
+          ["#3a3028"]
+        ]
+      },
+      "feet": {
+        "type": "leather",
+        "style": "plain"
+      }
+    }
+  },
+  "reaction": "friendly",
+  "name": "Tollbridge Folk",
+  "id": "tbfolk01",
+  "title": "Tollbridge",
+  "levels": [13, 16],
+  "says": ["Pratt charged me double again, and read me the rule for it.", "You can hear the falls all night up here. You stop noticing.", "Keep to the path past the gate. The spiders come down after dark."],
+  "notes": "The people of Tollbridge, the toll hamlet on the lake road: carters, bargemen and the smith, in river blues and road browns, damp at the cuffs.",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T01:37:12Z"
+  }
+}

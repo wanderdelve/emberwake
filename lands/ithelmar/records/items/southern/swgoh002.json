@@ -1,0 +1,18 @@
+{
+  "id": "swgoh002",
+  "name": "Glean-light Orb",
+  "quality": "uncommon",
+  "itemLevel": 70,
+  "slot": "offHand",
+  "requiredLevel": 13,
+  "icon": "crystal-ball",
+  "weaponType": "orb",
+  "stats": {
+    "primary": 1.0,
+    "stamina": 1.0
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:10:17Z"
+  }
+}

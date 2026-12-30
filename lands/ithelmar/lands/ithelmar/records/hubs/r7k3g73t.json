@@ -1,9 +1,14 @@
 {
   "id": "r7k3g73t",
   "name": "Tollbridge",
+  "at": [14620.0, 25580.0],
+  "shown": true,
   "type": "outpost",
-  "at": [14250, 25720],
   "goal": 1.6,
   "levels": [13, 17],
-  "shown": true
+  "reach": 450,
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T01:35:57Z"
+  }
 }

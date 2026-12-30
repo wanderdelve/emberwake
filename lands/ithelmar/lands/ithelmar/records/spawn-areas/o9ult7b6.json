@@ -1,0 +1,13 @@
+{
+  "id": "o9ult7b6",
+  "area": "o9ult7b6",
+  "spawns": [
+    {
+      "creature": "bmsnake1",
+      "density": 130.0,
+      "levels": [15, 16],
+      "respawn": 300.0
+    }
+  ],
+  "notes": "Mill-pond snakes, the pond"
+}

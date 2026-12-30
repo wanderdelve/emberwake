@@ -42,9 +42,10 @@
     [12608.0, 24256.0],
     [14080.0, 23872.0]
   ],
+  "levels": [10, 20],
   "score": "stock-audio:lowland-fields",
   "$written": {
     "build": "unknown",
-    "at": "2026-12-17T14:37:52Z"
+    "at": "2026-12-30T04:23:51Z"
   }
 }

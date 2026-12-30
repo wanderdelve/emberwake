@@ -1,0 +1,27 @@
+{
+  "id": "tbsnap01",
+  "name": "Snappers",
+  "level": 13,
+  "zone": "s6b02igy",
+  "giver": "tbpratt1",
+  "text": {
+    "offer": "By the Council's river schedule, section nine, the toll-keeper keeps the water at the bridge clear for traffic. Snapping turtles are traffic of a kind, but they don't pay. They gather below the falls where the smugglers throw their leavings, and they bite through the bargemen's lines.\n\nI'm told that's my problem.\n\nGo east along the terrace and down to the falls pool. Kill eight snappers in the shallows between the pool and where it runs out.",
+    "summary": "Kill 8 snapping turtles in the shallows of the falls pool below Wenn Falls, for Dunstan Pratt.",
+    "waiting": "The schedule doesn't count turtles you only meant to kill.",
+    "done": "Eight snappers, which I'll enter in the book as river upkeep. The Council pays a small fee for that, and I'll pass some of it on to you. Don't tell the barge-woman I paid anyone anything."
+  },
+  "turnIn": "tbpratt1",
+  "hub": "r7k3g73t",
+  "objectives": [
+    {
+      "id": "snappers",
+      "kill": "stock-gameplay:snapping-turtle",
+      "count": 8,
+      "mapAreas": ["4l1ezwrm", "9mk4q1hi"]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T01:56:57Z"
+  }
+}

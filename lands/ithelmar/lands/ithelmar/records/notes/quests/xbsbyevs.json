@@ -1,0 +1,16 @@
+{
+  "name": "Bear hides",
+  "zone": "s6b02igy",
+  "handIn": "Ash Merrow",
+  "level": "13",
+  "giver": "Ash Merrow",
+  "areas": ["Stepping Vale", "The East Hills"],
+  "objectives": "Bring Ash Merrow 5 bear pelts from Stepping Vale or the East Hills.",
+  "why": "The fair wants rugs, and bears are thick in the vale this year.",
+  "summary": "Bring Ash Merrow 5 bear pelts from Stepping Vale or the East Hills.",
+  "after": [],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T22:32:48Z"
+  }
+}

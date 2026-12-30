@@ -1,0 +1,18 @@
+{
+  "at": [7908.44, 15.0, 27420.49],
+  "turn": [-45.0, 0, 0],
+  "outline": [
+    [0, 0],
+    [10, 0],
+    [10, 48],
+    [0, 48]
+  ],
+  "thickness": 1,
+  "surface": "floorboards",
+  "id": "3zgobruv",
+  "template": "stock-objects:bstru096",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T23:10:18Z"
+  }
+}

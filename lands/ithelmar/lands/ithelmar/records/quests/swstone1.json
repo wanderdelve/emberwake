@@ -1,0 +1,50 @@
+{
+  "id": "swstone1",
+  "name": "The boundary stones",
+  "level": 11,
+  "zone": "s6b02igy",
+  "giver": "sworr001",
+  "text": {
+    "offer": "The deeds give the strip's corners by its four boundary stones. If the stones stand where the deeds say they should, then someone in this office sold one field twice. If they don't, someone has moved them in the night.\n\nEither way I need to know.\n\nThe stones mark the strip between the Crane and Lowe farms, along the coast road. Check each one against the deeds and tell me what you find.",
+    "summary": "Check the 4 boundary stones on the strip between the Crane and Lowe farms, then report to Warden Orr.",
+    "waiting": "There are four stones at the strip's corners. Did any look disturbed?",
+    "done": "Two moved, and two not? Then it was both. Someone sold the strip twice and moved the stones to make it look like two fields. I can put this one strip right, at least."
+  },
+  "turnIn": "sworr001",
+  "after": ["swdeeds1"],
+  "hub": "0t6osdv5",
+  "objectives": [
+    {
+      "id": "nw",
+      "use": "obj7cern",
+      "time": 2,
+      "text": "The north-west stone",
+      "doneText": "The stone sits deep in old turf, with lichen up its north face. Nobody has moved this one in a hundred years."
+    },
+    {
+      "id": "ne",
+      "use": "objfhc8q",
+      "time": 2,
+      "text": "The north-east stone",
+      "doneText": "The turf round this stone has been cut and laid back. The earth beneath is fresh, and there's a drag mark in the stubble."
+    },
+    {
+      "id": "se",
+      "use": "objq4jbu",
+      "time": 2,
+      "text": "The south-east stone",
+      "doneText": "Fresh earth again. Someone has dug this stone up and set it down a good stride east of its old hollow."
+    },
+    {
+      "id": "sw",
+      "use": "objetl8l",
+      "time": 2,
+      "text": "The south-west stone",
+      "doneText": "This stone stands where the deeds put it. Its foot is mossy and undisturbed."
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:15:34Z"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "ab5m9zsr",
+  "name": "The last goats",
+  "level": 17,
+  "zone": "s6b02igy",
+  "giver": "bmtilly1",
+  "text": {
+    "offer": "Hob worries about the wolves, and I worry about the goats, which is more use. They scattered when the house burned and the last of them are half wild up on the rise by now.\n\nThey'll come for oats.\n\nTake this pouch to the heath west of here where the wolves hunt, and call five of them home. Shake it and the greedy things will follow you anywhere.",
+    "summary": "Take Tilly Burrage's pouch of oats to the south rise west of the mill, and call 5 of her goats home.",
+    "waiting": "Did they come? They always come for oats.",
+    "done": "Five of them trotting home with their tails up! I'll count them again in the morning because I don't trust them. When we've a fence we'll have milk again, and when we've milk we'll have cheese."
+  },
+  "turnIn": "bmtilly1",
+  "after": ["bmpres01"],
+  "given": [
+    {
+      "item": "southern/bmoats01"
+    }
+  ],
+  "objectives": [
+    {
+      "id": "goats",
+      "act": [
+        {
+          "item": "southern/bmoats01",
+          "creature": "bmgoat01",
+          "area": "2dbdsztj"
+        }
+      ],
+      "count": 5,
+      "text": "Goats called home",
+      "mapAreas": ["2dbdsztj"]
+    }
+  ],
+  "hub": "s1tobk6p",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T02:49:37Z"
+  }
+}

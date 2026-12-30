@@ -1,0 +1,43 @@
+{
+  "id": "0yi6yb2l",
+  "name": "Wildlife over Gull Bluff",
+  "points": [
+    [6438.3, 28523.2],
+    [6143.1, 28621.6],
+    [5306.5, 29212.1],
+    [4912.9, 29851.8],
+    [4308.9, 29892.0],
+    [4288.0, 29824.0],
+    [4288.0, 28608.0],
+    [4480.0, 27904.0],
+    [4464.2, 27785.1],
+    [5011.3, 27785.1],
+    [5257.3, 27637.5],
+    [6143.1, 27489.9],
+    [6487.5, 27342.2]
+  ],
+  "spawns": [
+    {
+      "creature": "stock-gameplay:rabbit",
+      "density": 1.0,
+      "levels": [10, 11],
+      "respawn": 300.0
+    },
+    {
+      "creature": "stock-gameplay:timber-wolf",
+      "density": 0.8,
+      "levels": [10, 11],
+      "respawn": 300.0
+    },
+    {
+      "creature": "hocrab01",
+      "density": 0.5,
+      "levels": [10, 11],
+      "respawn": 300.0
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T04:13:11Z"
+  }
+}

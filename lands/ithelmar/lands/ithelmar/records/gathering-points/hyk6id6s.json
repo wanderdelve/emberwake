@@ -1,0 +1,11 @@
+{
+  "id": "hyk6id6s",
+  "profession": "herbalism",
+  "at": [10569.4, 27823.2],
+  "nodes": ["mandrake"],
+  "filled": true,
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T04:23:56Z"
+  }
+}

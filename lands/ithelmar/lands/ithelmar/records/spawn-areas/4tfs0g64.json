@@ -1,0 +1,26 @@
+{
+  "id": "4tfs0g64",
+  "name": "Wolves, Sowerby Fields (camp 6bxclozq)",
+  "points": [
+    [7035.0, 28384.0],
+    [7013.0, 28437.0],
+    [6960.0, 28459.0],
+    [6907.0, 28437.0],
+    [6885.0, 28384.0],
+    [6907.0, 28331.0],
+    [6960.0, 28309.0],
+    [7013.0, 28331.0]
+  ],
+  "spawns": [
+    {
+      "creature": "stock-gameplay:timber-wolf",
+      "density": 82.4,
+      "levels": [10, 11],
+      "respawn": 300.0
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T04:00:23Z"
+  }
+}

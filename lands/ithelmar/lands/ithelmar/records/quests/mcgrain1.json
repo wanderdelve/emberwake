@@ -1,0 +1,32 @@
+{
+  "id": "mcgrain1",
+  "name": "Charity",
+  "level": 18,
+  "zone": "s6b02igy",
+  "giver": "mcmoor01",
+  "text": {
+    "offer": "The Pells haven't worked their fields since the grinding began, and they'll be hungry before winter. We have grain to spare, more or less. Dena will grumble, but she always does.\n\nTake them a sack from our stores.\n\nJoan Pell is proud, so please don't call it charity. Their farm is on the hill's south slope, below the burned house. Follow the edge of the park south and then west round the hill until you see their roof.",
+    "summary": "Take a sack of the camp's grain to Joan Pell at her farm on Crownhill's south slope.",
+    "waiting": "The Pells' farm is on the south slope. Mind the foxes in the park on the way.",
+    "done": "Grain? From the soldiers in the woods? I'd send it back if I had any pride left, though I've a little. We'll take it, and thank the captain for it. Tell him the ground was louder last night than ever."
+  },
+  "turnIn": "mcpell01",
+  "hub": "2gr1aqiw",
+  "after": ["mcwells1"],
+  "given": [
+    {
+      "item": "southern/mcgrn01"
+    }
+  ],
+  "objectives": [
+    {
+      "id": "grain",
+      "bring": "southern/mcgrn01",
+      "count": 1
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T03:42:56Z"
+  }
+}

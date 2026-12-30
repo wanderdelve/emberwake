@@ -1,0 +1,13 @@
+{
+  "id": "wtpthdo1",
+  "creature": "swcrow01",
+  "at": [7463.1, null, 25692.1],
+  "yaw": 10.0,
+  "levels": [10, 11],
+  "respawn": 300.0,
+  "spawnArea": "o9zgulgm",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T03:59:36Z"
+  }
+}

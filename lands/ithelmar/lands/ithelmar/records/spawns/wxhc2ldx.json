@@ -1,0 +1,23 @@
+{
+  "id": "wxhc2ldx",
+  "npc": "swtownfk",
+  "at": [8086.0, null, 27064.0],
+  "yaw": 90.0,
+  "respawn": 300.0,
+  "name": "Hew Pollard",
+  "title": "Smith",
+  "levels": [15, 15],
+  "vendor": {
+    "repairs": true,
+    "sells": ["stock-gameplay:steel-hatchet", "stock-gameplay:steel-dagger", "stock-gameplay:steel-knuckles", "stock-gameplay:steel-mace", "stock-gameplay:sabre", "stock-gameplay:steel-greatsword", "stock-gameplay:steel-greataxe", "stock-gameplay:steel-maul", "stock-gameplay:steel-spear", "stock-gameplay:oak-staff", "stock-gameplay:matchlock", "stock-gameplay:round-shield", "stock-gameplay:war-axe", "stock-gameplay:parrying-dagger", "stock-gameplay:spiked-knuckles", "stock-gameplay:spiked-club", "stock-gameplay:arming-sword", "stock-gameplay:war-sword", "stock-gameplay:broad-greataxe", "stock-gameplay:sledgehammer", "stock-gameplay:halberd", "stock-gameplay:ironshod-staff", "stock-gameplay:wheellock", "stock-gameplay:ironbound-shield", "stock-gameplay:linked-coif", "stock-gameplay:linked-spaulders", "stock-gameplay:linked-hauberk", "stock-gameplay:linked-bracers", "stock-gameplay:linked-gloves", "stock-gameplay:linked-belt", "stock-gameplay:linked-leggings", "stock-gameplay:linked-boots", "stock-gameplay:banded-coif", "stock-gameplay:banded-spaulders", "stock-gameplay:banded-hauberk", "stock-gameplay:banded-bracers", "stock-gameplay:banded-gloves", "stock-gameplay:banded-belt", "stock-gameplay:banded-leggings", "stock-gameplay:banded-boots", "stock-gameplay:iron-helm", "stock-gameplay:iron-pauldrons", "stock-gameplay:iron-breastplate", "stock-gameplay:iron-vambraces", "stock-gameplay:iron-gauntlets", "stock-gameplay:iron-girdle", "stock-gameplay:iron-legplates", "stock-gameplay:iron-sabatons", "stock-gameplay:forged-helm", "stock-gameplay:forged-pauldrons", "stock-gameplay:forged-breastplate", "stock-gameplay:forged-vambraces", "stock-gameplay:forged-gauntlets", "stock-gameplay:forged-girdle", "stock-gameplay:forged-legplates", "stock-gameplay:forged-sabatons", "stock-gameplay:smithing-hammer", "stock-gameplay:mining-pick", "stock-gameplay:coal", "stock-gameplay:iron-bar", "stock-gameplay:agate"]
+  },
+  "dialogue": "odva0e7z",
+  "trains": {
+    "profession": "mining",
+    "upTo": "Journeyman"
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T04:26:28Z"
+  }
+}

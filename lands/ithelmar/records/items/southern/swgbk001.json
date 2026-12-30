@@ -1,0 +1,17 @@
+{
+  "id": "swgbk001",
+  "name": "Merrow's Bearskin Cloak",
+  "quality": "uncommon",
+  "itemLevel": 70,
+  "slot": "back",
+  "requiredLevel": 13,
+  "icon": "cape",
+  "stats": {
+    "primary": 1.0,
+    "stamina": 1.0
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:05:56Z"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "swlett01",
+  "name": "Marchbank's Letter",
+  "quality": "common",
+  "itemLevel": 55,
+  "description": "Reeve Marchbank's report on the Northern heartland's farms, sealed for the land office at Sowerby.",
+  "stack": 1,
+  "icon": "tied-scroll",
+  "kind": "quest",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:14:17Z"
+  }
+}

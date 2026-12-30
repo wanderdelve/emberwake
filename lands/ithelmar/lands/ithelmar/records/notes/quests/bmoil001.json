@@ -5,9 +5,13 @@
   "why": "Lusk's men have stacked oil round the hall the auditors work in.",
   "level": "16",
   "areas": ["Brennock records hall"],
-  "giver": "Miller Tamsin Brennock",
-  "handIn": "Miller Tamsin Brennock",
+  "giver": "Auditor Piers Calloway",
+  "handIn": "Auditor Piers Calloway",
   "after": ["bmgreen1"],
   "zone": "s6b02igy",
-  "chain": "bmfields"
+  "chain": "bmfields",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T22:32:40Z"
+  }
 }

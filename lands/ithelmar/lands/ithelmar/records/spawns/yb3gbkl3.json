@@ -1,0 +1,13 @@
+{
+  "id": "yb3gbkl3",
+  "creature": "stock-gameplay:black-boar",
+  "at": [12541.4, null, 27486.5],
+  "yaw": 85.0,
+  "levels": [16, 17],
+  "respawn": 300.0,
+  "spawnArea": "fs2cwnn1",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T03:38:40Z"
+  }
+}

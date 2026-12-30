@@ -1,6 +1,10 @@
 {
   "name": "The tollbridge (13-17)",
   "zone": "s6b02igy",
-  "summary": "At Tollbridge the keeper doubles the toll and pockets it, so bargemen smuggle past the bridge; you copy Pratt's second ledger, read both out on the bridge so the hamlet names a new keeper, break up the smugglers' reed camp and take their boatmaster, whose map points down to an old weir fort; against the river smugglers, their cause found as the toll.",
-  "quests": ["tbtoll01", "tbledgr1", "tbread01", "tbreed01", "tbcrate1", "tbboat01", "tbweir01"]
+  "summary": "At Tollbridge, Pratt doubles the toll. Edda Rook has you copy his second ledger and show him, and he pays back what he took from her. The smugglers in the reeds, their camp and their boatmaster are fought apart from that, and the boatmaster's map points to the weir fort.",
+  "quests": ["tbtoll01", "tbledgr1", "tbread01", "tbreed01", "tbcrate1", "tbboat01", "tbweir01"],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T22:33:18Z"
+  }
 }

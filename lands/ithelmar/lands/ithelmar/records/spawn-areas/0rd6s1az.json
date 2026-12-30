@@ -1,0 +1,13 @@
+{
+  "id": "0rd6s1az",
+  "area": "0rd6s1az",
+  "spawns": [
+    {
+      "creature": "swstraw1",
+      "density": 50.0,
+      "levels": [11, 12],
+      "respawn": 300.0
+    }
+  ],
+  "notes": "Hollins straw men"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "mcdoor01",
+  "name": "The door",
+  "level": 20,
+  "zone": "s6b02igy",
+  "giver": "mcmoor01",
+  "text": {
+    "offer": "I've written down all we know of the wall, its seal and the crew. It belongs with Warden Orr in Sowerby, though it shames me to send the family's secret to a Council office. She seems an honest woman, and the hill needs more than a few old soldiers.\n\nThe vault must be shut.\n\nTake my report to her at the land office. Follow the trail down to Crown Ford, then take the river road west to Sowerby.",
+    "summary": "Take Captain Moor's report on the false wall west to Warden Orr at Sowerby's land office.",
+    "waiting": "Warden Orr keeps the land office in Sowerby. I'd be obliged if you went soon.",
+    "done": "A Greycoat captain writing to the land office? I never thought I'd see it. A vault walled up under the Tennely house is the Council's business, so I'll write tonight. They will be slow to answer. Until they do, that door is Moor's to watch."
+  },
+  "turnIn": "sworr001",
+  "hub": "2gr1aqiw",
+  "after": ["mcwall01"],
+  "rewards": {
+    "choice": [
+      {
+        "item": "southern/mcgbk001"
+      },
+      {
+        "item": "southern/mcgoh001"
+      },
+      {
+        "item": "southern/mcgoh002"
+      }
+    ]
+  },
+  "given": [
+    {
+      "item": "southern/mcrept1"
+    }
+  ],
+  "objectives": [
+    {
+      "id": "report",
+      "bring": "southern/mcrept1",
+      "count": 1
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T03:43:00Z"
+  }
+}

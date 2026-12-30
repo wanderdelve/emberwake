@@ -1,0 +1,15 @@
+{
+  "id": "14cfa2c0",
+  "npc": "swtownfk",
+  "at": [8022.0, null, 27346.0],
+  "yaw": 225.0,
+  "respawn": 300.0,
+  "name": "Ned Carrow",
+  "title": "Carrier",
+  "levels": [12, 12],
+  "dialogue": "12q9u6bu",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:22:28Z"
+  }
+}

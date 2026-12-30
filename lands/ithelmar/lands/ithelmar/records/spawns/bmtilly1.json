@@ -1,0 +1,18 @@
+{
+  "id": "bmtilly1",
+  "npc": "bmhalf01",
+  "at": [9944.0, null, 28796.0],
+  "yaw": 45.0,
+  "respawn": 300.0,
+  "name": "Tilly Burrage",
+  "levels": [14, 14],
+  "dialogue": "ywnzcqoz",
+  "trains": {
+    "profession": "alchemy",
+    "upTo": "Journeyman"
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T04:26:21Z"
+  }
+}

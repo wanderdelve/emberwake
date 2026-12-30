@@ -1,0 +1,12 @@
+{
+  "id": "ph6nriao",
+  "creature": "swtusk01",
+  "at": [9150.0, null, 28100.0],
+  "yaw": 160.0,
+  "respawn": 180,
+  "levels": [14, 14],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:05:31Z"
+  }
+}

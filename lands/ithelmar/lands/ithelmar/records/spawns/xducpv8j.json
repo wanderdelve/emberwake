@@ -1,0 +1,13 @@
+{
+  "id": "xducpv8j",
+  "creature": "tbspid01",
+  "at": [14412.7, null, 24593.8],
+  "yaw": 15.0,
+  "levels": [14, 15],
+  "respawn": 300.0,
+  "spawnArea": "x7op10i1",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T04:02:57Z"
+  }
+}

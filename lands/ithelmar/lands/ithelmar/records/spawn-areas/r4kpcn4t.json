@@ -1,0 +1,13 @@
+{
+  "id": "r4kpcn4t",
+  "area": "r4kpcn4t",
+  "spawns": [
+    {
+      "creature": "tbspid01",
+      "density": 75.0,
+      "levels": [15, 15],
+      "respawn": 300.0
+    }
+  ],
+  "notes": "Cliff spiders, the Reeds' north bank"
+}

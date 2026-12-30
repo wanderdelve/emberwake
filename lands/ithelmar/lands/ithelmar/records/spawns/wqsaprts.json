@@ -1,0 +1,13 @@
+{
+  "id": "wqsaprts",
+  "creature": "bmbadgr1",
+  "at": [10780.1, null, 29085.1],
+  "yaw": 190.0,
+  "levels": [18, 19],
+  "respawn": 300.0,
+  "spawnArea": "vc2vbxro",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T02:35:05Z"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "tbgft003",
+  "name": "Watchman's Sabatons",
+  "quality": "uncommon",
+  "itemLevel": 70,
+  "slot": "feet",
+  "armorType": "chain",
+  "requiredLevel": 13,
+  "icon": "boots",
+  "stats": {
+    "primary": 1.0,
+    "stamina": 1.0
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T01:45:56Z"
+  }
+}

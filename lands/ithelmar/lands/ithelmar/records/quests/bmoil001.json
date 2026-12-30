@@ -1,0 +1,94 @@
+{
+  "id": "bmoil001",
+  "name": "Lamp oil",
+  "level": 16,
+  "zone": "s6b02igy",
+  "giver": "bmauditr",
+  "text": {
+    "offer": "Section nine of the Settlement Act says the Council's officers are owed the protection of the parish. I'm very sorry to bring you into it. Someone has hidden casks of lamp oil round the walls of this hall, and I don't think they're meant for the lamps!\n\nI found three this morning.\n\nTake this mallet and stave in every cask you find round the outside of the hall. Six should leave them nothing to burn.",
+    "summary": "Stave in 6 casks of lamp oil hidden round the outside of the records hall, with Auditor Calloway's mallet.",
+    "waiting": "Have you found them all? I keep smelling oil.",
+    "done": "Six casks, and all of it soaking into the grass? Thank you. The Act says I should report this to the parish constable, but I'm told the parish constable is out on the green with the rest of them."
+  },
+  "turnIn": "bmauditr",
+  "after": ["bmgreen1"],
+  "given": [
+    {
+      "item": "southern/bmmall01"
+    }
+  ],
+  "objectPools": [
+    {
+      "id": "casks",
+      "type": "stock-objects:bvill001",
+      "show": 7,
+      "spots": [
+        {
+          "at": [10173, 28918],
+          "yaw": 6.13,
+          "scale": 1.0
+        },
+        {
+          "at": [10182, 28908],
+          "yaw": 0.29,
+          "scale": 1.0
+        },
+        {
+          "at": [10191, 28900],
+          "yaw": 5.39,
+          "scale": 1.0
+        },
+        {
+          "at": [10211, 28959],
+          "yaw": 1.82,
+          "scale": 1.0
+        },
+        {
+          "at": [10221, 28949],
+          "yaw": 0.91,
+          "scale": 1.0
+        },
+        {
+          "at": [10230, 28939],
+          "yaw": 0.74,
+          "scale": 1.0
+        },
+        {
+          "at": [10209, 28904],
+          "yaw": 1.94,
+          "scale": 1.0
+        },
+        {
+          "at": [10229, 28924],
+          "yaw": 5.13,
+          "scale": 1.0
+        },
+        {
+          "at": [10165, 28926],
+          "yaw": 1.13,
+          "scale": 1.0
+        }
+      ]
+    }
+  ],
+  "objectives": [
+    {
+      "id": "casks",
+      "act": [
+        {
+          "item": "southern/bmmall01",
+          "pool": "casks",
+          "time": 2
+        }
+      ],
+      "count": 6,
+      "text": "Casks of lamp oil staved in",
+      "mapAreas": ["pool:casks"]
+    }
+  ],
+  "hub": "s1tobk6p",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T02:49:37Z"
+  }
+}

@@ -3,5 +3,11 @@
   "zone": "s6b02igy",
   "levels": "15-16",
   "why": "Heath adders on the high ground near Brennock mill.",
-  "quests": []
+  "quests": ["gorg1aqv"],
+  "site": "Open heath on the south rise south-west of the mill, off the Wyeford road.",
+  "scene": "A warm, stony patch among the heather, with an old burrow and the shells of hatched eggs.",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T04:00:54Z"
+  }
 }

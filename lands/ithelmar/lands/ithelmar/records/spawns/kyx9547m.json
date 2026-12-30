@@ -1,0 +1,13 @@
+{
+  "id": "kyx9547m",
+  "creature": "bmsnake1",
+  "at": [10315.7, null, 28832.2],
+  "yaw": 82.0,
+  "levels": [15, 16],
+  "respawn": 300.0,
+  "spawnArea": "o9ult7b6",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T02:34:11Z"
+  }
+}

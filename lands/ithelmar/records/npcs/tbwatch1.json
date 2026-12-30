@@ -1,0 +1,63 @@
+{
+  "creatureType": "humanoid",
+  "look": {
+    "body": "humanoid",
+    "height": [5.8, 6.2],
+    "build": [0.5, 0.7],
+    "hair": ["short", "receding"],
+    "beard": ["full", "goatee"],
+    "expression": ["neutral", "frown"],
+    "colors": {
+      "hair": ["#5e4030", "#6b6b6b"],
+      "primary": ["#4a5a4a"],
+      "secondary": ["#3a3028"]
+    },
+    "loadouts": [
+      {
+        "weapon": "polearm",
+        "weaponStyle": "plain",
+        "armor": {
+          "chest": {
+            "type": "chain",
+            "style": "plain",
+            "colors": [
+              ["#6a6a6a"],
+              ["#4a5a4a"]
+            ]
+          },
+          "legs": {
+            "type": "leather",
+            "style": "plain",
+            "colors": [
+              ["#4a4038"],
+              ["#3a3028"]
+            ]
+          },
+          "head": {
+            "type": "leather",
+            "style": "plain",
+            "colors": [
+              ["#4a4038"],
+              ["#3a3028"]
+            ]
+          },
+          "feet": {
+            "type": "leather",
+            "style": "plain"
+          }
+        }
+      }
+    ]
+  },
+  "reaction": "friendly",
+  "name": "Tollbridge Watch",
+  "id": "tbwatch1",
+  "title": "Watchman",
+  "levels": [16, 16],
+  "says": ["The road is quiet tonight, but the path is not.", "Two spiders came over the gate last night, and I burned them both.", "Mind the bridge after dark. The pike takes whatever falls in."],
+  "notes": "The watch at Tollbridge, one man most nights: chain over a green coat, a spear, and a brazier at the palisade gate on the falls path.",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T01:37:21Z"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "edycvfks",
+  "creature": "swstraw1",
+  "at": [7268.9, null, 26167.7],
+  "yaw": 167.0,
+  "levels": [11, 12],
+  "respawn": 300.0,
+  "spawnArea": "gt5he1oe",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:05:18Z"
+  }
+}

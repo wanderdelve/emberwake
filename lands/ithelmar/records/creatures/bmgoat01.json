@@ -1,0 +1,22 @@
+{
+  "creatureType": "critter",
+  "look": {
+    "body": "goat"
+  },
+  "reaction": "neutral",
+  "name": "Burrage Goat",
+  "id": "bmgoat01",
+  "family": "livestock",
+  "classification": "trivial",
+  "levels": [16, 17],
+  "attack": {
+    "speed": 2
+  },
+  "tags": ["critter"],
+  "variants": 3,
+  "notes": "Lives in: the south rise west of Brennock mill, strayed. The last of the Burrages' goats, which ran when their homestead burned.",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T02:31:58Z"
+  }
+}

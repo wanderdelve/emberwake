@@ -1,0 +1,16 @@
+{
+  "name": "Spider silk",
+  "zone": "s6b02igy",
+  "handIn": "Mags Wenn",
+  "level": "15",
+  "giver": "Mags Wenn",
+  "areas": ["The Reeds"],
+  "objectives": "Bring Mags Wenn 6 bundles of spider silk from the spiders in the reeds.",
+  "why": "Spider silk makes the best rope on the river, and the reeds' spiders spin it thickest.",
+  "summary": "Bring Mags Wenn 6 bundles of spider silk from the spiders in the reeds.",
+  "after": [],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T22:32:59Z"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "swright1",
+  "name": "Put right",
+  "level": 12,
+  "zone": "s6b02igy",
+  "giver": "sworr001",
+  "text": {
+    "offer": "I've written the strip out again as two fields with the line run between the two stones that never moved. It isn't all they're owed, but it's a start.\n\nPlease tell them the office is sorry. I mean it.\n\nTake these deeds down the coast road to the two farms. Give Abel his first because he'll shout if he's second, then take the other to Jenet.",
+    "summary": "Take the corrected deeds to Abel Crane, then to Jenet Lowe, at their farms on the coast road.",
+    "waiting": "Abel first, then Jenet. Did either of them shout?",
+    "done": "One field written out plain, with the line on the stones that never moved. That's fair. Abel will still glare at me over the hedge, but now I can glare back with a deed in my hand."
+  },
+  "turnIn": "swlowe01",
+  "after": ["swstone1"],
+  "given": [
+    {
+      "item": "southern/swdeed01"
+    }
+  ],
+  "rewards": {
+    "choice": [
+      {
+        "item": "southern/swgwa001"
+      },
+      {
+        "item": "southern/swgwa002"
+      },
+      {
+        "item": "southern/swgwa003"
+      }
+    ]
+  },
+  "hub": "0t6osdv5",
+  "objectives": [
+    {
+      "id": "abel",
+      "talk": "swcrane1",
+      "text": "Give Abel Crane his deed",
+      "doneText": "Abel Crane reads his new deed twice. \"Half a strip. My grandfather would have fought for all of it.\" He folds it into his coat anyway."
+    },
+    {
+      "id": "deeds",
+      "bring": "southern/swdeed01",
+      "count": 1
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:18:08Z"
+  }
+}

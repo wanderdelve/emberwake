@@ -1,0 +1,15 @@
+{
+  "id": "horspr01",
+  "name": "Rowan Sprig",
+  "quality": "common",
+  "itemLevel": 60,
+  "iconColors": ["#c83a2a", "#4a7a3a"],
+  "description": "A sprig of rowan from the hedges under the hills, heavy with red berries.",
+  "kind": "quest",
+  "stack": 20,
+  "icon": "leaf-swirl",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:45:28Z"
+  }
+}

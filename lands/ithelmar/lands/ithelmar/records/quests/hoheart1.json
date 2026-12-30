@@ -1,0 +1,39 @@
+{
+  "id": "hoheart1",
+  "name": "Straw-men's hearts",
+  "level": 11,
+  "zone": "s6b02igy",
+  "giver": "hobede01",
+  "text": {
+    "offer": "Every straw man has a knot of something tied up inside its chest. I never asked what it was. When you're paying for help that works all night without supper, you don't ask a great many questions.\n\nNow I'd like to know what I paid for.\n\nCut the charms out of the straw men in Hollins Fields, east along the lane. Bring me six of them, and I'll look at them myself.",
+    "summary": "Bring Steward Bede 6 knotted charms cut from the straw men in Hollins Fields, east of the estate.",
+    "waiting": "Have you got the charms? I'd like to see one up close.",
+    "done": "Straw and red thread, with something in the knot that smells of the grave. I paid Mother Grisel for these, and I won't pretend otherwise now. She told me they were harmless."
+  },
+  "turnIn": "hobede01",
+  "hub": "mswuo9jr",
+  "objectives": [
+    {
+      "id": "charms",
+      "bring": "southern/hochrm01",
+      "count": 6,
+      "drops": [
+        {
+          "creature": "swstraw1",
+          "area": "0rd6s1az",
+          "chance": 0.5
+        },
+        {
+          "creature": "swstraw1",
+          "area": "gt5he1oe",
+          "chance": 0.5
+        }
+      ],
+      "mapAreas": ["0rd6s1az", "gt5he1oe"]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:52:50Z"
+  }
+}

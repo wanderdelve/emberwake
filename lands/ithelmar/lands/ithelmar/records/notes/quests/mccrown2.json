@@ -4,9 +4,13 @@
   "objectives": "Kill 8 foxes and badgers in the old park.",
   "why": "Something under the hill has changed them, and they're coming out at the farms.",
   "level": "19",
-  "areas": ["Crownhill park"],
-  "giver": "Captain Aldric Moor",
-  "handIn": "Captain Aldric Moor",
+  "areas": ["Crownhill Park", "Crown Ford"],
+  "giver": "Sergeant Wyll Ashby",
+  "handIn": "Sergeant Wyll Ashby",
   "after": [],
-  "zone": "s6b02igy"
+  "zone": "s6b02igy",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T22:32:41Z"
+  }
 }

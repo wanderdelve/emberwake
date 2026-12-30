@@ -1,0 +1,11 @@
+{
+  "id": "5iqg88nm",
+  "profession": "mining",
+  "at": [7926.9, 25289.5],
+  "nodes": ["tin-vein", "silver-vein", "copper-vein"],
+  "filled": true,
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T04:23:59Z"
+  }
+}

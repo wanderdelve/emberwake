@@ -1,0 +1,26 @@
+{
+  "creatureType": "beast",
+  "look": {
+    "body": "crab",
+    "scale": 0.9
+  },
+  "reaction": "hostile",
+  "name": "Shore Crab",
+  "id": "hocrab01",
+  "family": "crabs",
+  "variants": 3,
+  "levels": [10, 12],
+  "attack": {
+    "speed": 2.2
+  },
+  "abilities": ["stock-gameplay:beast/bite", "stock-gameplay:beast/hide"],
+  "tags": ["melee"],
+  "health": 0.9,
+  "damage": 0.95,
+  "armor": 1.7,
+  "notes": "Lives in: the beach below the Hollins estate and along the coast to Gull Bluff. Big grey-green crabs that come up the sand at low tide, after the estate's fish heads.",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:46:26Z"
+  }
+}

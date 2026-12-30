@@ -1,0 +1,52 @@
+{
+  "id": "hosheep1",
+  "name": "Stray stock",
+  "level": 13,
+  "zone": "s6b02igy",
+  "giver": "s817v7v4",
+  "text": {
+    "offer": "Five of my sheep ran off the night the straw men walked, and they haven't come home. I know where they are. They're down in the river meadows east of here, because they think the grass is better there.\n\nIt isn't.\n\nTake my crook and follow the lane east until it bends toward the river. Turn five of them for home, and mind the wolves that follow them.",
+    "summary": "Use Annis Hobb's crook to turn 5 stray sheep for home in the river meadows east of the estate.",
+    "waiting": "Have you turned them yet? They're stubborn, the same as me.",
+    "done": "I counted them in at the gate, and every one came back looking sorry for itself. Thank you. They'll stray again before the winter, since sheep always think the grass is better somewhere else."
+  },
+  "turnIn": "s817v7v4",
+  "given": [
+    {
+      "item": "southern/hocrook1"
+    }
+  ],
+  "rewards": {
+    "choice": [
+      {
+        "item": "southern/hogsh001"
+      },
+      {
+        "item": "southern/hogsh002"
+      },
+      {
+        "item": "southern/hogsh003"
+      }
+    ]
+  },
+  "hub": "mswuo9jr",
+  "objectives": [
+    {
+      "id": "sheep",
+      "act": [
+        {
+          "item": "southern/hocrook1",
+          "creature": "stock-gameplay:sheep",
+          "area": "5zfglfzf"
+        }
+      ],
+      "count": 5,
+      "text": "Stray sheep turned for home",
+      "mapAreas": ["5zfglfzf"]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:53:28Z"
+  }
+}

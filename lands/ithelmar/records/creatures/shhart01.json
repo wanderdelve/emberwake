@@ -1,0 +1,29 @@
+{
+  "creatureType": "beast",
+  "look": {
+    "body": "stag",
+    "coloration": "dark",
+    "scale": 1.45
+  },
+  "reaction": "hostile",
+  "name": "The Tennely Hart",
+  "id": "shhart01",
+  "family": "crown-touched",
+  "skinnable": true,
+  "rare": true,
+  "variants": 1,
+  "levels": [18, 18],
+  "attack": {
+    "speed": 2.2
+  },
+  "abilities": ["stock-gameplay:beast/bite", "stock-gameplay:beast/rend"],
+  "tags": ["melee"],
+  "health": 1.1,
+  "damage": 1.0,
+  "armor": 1.0,
+  "notes": "Lives in: the open heath east of East Heath, alone. The old lord's prize stag from Crownhill's deer park, the one the hunt never caught. The pull under the hill changed it the night the wall broke: half again the size of any stag, dark all over, and it no longer runs from anyone.",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T04:11:01Z"
+  }
+}

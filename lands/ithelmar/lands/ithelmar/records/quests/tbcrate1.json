@@ -1,0 +1,88 @@
+{
+  "id": "tbcrate1",
+  "name": "Contraband",
+  "level": 15,
+  "zone": "s6b02igy",
+  "giver": "o01b6m80",
+  "text": {
+    "offer": "Three barges were robbed on the river this month, and the goods went into the reeds. The bargemen asked me to get them back. I keep the road and the falls path, and the river isn't mine, but nobody else will do it.\n\nThe crates are in the reed camp.\n\nCross the bridge and follow the south bank west to where the river bends. Bring me five of the small crates they've stacked round their fire.",
+    "summary": "Bring Garth Tolley 5 smuggled crates from the reed camp, west along the river's south bank from the bridge.",
+    "waiting": "Any crates? The bargemen ask me every morning.",
+    "done": "Five crates, and each one branded with a sluice gate. That isn't a mark from anywhere on this river. Somebody downstream is buying what they steal, and I'd like to know who."
+  },
+  "turnIn": "o01b6m80",
+  "objectPools": [
+    {
+      "id": "crates",
+      "type": "stock-objects:bvill003",
+      "show": 6,
+      "spots": [
+        {
+          "at": [13205, 26462],
+          "yaw": 0.0,
+          "scale": 1.0
+        },
+        {
+          "at": [13256, 26450],
+          "yaw": 2.1,
+          "scale": 1.0
+        },
+        {
+          "at": [13215, 26522],
+          "yaw": 4.2,
+          "scale": 1.0
+        },
+        {
+          "at": [13292, 26482],
+          "yaw": 0.02,
+          "scale": 1.0
+        },
+        {
+          "at": [13172, 26482],
+          "yaw": 2.12,
+          "scale": 1.0
+        },
+        {
+          "at": [13252, 26380],
+          "yaw": 4.22,
+          "scale": 1.0
+        },
+        {
+          "at": [13288, 26440],
+          "yaw": 0.04,
+          "scale": 1.0
+        },
+        {
+          "at": [13198, 26412],
+          "yaw": 2.14,
+          "scale": 1.0
+        },
+        {
+          "at": [13240, 26538],
+          "yaw": 4.24,
+          "scale": 1.0
+        }
+      ]
+    }
+  ],
+  "hub": "r7k3g73t",
+  "objectives": [
+    {
+      "id": "crates",
+      "bring": "southern/tbcrat01",
+      "count": 5,
+      "drops": [
+        {
+          "pool": "crates",
+          "chance": 1,
+          "time": 2
+        }
+      ],
+      "mapAreas": ["pool:crates"]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T01:56:23Z"
+  }
+}

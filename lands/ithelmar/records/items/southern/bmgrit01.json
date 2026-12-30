@@ -1,0 +1,15 @@
+{
+  "id": "bmgrit01",
+  "name": "Good Brook Stone",
+  "quality": "common",
+  "itemLevel": 85,
+  "kind": "quest",
+  "icon": "stone-block",
+  "iconColors": ["#9a9a8a", "#5a5a50"],
+  "description": "A hard, close-grained stone from the brook bed, fit to dress a millstone with.",
+  "stack": 20,
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T02:32:55Z"
+  }
+}

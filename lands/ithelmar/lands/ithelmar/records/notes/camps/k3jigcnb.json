@@ -3,5 +3,10 @@
   "zone": "s6b02igy",
   "levels": "10-11",
   "why": "Wolves on the low ground near the Coast Road.",
-  "quests": []
+  "quests": ["b34rdj2w"],
+  "scene": "A wolf den dug under a bank, with gnawed bones and a sheep's leavings round its mouth.",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T04:01:52Z"
+  }
 }

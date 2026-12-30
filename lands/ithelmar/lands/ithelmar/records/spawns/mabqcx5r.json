@@ -1,0 +1,13 @@
+{
+  "id": "mabqcx5r",
+  "creature": "mccrew01",
+  "at": [11345.1, null, 28060.7],
+  "yaw": 26.0,
+  "levels": [18, 19],
+  "respawn": 300.0,
+  "spawnArea": "dhcv1heo",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T03:38:32Z"
+  }
+}

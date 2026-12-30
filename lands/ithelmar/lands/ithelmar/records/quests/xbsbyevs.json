@@ -1,0 +1,51 @@
+{
+  "id": "xbsbyevs",
+  "name": "Bear hides",
+  "level": 13,
+  "zone": "s6b02igy",
+  "giver": "xk4yurxc",
+  "text": {
+    "offer": "The fair wants bear rugs this year. I can cure a hide so it stays soft for twenty winters, but I can't cure what I haven't got.\n\nBears are thick in Stepping Vale.\n\nTake the east road out to Crown Ford, then cross the river there. Go north up the vale to bring me five good hides. Don't hack them about with that blade.",
+    "summary": "Bring Ash Merrow 5 bear hides from Stepping Vale, north of Crown Ford on the east road.",
+    "waiting": "Five hides, with clean cuts. Mind that.",
+    "done": "These are good hides with clean cuts, and they'll cure well. Take this cloak. I lined it with the last hide I had, and you'll want it more than the fair does."
+  },
+  "turnIn": "xk4yurxc",
+  "rewards": {
+    "items": [
+      {
+        "item": "southern/swgbk001"
+      }
+    ]
+  },
+  "hub": "0t6osdv5",
+  "objectives": [
+    {
+      "id": "hides",
+      "bring": "southern/swhide01",
+      "count": 5,
+      "drops": [
+        {
+          "creature": "stock-gameplay:bear",
+          "area": "rdnj8h3k",
+          "chance": 0.6
+        },
+        {
+          "creature": "stock-gameplay:bear",
+          "area": "uyerksvi",
+          "chance": 0.6
+        },
+        {
+          "creature": "stock-gameplay:bear",
+          "area": "o6kp9qlz",
+          "chance": 0.6
+        }
+      ],
+      "mapAreas": ["rdnj8h3k", "uyerksvi", "o6kp9qlz"]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:18:24Z"
+  }
+}

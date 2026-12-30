@@ -1,0 +1,83 @@
+{
+  "id": "hounbind",
+  "name": "Unbinding",
+  "level": 13,
+  "zone": "s6b02igy",
+  "giver": "hogrisel",
+  "text": {
+    "offer": "Here are your rowan charms, salted and bound. In the spring I tied four knots of my own round the estate's barns. They call the straw men home at dusk, which is why the yard is never free of them.\n\nPull mine out. Drive rowan in where they hung.\n\nThe knots are at the corners of the big barn and the granary, across the yard from Bede's door. Don't let him watch you do it.",
+    "summary": "Pull Mother Grisel's four knots from round the big barn and the granary, and stake a rowan charm in each place.",
+    "waiting": "Four knots and four charms. Have you found them all?",
+    "done": "I felt each one go like a tooth pulled! The straw men can't come back to the barns now. They'll go on wandering the fields, though, because I can't undo that much."
+  },
+  "turnIn": "hogrisel",
+  "after": ["horowan1"],
+  "given": [
+    {
+      "item": "southern/horchm01",
+      "count": 4
+    }
+  ],
+  "objectPools": [
+    {
+      "id": "knots",
+      "type": "stock-objects:2uv02u91",
+      "show": 4,
+      "spots": [
+        {
+          "at": [6200, 26044],
+          "yaw": 0.0,
+          "scale": 1.0
+        },
+        {
+          "at": [6280, 26044],
+          "yaw": 2.1,
+          "scale": 1.0
+        },
+        {
+          "at": [6290, 26118],
+          "yaw": 4.2,
+          "scale": 1.0
+        },
+        {
+          "at": [6128, 26096],
+          "yaw": 0.02,
+          "scale": 1.0
+        }
+      ]
+    }
+  ],
+  "rewards": {
+    "choice": [
+      {
+        "item": "southern/hoghd001"
+      },
+      {
+        "item": "southern/hoghd002"
+      },
+      {
+        "item": "southern/hoghd003"
+      }
+    ]
+  },
+  "hub": "mswuo9jr",
+  "objectives": [
+    {
+      "id": "stakes",
+      "act": [
+        {
+          "item": "southern/horchm01",
+          "pool": "knots",
+          "time": 2
+        }
+      ],
+      "count": 4,
+      "text": "Grisel's knots pulled and rowan staked",
+      "mapAreas": ["pool:knots"]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:54:29Z"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "mccoin01",
+  "name": "Old Coin",
+  "quality": "common",
+  "itemLevel": 90,
+  "description": "A thick, worn coin with a crowned head on one side. It was struck long before the colony landed.",
+  "stack": 6,
+  "kind": "quest",
+  "icon": "crown",
+  "iconColors": ["#b89a4a", "#5a4a28"],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T03:41:58Z"
+  }
+}

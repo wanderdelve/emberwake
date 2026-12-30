@@ -1,0 +1,16 @@
+{
+  "name": "Spiders on the falls path",
+  "zone": "s6b02igy",
+  "handIn": "Garth Tolley",
+  "level": "14",
+  "giver": "Garth Tolley",
+  "areas": ["Wenn Falls", "Tollbridge"],
+  "objectives": "Kill 8 cliff spiders on the path up past Wenn Falls.",
+  "why": "Spiders come down the plateau cliff onto the only path up it.",
+  "summary": "Kill 8 cliff spiders on the path up past Wenn Falls.",
+  "after": [],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T22:32:56Z"
+  }
+}

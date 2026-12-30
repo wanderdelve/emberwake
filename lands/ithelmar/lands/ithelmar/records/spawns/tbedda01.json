@@ -1,0 +1,22 @@
+{
+  "id": "tbedda01",
+  "npc": "tbfolk01",
+  "at": [14360.0, null, 25809.0],
+  "yaw": 180.0,
+  "respawn": 300.0,
+  "name": "Edda Rook",
+  "title": "Barge-woman",
+  "levels": [15, 15],
+  "trains": {
+    "profession": "fishing",
+    "upTo": "Journeyman"
+  },
+  "vendor": {
+    "sells": ["stock-gameplay:fishing-pole", "stock-gameplay:fishing/yellow-perch", "stock-gameplay:fishing/bullhead", "stock-gameplay:fishing/mackerel"]
+  },
+  "dialogue": "bb0aplym",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T04:26:26Z"
+  }
+}

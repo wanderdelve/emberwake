@@ -1,0 +1,21 @@
+{
+  "id": "tbcopy01",
+  "name": "Copy of Pratt's Ledger",
+  "quality": "common",
+  "itemLevel": 75,
+  "slot": "chest",
+  "armorType": "leather",
+  "kind": "quest",
+  "description": "Your copy of the toll-keeper's second ledger: every cart he charged double, and the Council friends he let through for nothing.",
+  "icon": "scroll-unfurled",
+  "iconColors": ["#e0d4a8", "#7a3a2a"],
+  "stack": 1,
+  "stats": {
+    "primary": 1.0,
+    "stamina": 1.0
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T01:45:52Z"
+  }
+}

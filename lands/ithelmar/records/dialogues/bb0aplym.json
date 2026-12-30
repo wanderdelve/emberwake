@@ -1,0 +1,128 @@
+{
+  "id": "bb0aplym",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "Mind the ropes, they bite back. If you want to learn to fish I'll teach you, though Pratt will probably try to toll whatever you catch.",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "Teach me to fish.",
+          "do": "train"
+        },
+        {
+          "text": "Show me what you sell.",
+          "do": "vendor"
+        },
+        {
+          "text": "What's wrong with Pratt?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line2": {
+      "text": "He doubles the toll for anyone without a friend on the Council, and he reads you a rule while he does it. I've paid that man for twenty years, and he's never once smiled.",
+      "at": [300.0, 0.0],
+      "choices": [
+        {
+          "text": "Back to business.",
+          "next": "hello"
+        }
+      ]
+    },
+    "line3": {
+      "text": "No pike under the bridge, for once! I sat on the deck all evening with my feet over the side, and nothing tried to eat them.",
+      "at": [600.0, 0.0],
+      "choices": [
+        {
+          "text": "Teach me to fish.",
+          "do": "train"
+        },
+        {
+          "text": "Show me what you sell.",
+          "do": "vendor"
+        },
+        {
+          "text": "What's wrong with Pratt?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line4": {
+      "text": "The bargemen say Varley's boats keep clear of the bridge now. I'll believe it when I've had a whole month without a bolt in my hull.",
+      "at": [900.0, 0.0],
+      "choices": [
+        {
+          "text": "Teach me to fish.",
+          "do": "train"
+        },
+        {
+          "text": "Show me what you sell.",
+          "do": "vendor"
+        },
+        {
+          "text": "What's wrong with Pratt?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line5": {
+      "text": "I got every penny back, and I've spent half of it on rope already. Pratt still glares at me from his booth, which is the best part.",
+      "at": [1200.0, 0.0],
+      "choices": [
+        {
+          "text": "Teach me to fish.",
+          "do": "train"
+        },
+        {
+          "text": "Show me what you sell.",
+          "do": "vendor"
+        },
+        {
+          "text": "What's wrong with Pratt?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  },
+  "openings": [
+    {
+      "line": "line3",
+      "when": {
+        "finished": ["tbpike01"]
+      }
+    },
+    {
+      "line": "line4",
+      "when": {
+        "finished": ["tbboat01"]
+      }
+    },
+    {
+      "line": "line5",
+      "when": {
+        "finished": ["tbread01"]
+      }
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T02:00:44Z"
+  }
+}

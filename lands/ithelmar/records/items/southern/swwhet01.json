@@ -1,0 +1,14 @@
+{
+  "id": "swwhet01",
+  "name": "Wheat Bundle",
+  "quality": "common",
+  "itemLevel": 55,
+  "description": "A bundle of ripe wheat, tied with its own straw.",
+  "stack": 20,
+  "icon": "wheat",
+  "kind": "quest",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:05:50Z"
+  }
+}

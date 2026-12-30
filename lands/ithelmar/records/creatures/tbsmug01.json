@@ -1,0 +1,89 @@
+{
+  "creatureType": "humanoid",
+  "look": {
+    "body": "humanoid",
+    "build": [0.4, 0.8],
+    "height": [5.6, 6.3],
+    "hair": ["short", "long", "ponytail", "receding", "bald"],
+    "beard": ["none", "full", "goatee"],
+    "expression": ["frown", "smirk"],
+    "colors": {
+      "skin": ["#f3d6bd", "#e8c2a0", "#e0b48c", "#d1a077", "#be8558", "#a56d48", "#8d5a3a", "#6b4029"],
+      "hair": ["#2a1e16", "#3a2a1a", "#4a3020", "#5e4030", "#7a5a3a", "#6b6b6b"],
+      "primary": ["#3a4a5a", "#2e3a4a", "#4a4a3a", "#3a3a32", "#4a5a5a"],
+      "secondary": ["#4a3a2a", "#3a3028", "#5a4a38"]
+    },
+    "loadouts": [
+      {
+        "weapon": "sword",
+        "weaponStyle": "crude",
+        "armor": {
+          "chest": {
+            "type": "leather",
+            "style": "tattered",
+            "colors": [
+              ["#3a4a5a", "#2e3a4a", "#4a4a3a", "#3a3a32", "#4a5a5a"],
+              ["#4a3a2a", "#3a3028", "#5a4a38"]
+            ]
+          },
+          "legs": {
+            "type": "cloth",
+            "style": "plain",
+            "colors": [
+              ["#3a4a5a", "#2e3a4a", "#4a4a3a", "#3a3a32", "#4a5a5a"],
+              ["#4a3a2a", "#3a3028", "#5a4a38"]
+            ]
+          }
+        }
+      },
+      {
+        "weapon": "axe",
+        "weaponStyle": "crude",
+        "armor": {
+          "chest": {
+            "type": "leather",
+            "style": "plain",
+            "colors": [
+              ["#3a4a5a", "#2e3a4a", "#4a4a3a", "#3a3a32", "#4a5a5a"],
+              ["#4a3a2a", "#3a3028", "#5a4a38"]
+            ]
+          },
+          "head": {
+            "type": "cloth",
+            "style": "tattered",
+            "colors": [
+              ["#3a4a5a", "#2e3a4a", "#4a4a3a", "#3a3a32", "#4a5a5a"],
+              ["#4a3a2a", "#3a3028", "#5a4a38"]
+            ]
+          },
+          "legs": {
+            "type": "cloth",
+            "style": "plain",
+            "colors": [
+              ["#3a4a5a", "#2e3a4a", "#4a4a3a", "#3a3a32", "#4a5a5a"],
+              ["#4a3a2a", "#3a3028", "#5a4a38"]
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "reaction": "hostile",
+  "name": "River Smuggler",
+  "id": "tbsmug01",
+  "family": "bandits",
+  "levels": [15, 16],
+  "attack": {
+    "speed": 2.0
+  },
+  "abilities": ["stock-gameplay:humanoid/strike"],
+  "tags": ["melee"],
+  "health": 1.0,
+  "damage": 1.0,
+  "armor": 1.1,
+  "notes": "Lives in: the reed camp below Tollbridge's bridge. Bargemen who run goods past Pratt's doubled toll at night, wet to the knee, in river blues gone brown with mud.",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T01:43:33Z"
+  }
+}

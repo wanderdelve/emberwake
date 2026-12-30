@@ -1,0 +1,30 @@
+{
+  "id": "swashdn2",
+  "name": "The drunk steward",
+  "level": 14,
+  "zone": "s6b02igy",
+  "giver": "swashdn1",
+  "text": {
+    "offer": "Sit with me a moment, would you? I served the Tennely house for thirty years and kept its accounts better than any clerk in this town. Now I keep this doorstep.\n\nThat house sits on a dead man's money. Nobody will say whose!\n\nAsk Nan Thorley inside if you don't believe me. Then come back out and tell me I'm a liar.",
+    "summary": "Ask Nan Thorley at the inn about Lowen Ashdown's story, then go back to him at the inn's door.",
+    "waiting": "Well? Did she tell you I'm a drunk? I am, but I'm not wrong.",
+    "done": "She told you it's in the undercroft? Then she listens better than she lets on. Nobody in this town will ask what the salvage crew dug up there. Warden Orr might, though, if you knock at the land office."
+  },
+  "turnIn": "swashdn1",
+  "rewards": {
+    "xpScale": 0.5
+  },
+  "hub": "0t6osdv5",
+  "objectives": [
+    {
+      "id": "nan",
+      "talk": "swnan001",
+      "text": "Ask Nan Thorley about Lowen",
+      "doneText": "Nan Thorley sighs. \"Lowen kept the Tennelys' books for thirty years. He says there's something under their house, down in the undercroft. He's said it every night for a year.\""
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T03:43:10Z"
+  }
+}

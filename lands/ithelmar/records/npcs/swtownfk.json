@@ -1,0 +1,47 @@
+{
+  "creatureType": "humanoid",
+  "look": {
+    "body": "humanoid",
+    "height": [5.4, 6.2],
+    "build": [0.3, 0.75],
+    "hair": ["short", "long", "bun", "braids", "receding", "ponytail"],
+    "beard": ["none", "none", "goatee", "full"],
+    "expression": ["neutral", "smile"],
+    "colors": {
+      "primary": ["#8a5a3a", "#6a7a4a", "#9a7a4a", "#5a5a7a", "#7a4a4a"],
+      "secondary": ["#3a3028", "#4a3a28", "#2a2a3a"]
+    },
+    "armor": {
+      "chest": {
+        "type": "cloth",
+        "style": "plain",
+        "colors": [
+          ["#8a5a3a", "#6a7a4a", "#9a7a4a", "#5a5a7a", "#7a4a4a"],
+          ["#3a3028", "#4a3a28", "#2a2a3a"]
+        ]
+      },
+      "legs": {
+        "type": "cloth",
+        "style": "plain",
+        "colors": [
+          ["#5a4a3a", "#4a4038", "#3a3a32"],
+          ["#3a3028"]
+        ]
+      },
+      "feet": {
+        "type": "leather",
+        "style": "plain"
+      }
+    }
+  },
+  "reaction": "friendly",
+  "name": "Sowerby Townsfolk",
+  "id": "swtownfk",
+  "levels": [10, 15],
+  "says": ["The fair is coming, and there are still not enough hands to cut for it.", "If you want the land office, it is the big grey hall on the square.", "Half the carts in the west of the zone come through this square, so mind your feet."],
+  "notes": "Townsfolk of Sowerby, the Southern heartland's market town: tradesfolk and stallholders in harvest browns and greens.",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:03:49Z"
+  }
+}

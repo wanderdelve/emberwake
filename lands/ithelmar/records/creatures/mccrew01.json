@@ -1,0 +1,89 @@
+{
+  "creatureType": "humanoid",
+  "look": {
+    "body": "humanoid",
+    "build": [0.45, 0.85],
+    "height": [5.6, 6.3],
+    "hair": ["short", "receding", "bald", "long"],
+    "beard": ["none", "full", "goatee"],
+    "expression": ["neutral"],
+    "colors": {
+      "skin": ["#cfc6ba", "#bdb3a7", "#a99e91", "#968a7d"],
+      "hair": ["#6b6b6b", "#7a746c", "#3a3028"],
+      "primary": ["#7a7268", "#6a6258", "#857c70"],
+      "secondary": ["#4a4036", "#3e362e"]
+    },
+    "loadouts": [
+      {
+        "weapon": "mace",
+        "weaponStyle": "crude",
+        "armor": {
+          "chest": {
+            "type": "cloth",
+            "style": "tattered",
+            "colors": [
+              ["#7a7268", "#6a6258", "#857c70"],
+              ["#4a4036", "#3e362e"]
+            ]
+          },
+          "legs": {
+            "type": "leather",
+            "style": "plain",
+            "colors": [
+              ["#4a4036", "#3e362e"],
+              ["#4a4036", "#3e362e"]
+            ]
+          }
+        }
+      },
+      {
+        "weapon": "axe",
+        "weaponStyle": "crude",
+        "armor": {
+          "chest": {
+            "type": "leather",
+            "style": "tattered",
+            "colors": [
+              ["#7a7268", "#6a6258", "#857c70"],
+              ["#4a4036", "#3e362e"]
+            ]
+          },
+          "head": {
+            "type": "cloth",
+            "style": "tattered",
+            "colors": [
+              ["#7a7268", "#6a6258", "#857c70"],
+              ["#4a4036", "#3e362e"]
+            ]
+          },
+          "legs": {
+            "type": "cloth",
+            "style": "plain",
+            "colors": [
+              ["#4a4036", "#3e362e"],
+              ["#4a4036", "#3e362e"]
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "reaction": "hostile",
+  "name": "Brask's Crewman",
+  "id": "mccrew01",
+  "family": "salvage crew",
+  "levels": [17, 19],
+  "attack": {
+    "speed": 2.2
+  },
+  "abilities": ["stock-gameplay:humanoid/strike"],
+  "tags": ["melee"],
+  "health": 1.05,
+  "damage": 1.05,
+  "armor": 1.1,
+  "notes": "Lives in: the burned house on Crownhill's top and its open cellar. Mattock Brask's salvage crew, half in the warlord's thrall: grey with stone dust, silent and sleepless, digging all night and standing guard all day. They never speak, and never run.",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T03:38:21Z"
+  }
+}

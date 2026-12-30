@@ -1,0 +1,14 @@
+{
+  "id": "swashdn1",
+  "npc": "swbeggar",
+  "at": [7984.0, null, 27182.0],
+  "yaw": 90.0,
+  "respawn": 300.0,
+  "name": "Lowen Ashdown",
+  "levels": [10, 10],
+  "dialogue": "s6g1f47z",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:22:40Z"
+  }
+}

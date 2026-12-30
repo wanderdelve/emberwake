@@ -1,0 +1,78 @@
+{
+  "id": "jm3fqe7m",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "Come in, and mind the flour on the floor. The first loaves are just out of the oven, so they're still warm.",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "What are you selling today?",
+          "do": "vendor"
+        },
+        {
+          "text": "Could you teach me to cook?",
+          "do": "train"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line2": {
+      "text": "Hmm... there you are at last! Your gull eggs made the best fair cakes I've baked in years. Have one now, and take another for the road.",
+      "at": [300.0, 0.0],
+      "choices": [
+        {
+          "text": "What are you selling today?",
+          "do": "vendor"
+        },
+        {
+          "text": "Could you teach me to cook?",
+          "do": "train"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line3": {
+      "text": "The Hanger's farmers sent word that the crows have thinned out at last. My flour bins thank you, and so do I.",
+      "at": [600.0, 0.0],
+      "choices": [
+        {
+          "text": "What are you selling today?",
+          "do": "vendor"
+        },
+        {
+          "text": "Could you teach me to cook?",
+          "do": "train"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  },
+  "openings": [
+    {
+      "line": "line2",
+      "when": {
+        "finished": ["swgull01"]
+      }
+    },
+    {
+      "line": "line3",
+      "when": {
+        "finished": ["zqauq2s6"]
+      }
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:23:48Z"
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "id": "64ej1qsb",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "Are you hurt or only tired? Either way, sit a moment in the shade of the tent. I've herbs for most things and I can teach you to find them.",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "Teach me herbalism.",
+          "do": "train"
+        },
+        {
+          "text": "Why are you here?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line2": {
+      "text": "Why would the Abbey send anyone but a sister to speak for its own fields? And who else would look after this crowd when the sun is out?",
+      "at": [300.0, 0.0],
+      "choices": [
+        {
+          "text": "I see. Back to the herbs.",
+          "next": "hello"
+        }
+      ]
+    },
+    "line3": {
+      "text": "The grant is sealed and on its way to Haven with the Abbey's rider. Will the Council listen to a sister? I've asked myself that every night, and I still don't know.",
+      "at": [600.0, 0.0],
+      "choices": [
+        {
+          "text": "Teach me herbalism.",
+          "do": "train"
+        },
+        {
+          "text": "Why are you here?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line4": {
+      "text": "Half the green drank my heather draught last night, and nobody fainted today. Isn't that worth more than any sermon?",
+      "at": [900.0, 0.0],
+      "choices": [
+        {
+          "text": "Teach me herbalism.",
+          "do": "train"
+        },
+        {
+          "text": "Why are you here?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line5": {
+      "text": "The salve has set, and it's already on three ankles. Did you know heath adders only bite when they're stepped on? Neither did anyone in the crowd.",
+      "at": [1200.0, 0.0],
+      "choices": [
+        {
+          "text": "Teach me herbalism.",
+          "do": "train"
+        },
+        {
+          "text": "Why are you here?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  },
+  "openings": [
+    {
+      "line": "line3",
+      "when": {
+        "finished": ["bmhaven1"]
+      }
+    },
+    {
+      "line": "line4",
+      "when": {
+        "finished": ["awx3m5j7"]
+      }
+    },
+    {
+      "line": "line5",
+      "when": {
+        "finished": ["gorg1aqv"]
+      }
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T02:55:29Z"
+  }
+}

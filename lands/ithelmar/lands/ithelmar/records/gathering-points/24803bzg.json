@@ -1,0 +1,11 @@
+{
+  "id": "24803bzg",
+  "profession": "herbalism",
+  "at": [5243.0, 28983.8],
+  "nodes": ["yarrow"],
+  "filled": true,
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T04:23:56Z"
+  }
+}

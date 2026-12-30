@@ -1,6 +1,6 @@
 {
   "name": "To Haven",
-  "summary": "The charter goes to Haven, unsettled.",
+  "summary": "Sister Ysolde takes the charter on to Haven for a fair hearing. What the hearing decides is never told.",
   "objectives": "Give the charter to Sister Ysolde.",
   "why": "The auditors have taken their claim to Haven, and the Abbey's sending a sister after it.",
   "level": "15",
@@ -9,5 +9,9 @@
   "handIn": "Sister Ysolde",
   "after": ["bmchart1"],
   "zone": "s6b02igy",
-  "chain": "bmfields"
+  "chain": "bmfields",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T22:32:39Z"
+  }
 }

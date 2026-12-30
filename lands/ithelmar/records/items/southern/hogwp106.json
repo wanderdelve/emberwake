@@ -1,0 +1,19 @@
+{
+  "id": "hogwp106",
+  "name": "Fowling Piece",
+  "quality": "uncommon",
+  "itemLevel": 60,
+  "slot": "twoHand",
+  "weaponType": "gun",
+  "icon": "musket",
+  "requiredLevel": 11,
+  "stats": {
+    "hasteRating": 1.0,
+    "primary": 1.0,
+    "stamina": 1.0
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:46:02Z"
+  }
+}

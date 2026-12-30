@@ -1,0 +1,12 @@
+{
+  "name": "Wat Kember",
+  "zone": "s6b02igy",
+  "hub": "r7k3g73t",
+  "traits": ["patient", "gloomy", "exact"],
+  "voice": "Talks about weather and wear. Expects the worst, and is pleased when it comes.",
+  "notes": "The Tollbridge smith, who shoes the carters' horses while they wait for the toll, and mends whatever the road and the spiders break. Sells arms and armour, and mends gear.",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T01:38:00Z"
+  }
+}

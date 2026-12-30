@@ -1,0 +1,76 @@
+{
+  "id": "qo3lg51o",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "My grandfather planted these hedges with his own hands, and every one of them still stands. What brings you out to the Crane farm?",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "What's the quarrel with Jenet Lowe?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line2": {
+      "text": "That strip has been Crane land since my grandfather's day! The office sold it to Jenet Lowe as well, and now she says it's hers.",
+      "at": [300.0, 0.0],
+      "choices": [
+        {
+          "text": "I'll see what I can do.",
+          "next": "hello"
+        }
+      ]
+    },
+    "line3": {
+      "text": "My gates have stood a whole week without a boar through them! Old Tusk's sons will come one day, but not this harvest.",
+      "at": [600.0, 0.0],
+      "choices": [
+        {
+          "text": "What's the quarrel with Jenet Lowe?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line4": {
+      "text": "Half a strip, written out in the Warden's own hand. My grandfather would have fought for the rest, but I'll take what's fair.",
+      "at": [900.0, 0.0],
+      "choices": [
+        {
+          "text": "What's the quarrel with Jenet Lowe?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  },
+  "openings": [
+    {
+      "line": "line3",
+      "when": {
+        "finished": ["c2jt8yyz"]
+      }
+    },
+    {
+      "line": "line4",
+      "when": {
+        "finished": ["swright1"]
+      }
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:22:52Z"
+  }
+}

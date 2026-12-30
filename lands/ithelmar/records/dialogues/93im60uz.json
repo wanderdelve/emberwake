@@ -1,0 +1,116 @@
+{
+  "id": "93im60uz",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "Keep to the trail when you leave and you'll be fine. The heath is another story after dark. What is it you need from us?",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "Teach me to dress wounds.",
+          "do": "train"
+        },
+        {
+          "text": "What happened to Brask's crew?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line2": {
+      "text": "They came up in spring with carts and picks, twenty of them. Now they don't speak or sleep, and they stand at those walls like posts. I've seen dead men with more life in them.",
+      "at": [300.0, 0.0],
+      "choices": [
+        {
+          "text": "Teach me to dress wounds.",
+          "do": "train"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line3": {
+      "text": "There were no grey foxes round the north post last night, for the first time in weeks. The badgers are still bold down at the ford, mind.",
+      "at": [600.0, 0.0],
+      "choices": [
+        {
+          "text": "Teach me to dress wounds.",
+          "do": "train"
+        },
+        {
+          "text": "What happened to Brask's crew?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line4": {
+      "text": "I keep two men at every post now, and the fires stay high till dawn. Nobody else has walked off. I still set his coat by the fire each night.",
+      "at": [900.0, 0.0],
+      "choices": [
+        {
+          "text": "Teach me to dress wounds.",
+          "do": "train"
+        },
+        {
+          "text": "What happened to Brask's crew?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line5": {
+      "text": "The scouts crossed the heath last night without a wolf on their heels. They won't say thank you, so I'm saying it for them.",
+      "at": [1200.0, 0.0],
+      "choices": [
+        {
+          "text": "Teach me to dress wounds.",
+          "do": "train"
+        },
+        {
+          "text": "What happened to Brask's crew?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  },
+  "openings": [
+    {
+      "line": "line3",
+      "when": {
+        "finished": ["mccrown2"]
+      }
+    },
+    {
+      "line": "line4",
+      "when": {
+        "finished": ["058kjca8"]
+      }
+    },
+    {
+      "line": "line5",
+      "when": {
+        "finished": ["xmn66hja"]
+      }
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T04:26:15Z"
+  }
+}

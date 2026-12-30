@@ -1,0 +1,13 @@
+{
+  "id": "cddpmeib",
+  "creature": "tbboar01",
+  "at": [15612.0, null, 26204.9],
+  "yaw": 241.0,
+  "levels": [15, 16],
+  "respawn": 300.0,
+  "spawnArea": "agsi4yyd",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T04:13:22Z"
+  }
+}

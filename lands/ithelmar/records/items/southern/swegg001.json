@@ -1,0 +1,14 @@
+{
+  "id": "swegg001",
+  "name": "Gull Egg",
+  "quality": "common",
+  "itemLevel": 55,
+  "description": "A speckled gull egg from the bluff, still warm.",
+  "stack": 20,
+  "icon": "egg-clutch",
+  "kind": "quest",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:05:50Z"
+  }
+}

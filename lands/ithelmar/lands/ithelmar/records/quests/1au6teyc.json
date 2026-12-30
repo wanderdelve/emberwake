@@ -1,0 +1,40 @@
+{
+  "id": "1au6teyc",
+  "name": "Shore crabs",
+  "level": 11,
+  "zone": "s6b02igy",
+  "giver": "8rz1e6jn",
+  "text": {
+    "offer": "I promised the hands a crab stew tonight, duck, and they've talked of nothing else since breakfast. Then I went down to the beach and found the crabs bigger than my cook-pot.\n\nI'm not chasing those at my age!\n\nThe beach is just west of the yard, past the graveyard and down onto the sand. Kill eight of the big ones there for me. The north end of the beach has the most.",
+    "summary": "Kill 8 shore crabs on the beach west of the estate, past the graveyard, for Goody Marl.",
+    "waiting": "Mind their claws, duck. Have you got enough for a stew?",
+    "done": "Eight crabs, and one of them still twitching! Sit there and I'll crack you a claw. My late husband left a chest of old arms in the cookhouse loft, so take what you like. He never used any of it."
+  },
+  "turnIn": "8rz1e6jn",
+  "rewards": {
+    "choice": [
+      {
+        "item": "southern/hogwp101"
+      },
+      {
+        "item": "southern/hogwp102"
+      },
+      {
+        "item": "southern/hogwp103"
+      }
+    ]
+  },
+  "hub": "mswuo9jr",
+  "objectives": [
+    {
+      "id": "crabs",
+      "kill": "hocrab01",
+      "count": 8,
+      "mapAreas": ["1iuwzy6n", "uolf807u"]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:53:21Z"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "o92gzeu4",
+  "creature": "stock-gameplay:bear",
+  "at": [12682.9, null, 25074.5],
+  "yaw": 269.0,
+  "levels": [13, 14],
+  "respawn": 300.0,
+  "spawnArea": "pfo5dagp",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T04:00:45Z"
+  }
+}

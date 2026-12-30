@@ -1,0 +1,13 @@
+{
+  "id": "ovyvqdv3",
+  "creature": "tbspid01",
+  "at": [14402.1, null, 24540.7],
+  "yaw": 128.0,
+  "levels": [14, 15],
+  "respawn": 300.0,
+  "spawnArea": "x7op10i1",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T04:02:57Z"
+  }
+}

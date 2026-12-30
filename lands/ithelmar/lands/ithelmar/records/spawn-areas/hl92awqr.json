@@ -1,0 +1,13 @@
+{
+  "id": "hl92awqr",
+  "area": "hl92awqr",
+  "spawns": [
+    {
+      "creature": "swcrow01",
+      "density": 50.0,
+      "levels": [10, 11],
+      "respawn": 300.0
+    }
+  ],
+  "notes": "Crows, Hollins Fields"
+}

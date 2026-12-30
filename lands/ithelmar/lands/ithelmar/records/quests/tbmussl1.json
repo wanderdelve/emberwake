@@ -1,0 +1,113 @@
+{
+  "id": "tbmussl1",
+  "name": "Mussels",
+  "level": 14,
+  "zone": "s6b02igy",
+  "giver": "tbedda01",
+  "text": {
+    "offer": "The bridge piers are thick with mussels, and nobody picks them but me. Pratt says they're tolled like everything else under the bridge, so I pick them while he sleeps. He sleeps a great deal for a man who works so hard.\n\nI'll cook if you pick.\n\nThey cling to the stones at the water's edge where the bridge meets each bank. Wade in under the arch and bring me ten fat ones.",
+    "summary": "Gather 10 river mussels from the stones at the water's edge under the bridge, for Edda Rook.",
+    "waiting": "Ten fat ones, mind. Not those little grey things.",
+    "done": "Ten beauties! These go in the pot with an onion and a splash of cider, and you can stay for a bowl. Pratt will smell it from his booth and tell me it's against the rules."
+  },
+  "turnIn": "tbedda01",
+  "objectPools": [
+    {
+      "id": "mussels",
+      "type": "stock-objects:xtawbqfx",
+      "show": 10,
+      "spots": [
+        {
+          "at": [14236, 25845],
+          "yaw": 0.0,
+          "scale": 1.0
+        },
+        {
+          "at": [14268, 25847],
+          "yaw": 2.1,
+          "scale": 1.0
+        },
+        {
+          "at": [14290, 25852],
+          "yaw": 4.2,
+          "scale": 1.0
+        },
+        {
+          "at": [14240, 25896],
+          "yaw": 0.02,
+          "scale": 1.0
+        },
+        {
+          "at": [14262, 25902],
+          "yaw": 2.12,
+          "scale": 1.0
+        },
+        {
+          "at": [14286, 25896],
+          "yaw": 4.22,
+          "scale": 1.0
+        },
+        {
+          "at": [14216, 25850],
+          "yaw": 0.04,
+          "scale": 1.0
+        },
+        {
+          "at": [14214, 25902],
+          "yaw": 2.14,
+          "scale": 1.0
+        },
+        {
+          "at": [14302, 25862],
+          "yaw": 4.24,
+          "scale": 1.0
+        },
+        {
+          "at": [14302, 25890],
+          "yaw": 0.06,
+          "scale": 1.0
+        },
+        {
+          "at": [14196, 25862],
+          "yaw": 2.16,
+          "scale": 1.0
+        },
+        {
+          "at": [14318, 25880],
+          "yaw": 4.26,
+          "scale": 1.0
+        },
+        {
+          "at": [14226, 25832],
+          "yaw": 0.08,
+          "scale": 1.0
+        },
+        {
+          "at": [14296, 25912],
+          "yaw": 2.18,
+          "scale": 1.0
+        }
+      ]
+    }
+  ],
+  "hub": "r7k3g73t",
+  "objectives": [
+    {
+      "id": "mussels",
+      "bring": "southern/tbmusl01",
+      "count": 10,
+      "drops": [
+        {
+          "pool": "mussels",
+          "chance": 1,
+          "time": 2
+        }
+      ],
+      "mapAreas": ["pool:mussels"]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T01:57:00Z"
+  }
+}

@@ -2,5 +2,14 @@
   "name": "Moor's camp",
   "zone": "s6b02igy",
   "site": "A clearing in the park's woods on Crownhill's north-east slope, with a spring, out of sight of the road.",
-  "situation": "In sight of the ruins on the hill's top but hidden from the farms and the road: the Greycoats watch without being watched."
+  "situation": "In sight of the ruins on the hill's top but hidden from the farms and the road: the Greycoats watch without being watched.",
+  "what": "A front in the woods on Crownhill's north-east slope, where Captain Aldric Moor and a few Greycoats watch the burned house on the hilltop: a clearing round one low fire, with the captain's tent and lookout on its west side, the soldiers' tents and a lean-to, an armourer's anvil, a spring, and a stake fence across the trail from Crown Ford.",
+  "mood": "Quiet, careful and tired. Nobody raises their voice, the fire is kept low, and someone is always up on the lookout. The Greycoats are kind to strangers and short with questions about who they serve.",
+  "people": ["Captain Aldric Moor, by the lookout on the camp's west side, where he watches the ruins", "Sergeant Wyll Ashby, just inside the gate in the stake fence, keeping the watch", "Abner Stoke, the camp's armourer, at his anvil on the north-east side, who sells arms and armour, mends gear and teaches blacksmithing", "Dena Holt, the camp's cook, at the pot by the fire, who sells food and drink, lets you rest round the fire and teaches skinning", "Two Greycoats off watch, by the lean-to and the spring", "Joan and Amos Pell, at their farm on Crownhill's south slope, nearest the grinding"],
+  "scene": "The trail from Crown Ford climbs the hill's north flank and comes in from the north-west through a gateway in a short stake fence. Inside, a trodden clearing lies round one campfire with a cook pot. The captain's large tent stands on the west side facing the fire, with a lookout platform beside it looking west to the burned house on the hilltop. Three ridge tents face the fire from the south, and a lean-to with bedrolls stands on the east. The armourer's anvil, a barrel fire, racks and a nail barrel make a forge on the north-east side, and the camp's stores of grain sacks and crates are stacked by the captain's tent. A spring rises in a stony pool at the clearing's south-east edge. The graveyard lies north-east, off the trail. Out on the hill, the Pell farm stands on the south slope, and the burned house's ruins and open cellar are on the top.",
+  "breadcrumbs": ["Grey coats in the woods: Warden Orr in Sowerby sends you on to Captain Moor once the salvage contract is read", "The door: Moor's report goes back to Warden Orr in Sowerby, and points to the undercroft"],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T03:26:56Z"
+  }
 }

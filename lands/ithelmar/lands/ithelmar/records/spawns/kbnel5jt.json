@@ -1,0 +1,13 @@
+{
+  "id": "kbnel5jt",
+  "creature": "bmbadgr1",
+  "at": [10796.5, null, 28231.3],
+  "yaw": 130.0,
+  "levels": [18, 19],
+  "respawn": 300.0,
+  "spawnArea": "oj4okkl5",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T04:02:16Z"
+  }
+}

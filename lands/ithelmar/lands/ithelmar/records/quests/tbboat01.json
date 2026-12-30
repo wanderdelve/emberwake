@@ -1,0 +1,54 @@
+{
+  "id": "tbboat01",
+  "name": "The boatmaster",
+  "level": 16,
+  "zone": "s6b02igy",
+  "giver": "tbedda01",
+  "text": {
+    "offer": "The smugglers have a boatmaster called Joss Varley, who runs the reed camp and knows every channel on the river from here to the sea. He's a big man with a boat-hook. The bargemen want him beaten and handed over, not floating, so mind your temper!\n\nHe'll give up when he's beaten.\n\nHe keeps to the middle of the reed camp by the fire. Cross the bridge and follow the south bank west to the river bend.",
+    "summary": "Defeat Joss Varley, the smugglers' boatmaster, at the reed camp down the river's south bank, for Edda Rook.",
+    "waiting": "Have you met Joss Varley yet? You'd know if you had.",
+    "done": "He gave up, did he? And he handed you his own map, which is the funniest thing I've heard all year. Varley will be back in his reeds by next week, I expect. Take your pick of what he carried."
+  },
+  "turnIn": "tbedda01",
+  "rewards": {
+    "choice": [
+      {
+        "item": "southern/tbgwp001"
+      },
+      {
+        "item": "southern/tbgwp002"
+      },
+      {
+        "item": "southern/tbgwp003"
+      },
+      {
+        "item": "southern/tbgwp004"
+      }
+    ]
+  },
+  "hub": "r7k3g73t",
+  "objectives": [
+    {
+      "id": "varley",
+      "kill": "tbvarly1",
+      "count": 1,
+      "mapAreas": [
+        [
+          [13260, 26485],
+          [13254, 26499],
+          [13240, 26505],
+          [13226, 26499],
+          [13220, 26485],
+          [13226, 26471],
+          [13240, 26465],
+          [13254, 26471]
+        ]
+      ]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T01:56:30Z"
+  }
+}

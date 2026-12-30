@@ -1,0 +1,18 @@
+{
+  "id": "hogwr003",
+  "name": "Barn-door Vambraces",
+  "quality": "uncommon",
+  "itemLevel": 60,
+  "slot": "wrists",
+  "armorType": "chain",
+  "icon": "bracer",
+  "requiredLevel": 11,
+  "stats": {
+    "primary": 1.0,
+    "stamina": 1.0
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:45:56Z"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "xrvrgfow",
+  "creature": "bmsnake1",
+  "at": [10347.5, null, 28744.8],
+  "yaw": 214.0,
+  "levels": [15, 16],
+  "respawn": 300.0,
+  "spawnArea": "o9ult7b6",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T02:34:12Z"
+  }
+}

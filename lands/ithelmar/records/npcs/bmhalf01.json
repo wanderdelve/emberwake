@@ -1,0 +1,44 @@
+{
+  "creatureType": "humanoid",
+  "look": {
+    "body": "humanoid",
+    "height": [3.4, 3.8],
+    "build": [0.6, 0.85],
+    "hair": ["short", "braids", "bun", "long"],
+    "beard": ["none"],
+    "expression": ["neutral", "frown"],
+    "colors": {
+      "primary": ["#6a7a3a", "#7a5a3a", "#8a6a3a"],
+      "secondary": ["#4a3a28", "#3a3028"]
+    },
+    "armor": {
+      "chest": {
+        "type": "cloth",
+        "style": "tattered",
+        "colors": [
+          ["#6a7a3a", "#7a5a3a", "#8a6a3a"],
+          ["#4a3a28"]
+        ]
+      },
+      "legs": {
+        "type": "cloth",
+        "style": "tattered",
+        "colors": [
+          ["#5a4a38"],
+          ["#3a3028"]
+        ]
+      }
+    }
+  },
+  "reaction": "friendly",
+  "name": "Halfling Homesteader",
+  "id": "bmhalf01",
+  "title": "Homesteader",
+  "levels": [12, 15],
+  "says": ["We had a good roof once, and a well, and a pear tree by the door."],
+  "notes": "Halflings off a lone homestead above the gap, burned out by orc raiders, in smoke-stained greens and browns, barefoot.",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T02:23:17Z"
+  }
+}

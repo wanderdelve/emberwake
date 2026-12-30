@@ -1,0 +1,18 @@
+{
+  "id": "swglg002",
+  "name": "Heath-stride Leggings",
+  "quality": "uncommon",
+  "itemLevel": 70,
+  "slot": "legs",
+  "armorType": "leather",
+  "icon": "leg-armor",
+  "requiredLevel": 13,
+  "stats": {
+    "primary": 2.0,
+    "stamina": 1.0
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:05:56Z"
+  }
+}

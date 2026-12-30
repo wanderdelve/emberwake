@@ -1,0 +1,41 @@
+{
+  "id": "bmchart1",
+  "name": "The Abbey's charter",
+  "level": 15,
+  "zone": "s6b02igy",
+  "giver": "bmtamsin",
+  "text": {
+    "offer": "Since you've heard them both, I'll tell you what I haven't told either of them. The old lord's grant of the Abbey's fields is in my strongbox, where Lord Tennely left it with my grandmother before the Council came.\n\nI've never needed it before.\n\nThe strongbox is inside the mill, against the back wall. Open it and take out the grant, and we'll look at it together.",
+    "summary": "Take the Tennelys' grant of the Abbey's fields out of the strongbox inside the mill, and show it to Miller Tamsin.",
+    "waiting": "The key's in the lock. Nobody would think to steal a mill's papers.",
+    "done": "That's the old lord's seal, cracked as it always was. It gives the fields to the Abbey for as long as the Abbey stands. Calloway would say it lapsed with him, but it isn't for a miller to say."
+  },
+  "turnIn": "bmtamsin",
+  "after": ["bmgreen1"],
+  "objectives": [
+    {
+      "id": "strongbox",
+      "use": "objzf1wm",
+      "time": 3,
+      "text": "The strongbox inside the mill",
+      "doneText": "Under the mill's account books lies a fold of stiff vellum with a cracked red seal. It grants the fields below the south rise to Wakewell Abbey, for as long as the Abbey stands.",
+      "mapAreas": [
+        [
+          [10116, 28758],
+          [10114, 28762],
+          [10110, 28764],
+          [10106, 28762],
+          [10104, 28758],
+          [10106, 28754],
+          [10110, 28752],
+          [10114, 28754]
+        ]
+      ]
+    }
+  ],
+  "hub": "s1tobk6p",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T02:49:37Z"
+  }
+}

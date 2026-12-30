@@ -1,0 +1,100 @@
+{
+  "id": "rofx8poc",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "Come in and sit down, duck, before you fall down. There's broth on the fire and a bed in the hands' cottage if you need one.",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "What have you got to eat?",
+          "do": "vendor"
+        },
+        {
+          "text": "I'd like a bed here.",
+          "do": "home"
+        },
+        {
+          "text": "How are the hands keeping?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line2": {
+      "text": "They're old, duck, and there aren't enough of them. The levy took the young ones, so the straw men did the heavy work until they wandered off.",
+      "at": [300.0, 0.0],
+      "choices": [
+        {
+          "text": "Back to the food, then.",
+          "next": "hello"
+        }
+      ]
+    },
+    "line3": {
+      "text": "The hands are still talking about that crab stew, duck! Sit down, and I'll find you a bowl of what's left in the pot.",
+      "at": [600.0, 0.0],
+      "choices": [
+        {
+          "text": "What have you got to eat?",
+          "do": "vendor"
+        },
+        {
+          "text": "I'd like a bed here.",
+          "do": "home"
+        },
+        {
+          "text": "How are the hands keeping?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line4": {
+      "text": "The old men patched the barn roofs with your reed, duck. The rain came in off the sea last night, and not a drop got through to the hay.",
+      "at": [900.0, 0.0],
+      "choices": [
+        {
+          "text": "What have you got to eat?",
+          "do": "vendor"
+        },
+        {
+          "text": "I'd like a bed here.",
+          "do": "home"
+        },
+        {
+          "text": "How are the hands keeping?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  },
+  "openings": [
+    {
+      "line": "line4",
+      "when": {
+        "finished": ["hothatch"]
+      }
+    },
+    {
+      "line": "line3",
+      "when": {
+        "finished": ["1au6teyc"]
+      }
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:58:47Z"
+  }
+}

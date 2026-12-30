@@ -1,0 +1,18 @@
+{
+  "id": "swgch002",
+  "name": "Cart-guard's Jerkin",
+  "quality": "uncommon",
+  "itemLevel": 70,
+  "slot": "chest",
+  "armorType": "leather",
+  "icon": "leather-armor",
+  "requiredLevel": 13,
+  "stats": {
+    "primary": 1.0,
+    "stamina": 2.0
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:05:55Z"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "30p1n3xj",
+  "area": "30p1n3xj",
+  "spawns": [
+    {
+      "creature": "swcrow01",
+      "density": 50.0,
+      "levels": [11, 11],
+      "respawn": 300.0
+    }
+  ],
+  "notes": "Hollins crows"
+}

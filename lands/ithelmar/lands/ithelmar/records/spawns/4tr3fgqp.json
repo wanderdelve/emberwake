@@ -1,0 +1,13 @@
+{
+  "id": "4tr3fgqp",
+  "creature": "stock-gameplay:giant-toad",
+  "at": [12396.3, null, 26879.6],
+  "yaw": 160.0,
+  "levels": [15, 16],
+  "respawn": 300.0,
+  "spawnArea": "pttfnbg7",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T04:13:20Z"
+  }
+}

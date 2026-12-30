@@ -1,0 +1,18 @@
+{
+  "id": "hoghd003",
+  "name": "Barn-guard Coif",
+  "quality": "uncommon",
+  "itemLevel": 70,
+  "slot": "head",
+  "armorType": "chain",
+  "icon": "visored-helm",
+  "requiredLevel": 13,
+  "stats": {
+    "primary": 1.0,
+    "stamina": 2.0
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:46:05Z"
+  }
+}

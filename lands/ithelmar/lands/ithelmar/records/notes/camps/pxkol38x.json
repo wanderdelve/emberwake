@@ -3,5 +3,10 @@
   "zone": "s6b02igy",
   "levels": "19",
   "why": "Foxes in the old park, changed by whatever is under the hill.",
-  "quests": ["mccrown2"]
+  "quests": ["mccrown2"],
+  "scene": "A fox's earth gone wrong: too wide, gnawed bones heaped at its mouth, and nothing growing round it.",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T04:02:40Z"
+  }
 }

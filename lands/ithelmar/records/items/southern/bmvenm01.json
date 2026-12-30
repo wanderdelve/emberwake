@@ -1,0 +1,15 @@
+{
+  "id": "bmvenm01",
+  "name": "Adder Venom Sac",
+  "quality": "common",
+  "itemLevel": 80,
+  "kind": "quest",
+  "icon": "poison-bottle",
+  "iconColors": ["#7a9a3a", "#3a4a1a"],
+  "description": "A heath adder's venom sac, soft and pale green, tied off with thread.",
+  "stack": 20,
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T02:32:50Z"
+  }
+}

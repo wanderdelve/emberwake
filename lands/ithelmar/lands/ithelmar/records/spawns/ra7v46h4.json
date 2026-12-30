@@ -1,0 +1,13 @@
+{
+  "id": "ra7v46h4",
+  "creature": "shstag01",
+  "at": [13192.1, null, 24669.9],
+  "yaw": 243.0,
+  "levels": [14, 15],
+  "respawn": 300.0,
+  "spawnArea": "t7rqxn20",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T04:13:19Z"
+  }
+}

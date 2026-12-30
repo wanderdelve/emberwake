@@ -1,0 +1,16 @@
+{
+  "name": "The sluice",
+  "zone": "s6b02igy",
+  "handIn": "Miller Tamsin Brennock",
+  "level": "16",
+  "giver": "Miller Tamsin Brennock",
+  "areas": ["Brennock mill"],
+  "objectives": "Clear the jammed sluice gate on the mill race.",
+  "why": "The crowd's litter has choked the gate, and the wheel won't turn.",
+  "summary": "Clear the jammed sluice gate on the mill race.",
+  "after": [],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T22:33:00Z"
+  }
+}

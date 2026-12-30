@@ -1,0 +1,40 @@
+{
+  "id": "xxeu15g3",
+  "name": "Badgers at the mill",
+  "level": 18,
+  "zone": "s6b02igy",
+  "giver": "bmtamsin",
+  "text": {
+    "offer": "Badgers have been digging under my woodpile, and they aren't any badgers I know. They're grey all over and far too big, and they come out by day and stare at you.\n\nI'm told it's Crownhill.\n\nWhatever's under that hill has changed them, and now they've come as far as my mill. Cross the Wyeford road and go east up the rise to where they've dug in. Kill eight of them for me.",
+    "summary": "Kill 8 crown-touched badgers on the rise east of the mill, across the Wyeford road, for Miller Tamsin.",
+    "waiting": "Did they stare at you too? I hate it when they stare.",
+    "done": "Eight of them, and I'd guess there are eight more behind those. Something on Crownhill keeps making them and killing badgers won't stop it. The Greycoats at Moor's camp might know what it is, if they'd ever tell a miller."
+  },
+  "turnIn": "bmtamsin",
+  "rewards": {
+    "choice": [
+      {
+        "item": "southern/bmgsh001"
+      },
+      {
+        "item": "southern/bmgsh002"
+      },
+      {
+        "item": "southern/bmgsh003"
+      }
+    ]
+  },
+  "objectives": [
+    {
+      "id": "badgers",
+      "kill": "bmbadgr1",
+      "count": 8,
+      "mapAreas": ["vc2vbxro"]
+    }
+  ],
+  "hub": "s1tobk6p",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T02:49:37Z"
+  }
+}

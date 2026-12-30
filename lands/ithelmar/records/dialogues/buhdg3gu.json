@@ -1,0 +1,112 @@
+{
+  "id": "buhdg3gu",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "Come and sit by the pot, there's always room for one more. You look as if you've walked a long way, and I can't abide a hungry face.",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "Show me what you sell.",
+          "do": "vendor"
+        },
+        {
+          "text": "I'd like to rest here.",
+          "do": "home"
+        },
+        {
+          "text": "Teach me skinning.",
+          "do": "train"
+        },
+        {
+          "text": "What's the gossip?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line2": {
+      "text": "The captain hasn't slept a whole night since spring, and Wyll pretends not to notice. Abner counts his nails twice a day. I count the boars instead, since they keep eating my stores.",
+      "at": [300.0, 0.0],
+      "choices": [
+        {
+          "text": "Back to the pot, then.",
+          "next": "hello"
+        }
+      ]
+    },
+    "line3": {
+      "text": "So the Pells took the grain? I've had to stretch the oats, but I won't have neighbours going hungry on that hill. Don't tell the captain I grumbled.",
+      "at": [600.0, 0.0],
+      "choices": [
+        {
+          "text": "Show me what you sell.",
+          "do": "vendor"
+        },
+        {
+          "text": "I'd like to rest here.",
+          "do": "home"
+        },
+        {
+          "text": "Teach me skinning.",
+          "do": "train"
+        },
+        {
+          "text": "What's the gossip?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line4": {
+      "text": "You brought in six boars! You've filled my salting tubs for a month, and Abner says the camp has never smelled better. I'll skin the hides myself when I find a moment.",
+      "at": [900.0, 0.0],
+      "choices": [
+        {
+          "text": "Show me what you sell.",
+          "do": "vendor"
+        },
+        {
+          "text": "I'd like to rest here.",
+          "do": "home"
+        },
+        {
+          "text": "Teach me skinning.",
+          "do": "train"
+        },
+        {
+          "text": "What's the gossip?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  },
+  "openings": [
+    {
+      "line": "line3",
+      "when": {
+        "finished": ["mcgrain1"]
+      }
+    },
+    {
+      "line": "line4",
+      "when": {
+        "finished": ["xmn66hja"]
+      }
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T03:48:06Z"
+  }
+}

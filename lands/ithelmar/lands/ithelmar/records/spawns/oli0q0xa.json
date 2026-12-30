@@ -1,0 +1,13 @@
+{
+  "id": "oli0q0xa",
+  "creature": "stock-gameplay:timber-wolf",
+  "at": [5030.9, null, 29786.9],
+  "yaw": 181.0,
+  "levels": [10, 11],
+  "respawn": 300.0,
+  "spawnArea": "pm5mrpdl",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T04:01:20Z"
+  }
+}

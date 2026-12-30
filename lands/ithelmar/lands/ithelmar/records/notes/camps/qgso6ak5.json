@@ -3,5 +3,11 @@
   "zone": "s6b02igy",
   "levels": "14-15",
   "why": "Cliff spiders on the high ground near Wenn Falls.",
-  "quests": []
+  "quests": ["96f1j1ks"],
+  "site": "At the foot of the climb to the Cascade wood, where the falls path ends.",
+  "scene": "Webs strung between the rocks, with egg sacs and a wrapped kill hung in them.",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T04:02:46Z"
+  }
 }

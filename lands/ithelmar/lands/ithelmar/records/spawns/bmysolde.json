@@ -1,0 +1,19 @@
+{
+  "id": "bmysolde",
+  "npc": "wkkeeper",
+  "at": [10026.0, null, 28800.0],
+  "yaw": 90.0,
+  "respawn": 300.0,
+  "name": "Sister Ysolde",
+  "title": "Sister",
+  "levels": [17, 17],
+  "trains": {
+    "profession": "herbalism",
+    "upTo": "Journeyman"
+  },
+  "dialogue": "64ej1qsb",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T02:54:54Z"
+  }
+}

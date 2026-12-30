@@ -1,0 +1,16 @@
+{
+  "name": "Adders in the fields",
+  "zone": "s6b02igy",
+  "handIn": "Jenet Lowe",
+  "level": "13",
+  "giver": "Jenet Lowe",
+  "areas": ["Sowerby Fields", "Brennock Heath"],
+  "objectives": "Kill 8 heath adders in the fields and on the heath's edge.",
+  "why": "Adders come down off the heath into the stubble, and her children glean there.",
+  "summary": "Kill 8 heath adders in the fields and on the heath's edge.",
+  "after": [],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T22:32:47Z"
+  }
+}

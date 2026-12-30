@@ -1,0 +1,18 @@
+{
+  "id": "mcgwp003",
+  "name": "Cellar-door Mace",
+  "quality": "uncommon",
+  "itemLevel": 90,
+  "slot": "oneHand",
+  "requiredLevel": 17,
+  "weaponType": "mace",
+  "icon": "mace-head",
+  "stats": {
+    "primary": 1.0,
+    "stamina": 1.0
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T03:42:05Z"
+  }
+}

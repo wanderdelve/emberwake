@@ -1,0 +1,20 @@
+{
+  "id": "swnan001",
+  "npc": "swtownfk",
+  "at": [7963.0, 31.03, 27162.0],
+  "yaw": 90.0,
+  "respawn": 300.0,
+  "name": "Nan Thorley",
+  "title": "Innkeeper",
+  "innkeeper": true,
+  "restArea": "l3c8zm48",
+  "levels": [12, 12],
+  "vendor": {
+    "sells": ["stock-gameplay:oat-cake", "stock-gameplay:smoked-sausage", "stock-gameplay:roast-fowl", "stock-gameplay:spiced-venison", "stock-gameplay:cured-ham", "stock-gameplay:hearty-meat-pie", "stock-gameplay:well-water", "stock-gameplay:mint-tea", "stock-gameplay:honeyed-milk", "stock-gameplay:mountain-cider", "stock-gameplay:berry-cordial"]
+  },
+  "dialogue": "snh7spyj",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:21:48Z"
+  }
+}

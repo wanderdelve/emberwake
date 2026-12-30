@@ -1,0 +1,16 @@
+{
+  "name": "Shore crabs",
+  "zone": "s6b02igy",
+  "handIn": "Goody Marl",
+  "level": "11",
+  "giver": "Goody Marl",
+  "areas": ["Hollins estate", "Gull Bluff"],
+  "objectives": "Kill 8 shore crabs on the beach below the estate.",
+  "why": "She'll make a crab stew for the hands, if somebody brings the crabs.",
+  "summary": "Kill 8 shore crabs on the beach below the estate.",
+  "after": [],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T22:32:52Z"
+  }
+}

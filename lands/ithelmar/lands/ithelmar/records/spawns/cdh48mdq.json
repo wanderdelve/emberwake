@@ -1,0 +1,13 @@
+{
+  "id": "cdh48mdq",
+  "creature": "tbspid01",
+  "at": [15680.2, null, 26611.4],
+  "yaw": 2.0,
+  "levels": [14, 15],
+  "respawn": 300.0,
+  "spawnArea": "ul13oeb4",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T03:59:40Z"
+  }
+}

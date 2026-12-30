@@ -1,0 +1,12 @@
+{
+  "name": "Joan Pell",
+  "traits": ["frightened", "stubborn", "house-proud"],
+  "voice": "Low and hurried, as if the ground might hear her, but she won't be pitied.",
+  "notes": "Tenant on the Council's farm on Crownhill's south slope, the farm nearest the grinding. Too frightened to work her fields, too stubborn to leave them.",
+  "zone": "s6b02igy",
+  "hub": "2gr1aqiw",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T03:28:48Z"
+  }
+}

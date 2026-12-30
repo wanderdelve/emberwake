@@ -1,0 +1,11 @@
+{
+  "id": "rsl5naem",
+  "profession": "herbalism",
+  "at": [15449.7, 25988.9],
+  "nodes": ["yarrow"],
+  "filled": true,
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T04:23:56Z"
+  }
+}

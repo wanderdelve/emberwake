@@ -3,5 +3,10 @@
   "zone": "s6b02igy",
   "levels": "10-11",
   "why": "Crows on the low ground near the Hanger.",
-  "quests": []
+  "quests": ["zqauq2s6"],
+  "scene": "Where the crows come down: a fallen nest, pecked bones and a spilled sheaf of grain.",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T04:02:20Z"
+  }
 }

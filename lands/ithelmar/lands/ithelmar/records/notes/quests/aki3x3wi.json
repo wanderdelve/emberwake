@@ -1,0 +1,16 @@
+{
+  "name": "Egg sacs",
+  "zone": "s6b02igy",
+  "handIn": "Mags Wenn",
+  "level": "15",
+  "giver": "Mags Wenn",
+  "areas": ["The East Hills"],
+  "objectives": "Burn 6 spider egg sacs in the East Hills.",
+  "why": "Every sac left is a hundred more spiders by spring.",
+  "summary": "Burn 6 spider egg sacs in the East Hills.",
+  "after": [],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T22:32:57Z"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "698m0hst",
+  "area": "698m0hst",
+  "spawns": [
+    {
+      "creature": "tbspid01",
+      "density": 30.0,
+      "levels": [15, 15],
+      "respawn": 300.0
+    }
+  ],
+  "notes": "Cliff spiders round the egg sacs, the East Hills"
+}

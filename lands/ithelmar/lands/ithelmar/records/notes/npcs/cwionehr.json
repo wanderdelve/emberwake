@@ -1,0 +1,11 @@
+{
+  "name": "Ione Hart",
+  "zone": "toftygol",
+  "traits": ["steady", "tired", "protective"],
+  "voice": "Speaks low, as if near water, and asks before she answers.",
+  "notes": "The Cascade wood's ranger-captain. Stands at the head of the climb from Tollbridge, by Jonas Thale, where Word for Wren sends players. Placed early for that breadcrumb: the Cascade wood's builder may move her to the rangers' lodge.",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T02:27:01Z"
+  }
+}

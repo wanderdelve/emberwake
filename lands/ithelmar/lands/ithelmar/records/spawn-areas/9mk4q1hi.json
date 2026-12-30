@@ -1,0 +1,13 @@
+{
+  "id": "9mk4q1hi",
+  "area": "9mk4q1hi",
+  "spawns": [
+    {
+      "creature": "stock-gameplay:snapping-turtle",
+      "density": 75.0,
+      "levels": [13, 14],
+      "respawn": 300.0
+    }
+  ],
+  "notes": "Falls snappers, the pool's foot"
+}

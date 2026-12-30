@@ -1,0 +1,18 @@
+{
+  "id": "swgft001",
+  "name": "Stubble-walk Shoes",
+  "quality": "uncommon",
+  "itemLevel": 55,
+  "slot": "feet",
+  "armorType": "cloth",
+  "icon": "boots",
+  "requiredLevel": 10,
+  "stats": {
+    "primary": 1.0,
+    "stamina": 1.0
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:05:51Z"
+  }
+}

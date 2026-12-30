@@ -1,0 +1,13 @@
+{
+  "id": "qz2f52pp",
+  "area": "qz2f52pp",
+  "spawns": [
+    {
+      "creature": "stock-gameplay:black-boar",
+      "density": 45.0,
+      "levels": [13, 14],
+      "respawn": 300.0
+    }
+  ],
+  "notes": "Boars, Crown Ford"
+}

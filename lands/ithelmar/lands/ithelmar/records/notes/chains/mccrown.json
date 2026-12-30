@@ -1,6 +1,10 @@
 {
   "name": "Crownhill (16-20)",
   "zone": "s6b02igy",
-  "summary": "At Moor's camp Captain Moor asks what Brask's salvage crew broke into under the burned house; you cut through the crew's silent guards in the ruins, listen at the wells for the grinding, find the broken false wall with the Tennelys' seal and the builders' journal, and tell Moor and Warden Orr both what's down there; against Corvane under Crownhill, its cause found as the vault.",
-  "quests": ["mcmoor02", "mcwatch1", "mccoins1", "mcwells1", "mcwall01", "mcdoor01", "mcjournl"]
+  "summary": "At Moor's camp Captain Moor asks what Brask's crew broke into under the burned house. You fight the crew's silent guards, listen at the wells, find the false wall and the builders' journal, and tell Moor and Orr what's down there. It leads to the undercroft.",
+  "quests": ["mcmoor02", "mcwatch1", "mccoins1", "mcwells1", "mcwall01", "mcdoor01", "mcjournl"],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T22:33:19Z"
+  }
 }

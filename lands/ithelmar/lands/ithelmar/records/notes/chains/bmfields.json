@@ -1,6 +1,10 @@
 {
   "name": "The Abbey's fields (14-17)",
   "zone": "s6b02igy",
-  "summary": "At Brennock mill the Council's auditors claim the Abbey's southern fields and the Sleeper preacher's crowds fill the green; you hear both, the miller hands over the Tennelys' charter for Sister Ysolde to take to Haven, and you stop Cade Lusk burning the records hall with the auditors in it, while Fenwright, shaken, speaks of dreamers who never woke; against the Sleeper preacher's crowd turned to fire, unsettled at the end.",
-  "quests": ["bmgreen1", "bmchart1", "bmhaven1", "bmoil001", "bmlusk02", "bmdream1"]
+  "summary": "At Brennock mill the Council's auditors claim the Abbey's fields while Fenwright's crowds fill the green. You hear both, take the Tennelys' charter to Sister Ysolde for Haven, and stop Cade Lusk's men burning the records hall. Fenwright, shaken, speaks of dreamers. The claim is never settled in the zone.",
+  "quests": ["bmgreen1", "bmchart1", "bmhaven1", "bmoil001", "bmlusk02", "bmdream1"],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T22:33:18Z"
+  }
 }

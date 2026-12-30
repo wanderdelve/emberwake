@@ -3,5 +3,10 @@
   "zone": "s6b02igy",
   "levels": "18-19",
   "why": "More of the crew round the cellar steps.",
-  "quests": ["mcwatch1", "mccoins1"]
+  "quests": ["mcwatch1", "mccoins1"],
+  "site": "The open cellar behind the burned house, where the floor fell in and the crew digs.",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T03:38:29Z"
+  }
 }

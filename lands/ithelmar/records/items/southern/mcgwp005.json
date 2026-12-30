@@ -1,0 +1,19 @@
+{
+  "id": "mcgwp005",
+  "name": "Watch-post Longbow",
+  "quality": "uncommon",
+  "itemLevel": 95,
+  "slot": "twoHand",
+  "requiredLevel": 18,
+  "weaponType": "bow",
+  "icon": "bow-arrow",
+  "stats": {
+    "hasteRating": 1.0,
+    "primary": 2.0,
+    "stamina": 2.0
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T03:42:09Z"
+  }
+}

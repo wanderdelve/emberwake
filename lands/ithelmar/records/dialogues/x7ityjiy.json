@@ -1,0 +1,76 @@
+{
+  "id": "x7ityjiy",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "Welcome to the Council's land office. I'm Warden Orr, and I'm afraid the Council has left me with more deeds than clerks.",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "What does the land office do?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line2": {
+      "text": "We record who holds which field south of the river, and we collect the rents. Most days it's simple work. Lately it hasn't been simple at all.",
+      "at": [300.0, 0.0],
+      "choices": [
+        {
+          "text": "I see. Something else, then.",
+          "next": "hello"
+        }
+      ]
+    },
+    "line3": {
+      "text": "Kell still sits in his camp waiting for that boat. The Council has my letters and your account, so now we wait as well.",
+      "at": [600.0, 0.0],
+      "choices": [
+        {
+          "text": "What does the land office do?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line4": {
+      "text": "Eleven fields were sold twice, and I've written to the Council about every one. They haven't answered yet, but I'll keep writing until they do.",
+      "at": [900.0, 0.0],
+      "choices": [
+        {
+          "text": "What does the land office do?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  },
+  "openings": [
+    {
+      "line": "line3",
+      "when": {
+        "finished": ["swkell02"]
+      }
+    },
+    {
+      "line": "line4",
+      "when": {
+        "finished": ["swcopy01"]
+      }
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:23:39Z"
+  }
+}

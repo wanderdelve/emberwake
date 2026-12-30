@@ -1,0 +1,65 @@
+{
+  "creatureType": "humanoid",
+  "look": {
+    "body": "humanoid",
+    "height": [6.0, 6.0],
+    "build": [0.75, 0.75],
+    "hair": ["short"],
+    "beard": ["full"],
+    "expression": ["frown"],
+    "colors": {
+      "skin": ["#c99a70"],
+      "hair": ["#3a2a1a"],
+      "primary": ["#6a5a3a"],
+      "secondary": ["#c8c0a8"]
+    },
+    "loadouts": [
+      {
+        "weapon": "axe",
+        "weaponStyle": "crude",
+        "armor": {
+          "chest": {
+            "type": "leather",
+            "style": "plain",
+            "colors": [
+              ["#6a5a3a"],
+              ["#c8c0a8"]
+            ]
+          },
+          "legs": {
+            "type": "cloth",
+            "style": "tattered",
+            "colors": [
+              ["#4a4038"],
+              ["#3a3028"]
+            ]
+          },
+          "feet": {
+            "type": "leather",
+            "style": "plain"
+          }
+        }
+      }
+    ]
+  },
+  "reaction": "hostile",
+  "name": "Cade Lusk",
+  "id": "bmluskc1",
+  "family": "bandits",
+  "levels": [17, 17],
+  "aggroRadius": 20,
+  "attack": {
+    "speed": 2.4
+  },
+  "abilities": ["stock-gameplay:humanoid/strike"],
+  "tags": ["melee"],
+  "health": 1.9,
+  "damage": 1.05,
+  "armor": 1.0,
+  "yields": true,
+  "notes": "Lives in: behind the records hall at Brennock mill, with a torch. Hollis Fenwright's angriest follower, a farmhand who means to burn the Council's auditors out. Yields when beaten.",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T02:32:01Z"
+  }
+}

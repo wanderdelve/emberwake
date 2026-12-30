@@ -1,0 +1,13 @@
+{
+  "id": "qmvc7pbp",
+  "creature": "stock-gameplay:black-boar",
+  "at": [11810.6, null, 26864.5],
+  "yaw": 106.0,
+  "levels": [14, 15],
+  "respawn": 300.0,
+  "spawnArea": "49xr8mpm",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T04:13:08Z"
+  }
+}

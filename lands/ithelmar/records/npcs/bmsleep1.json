@@ -1,0 +1,48 @@
+{
+  "creatureType": "humanoid",
+  "look": {
+    "body": "humanoid",
+    "height": [5.4, 6.2],
+    "build": [0.4, 0.85],
+    "hair": ["short", "long", "receding", "bun", "ponytail"],
+    "beard": ["none", "none", "full", "goatee"],
+    "expression": ["neutral", "smile", "frown"],
+    "colors": {
+      "primary": ["#7a6a4a", "#6a5a3a", "#8a7a5a", "#5a6a4a"],
+      "secondary": ["#3a3028", "#4a3a28"]
+    },
+    "armor": {
+      "chest": {
+        "type": "cloth",
+        "style": "plain",
+        "colors": [
+          ["#7a6a4a", "#6a5a3a", "#8a7a5a", "#5a6a4a"],
+          ["#c8c0a8"]
+        ]
+      },
+      "legs": {
+        "type": "cloth",
+        "style": "tattered",
+        "colors": [
+          ["#4a4038", "#3a3a32"],
+          ["#3a3028"]
+        ]
+      },
+      "feet": {
+        "type": "leather",
+        "style": "plain"
+      }
+    }
+  },
+  "reaction": "friendly",
+  "name": "Sleeper",
+  "id": "bmsleep1",
+  "title": "Sleeper",
+  "levels": [13, 16],
+  "says": ["The Wakers came out of the Dream, so who are the Council to say whose fields they are?", "He says we are all of us asleep, and I believe him.", "Three days I have stood here, and I would stand three more."],
+  "notes": "Farmhands and day labourers who have come to Brennock green to hear Hollis Fenwright, in field browns with a pale band of cloth on the shoulder, the Sleepers' mark.",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T02:23:16Z"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "creatureType": "humanoid",
+  "look": {
+    "body": "humanoid",
+    "height": [5.9, 5.9],
+    "build": [0.35, 0.35],
+    "hair": ["ponytail"],
+    "beard": ["none"],
+    "expression": ["smirk"],
+    "colors": {
+      "skin": ["#e8c2a0"],
+      "hair": ["#7a5a3a"],
+      "primary": ["#2e3a4a"],
+      "secondary": ["#6a5a3a"]
+    },
+    "loadouts": [
+      {
+        "weapon": "dagger",
+        "weaponStyle": "plain",
+        "armor": {
+          "chest": {
+            "type": "cloth",
+            "style": "fine",
+            "colors": [
+              ["#2e3a4a"],
+              ["#6a5a3a"]
+            ]
+          },
+          "legs": {
+            "type": "cloth",
+            "style": "fine",
+            "colors": [
+              ["#3a3028"],
+              ["#3a3028"]
+            ]
+          },
+          "feet": {
+            "type": "leather",
+            "style": "plain"
+          }
+        }
+      }
+    ]
+  },
+  "reaction": "hostile",
+  "name": "Ambrose Kell",
+  "id": "swkellc1",
+  "family": "bandits",
+  "levels": [13, 13],
+  "attack": {
+    "speed": 1.6
+  },
+  "abilities": ["stock-gameplay:humanoid/strike"],
+  "tags": ["melee"],
+  "health": 1.8,
+  "damage": 1.0,
+  "armor": 0.9,
+  "yields": true,
+  "notes": "Lives in: his camp on the coast road, south-west of Sowerby, waiting for a boat that never comes. The land office's clerk, who sold fields twice and fled. Yields when beaten.",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:03:31Z"
+  }
+}

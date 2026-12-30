@@ -1,0 +1,11 @@
+{
+  "id": "smz9wb9y",
+  "profession": "herbalism",
+  "at": [6843.2, 29337.3],
+  "nodes": ["blackthorn", "comfrey"],
+  "filled": true,
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T04:23:56Z"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "id": "p2vu2n89",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "The fields want ploughing. The horse won't go near the top field since the grinding began, so I dig it by hand.",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "Is there anything I can do?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line2": {
+      "text": "Ask the soldiers in the woods, not me. They know that hill better than anyone left alive.",
+      "at": [300.0, 0.0],
+      "choices": [
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line3": {
+      "text": "That grain will see us to spring, if we're careful. I'll get the far field turned before the frost, grinding or no grinding.",
+      "at": [600.0, 0.0],
+      "choices": [
+        {
+          "text": "Is there anything I can do?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  },
+  "openings": [
+    {
+      "line": "line3",
+      "when": {
+        "finished": ["mcgrain1"]
+      }
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T03:48:16Z"
+  }
+}

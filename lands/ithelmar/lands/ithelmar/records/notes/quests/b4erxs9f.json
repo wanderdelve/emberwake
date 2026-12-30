@@ -1,0 +1,16 @@
+{
+  "name": "Wolves at the fold",
+  "zone": "s6b02igy",
+  "handIn": "Annis Hobb",
+  "level": "11",
+  "giver": "Annis Hobb",
+  "areas": ["Hollins estate"],
+  "objectives": "Kill 6 wolves round the sheepfold.",
+  "why": "The straw men used to keep wolves off the fold, and now they don't.",
+  "summary": "Kill 6 wolves round the sheepfold.",
+  "after": [],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-29T22:32:53Z"
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "id": "u82jdwov",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "Mind the washing lines, love, because the dye's still wet. I lay rope and I sew, and I'll teach you the sewing if you'll stand still long enough.",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "Teach me to sew.",
+          "do": "train"
+        },
+        {
+          "text": "What do you sell?",
+          "do": "vendor"
+        },
+        {
+          "text": "How do you make rope?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line2": {
+      "text": "You twist the yarn one way and the strands the other, and the rope holds because it wants to come undone. That's the whole secret of it.",
+      "at": [300.0, 0.0],
+      "choices": [
+        {
+          "text": "Clever.",
+          "next": "hello"
+        }
+      ]
+    },
+    "line3": {
+      "text": "That silk you brought made the finest hawser I've ever laid. Edda says it's wasted on a barge, and she's probably right.",
+      "at": [600.0, 0.0],
+      "choices": [
+        {
+          "text": "Teach me to sew.",
+          "do": "train"
+        },
+        {
+          "text": "What do you sell?",
+          "do": "vendor"
+        },
+        {
+          "text": "How do you make rope?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line4": {
+      "text": "Garth says the spiders on the falls path are thinner this year, and I'm taking the credit for it. You can have some of the credit too.",
+      "at": [900.0, 0.0],
+      "choices": [
+        {
+          "text": "Teach me to sew.",
+          "do": "train"
+        },
+        {
+          "text": "What do you sell?",
+          "do": "vendor"
+        },
+        {
+          "text": "How do you make rope?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  },
+  "openings": [
+    {
+      "line": "line3",
+      "when": {
+        "finished": ["n3lc6ltc"]
+      }
+    },
+    {
+      "line": "line4",
+      "when": {
+        "finished": ["aki3x3wi"]
+      }
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T02:00:54Z"
+  }
+}

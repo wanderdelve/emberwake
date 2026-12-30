@@ -1,0 +1,123 @@
+{
+  "id": "awx3m5j7",
+  "name": "Heath herbs",
+  "level": 15,
+  "zone": "s6b02igy",
+  "giver": "bmysolde",
+  "text": {
+    "offer": "Have you seen how long the crowd stands in the sun? They come to me at dusk with their heads splitting and their faces as red as brick. A draught of heather and thyme cools them, if I can brew enough.\n\nThe heath is full of it.\n\nWalk west along the brook lane, then strike south-west onto Brennock Heath. Gather eight bunches from the purple heather that grows in clumps there.",
+    "summary": "Gather 8 bunches of heath herbs from the purple heather on Brennock Heath, west of the mill, for Sister Ysolde.",
+    "waiting": "Did you find the purple clumps? Leave the roots, please.",
+    "done": "Can you smell that? That's the whole heath in one bunch. I'll have a pot on by evening, and Fenwright will tell them the Dream cooled their heads. Why would I argue with him?"
+  },
+  "turnIn": "bmysolde",
+  "objectPools": [
+    {
+      "id": "herbs",
+      "type": "stock-objects:b1dqph5l",
+      "show": 10,
+      "spots": [
+        {
+          "at": [8466, 29225],
+          "yaw": 2.86,
+          "scale": 1.0
+        },
+        {
+          "at": [8349, 29176],
+          "yaw": 5.27,
+          "scale": 1.0
+        },
+        {
+          "at": [8255, 29247],
+          "yaw": 5.93,
+          "scale": 1.0
+        },
+        {
+          "at": [8379, 29050],
+          "yaw": 2.98,
+          "scale": 1.0
+        },
+        {
+          "at": [8468, 29125],
+          "yaw": 4.17,
+          "scale": 1.0
+        },
+        {
+          "at": [8308, 29309],
+          "yaw": 0.38,
+          "scale": 1.0
+        },
+        {
+          "at": [8531, 29012],
+          "yaw": 4.41,
+          "scale": 1.0
+        },
+        {
+          "at": [8462, 29164],
+          "yaw": 4.06,
+          "scale": 1.0
+        },
+        {
+          "at": [8630, 29274],
+          "yaw": 6.24,
+          "scale": 1.0
+        },
+        {
+          "at": [8206, 29106],
+          "yaw": 5.16,
+          "scale": 1.0
+        },
+        {
+          "at": [8564, 28962],
+          "yaw": 1.79,
+          "scale": 1.0
+        },
+        {
+          "at": [8414, 28901],
+          "yaw": 2.42,
+          "scale": 1.0
+        },
+        {
+          "at": [8514, 29293],
+          "yaw": 4.2,
+          "scale": 1.0
+        },
+        {
+          "at": [8461, 29353],
+          "yaw": 0.14,
+          "scale": 1.0
+        },
+        {
+          "at": [8316, 29255],
+          "yaw": 2.9,
+          "scale": 1.0
+        },
+        {
+          "at": [8473, 29193],
+          "yaw": 1.06,
+          "scale": 1.0
+        }
+      ]
+    }
+  ],
+  "objectives": [
+    {
+      "id": "herbs",
+      "bring": "southern/bmherb01",
+      "count": 8,
+      "drops": [
+        {
+          "pool": "herbs",
+          "chance": 1,
+          "time": 2
+        }
+      ],
+      "mapAreas": ["pool:herbs"]
+    }
+  ],
+  "hub": "s1tobk6p",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T02:49:37Z"
+  }
+}

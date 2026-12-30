@@ -3,5 +3,11 @@
   "zone": "s6b02igy",
   "levels": "15-16",
   "why": "Boars on the high ground near the Reeds.",
-  "quests": []
+  "quests": ["6gf4j2qr"],
+  "site": "On the south bank in the Reeds, east of the reed camp.",
+  "scene": "Rooted-up ground round a hollow log, where the boars wallow and leave their scraps.",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T03:59:23Z"
+  }
 }

@@ -1,0 +1,88 @@
+{
+  "id": "t81edks1",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "Don't stand in my light, dear, because I have little enough of it. If you want a charm from me, it will cost more than you can pay.",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "Teach me enchanting.",
+          "do": "train"
+        },
+        {
+          "text": "Are you ill?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line2": {
+      "text": "I'm not ill, dear, I'm being drunk dry like a cup of cider. I know very well who's drinking, and Bede should have come up here himself.",
+      "at": [300.0, 0.0],
+      "choices": [
+        {
+          "text": "I'll let you rest.",
+          "next": "hello"
+        }
+      ]
+    },
+    "line3": {
+      "text": "The barns were quiet last night, and I slept for the first time in a month. The straw men still walk the fields, but they can't come home now.",
+      "at": [600.0, 0.0],
+      "choices": [
+        {
+          "text": "Teach me enchanting.",
+          "do": "train"
+        },
+        {
+          "text": "Are you ill?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line4": {
+      "text": "I can hold a cup without spilling it now, dear. That's your doing and I'll remember it. Don't think it means I'm in your debt, though.",
+      "at": [900.0, 0.0],
+      "choices": [
+        {
+          "text": "Teach me enchanting.",
+          "do": "train"
+        },
+        {
+          "text": "Are you ill?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  },
+  "openings": [
+    {
+      "line": "line4",
+      "when": {
+        "finished": ["hotall01"]
+      }
+    },
+    {
+      "line": "line3",
+      "when": {
+        "finished": ["hounbind"]
+      }
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T04:26:19Z"
+  }
+}

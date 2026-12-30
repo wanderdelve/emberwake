@@ -1,0 +1,47 @@
+{
+  "creatureType": "humanoid",
+  "look": {
+    "body": "humanoid",
+    "height": [5.3, 6.0],
+    "build": [0.4, 0.8],
+    "hair": ["short", "bun", "long", "receding"],
+    "beard": ["none", "none", "full"],
+    "expression": ["neutral", "frown"],
+    "colors": {
+      "primary": ["#8a7a5a", "#7a6a4a", "#9a8a68"],
+      "secondary": ["#5a4a38", "#4a3e30"]
+    },
+    "armor": {
+      "chest": {
+        "type": "cloth",
+        "style": "plain",
+        "colors": [
+          ["#8a7a5a", "#7a6a4a", "#9a8a68"],
+          ["#5a4a38"]
+        ]
+      },
+      "legs": {
+        "type": "cloth",
+        "style": "plain",
+        "colors": [
+          ["#5a5040", "#4a4434"],
+          ["#4a3e30"]
+        ]
+      },
+      "feet": {
+        "type": "leather",
+        "style": "plain"
+      }
+    }
+  },
+  "reaction": "friendly",
+  "name": "Crownhill Farmer",
+  "id": "mcfarm01",
+  "levels": [16, 18],
+  "says": ["The ground grinds under the beds at night. We sleep in the barn now, when we sleep at all."],
+  "notes": "The tenant farmers on Crownhill's slopes, in homespun browns, who rent their fields from the Council and hear the grinding under them at night.",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T03:28:42Z"
+  }
+}

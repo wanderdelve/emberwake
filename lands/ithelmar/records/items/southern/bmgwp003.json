@@ -1,0 +1,18 @@
+{
+  "id": "bmgwp003",
+  "name": "Woodsman's Greataxe",
+  "quality": "uncommon",
+  "itemLevel": 90,
+  "slot": "twoHand",
+  "weaponType": "greataxe",
+  "requiredLevel": 17,
+  "icon": "crossed-axes",
+  "stats": {
+    "primary": 2.0,
+    "stamina": 2.0
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T02:33:04Z"
+  }
+}

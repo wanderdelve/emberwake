@@ -1,0 +1,13 @@
+{
+  "id": "vlqzgbsd",
+  "creature": "tbboar01",
+  "at": [12627.2, null, 25871.4],
+  "yaw": 105.0,
+  "levels": [12, 13],
+  "respawn": 300.0,
+  "spawnArea": "kbetx643",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T01:48:30Z"
+  }
+}

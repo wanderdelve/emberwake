@@ -1,8 +1,12 @@
 {
   "name": "Tilly Burrage",
   "hub": "s1tobk6p",
-  "traits": ["skittish", "warm", "grieving"],
+  "traits": ["brisk", "anxious", "proud"],
   "voice": "Talks over Hob.",
   "notes": "Halfling mother; worried for her eldest, Wren, on her wandertrail.",
-  "zone": "s6b02igy"
+  "zone": "s6b02igy",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T02:27:02Z"
+  }
 }

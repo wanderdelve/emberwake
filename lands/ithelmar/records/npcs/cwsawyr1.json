@@ -1,0 +1,54 @@
+{
+  "creatureType": "humanoid",
+  "look": {
+    "body": "humanoid",
+    "height": [5.7, 6.4],
+    "build": [0.55, 0.9],
+    "hair": ["short", "receding", "bald"],
+    "beard": ["full", "full", "goatee"],
+    "expression": ["neutral", "smile"],
+    "colors": {
+      "primary": ["#6a4a2a", "#5a5a3a", "#7a3a2a"],
+      "secondary": ["#3a3028", "#4a3a28"]
+    },
+    "loadouts": [
+      {
+        "weapon": "axe",
+        "weaponStyle": "plain",
+        "armor": {
+          "chest": {
+            "type": "leather",
+            "style": "plain",
+            "colors": [
+              ["#6a4a2a", "#5a5a3a", "#7a3a2a"],
+              ["#3a3028"]
+            ]
+          },
+          "legs": {
+            "type": "cloth",
+            "style": "plain",
+            "colors": [
+              ["#4a4038"],
+              ["#3a3028"]
+            ]
+          },
+          "feet": {
+            "type": "leather",
+            "style": "plain"
+          }
+        }
+      }
+    ]
+  },
+  "reaction": "friendly",
+  "name": "Cascade Wood Sawyer",
+  "id": "cwsawyr1",
+  "title": "Sawyer",
+  "levels": [16, 18],
+  "says": ["The climb is the worst part of the job, and nobody believes me.", "We send the logs down on ropes, and Mags Wenn makes the ropes."],
+  "notes": "The loggers of the Cascade wood, up the cliff above Tollbridge: big, sawdusty and cheerful, in leather aprons. Placed for Tollbridge's breadcrumb before the Cascade wood is built.",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T01:50:26Z"
+  }
+}

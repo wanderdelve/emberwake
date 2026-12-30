@@ -1,0 +1,13 @@
+{
+  "id": "wgxph2mm",
+  "creature": "tbspid01",
+  "at": [15275.7, null, 25668.2],
+  "yaw": 119.0,
+  "levels": [14, 15],
+  "respawn": 300.0,
+  "spawnArea": "awhkiq1c",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T01:48:20Z"
+  }
+}

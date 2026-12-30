@@ -1,0 +1,13 @@
+{
+  "id": "j4r03h31",
+  "creature": "mccrew01",
+  "at": [11173.0, null, 27926.3],
+  "yaw": 310.0,
+  "levels": [17, 18],
+  "respawn": 300.0,
+  "spawnArea": "80sn87n9",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T03:38:31Z"
+  }
+}

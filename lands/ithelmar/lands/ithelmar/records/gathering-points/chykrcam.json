@@ -1,0 +1,11 @@
+{
+  "id": "chykrcam",
+  "profession": "herbalism",
+  "at": [5174.3, 26697.6],
+  "nodes": ["bladderwrack"],
+  "filled": true,
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T04:23:56Z"
+  }
+}

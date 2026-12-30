@@ -1,0 +1,76 @@
+{
+  "id": "12q9u6bu",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "Ned Carrow, carrier, at your service! Bramble and Sorrel pull my carts, and between the three of us we know every road in the south.",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "Where do your roads go?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line2": {
+      "text": "The coast road runs south-west to the sea, and the east road goes out past Crown Ford. Sorrel prefers the coast, though she'd never say so.",
+      "at": [300.0, 0.0],
+      "choices": [
+        {
+          "text": "Thanks for the news.",
+          "next": "hello"
+        }
+      ]
+    },
+    "line3": {
+      "text": "Sorrel took the Hollins lane this morning without a fuss! She still looks twice at every scarecrow she passes, mind you.",
+      "at": [600.0, 0.0],
+      "choices": [
+        {
+          "text": "Where do your roads go?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line4": {
+      "text": "The carts run the coast road again, and Bramble walks past the second milestone like a lord. You've made two horses very happy.",
+      "at": [900.0, 0.0],
+      "choices": [
+        {
+          "text": "Where do your roads go?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  },
+  "openings": [
+    {
+      "line": "line3",
+      "when": {
+        "finished": ["0xirffr2"]
+      }
+    },
+    {
+      "line": "line4",
+      "when": {
+        "finished": ["b34rdj2w"]
+      }
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:22:24Z"
+  }
+}

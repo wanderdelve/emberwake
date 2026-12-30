@@ -1,0 +1,11 @@
+{
+  "id": "g6ljogpp",
+  "profession": "mining",
+  "at": [13154.8, 24138.3],
+  "nodes": ["tin-vein", "silver-vein", "copper-vein"],
+  "filled": true,
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T04:23:59Z"
+  }
+}

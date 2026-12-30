@@ -1,0 +1,13 @@
+{
+  "id": "eheghzdd",
+  "creature": "stock-gameplay:black-vulture",
+  "at": [13379.7, null, 27433.7],
+  "yaw": 243.0,
+  "levels": [16, 17],
+  "respawn": 300.0,
+  "spawnArea": "4sxsdb1r",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T04:13:10Z"
+  }
+}

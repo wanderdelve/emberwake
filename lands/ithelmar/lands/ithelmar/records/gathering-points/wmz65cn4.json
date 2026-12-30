@@ -1,0 +1,11 @@
+{
+  "id": "wmz65cn4",
+  "profession": "herbalism",
+  "at": [11209.1, 27336.1],
+  "nodes": ["mandrake"],
+  "filled": true,
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T04:23:56Z"
+  }
+}

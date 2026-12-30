@@ -1,0 +1,14 @@
+{
+  "id": "swpelt01",
+  "name": "Coast Wolf Pelt",
+  "quality": "common",
+  "itemLevel": 55,
+  "description": "A rough grey pelt from a wolf that follows the carts on the coast road.",
+  "stack": 20,
+  "icon": "animal-hide",
+  "kind": "quest",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T00:02:18Z"
+  }
+}

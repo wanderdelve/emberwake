@@ -1,0 +1,18 @@
+{
+  "id": "tbgha003",
+  "name": "Sac-burner's Gauntlets",
+  "quality": "uncommon",
+  "itemLevel": 80,
+  "slot": "hands",
+  "armorType": "chain",
+  "requiredLevel": 15,
+  "icon": "gauntlet",
+  "stats": {
+    "primary": 1.0,
+    "stamina": 1.0
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T01:45:58Z"
+  }
+}

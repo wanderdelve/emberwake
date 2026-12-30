@@ -1,0 +1,12 @@
+{
+  "id": "vwmbb88x",
+  "creature": "tbpike02",
+  "at": [14180.0, null, 25884.0],
+  "yaw": 270.0,
+  "respawn": 300.0,
+  "levels": [16, 16],
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T01:57:34Z"
+  }
+}
