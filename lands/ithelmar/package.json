@@ -2,7 +2,7 @@
   "slug": "ithelmar",
   "name": "Ithelmar",
   "version": "0.4",
-  "format": "2.0",
+  "format": "3.1",
   "dependencies": [
     {
       "slug": "stock-objects",
