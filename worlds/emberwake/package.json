@@ -2,7 +2,7 @@
   "slug": "emberwake",
   "name": "Emberwake",
   "version": "0.10",
-  "format": "2.0",
+  "format": "3.1",
   "dependencies": [
     {
       "slug": "ithelmar",
