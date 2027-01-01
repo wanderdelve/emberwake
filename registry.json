@@ -887,6 +887,65 @@
       "hash": "9b7e92100e464bdb84ea57feca01ff1f9ebc3db7c072246464ca753d039b5aa0",
       "size": 12195341,
       "url": "https://github.com/wanderdelve/emberwake/releases/download/lands/south-0.5/south-0.5-9b7e9210.zip"
+    },
+    {
+      "manifest": {
+        "slug": "emberwake",
+        "name": "Emberwake",
+        "version": "0.12",
+        "format": "3.11",
+        "dependencies": [
+          {
+            "slug": "ithelmar",
+            "version": "0.6"
+          },
+          {
+            "slug": "south",
+            "version": "0.5"
+          },
+          {
+            "slug": "stock-objects",
+            "version": "1.22",
+            "hash": "827fb9da55ba09b6a28a9dc254ed33cab25cf4379934ef81cecf31b126916d25"
+          },
+          {
+            "slug": "stock-gameplay",
+            "version": "1.22",
+            "hash": "073ea479c3f1590b6f62ddd37bb617d66cae6d6fa9c3a0b930d4852a93b21152"
+          },
+          {
+            "slug": "stock-grounds",
+            "version": "2.0",
+            "hash": "aee03c8a7bfa91567d63fed43f7c1b1c0eca2919fc3d00d1c33cded046450591"
+          },
+          {
+            "slug": "stock-models",
+            "version": "1.22",
+            "hash": "790164938e3c8e3605d379404c913e275b04fd078da37799aa8e519df06b0132"
+          },
+          {
+            "slug": "stock-audio",
+            "version": "1.3",
+            "hash": "382401bbdefa4050bc4c3cd09ac97d0e0918db2c078a2894551aba0130ef04bf"
+          },
+          {
+            "slug": "stock-soundfonts",
+            "version": "1.2",
+            "hash": "9e1fd623a627a169c50c7b7af45d1d847bc5d36670187dca53a59c754c1cd89c"
+          }
+        ],
+        "holds": {
+          "records": [
+            "creatures",
+            "world"
+          ],
+          "lands": [],
+          "assets": []
+        }
+      },
+      "hash": "7a4b0f1e6393c82bfee308d19a9b252b46cbde68189f48a96c45783dada219e0",
+      "size": 1559,
+      "url": "https://github.com/wanderdelve/emberwake/releases/download/worlds/emberwake-0.12/emberwake-0.12-7a4b0f1e.zip"
     }
   ]
 }
