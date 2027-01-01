@@ -2,7 +2,7 @@
   "slug": "the-sea-cave",
   "hewn": false,
   "box": [6240, 16, 22004, 6736, 60, 22440],
-  "theme": "stock-grounds:jagged",
+  "theme": "stock-objects:jagged",
   "score": "stock-audio:drowned-shore",
   "$written": {
     "build": "unknown",

@@ -2,7 +2,7 @@
   "slug": "bears-den",
   "hewn": false,
   "box": [8284, 80, 17856, 8316, 108, 18000],
-  "theme": "stock-grounds:jagged",
+  "theme": "stock-objects:jagged",
   "score": "stock-audio:dripping-cave",
   "$written": {
     "build": "unknown",

@@ -2,7 +2,7 @@
   "slug": "the-diggings",
   "hewn": false,
   "box": [14996, 120, 18860, 15612, 256, 19260],
-  "theme": "stock-grounds:jagged",
+  "theme": "stock-objects:jagged",
   "score": "stock-audio:old-mine",
   "$written": {
     "build": "unknown",
