@@ -1005,6 +1005,60 @@
       "hash": "acc1e24f6fe782b2d7a80a55fcd42526a056ae2add22a68eb7dc10d760bb3642",
       "size": 1561,
       "url": "https://github.com/wanderdelve/emberwake/releases/download/worlds/emberwake-0.13/emberwake-0.13-acc1e24f.zip"
+    },
+    {
+      "manifest": {
+        "slug": "ithelmar",
+        "name": "Ithelmar",
+        "version": "0.7",
+        "format": "4.1",
+        "dependencies": [
+          {
+            "slug": "stock-objects",
+            "version": "1.24"
+          },
+          {
+            "slug": "stock-gameplay",
+            "version": "1.26"
+          },
+          {
+            "slug": "stock-grounds",
+            "version": "2.1"
+          },
+          {
+            "slug": "stock-models",
+            "version": "1.27"
+          },
+          {
+            "slug": "stock-audio",
+            "version": "1.4"
+          }
+        ],
+        "holds": {
+          "records": [
+            "colorations",
+            "creatures",
+            "dialogues",
+            "items",
+            "kits",
+            "notes",
+            "npcs",
+            "structure-collections",
+            "structures"
+          ],
+          "lands": [
+            "ithelmar"
+          ],
+          "assets": [
+            "biomes",
+            "lore",
+            "themes"
+          ]
+        }
+      },
+      "hash": "874b7fe891e3b39a2207a8bd1745fe35220267ebb97acf9da72548e8927bf22a",
+      "size": 16788043,
+      "url": "https://github.com/wanderdelve/emberwake/releases/download/lands/ithelmar-0.7/ithelmar-0.7-874b7fe8.zip"
     }
   ]
 }
