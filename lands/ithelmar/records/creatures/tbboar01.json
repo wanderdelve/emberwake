@@ -8,7 +8,7 @@
   "name": "Hill Boar",
   "id": "tbboar01",
   "family": "boars",
-  "levels": [12, 16],
+  "levels": [8, 16],
   "skinnable": true,
   "attack": {
     "speed": 1.4
@@ -22,6 +22,6 @@
   "notes": "Lives in: the East Hills and the river banks round Wenn Falls, coming down to the bridge road at night. Lean, bristly and red-brown, and they root up anything soft.",
   "$written": {
     "build": "unknown",
-    "at": "2026-12-30T01:43:32Z"
+    "at": "2027-01-02T01:51:38Z"
   }
 }

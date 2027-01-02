@@ -1,0 +1,63 @@
+{
+  "colorations": [
+    {
+      "name": "moss",
+      "pattern": "standard",
+      "colors": {
+        "carapace": "#4a5634",
+        "markings": "#cfcfae",
+        "claws": "#2e3424",
+        "eyes": "#141410"
+      }
+    },
+    {
+      "name": "grey-touched",
+      "pattern": "grey-touched",
+      "colors": {
+        "carapace": "#2a2826",
+        "markings": "#6a4a42",
+        "claws": "#3a3836",
+        "eyes": "#c4c8c0",
+        "rot": "#94928a"
+      }
+    }
+  ],
+  "patterns": {
+    "grey-touched": {
+      "colors": {
+        "dark": "#120f0f",
+        "wings": "#d1dbe6"
+      },
+      "areas": {
+        "carapace": {
+          "color": "carapace",
+          "marks": [
+            {
+              "kind": "patches",
+              "style": "mottled",
+              "color": "rot",
+              "amount": 0.35,
+              "size": 1.5
+            }
+          ]
+        },
+        "markings": {
+          "color": "markings",
+          "marks": [
+            {
+              "kind": "patches",
+              "style": "mottled",
+              "color": "rot",
+              "amount": 0.35,
+              "size": 1.5
+            }
+          ]
+        },
+        "claws": "claws",
+        "eyes": "eyes",
+        "dark": "dark",
+        "wings": "wings"
+      }
+    }
+  }
+}

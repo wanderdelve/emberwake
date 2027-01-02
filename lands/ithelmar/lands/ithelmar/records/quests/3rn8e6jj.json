@@ -1,0 +1,29 @@
+{
+  "id": "3rn8e6jj",
+  "name": "Company on the climb",
+  "level": 8,
+  "zone": "fjhixovg",
+  "giver": "nhw7htcu",
+  "hub": "gogjlxrl",
+  "turnIn": "nhw7htcu",
+  "after": ["hz7sfpsq"],
+  "text": {
+    "offer": "I climb to the eldest every spring to gather its seed for Vesorrin. This year I'm not going alone, because the ladders have gone loose and I'd like someone to catch me.\n\nI'll go up after you.\n\nThe crest path leaves the Vesorrin road at the saddle and climbs north. Past the end of it, the ladders go up the crag's south face. Climb all of them, right to the top, and stand under the eldest.",
+    "summary": "Climb the crest path and the ladders up the crag to the eldest's crest, north of the saddle.",
+    "waiting": "Up the ladders, right to the top.",
+    "done": "You made it, and the ladders held! I came up behind you the whole way and you never once looked back. It's always windy up there. Did the eldest say anything? It doesn't talk, not the way people do."
+  },
+  "objectives": [
+    {
+      "id": "top",
+      "reach": "o78g070x",
+      "text": "Reach the eldest's crest",
+      "mapAreas": ["o78g070x"],
+      "doneText": "The last ladder ends on a bare crown of rock, and the eldest stands alone on it, a redwood so old its bark has gone grey-gold. Wind pours over the crest. From here you can see the whole isle, and the sea all round it."
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:49:22Z"
+  }
+}

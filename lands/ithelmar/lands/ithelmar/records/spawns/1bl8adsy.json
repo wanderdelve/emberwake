@@ -1,0 +1,26 @@
+{
+  "id": "1bl8adsy",
+  "npc": "eshalfl1",
+  "at": [39195.0, 39.75, 25118.0],
+  "yaw": 248.0,
+  "respawn": 300,
+  "name": "Barnaby Honeysett",
+  "lean": "masculine",
+  "title": "Innkeeper",
+  "innkeeper": true,
+  "mail": true,
+  "rest": [
+    [39175, 25070],
+    [39255, 25070],
+    [39255, 25150],
+    [39175, 25150]
+  ],
+  "vendor": {
+    "sells": ["stock-gameplay:oat-cake", "stock-gameplay:smoked-sausage", "stock-gameplay:roast-fowl", "stock-gameplay:spiced-venison", "stock-gameplay:hearty-meat-pie", "stock-gameplay:well-water", "stock-gameplay:mint-tea", "stock-gameplay:honeyed-milk", "stock-gameplay:mountain-cider", "stock-gameplay:berry-cordial", "stock-gameplay:pear-nectar"]
+  },
+  "dialogue": "79clwkro",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T04:14:15Z"
+  }
+}

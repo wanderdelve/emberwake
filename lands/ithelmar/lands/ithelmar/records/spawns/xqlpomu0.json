@@ -1,0 +1,15 @@
+{
+  "id": "xqlpomu0",
+  "creature": "eigstag1",
+  "at": [39800.4, null, 26521.6],
+  "yaw": 66.0,
+  "levels": [6, 7],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "pack": "obzn8gdb",
+  "spawnArea": "s21rbj3d",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:58:42Z"
+  }
+}

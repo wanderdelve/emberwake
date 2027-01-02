@@ -1,0 +1,94 @@
+{
+  "id": "9p415ih6",
+  "name": "The eldest's seed",
+  "level": 9,
+  "zone": "fjhixovg",
+  "giver": "nhw7htcu",
+  "objectPools": [
+    {
+      "id": "cones",
+      "type": "stock-objects:b1r88ekj",
+      "spots": [
+        {
+          "at": [40830.0, 23960.0],
+          "yaw": 0.0,
+          "scale": 1.0
+        },
+        {
+          "at": [40806.0, 24020.0],
+          "yaw": 2.4,
+          "scale": 1.0
+        },
+        {
+          "at": [40806.0, 24002.0],
+          "yaw": 4.8,
+          "scale": 1.0
+        },
+        {
+          "at": [40836.0, 24008.0],
+          "yaw": 0.92,
+          "scale": 1.0
+        },
+        {
+          "at": [40818.0, 24020.0],
+          "yaw": 3.32,
+          "scale": 1.0
+        },
+        {
+          "at": [40836.0, 23984.0],
+          "yaw": 5.72,
+          "scale": 1.0
+        },
+        {
+          "at": [40824.0, 23984.0],
+          "yaw": 1.84,
+          "scale": 1.0
+        },
+        {
+          "at": [40800.0, 23990.0],
+          "yaw": 4.24,
+          "scale": 1.0
+        },
+        {
+          "at": [40812.0, 23972.0],
+          "yaw": 0.36,
+          "scale": 1.0
+        },
+        {
+          "at": [40800.0, 23966.0],
+          "yaw": 2.76,
+          "scale": 1.0
+        }
+      ]
+    }
+  ],
+  "hub": "gogjlxrl",
+  "turnIn": "nhw7htcu",
+  "after": ["hz7sfpsq"],
+  "text": {
+    "offer": "While you're up there, the cones are what I really go for. The eldest drops them round its roots all year, and a few of them are still good.\n\nThe small ones are best.\n\nGather eight cones from round the eldest's roots on the crest, and bring them down to me. Vesorrin will plant every one of them somewhere safe. If the isle ever burns again, at least the eldest won't be lost with it.",
+    "summary": "Gather 8 cones from round the eldest's roots on the crest, and bring them down to Iriveth.",
+    "waiting": "Eight cones, the small ones. Got them?",
+    "done": "All eight are good ones! Ilvane will cry and then pretend she didn't. Every spring I think it might be the last year the eldest drops seed, and every spring it proves me wrong."
+  },
+  "objectives": [
+    {
+      "id": "cones",
+      "bring": "isle/vrcone01",
+      "count": 8,
+      "drops": [
+        {
+          "pool": "cones",
+          "chance": 1,
+          "time": 1.5
+        }
+      ],
+      "text": "Cones of the eldest",
+      "mapAreas": ["pool:cones"]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:53:21Z"
+  }
+}

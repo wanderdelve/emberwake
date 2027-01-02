@@ -1,0 +1,14 @@
+{
+  "id": "omsalv01",
+  "name": "Maevra's Salve",
+  "quality": "common",
+  "itemLevel": 5,
+  "stack": 20,
+  "description": "A pot of green salve that smells of comfrey and tar, good for most things that ail a beast.",
+  "kind": "quest",
+  "icon": "potion-ball",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:33:08Z"
+  }
+}

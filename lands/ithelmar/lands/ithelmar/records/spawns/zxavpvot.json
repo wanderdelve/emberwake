@@ -1,0 +1,15 @@
+{
+  "id": "zxavpvot",
+  "creature": "eiharpy1",
+  "at": [42097.9, null, 27026.7],
+  "yaw": 95.0,
+  "levels": [8, 9],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "pack": "1qyto27b",
+  "spawnArea": "kuzod3tb",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:58:50Z"
+  }
+}

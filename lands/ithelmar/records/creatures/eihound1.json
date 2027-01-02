@@ -1,0 +1,28 @@
+{
+  "creatureType": "beast",
+  "look": {
+    "body": "wolf",
+    "coloration": "brindle",
+    "scale": 0.8
+  },
+  "reaction": "hostile",
+  "name": "Poachers' Hound",
+  "id": "eihound1",
+  "family": "poachers",
+  "skinnable": true,
+  "variants": 3,
+  "levels": [7, 8],
+  "abilities": ["stock-gameplay:beast/bite", "stock-gameplay:humanoid/sniffOut"],
+  "tags": ["melee"],
+  "notes": "Lives in: the south coves and the gap, loose from the poachers' landing. A brindled hunting dog that sniffs out anyone hiding near it.",
+  "attack": {
+    "speed": 1.4
+  },
+  "health": 0.85,
+  "damage": 1.15,
+  "armor": 0.85,
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T23:57:00Z"
+  }
+}

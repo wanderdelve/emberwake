@@ -1,0 +1,14 @@
+{
+  "id": "lnyevc75",
+  "creature": "eiharpy1",
+  "at": [42127.1, null, 29384.4],
+  "yaw": 281.0,
+  "levels": [8, 9],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "spawnArea": "ob4mq60b",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:59:28Z"
+  }
+}

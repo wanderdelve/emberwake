@@ -1,0 +1,38 @@
+{
+  "id": "3v15rt61",
+  "points": [
+    [38400.0, 20992.0],
+    [38912.0, 20992.0],
+    [38912.0, 21504.0],
+    [38400.0, 21504.0]
+  ],
+  "spawns": [
+    {
+      "creature": "eispin01",
+      "density": 2.6,
+      "levels": [2, 3],
+      "pack": [1, 2],
+      "respawn": 180.0,
+      "wander": 15.0
+    },
+    {
+      "creature": "nhfox001",
+      "density": 2.6,
+      "levels": [2, 3],
+      "pack": [1, 1],
+      "respawn": 180.0,
+      "wander": 15.0
+    },
+    {
+      "creature": "stock-gameplay:deer",
+      "density": 0.4,
+      "levels": [2, 3],
+      "respawn": 180.0,
+      "wander": 30.0
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:57:28Z"
+  }
+}

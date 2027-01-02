@@ -1,0 +1,15 @@
+{
+  "id": "toomu4gv",
+  "npc": "eshalfl1",
+  "at": [38305.2, null, 29652.5],
+  "yaw": 88.0,
+  "respawn": 300,
+  "name": "Walt Honeysett",
+  "lean": "masculine",
+  "title": "Granary Keeper",
+  "dialogue": "4wswu7rl",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:43:12Z"
+  }
+}

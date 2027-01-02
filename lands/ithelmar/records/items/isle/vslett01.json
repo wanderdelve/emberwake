@@ -1,0 +1,14 @@
+{
+  "id": "vslett01",
+  "name": "Lirien's Letter",
+  "quality": "common",
+  "itemLevel": 5,
+  "stack": 20,
+  "description": "A letter in a young hand, folded small, addressed to Ilvane at the seed houses.",
+  "kind": "quest",
+  "icon": "tied-scroll",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:02:46Z"
+  }
+}

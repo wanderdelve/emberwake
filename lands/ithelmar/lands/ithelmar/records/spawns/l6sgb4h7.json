@@ -1,0 +1,15 @@
+{
+  "id": "l6sgb4h7",
+  "npc": "eifolk01",
+  "at": [38002.1, null, 27090.3],
+  "yaw": 196.0,
+  "respawn": 300,
+  "name": "Orrenwe",
+  "lean": "masculine",
+  "title": "Harbourmaster",
+  "dialogue": "ncirz7xn",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:28:35Z"
+  }
+}

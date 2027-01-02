@@ -1,0 +1,15 @@
+{
+  "id": "hmhwpyo0",
+  "creature": "eimoth01",
+  "at": [39053.7, null, 29568.5],
+  "yaw": 72.0,
+  "levels": [7, 8],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "pack": "e6e39vx8",
+  "spawnArea": "986e283g",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:59:22Z"
+  }
+}

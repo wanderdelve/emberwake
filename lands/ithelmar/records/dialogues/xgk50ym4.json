@@ -1,0 +1,52 @@
+{
+  "id": "xgk50ym4",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "I'm going to see the world, or the mainland at least, as soon as I've said goodbye to everyone. There are a lot of people in Selwick to say goodbye to.",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "Where will you go?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line2": {
+      "text": "Anywhere with more than one road. Uncle Hollis says I'll be back by winter, and Aunt Rosa says I'll be back by supper.",
+      "at": [300.0, 0.0],
+      "choices": [
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line3": {
+      "text": "Bess has my pack, so now I've really got to go. I've only got nine more goodbyes left, and then the Lark family, and then the bees.",
+      "at": [600.0, 0.0],
+      "choices": [
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  },
+  "openings": [
+    {
+      "line": "line3",
+      "when": {
+        "finished": ["s0n89j7g"]
+      }
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:45:28Z"
+  }
+}

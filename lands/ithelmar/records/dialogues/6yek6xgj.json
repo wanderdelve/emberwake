@@ -1,0 +1,54 @@
+{
+  "id": "6yek6xgj",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "Fish, fresh off the nets this morning! I can teach you the line as well, though the net's where the real work is, and the real crabs.",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "Show me what you have.",
+          "do": "vendor"
+        },
+        {
+          "text": "Teach me fishing.",
+          "do": "train"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line2": {
+      "text": "The nets held all night, first time this month. I knotted you a spare, in case you ever give up adventuring and take up something sensible.",
+      "at": [300.0, 0.0],
+      "choices": [
+        {
+          "text": "Show me what you have.",
+          "do": "vendor"
+        },
+        {
+          "text": "Teach me fishing.",
+          "do": "train"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  },
+  "openings": [
+    {
+      "line": "line2",
+      "when": {
+        "finished": ["3uovllvg"]
+      }
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:30:04Z"
+  }
+}

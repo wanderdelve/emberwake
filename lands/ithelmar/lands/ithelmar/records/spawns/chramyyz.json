@@ -1,0 +1,14 @@
+{
+  "id": "chramyyz",
+  "creature": "eicind01",
+  "at": [41885.1, null, 22808.9],
+  "yaw": 35.0,
+  "levels": [8, 8],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "spawnArea": "13xa31i2",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:57:52Z"
+  }
+}

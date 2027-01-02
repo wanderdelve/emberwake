@@ -1,0 +1,15 @@
+{
+  "id": "6n9esu7l",
+  "creature": "bsbear01",
+  "at": [41593.0, null, 23855.0],
+  "yaw": 239.0,
+  "levels": [6, 7],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "pack": "6dw5gl5p",
+  "spawnArea": "5d1hqrmh",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:58:08Z"
+  }
+}

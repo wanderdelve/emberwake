@@ -1,0 +1,14 @@
+{
+  "id": "phqxx6el",
+  "creature": "eiharpy1",
+  "at": [42327.9, null, 27883.3],
+  "yaw": 40.0,
+  "levels": [8, 9],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "spawnArea": "5p8p9z9b",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:59:04Z"
+  }
+}

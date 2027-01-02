@@ -1,0 +1,30 @@
+{
+  "id": "m63ng61z",
+  "points": [
+    [40960.0, 23552.0],
+    [41472.0, 23552.0],
+    [41472.0, 24064.0],
+    [40960.0, 24064.0]
+  ],
+  "spawns": [
+    {
+      "creature": "bswolf01",
+      "density": 1.5,
+      "levels": [5, 6],
+      "pack": [1, 2],
+      "respawn": 180.0,
+      "wander": 15.0
+    },
+    {
+      "creature": "stock-gameplay:deer",
+      "density": 0.4,
+      "levels": [5, 6],
+      "respawn": 180.0,
+      "wander": 30.0
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:58:07Z"
+  }
+}

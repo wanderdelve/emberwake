@@ -1,0 +1,14 @@
+{
+  "id": "swbery01",
+  "name": "Handful of Hedge Berries",
+  "quality": "common",
+  "itemLevel": 5,
+  "stack": 20,
+  "description": "Dark, tart berries from the bushes at the orchard's edge, stained your fingers purple.",
+  "kind": "quest",
+  "icon": "potion-ball",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:39:58Z"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "swtedvsc",
+  "creature": "eispny01",
+  "at": [39183.5, null, 23968.3],
+  "yaw": 34.0,
+  "levels": [2, 3],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "spawnArea": "6s5jzbi9",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:58:04Z"
+  }
+}

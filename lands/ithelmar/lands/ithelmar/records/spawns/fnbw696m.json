@@ -1,0 +1,14 @@
+{
+  "id": "fnbw696m",
+  "creature": "eigboar1",
+  "at": [40337.7, null, 24661.6],
+  "yaw": 234.0,
+  "levels": [6, 6],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "spawnArea": "aixtrved",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:54:29Z"
+  }
+}

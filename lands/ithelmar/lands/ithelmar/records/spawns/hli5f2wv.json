@@ -1,0 +1,14 @@
+{
+  "id": "hli5f2wv",
+  "creature": "eigeel01",
+  "at": [40422.4, null, 28766.8],
+  "yaw": 142.0,
+  "levels": [7, 7],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "spawnArea": "83hbsxii",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:52:07Z"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "jja5tqil",
+  "npc": "eielder1",
+  "at": [42444.0, null, 25930.0],
+  "yaw": 270.0,
+  "respawn": 300,
+  "name": "Vaurel",
+  "lean": "masculine",
+  "title": "Keeper of the Rest House",
+  "innkeeper": true,
+  "mail": true,
+  "rest": [
+    [42390, 25880],
+    [42490, 25880],
+    [42490, 25980],
+    [42390, 25980]
+  ],
+  "vendor": {
+    "sells": ["stock-gameplay:oat-cake", "stock-gameplay:smoked-sausage", "stock-gameplay:roast-fowl", "stock-gameplay:spiced-venison", "stock-gameplay:hearty-meat-pie", "stock-gameplay:well-water", "stock-gameplay:mint-tea", "stock-gameplay:honeyed-milk", "stock-gameplay:mountain-cider", "stock-gameplay:berry-cordial", "stock-gameplay:pear-nectar"],
+    "repairs": true
+  },
+  "dialogue": "7v32zn44",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:57:25Z"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "24kbfbes",
+  "npc": "eshuman1",
+  "at": [37916.0, null, 27185.0],
+  "yaw": 90.0,
+  "respawn": 300,
+  "name": "Cullen Ashe",
+  "lean": "masculine",
+  "title": "Pilgrim",
+  "dialogue": "bdwpyqx2",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:28:44Z"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "mlhhs4qu",
+  "name": "What the trees said",
+  "level": 4,
+  "zone": "fjhixovg",
+  "giver": "t1xj2kqh",
+  "hub": "ia3z0gl4",
+  "turnIn": "tzbctmeh",
+  "after": ["1e4p5uwf"],
+  "text": {
+    "offer": "The trees talk, if you're quiet for long enough. Lethwyn showed me how, down at Vesorrin. They told me the people should go, and the little trees should be carried away from the ring.\n\nBut when I'm up here, I can't hear them at all.\n\nYou can tell Maelis where I am, if you like. She'll be at the ring. Tell her I'm not hiding, not really. I'm only listening.",
+    "summary": "Tell Maelis at the waking ring where Nimrae is, and what the trees told her.",
+    "waiting": "Is Maelis angry? You can tell me.",
+    "done": "The trees told her we should go? Trees don't say that. Trees don't say anything at all, and in a long life I've listened harder than Nimrae has. Something else is talking to our young. Thank you for finding her, and for being kind."
+  },
+  "rewards": {
+    "choice": [
+      {
+        "item": "isle/itgf01"
+      },
+      {
+        "item": "isle/itgf02"
+      },
+      {
+        "item": "isle/itgf03"
+      }
+    ]
+  },
+  "objectives": [
+    {
+      "id": "maelis",
+      "talk": "tzbctmeh",
+      "text": "Tell Maelis where Nimrae is"
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T02:53:39Z"
+  }
+}

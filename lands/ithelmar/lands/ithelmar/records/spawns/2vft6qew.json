@@ -1,0 +1,15 @@
+{
+  "id": "2vft6qew",
+  "npc": "eiwarden",
+  "at": [39981.1, null, 27544.3],
+  "yaw": 11.0,
+  "respawn": 300,
+  "name": "Kestrin",
+  "lean": "masculine",
+  "title": "Lookout",
+  "dialogue": "rrzi1kwe",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T04:15:56Z"
+  }
+}

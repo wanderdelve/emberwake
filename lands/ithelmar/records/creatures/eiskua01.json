@@ -1,0 +1,26 @@
+{
+  "creatureType": "beast",
+  "look": {
+    "body": "crow",
+    "coloration": "skua",
+    "scale": 1.6
+  },
+  "reaction": "hostile",
+  "name": "Skua",
+  "id": "eiskua01",
+  "family": "birds",
+  "levels": [8, 9],
+  "abilities": ["stock-gameplay:beast/bite", "stock-gameplay:beast/rend"],
+  "tags": ["melee"],
+  "notes": "Lives in: the seabird rocks. Big brown sea-robbers that dive at anyone near their nests.",
+  "attack": {
+    "speed": 1.4
+  },
+  "health": 0.85,
+  "damage": 1.15,
+  "armor": 0.85,
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T23:57:02Z"
+  }
+}

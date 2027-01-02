@@ -1,0 +1,14 @@
+{
+  "id": "vrcone01",
+  "name": "Cone of the Eldest",
+  "quality": "common",
+  "itemLevel": 5,
+  "stack": 20,
+  "description": "A redwood cone no bigger than an olive, from a tree older than anyone can count.",
+  "kind": "quest",
+  "icon": "throwing-ball",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:49:06Z"
+  }
+}

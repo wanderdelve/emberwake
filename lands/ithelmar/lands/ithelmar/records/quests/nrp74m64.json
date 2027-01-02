@@ -1,0 +1,51 @@
+{
+  "id": "nrp74m64",
+  "name": "The landing",
+  "level": 9,
+  "zone": "fjhixovg",
+  "giver": "2ibk0xwq",
+  "hub": "gsuyltdv",
+  "turnIn": "2ibk0xwq",
+  "after": ["oxd6ib3z"],
+  "text": {
+    "offer": "Orrenwe says the timber is giant sycamore from the south woods, and now we know where it's loaded. I can't stop a crew that size with a beacon and a spear.\n\nYou can thin it, though.\n\nGo down to the landing on the headland's west shore. Deal with six of the fellers who cut the trees, and four of the handlers who run the dogs. Go carefully, because they fight like men with a great deal to lose.",
+    "summary": "Defeat 6 poacher fellers and 4 dog handlers at the landing on the south headland for Vaelor.",
+    "waiting": "Are there fewer of them at the landing now?",
+    "done": "Fewer fellers and fewer dogs! They'll be back with more, because men who sell giants don't give up for a few bruises. Still, they'll know now that somebody on this isle fights back. Take a pair of these."
+  },
+  "rewards": {
+    "choice": [
+      {
+        "item": "isle/cagh01"
+      },
+      {
+        "item": "isle/cagh02"
+      },
+      {
+        "item": "isle/cagh03"
+      }
+    ]
+  },
+  "objectives": [
+    {
+      "id": "fellers",
+      "kill": "eifell01",
+      "count": 6,
+      "area": "25ufz6e9",
+      "text": "Poacher fellers at the landing",
+      "mapAreas": ["25ufz6e9"]
+    },
+    {
+      "id": "handlers",
+      "kill": "eihndl01",
+      "count": 4,
+      "area": "25ufz6e9",
+      "text": "Dog handlers at the landing",
+      "mapAreas": ["25ufz6e9"]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:25:41Z"
+  }
+}

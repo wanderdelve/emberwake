@@ -1,0 +1,15 @@
+{
+  "id": "ropdwmcy",
+  "creature": "tbboar01",
+  "at": [41598.7, null, 29564.1],
+  "yaw": 15.0,
+  "levels": [8, 9],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "pack": "w0mrfs1b",
+  "spawnArea": "ye6lscp6",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:59:27Z"
+  }
+}

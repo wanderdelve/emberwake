@@ -1,0 +1,31 @@
+{
+  "id": "41wch303",
+  "points": [
+    [38400.0, 30208.0],
+    [38912.0, 30208.0],
+    [38912.0, 30720.0],
+    [38400.0, 30720.0]
+  ],
+  "spawns": [
+    {
+      "creature": "eihound1",
+      "density": 2.49,
+      "levels": [8, 8],
+      "pack": [1, 2],
+      "respawn": 180.0,
+      "wander": 15.0
+    },
+    {
+      "creature": "eimoth01",
+      "density": 2.49,
+      "levels": [8, 8],
+      "pack": [1, 1],
+      "respawn": 180.0,
+      "wander": 15.0
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:59:35Z"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "f10vtsvm",
+  "name": "What the eldest remembers",
+  "level": 9,
+  "zone": "fjhixovg",
+  "giver": "nhw7htcu",
+  "hub": "gogjlxrl",
+  "turnIn": "nhw7htcu",
+  "after": ["hz7sfpsq"],
+  "text": {
+    "offer": "One more thing, if you'll do it. When you reach the top, put your hand flat on the eldest's trunk and keep it there without saying a word.\n\nIt remembers, you see.\n\nI can't tell you what it will show you because it shows everyone something different. It showed me my mother once. Whatever it is, come back down and tell me. I'll keep it with the others I've been told.",
+    "summary": "Rest a hand on the eldest's trunk on the crest, then tell Iriveth what it showed you.",
+    "waiting": "Did it show you anything?",
+    "done": "Fire and ice and green coming back, over and over? And it sang? Then it showed you what it shows the ones it likes. Keep that seed close. The eldest doesn't give its memories to everyone who climbs."
+  },
+  "rewards": {
+    "items": [
+      {
+        "item": "isle/vrgt01"
+      }
+    ]
+  },
+  "objectives": [
+    {
+      "id": "trunk",
+      "use": "kind:stock-objects:b06h72cy",
+      "area": "o78g070x",
+      "time": 5,
+      "text": "Rest a hand on the eldest's trunk",
+      "doneText": "The bark is warm. You close your eyes, and the isle falls away beneath you. Forests rise and burn and rise again, many times, older than any name. Ice comes and goes. Fire comes and goes. Each time, something green pushes up through the ash, and each time it is a little different and no less alive. The tree is singing, or something like singing, and it isn't sad. When it ends, a single feeling stays with you, as clear as words: carry this with you. Keep what lives, wherever you find it.",
+      "mapAreas": ["o78g070x"]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:51:30Z"
+  }
+}

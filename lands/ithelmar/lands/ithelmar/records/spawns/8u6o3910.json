@@ -1,0 +1,23 @@
+{
+  "id": "8u6o3910",
+  "npc": "esgnome1",
+  "at": [39373.7, null, 25116.9],
+  "yaw": 103.0,
+  "respawn": 300,
+  "name": "Odda Fettle",
+  "lean": "feminine",
+  "title": "Smith",
+  "trains": {
+    "profession": "blacksmithing",
+    "upTo": "Journeyman"
+  },
+  "vendor": {
+    "sells": ["stock-gameplay:worn-hatchet", "stock-gameplay:iron-hatchet", "stock-gameplay:worn-dagger", "stock-gameplay:iron-dagger", "stock-gameplay:worn-cudgel", "stock-gameplay:iron-mace", "stock-gameplay:worn-shortsword", "stock-gameplay:iron-shortsword", "stock-gameplay:felling-axe", "stock-gameplay:worn-greatsword"],
+    "repairs": true
+  },
+  "dialogue": "3tqg8954",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T04:14:22Z"
+  }
+}

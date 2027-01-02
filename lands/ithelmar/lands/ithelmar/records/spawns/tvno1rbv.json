@@ -1,0 +1,15 @@
+{
+  "id": "tvno1rbv",
+  "creature": "nhfox001",
+  "at": [38028.7, null, 21924.6],
+  "yaw": 145.0,
+  "levels": [2, 3],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "pack": "932pr1cc",
+  "spawnArea": "831bdg7n",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:57:34Z"
+  }
+}

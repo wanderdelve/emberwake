@@ -1,0 +1,46 @@
+{
+  "id": "f5ygorjl",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "I keep the wardens fed, armed and mended, which is harder than it sounds when Vesorrin forgets we exist. What do you need?",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "Show me what you have.",
+          "do": "vendor"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line2": {
+      "text": "The wardens ate properly last night for the first time in a week. I kept the cheese, and I'm not sorry.",
+      "at": [300.0, 0.0],
+      "choices": [
+        {
+          "text": "Show me what you have.",
+          "do": "vendor"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  },
+  "openings": [
+    {
+      "line": "line2",
+      "when": {
+        "finished": ["9327t9tc"]
+      }
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T04:15:59Z"
+  }
+}

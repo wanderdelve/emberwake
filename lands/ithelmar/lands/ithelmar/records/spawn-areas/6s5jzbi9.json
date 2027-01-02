@@ -1,0 +1,38 @@
+{
+  "id": "6s5jzbi9",
+  "points": [
+    [38912.0, 23552.0],
+    [39424.0, 23552.0],
+    [39424.0, 24064.0],
+    [38912.0, 24064.0]
+  ],
+  "spawns": [
+    {
+      "creature": "eispin01",
+      "density": 2.63,
+      "levels": [2, 3],
+      "pack": [1, 2],
+      "respawn": 180.0,
+      "wander": 15.0
+    },
+    {
+      "creature": "eispny01",
+      "density": 2.63,
+      "levels": [2, 3],
+      "pack": [1, 1],
+      "respawn": 180.0,
+      "wander": 15.0
+    },
+    {
+      "creature": "stock-gameplay:deer",
+      "density": 0.4,
+      "levels": [2, 3],
+      "respawn": 180.0,
+      "wander": 30.0
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:58:04Z"
+  }
+}

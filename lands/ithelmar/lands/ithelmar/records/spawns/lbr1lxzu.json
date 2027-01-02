@@ -1,0 +1,13 @@
+{
+  "id": "lbr1lxzu",
+  "creature": "bsbeet01",
+  "at": [39407.0, 29.8, 25032.0],
+  "yaw": 273.0,
+  "respawn": 180,
+  "levels": [4, 4],
+  "wander": 4,
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:12:28Z"
+  }
+}

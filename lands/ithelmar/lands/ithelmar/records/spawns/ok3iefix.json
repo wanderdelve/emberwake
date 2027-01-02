@@ -1,0 +1,14 @@
+{
+  "id": "ok3iefix",
+  "creature": "eipigl01",
+  "at": [37283.9, null, 22488.4],
+  "yaw": 333.0,
+  "levels": [2, 3],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "spawnArea": "yfvic4u0",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:55:35Z"
+  }
+}

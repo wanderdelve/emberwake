@@ -1,0 +1,14 @@
+{
+  "id": "7qazzeen",
+  "creature": "eispny01",
+  "at": [39665.6, null, 22904.2],
+  "yaw": 328.0,
+  "levels": [2, 3],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "spawnArea": "sbw2b2d1",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:54:35Z"
+  }
+}

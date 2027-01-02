@@ -1,0 +1,23 @@
+{
+  "id": "kc1yg1o5",
+  "npc": "eifolk01",
+  "at": [39265.6, null, 24942.4],
+  "yaw": 348.0,
+  "respawn": 300,
+  "name": "Sorael",
+  "lean": "masculine",
+  "title": "Tanner",
+  "trains": {
+    "profession": "leatherworking",
+    "upTo": "Journeyman"
+  },
+  "vendor": {
+    "sells": ["stock-gameplay:hide-cap", "stock-gameplay:hide-shoulderpads", "stock-gameplay:hide-jerkin", "stock-gameplay:hide-bracers", "stock-gameplay:hide-gloves", "stock-gameplay:hide-belt", "stock-gameplay:hide-leggings", "stock-gameplay:hide-boots", "stock-gameplay:patched-cloak"],
+    "repairs": true
+  },
+  "dialogue": "29sde74w",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T04:14:54Z"
+  }
+}

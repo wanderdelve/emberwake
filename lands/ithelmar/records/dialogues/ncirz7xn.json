@@ -1,0 +1,68 @@
+{
+  "id": "ncirz7xn",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "Every boat that comes to this isle ties up at my quay, or it's supposed to. I count them in and I count them out, and lately the numbers don't add up.",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "What's wrong with the numbers?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line2": {
+      "text": "Goods turn up on the green that no boat of mine brought in. Hides, timber, a cage of songbirds once. Somebody is landing where I can't see them.",
+      "at": [300.0, 0.0],
+      "choices": [
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line3": {
+      "text": "I've said nothing to Sella, and I won't yet. She may not know where her timber comes from, and I'd rather catch the ones who cut it.",
+      "at": [600.0, 0.0],
+      "choices": [
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line4": {
+      "text": "Five of the giants are unmarked now. I walked out to see them myself, and stood under one for an hour. I'd never been that close to a tree that old.",
+      "at": [900.0, 0.0],
+      "choices": [
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  },
+  "openings": [
+    {
+      "line": "line4",
+      "when": {
+        "finished": ["s3tznezg"]
+      }
+    },
+    {
+      "line": "line3",
+      "when": {
+        "finished": ["tecwzhg7"]
+      }
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:29:54Z"
+  }
+}

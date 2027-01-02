@@ -1,0 +1,14 @@
+{
+  "id": "e8tp5lr0",
+  "creature": "eigstag1",
+  "at": [40498.6, null, 27042.4],
+  "yaw": 244.0,
+  "levels": [6, 7],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "spawnArea": "dzchi6bn",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:56:58Z"
+  }
+}

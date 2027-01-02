@@ -1,0 +1,12 @@
+{
+  "id": "4rfv7li7",
+  "name": "Ommeth",
+  "at": [39965.0, 27625.0],
+  "type": "outpost",
+  "levels": [6, 8],
+  "goal": 1.1,
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T02:54:42Z"
+  }
+}

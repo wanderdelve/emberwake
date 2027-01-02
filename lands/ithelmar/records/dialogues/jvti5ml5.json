@@ -1,0 +1,52 @@
+{
+  "id": "jvti5ml5",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "The council of Vesorrin sits in the longhouse, when it sits at all. I am its first, which mostly means I am the one who listens longest.",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "What does the council decide?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line2": {
+      "text": "Where the seed goes, who keeps the nursery, and what to do about the grey. We are slow to decide, but we rarely have to decide twice.",
+      "at": [300.0, 0.0],
+      "choices": [
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line3": {
+      "text": "Iselde writes that you reached the lake safely. The council will not move faster for it, but I will sleep a little better.",
+      "at": [600.0, 0.0],
+      "choices": [
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  },
+  "openings": [
+    {
+      "line": "line3",
+      "when": {
+        "finished": ["fsc5ylrk"]
+      }
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T04:14:07Z"
+  }
+}

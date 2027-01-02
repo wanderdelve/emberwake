@@ -1,0 +1,52 @@
+{
+  "id": "4wswu7rl",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "The granary's full, the mill's turning and nobody's hungry, so it's a good year. Is there anything from my brother Barnaby yet?",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "What's the granary for?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line2": {
+      "text": "It feeds the whole vale through winter, and Vesorrin when their meal runs short. They forget to send carts, but they never forget to ask for them.",
+      "at": [300.0, 0.0],
+      "choices": [
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line3": {
+      "text": "Barnaby's letter said you'd eat well, and you did, which pleases him more than me. He always did have the bigger appetite of the two of us.",
+      "at": [600.0, 0.0],
+      "choices": [
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  },
+  "openings": [
+    {
+      "line": "line3",
+      "when": {
+        "finished": ["wo5q4gtf"]
+      }
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:45:33Z"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "9fw3iq8l",
+  "name": "Down from the hills",
+  "level": 6,
+  "zone": "fjhixovg",
+  "giver": "iw0bk3qh",
+  "hub": "fdk47f20",
+  "turnIn": "iw0bk3qh",
+  "after": ["97dcksgk"],
+  "text": {
+    "offer": "The west vale has three times the bears it had last year. They came down when the grey reached the upper river and drove the game out, so now the vale is too full, and the bears are starving each other.\n\nI take no joy in this.\n\nGo west from the ford into the vale, and cull eight of the brown bears. Take the old and the thin ones first, and let the strong ones be.",
+    "summary": "Cull 8 brown bears in the west vale, west of Vesorrin, for Isreth.",
+    "waiting": "Eight, and the thin ones first. Is it done?",
+    "done": "Eight, then. The vale will feed the rest of them through the winter now. It's a poor sort of kindness, and I know it. Still, every bear we lose to the grey upriver is one more that comes down here hungry."
+  },
+  "rewards": {
+    "choice": [
+      {
+        "item": "isle/vsgh01"
+      },
+      {
+        "item": "isle/vsgh02"
+      },
+      {
+        "item": "isle/vsgh03"
+      }
+    ]
+  },
+  "objectives": [
+    {
+      "id": "bears",
+      "kill": "bsbear01",
+      "count": 8,
+      "area": "5vzrlmnx",
+      "text": "Brown bears in the west vale",
+      "mapAreas": ["5vzrlmnx"]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:03:34Z"
+  }
+}

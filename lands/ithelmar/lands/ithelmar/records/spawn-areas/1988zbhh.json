@@ -1,0 +1,30 @@
+{
+  "id": "1988zbhh",
+  "points": [
+    [40448.0, 22528.0],
+    [40960.0, 22528.0],
+    [40960.0, 23040.0],
+    [40448.0, 23040.0]
+  ],
+  "spawns": [
+    {
+      "creature": "eispny01",
+      "density": 2.76,
+      "levels": [3, 3],
+      "pack": [1, 2],
+      "respawn": 180.0,
+      "wander": 15.0
+    },
+    {
+      "creature": "stock-gameplay:deer",
+      "density": 0.4,
+      "levels": [3, 4],
+      "respawn": 180.0,
+      "wander": 30.0
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:57:51Z"
+  }
+}

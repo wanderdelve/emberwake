@@ -1,0 +1,52 @@
+{
+  "id": "m4k3fk0j",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "I climb to the eldest every spring for its seed, and every spring Vaurel tells me I'm too old for ladders. He's been saying that for forty years.",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "What is the eldest?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line2": {
+      "text": "The redwood on the crag above the saddle, the oldest tree left in the world, if you believe the old songs. I do, because I've touched it.",
+      "at": [300.0, 0.0],
+      "choices": [
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line3": {
+      "text": "You touched the trunk, I can tell. People come down from the crest looking as if they've slept a hundred years. Keep what it gave you close.",
+      "at": [600.0, 0.0],
+      "choices": [
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  },
+  "openings": [
+    {
+      "line": "line3",
+      "when": {
+        "finished": ["f10vtsvm"]
+      }
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T04:16:07Z"
+  }
+}

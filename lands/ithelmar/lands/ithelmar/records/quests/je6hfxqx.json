@@ -1,0 +1,32 @@
+{
+  "id": "je6hfxqx",
+  "name": "The shrine's lamps",
+  "level": 7,
+  "zone": "fjhixovg",
+  "giver": "8aqm94fn",
+  "hub": "4rfv7li7",
+  "turnIn": "8aqm94fn",
+  "after": ["fsc5ylrk"],
+  "text": {
+    "offer": "I keep the lake shrine. The voice the young ones hear is quiet here, and I think the old stones are why, though I couldn't tell you how they do it.\n\nThe lanterns went out last night.\n\nLight the two stone lanterns that stand either side of the shrine's steps. I'd do it myself, but my hands shake when the voice is close, and it was close last night.",
+    "summary": "Light the two stone lanterns either side of the lake shrine's steps for Evanthe.",
+    "waiting": "Both lanterns, either side of the steps.",
+    "done": "There, do you feel it? The quiet came back the moment the second one caught. I don't know what the voice is, but it doesn't like old lamps and old stones. That seems worth knowing."
+  },
+  "objectives": [
+    {
+      "id": "lamps",
+      "use": "kind:stock-objects:broad007",
+      "area": "2mk9zlrd",
+      "count": 2,
+      "time": 2,
+      "lights": true,
+      "text": "Stone lanterns lit",
+      "mapAreas": ["2mk9zlrd"]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:33:27Z"
+  }
+}

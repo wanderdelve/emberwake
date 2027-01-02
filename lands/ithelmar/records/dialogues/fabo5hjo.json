@@ -1,0 +1,66 @@
+{
+  "id": "fabo5hjo",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "Shh, it's nearly talking again. I've been sitting in the ring for three days and it only comes when I stop trying... Sorry. I didn't mean to hush you.",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "What do you hear?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line2": {
+      "text": "A voice, very slow and very big, like roots moving under the ground. It says the people should go and the isle should be left to grow.",
+      "at": [300.0, 0.0],
+      "choices": [
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line3": {
+      "text": "You heard it too, so I knew it wasn't only me. Lirien heard it longest of all of us, and it sent her across the water.",
+      "at": [600.0, 0.0],
+      "choices": [
+        {
+          "text": "Where did she go?",
+          "next": "line4"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line4": {
+      "text": "To the mainland, to find others who listen. She didn't say where exactly, and I've been trying to hear it tell me.",
+      "at": [900.0, 0.0],
+      "choices": [
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  },
+  "openings": [
+    {
+      "line": "line3",
+      "when": {
+        "finished": ["5jnz1h0l"]
+      }
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T04:14:48Z"
+  }
+}

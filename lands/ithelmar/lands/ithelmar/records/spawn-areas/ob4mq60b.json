@@ -1,0 +1,31 @@
+{
+  "id": "ob4mq60b",
+  "points": [
+    [41984.0, 29184.0],
+    [42496.0, 29184.0],
+    [42496.0, 29696.0],
+    [41984.0, 29696.0]
+  ],
+  "spawns": [
+    {
+      "creature": "eicind01",
+      "density": 1.31,
+      "levels": [8, 9],
+      "pack": [1, 2],
+      "respawn": 180.0,
+      "wander": 15.0
+    },
+    {
+      "creature": "eiharpy1",
+      "density": 1.31,
+      "levels": [8, 9],
+      "pack": [1, 1],
+      "respawn": 180.0,
+      "wander": 15.0
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:59:28Z"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "colorations": [
+    {
+      "name": "cinderback",
+      "pattern": "banded",
+      "colors": {
+        "coat": "#4a4642",
+        "back": "#2c2826",
+        "belly": "#8a8078",
+        "stripe": "#c0522a",
+        "eyes": "#e07020"
+      }
+    }
+  ]
+}

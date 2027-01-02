@@ -1,0 +1,15 @@
+{
+  "id": "hu2zhaz8",
+  "creature": "eigboar1",
+  "at": [40832.5, null, 28773.2],
+  "yaw": 120.0,
+  "levels": [7, 7],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "pack": "rz6ixlgj",
+  "spawnArea": "tnrlcwe1",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:59:19Z"
+  }
+}

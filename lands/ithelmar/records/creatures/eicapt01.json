@@ -1,0 +1,76 @@
+{
+  "creatureType": "humanoid",
+  "look": {
+    "body": "humanoid",
+    "build": [0.6, 0.8],
+    "height": [6.0, 6.2],
+    "hair": ["short", "receding", "ponytail", "long", "bald", "mullet"],
+    "beard": ["none", "none", "stubble", "full", "goatee"],
+    "expression": ["frown", "smirk", "default"],
+    "colors": {
+      "skin": ["#f3d6bd", "#e8c2a0", "#e0b48c", "#d1a077", "#be8558", "#a56d48", "#8d5a3a", "#6b4029", "#4f2f1f"],
+      "hair": ["#2a1e16", "#3a2a1a", "#4a3020", "#5e4030", "#7a5a3a", "#9a7a50", "#6b6b6b"],
+      "primary": ["#5a4e3a", "#4a4636", "#6a5840", "#3e3a2e", "#5e5444", "#4a3e30"],
+      "secondary": ["#5a4e3a", "#4a4636", "#6a5840", "#3e3a2e", "#5e5444", "#4a3e30"]
+    },
+    "loadouts": [
+      {
+        "weapon": "sword",
+        "weaponStyle": "fine",
+        "armor": {
+          "chest": {
+            "type": "leather",
+            "style": "fine",
+            "colors": [
+              ["#3a2c24"],
+              ["#8a6a3a"]
+            ]
+          },
+          "shoulders": {
+            "type": "leather",
+            "style": "fine",
+            "colors": [
+              ["#3a2c24"],
+              ["#8a6a3a"]
+            ]
+          },
+          "legs": {
+            "type": "cloth",
+            "style": "fine",
+            "colors": [
+              ["#2e2a26"],
+              ["#5a4a3a"]
+            ]
+          },
+          "feet": {
+            "type": "leather",
+            "style": "fine",
+            "colors": [
+              ["#2a2018"],
+              ["#2a2018"]
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "reaction": "hostile",
+  "name": "Landing Captain",
+  "id": "eicapt01",
+  "family": "poachers",
+  "yields": true,
+  "levels": [10, 10],
+  "abilities": ["stock-gameplay:humanoid/strike", "stock-gameplay:outlaw/hornBlast"],
+  "tags": ["melee"],
+  "notes": "Lives in: the poachers' landing on the headland. The captain of this landing's crew, one of several the poachers run. Beaten, yields, and drops the ledger naming the mainland buyer. Placed as a solo pull.",
+  "attack": {
+    "speed": 2.2
+  },
+  "health": 1,
+  "damage": 0.95,
+  "armor": 1.3,
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T23:57:01Z"
+  }
+}

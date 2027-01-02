@@ -1,0 +1,15 @@
+{
+  "id": "w6w1faes",
+  "npc": "eiwarden",
+  "at": [39356.6, null, 24942.7],
+  "yaw": 20.0,
+  "respawn": 300,
+  "name": "Tavrin",
+  "lean": "masculine",
+  "title": "Ford Warden",
+  "dialogue": "i92ioa8p",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T04:14:25Z"
+  }
+}

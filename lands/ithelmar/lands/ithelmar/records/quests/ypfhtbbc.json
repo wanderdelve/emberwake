@@ -1,0 +1,90 @@
+{
+  "id": "ypfhtbbc",
+  "name": "The seabird rocks",
+  "level": 9,
+  "zone": "fjhixovg",
+  "giver": "jja5tqil",
+  "objectPools": [
+    {
+      "id": "eggs",
+      "type": "stock-objects:b02kmfwa",
+      "spots": [
+        {
+          "at": [43180, 25870],
+          "yaw": 0.0,
+          "scale": 1.0
+        },
+        {
+          "at": [43150, 25820],
+          "yaw": 2.4,
+          "scale": 1.0
+        },
+        {
+          "at": [43210, 25860],
+          "yaw": 4.8,
+          "scale": 1.0
+        },
+        {
+          "at": [43180, 25790],
+          "yaw": 0.92,
+          "scale": 1.0
+        },
+        {
+          "at": [43200, 25910],
+          "yaw": 3.32,
+          "scale": 1.0
+        },
+        {
+          "at": [43220, 25820],
+          "yaw": 5.72,
+          "scale": 1.0
+        },
+        {
+          "at": [43190, 25830],
+          "yaw": 1.84,
+          "scale": 1.0
+        },
+        {
+          "at": [43150, 25880],
+          "yaw": 4.24,
+          "scale": 1.0
+        },
+        {
+          "at": [43230, 25890],
+          "yaw": 0.36,
+          "scale": 1.0
+        }
+      ],
+      "show": 8
+    }
+  ],
+  "hub": "gogjlxrl",
+  "turnIn": "jja5tqil",
+  "after": ["hz7sfpsq"],
+  "text": {
+    "offer": "The skuas nest on the rocks out on the headland and they lay the best eggs on this coast. I used to climb down for them every spring, before my knees stopped agreeing.\n\nNow I just think about omelettes.\n\nGo out past the lookout onto the headland where they nest among the rocks, and bring me six eggs. The skuas will object loudly and with their beaks, so take them when the birds aren't looking.",
+    "summary": "Bring Vaurel 6 skua eggs from the seabird rocks on the headland past the lookout.",
+    "waiting": "Six eggs. Did the skuas let you keep your hair?",
+    "done": "Six eggs, and not one of them cracked! I'll have an omelette tonight like I haven't had in ten years. Take some coin. It's the least I owe anyone who braves those beaks for my breakfast."
+  },
+  "objectives": [
+    {
+      "id": "eggs",
+      "bring": "isle/vreggs01",
+      "count": 6,
+      "drops": [
+        {
+          "pool": "eggs",
+          "chance": 1,
+          "time": 1.5
+        }
+      ],
+      "text": "Seabird eggs",
+      "mapAreas": ["pool:eggs"]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:52:12Z"
+  }
+}

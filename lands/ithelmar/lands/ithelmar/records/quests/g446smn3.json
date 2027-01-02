@@ -1,0 +1,30 @@
+{
+  "id": "g446smn3",
+  "name": "Let it burn",
+  "level": 7,
+  "zone": "fjhixovg",
+  "giver": "ek6l5i9x",
+  "hub": "4rfv7li7",
+  "turnIn": "8aqm94fn",
+  "after": ["je6hfxqx"],
+  "rewards": {
+    "xpScale": 0.5
+  },
+  "text": {
+    "offer": "Evanthe lights her little lamps and thinks she's keeping something out. She isn't keeping anything out. The voice said the people should go, and now the trees are greying wherever we've lived longest.\n\nIt's proof.\n\nGo and tell her that for me, at the shrine south of the camp. Tell her the rot is the isle asking us to leave, and the wardens are only making it ask louder. She won't listen to me any more.",
+    "summary": "Carry Ysme's words to Evanthe at the lake shrine south of Ommeth's camp.",
+    "waiting": "Tell her. She's at the shrine.",
+    "done": "Ysme said that to you, poor girl? The grey is worst where we've lived longest because that's where the old trees are, and the old trees are what it wants. A voice that tells you to run from a fire is not the fire's friend."
+  },
+  "objectives": [
+    {
+      "id": "evanthe",
+      "talk": "8aqm94fn",
+      "text": "Carry Ysme's words to Evanthe"
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:34:11Z"
+  }
+}

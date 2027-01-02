@@ -1,0 +1,14 @@
+{
+  "id": "hozz8m15",
+  "creature": "eipigl01",
+  "at": [40893.6, null, 22489.0],
+  "yaw": 136.0,
+  "levels": [3, 3],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "spawnArea": "bvn2zl2w",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:55:49Z"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "cacrat01",
+  "name": "Seed Crate for Deephome",
+  "quality": "common",
+  "itemLevel": 5,
+  "stack": 20,
+  "description": "A heavy crate of seed and rooted cuttings, packed in damp moss and marked for Deephome peaks.",
+  "kind": "quest",
+  "icon": "locked-chest",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:25:24Z"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "8bqgglzo",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "Mind where you step, because that's a seedling bed, not a path. I keep the glade's seed, and I teach herbalism to anyone who listens properly.",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "Teach me herbalism.",
+          "do": "train"
+        },
+        {
+          "text": "What seed do you keep?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line2": {
+      "text": "I keep four hundred and twelve kinds, counting the mosses, which most people forget. All of it goes down to Vesorrin in the end.",
+      "at": [300.0, 0.0],
+      "choices": [
+        {
+          "text": "Teach me herbalism.",
+          "do": "train"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line3": {
+      "text": "I've written to Vesorrin about the grey leaves, twice now, with drawings. If they don't answer soon, I'll walk down there myself.",
+      "at": [600.0, 0.0],
+      "choices": [
+        {
+          "text": "Teach me herbalism.",
+          "do": "train"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  },
+  "openings": [
+    {
+      "line": "line3",
+      "when": {
+        "finished": ["p8subq1z"]
+      }
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T02:58:54Z"
+  }
+}

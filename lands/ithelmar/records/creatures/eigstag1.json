@@ -1,0 +1,26 @@
+{
+  "creatureType": "beast",
+  "look": {
+    "body": "stag",
+    "coloration": "grey-touched"
+  },
+  "reaction": "hostile",
+  "name": "Grey-touched Stag",
+  "id": "eigstag1",
+  "family": "grey-touched",
+  "skinnable": true,
+  "levels": [6, 7],
+  "abilities": ["stock-gameplay:beast/bite"],
+  "tags": ["melee"],
+  "notes": "Lives in: the river's steps and Greywood. A stag the grey rot has reached, grown heedless and quick to charge.",
+  "attack": {
+    "speed": 2.0
+  },
+  "health": 1,
+  "damage": 1,
+  "armor": 1,
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T00:46:41Z"
+  }
+}

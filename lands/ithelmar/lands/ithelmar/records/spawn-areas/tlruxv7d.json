@@ -1,0 +1,38 @@
+{
+  "id": "tlruxv7d",
+  "points": [
+    [40448.0, 23552.0],
+    [40960.0, 23552.0],
+    [40960.0, 24064.0],
+    [40448.0, 24064.0]
+  ],
+  "spawns": [
+    {
+      "creature": "bsbear01",
+      "density": 1.25,
+      "levels": [5, 6],
+      "pack": [1, 2],
+      "respawn": 180.0,
+      "wander": 15.0
+    },
+    {
+      "creature": "bswolf01",
+      "density": 1.25,
+      "levels": [5, 6],
+      "pack": [1, 1],
+      "respawn": 180.0,
+      "wander": 15.0
+    },
+    {
+      "creature": "stock-gameplay:deer",
+      "density": 0.4,
+      "levels": [5, 6],
+      "respawn": 180.0,
+      "wander": 30.0
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:58:06Z"
+  }
+}

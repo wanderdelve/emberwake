@@ -1,0 +1,22 @@
+{
+  "id": "n0yuxfxa",
+  "npc": "eifolk01",
+  "at": [39819.1, null, 27567.5],
+  "yaw": 292.0,
+  "respawn": 300,
+  "name": "Maevra",
+  "lean": "feminine",
+  "title": "Herbalist",
+  "trains": {
+    "profession": "alchemy",
+    "upTo": "Journeyman"
+  },
+  "vendor": {
+    "sells": ["stock-gameplay:glass-vial", "stock-gameplay:leaded-vial", "stock-gameplay:health-potion"]
+  },
+  "dialogue": "ygjaj1nr",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T04:15:48Z"
+  }
+}

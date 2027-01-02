@@ -1,0 +1,14 @@
+{
+  "id": "omgood01",
+  "name": "Salvaged Supplies",
+  "quality": "common",
+  "itemLevel": 5,
+  "stack": 20,
+  "description": "Sacks of meal and lamp oil from the cart Vesorrin sent, a little muddy but whole.",
+  "kind": "quest",
+  "icon": "knapsack",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:33:08Z"
+  }
+}

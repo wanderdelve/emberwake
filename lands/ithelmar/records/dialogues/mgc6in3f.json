@@ -1,0 +1,52 @@
+{
+  "id": "mgc6in3f",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "The shrine is old, older than the lodge, older than the wardens. The voice the young ones hear goes quiet here, and I don't entirely know why.",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "What voice?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line2": {
+      "text": "A slow, enormous voice that tells them the people should leave. It sounds like the trees, they say. I think it only wants to sound like them.",
+      "at": [300.0, 0.0],
+      "choices": [
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line3": {
+      "text": "The lanterns have stayed lit since you lit them. Ysme came and stood at the edge of the glade last night, and wouldn't come any closer.",
+      "at": [600.0, 0.0],
+      "choices": [
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  },
+  "openings": [
+    {
+      "line": "line3",
+      "when": {
+        "finished": ["je6hfxqx"]
+      }
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T04:15:57Z"
+  }
+}

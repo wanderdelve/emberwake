@@ -1,0 +1,14 @@
+{
+  "id": "v2osk87z",
+  "creature": "nhfox001",
+  "at": [37647.5, null, 23166.7],
+  "yaw": 132.0,
+  "levels": [3, 4],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "spawnArea": "7091svux",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:57:54Z"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "9mfybpd2",
+  "creature": "eifell01",
+  "at": [39369.7, null, 31055.4],
+  "yaw": 176.0,
+  "levels": [8, 9],
+  "respawn": 180.0,
+  "wander": 0.0,
+  "spawnArea": "p4e2s2eo",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:52:16Z"
+  }
+}

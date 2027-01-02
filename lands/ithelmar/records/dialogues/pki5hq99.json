@@ -1,0 +1,52 @@
+{
+  "id": "pki5hq99",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "These are the blossom orchards, and most of them are older than my grandmother. The apples are sweet, the pears are sweeter, and the moths know it.",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "Tell me about the moths.",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line2": {
+      "text": "Bud moths lay their eggs in the blossom, and the grubs eat it from inside. This year there are twice as many, and twice the size.",
+      "at": [300.0, 0.0],
+      "choices": [
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line3": {
+      "text": "The blossom is setting into fruit at last. I walked every row this morning and only found three grubs, which I dealt with personally.",
+      "at": [600.0, 0.0],
+      "choices": [
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  },
+  "openings": [
+    {
+      "line": "line3",
+      "when": {
+        "finished": ["mtaxp0g1"]
+      }
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:45:10Z"
+  }
+}

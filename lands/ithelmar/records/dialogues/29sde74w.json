@@ -1,0 +1,54 @@
+{
+  "id": "29sde74w",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "Hides come to me, and they leave as something useful. I can mend that leather you're wearing, or teach you to work your own.",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "Show me what you have.",
+          "do": "vendor"
+        },
+        {
+          "text": "Teach me leatherworking.",
+          "do": "train"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line2": {
+      "text": "The pelts are on the longhouse walls already. Aurenne took her cloak off in council yesterday, which is the nearest she comes to thanks.",
+      "at": [300.0, 0.0],
+      "choices": [
+        {
+          "text": "Show me what you have.",
+          "do": "vendor"
+        },
+        {
+          "text": "Teach me leatherworking.",
+          "do": "train"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  },
+  "openings": [
+    {
+      "line": "line2",
+      "when": {
+        "finished": ["3n59advl"]
+      }
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T04:14:52Z"
+  }
+}

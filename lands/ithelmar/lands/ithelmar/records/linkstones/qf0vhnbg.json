@@ -1,0 +1,15 @@
+{
+  "id": "qf0vhnbg",
+  "name": "vesorrin",
+  "at": [39136.0, 25.75, 24963.0],
+  "yaw": 3.6651853071795863,
+  "title": "Vesorrin",
+  "holder": "grasping-roots",
+  "pattern": "rising-motes",
+  "color": "#8fe3b0",
+  "open": true,
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-31T14:25:17Z"
+  }
+}

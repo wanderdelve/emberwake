@@ -1,0 +1,62 @@
+{
+  "id": "f7i0ps8k",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "Come in and dry off, because everyone who comes to the lake gets wet sooner or later. The lodge has beds, soup and a long view of the water.",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "Show me what you have.",
+          "do": "vendor"
+        },
+        {
+          "text": "I'd like a bed here.",
+          "do": "home"
+        },
+        {
+          "text": "Is there any post?",
+          "do": "mail"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line2": {
+      "text": "Vaurel wrote back to say thank you for the oil and that my soup was always too thin. We've been saying that sort of thing since I was a boy.",
+      "at": [300.0, 0.0],
+      "choices": [
+        {
+          "text": "Show me what you have.",
+          "do": "vendor"
+        },
+        {
+          "text": "I'd like a bed here.",
+          "do": "home"
+        },
+        {
+          "text": "Is there any post?",
+          "do": "mail"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  },
+  "openings": [
+    {
+      "line": "line2",
+      "when": {
+        "finished": ["hz7sfpsq"]
+      }
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T04:15:33Z"
+  }
+}

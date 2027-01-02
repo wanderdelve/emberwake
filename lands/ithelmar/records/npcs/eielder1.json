@@ -1,0 +1,53 @@
+{
+  "creatureType": "humanoid",
+  "look": {
+    "body": "humanoid",
+    "height": [5.4, 7],
+    "build": [-0.2, 0.5],
+    "limbs": [-0.2, 0.5],
+    "shoulders": [-0.2, 0.55],
+    "waist": [-0.2, 0.45],
+    "hips": [-0.2, 0.55],
+    "jaw": [0, 0.5],
+    "faceLength": [0.6, 0.9],
+    "chin": [0.5, 1],
+    "ears": ["tipped", "swept", "leaf", "lofty", "trailing"],
+    "beard": "none",
+    "expression": ["neutral", "smile"],
+    "colors": {
+      "primary": ["#c8ccc0", "#b8c0b4", "#d0d0c4"],
+      "secondary": ["#7a8a6a", "#8a8a7a"],
+      "hair": ["#d8d8d0", "#c8c8c0", "#e0dcd0"]
+    },
+    "armor": {
+      "chest": {
+        "type": "cloth",
+        "style": "fine",
+        "colors": [
+          ["#c8ccc0", "#b8c0b4"],
+          ["#8a9a6a"]
+        ]
+      },
+      "legs": {
+        "type": "cloth",
+        "style": "fine",
+        "colors": [
+          ["#a8ac9c"],
+          ["#7a8a6a"]
+        ]
+      }
+    },
+    "hair": ["long", "braids", "bun"]
+  },
+  "reaction": "friendly",
+  "name": "Elven Elder",
+  "id": "eielder1",
+  "levels": [12, 12],
+  "says": ["Welcome back. It has been a long time, for you.", "The old trees remember more than we do."],
+  "notes": "The isle's old elves: pale grey-green robes and white hair.",
+  "title": "Elder",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T16:51:08Z"
+  }
+}

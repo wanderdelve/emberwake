@@ -1,0 +1,14 @@
+{
+  "id": "k15ireno",
+  "creature": "eicind01",
+  "at": [41008.1, null, 28341.6],
+  "yaw": 158.0,
+  "levels": [8, 8],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "spawnArea": "xwv7b4a5",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:52:43Z"
+  }
+}

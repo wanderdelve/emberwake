@@ -1,0 +1,14 @@
+{
+  "id": "pjbike87",
+  "creature": "nhfox001",
+  "at": [39328.3, null, 21372.1],
+  "yaw": 318.0,
+  "levels": [2, 3],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "spawnArea": "3hgqwgxs",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:57:29Z"
+  }
+}

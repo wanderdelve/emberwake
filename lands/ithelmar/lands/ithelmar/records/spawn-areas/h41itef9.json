@@ -1,0 +1,31 @@
+{
+  "id": "h41itef9",
+  "points": [
+    [37376.0, 27648.0],
+    [37888.0, 27648.0],
+    [37888.0, 28160.0],
+    [37376.0, 28160.0]
+  ],
+  "spawns": [
+    {
+      "creature": "bswolf01",
+      "density": 1.26,
+      "levels": [6, 7],
+      "pack": [1, 2],
+      "respawn": 180.0,
+      "wander": 15.0
+    },
+    {
+      "creature": "eihound1",
+      "density": 1.26,
+      "levels": [7, 7],
+      "pack": [1, 1],
+      "respawn": 180.0,
+      "wander": 15.0
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:58:57Z"
+  }
+}

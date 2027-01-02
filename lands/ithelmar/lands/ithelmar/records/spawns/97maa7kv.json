@@ -1,0 +1,15 @@
+{
+  "id": "97maa7kv",
+  "npc": "eigreen1",
+  "at": [39030.0, null, 24760.0],
+  "yaw": 210.0,
+  "respawn": 300,
+  "name": "Lethwyn",
+  "lean": "masculine",
+  "title": "Young Green",
+  "dialogue": "fabo5hjo",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T04:14:49Z"
+  }
+}

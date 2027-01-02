@@ -1,0 +1,28 @@
+{
+  "id": "1e4p5uwf",
+  "name": "Pulled up",
+  "level": 3,
+  "zone": "fjhixovg",
+  "giver": "5jzkilbn",
+  "hub": "ia3z0gl4",
+  "turnIn": "t1xj2kqh",
+  "after": ["glmgex2o"],
+  "text": {
+    "offer": "Three saplings have gone from the edge of the green, and someone pulled them up by hand with their roots and dropped them a little way off. It wasn't boars.\n\nThat's four now, counting the one I found this morning. Somebody carries them off and loses heart halfway, which makes no sense to me.\n\nFollow the torn saplings east from the green and up the hill. Find out who is doing it, and be gentle about it!",
+    "summary": "Follow the torn saplings east from the green up the hill, and find whoever is pulling them up.",
+    "waiting": "Have you followed them? They go east, toward the hill.",
+    "done": "Shh, please. You followed the little trees all the way up here? I didn't mean to leave them lying there. They asked me to carry them away from the ring, and then they stopped asking, so I couldn't hear where they wanted to go."
+  },
+  "objectives": [
+    {
+      "id": "hideout",
+      "reach": "1x61yhf1",
+      "text": "Follow the torn saplings up the hill",
+      "mapAreas": ["1x61yhf1"]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T02:55:41Z"
+  }
+}

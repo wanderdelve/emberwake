@@ -1,0 +1,26 @@
+{
+  "creatureType": "beast",
+  "look": {
+    "body": "eel",
+    "coloration": "grey-touched",
+    "scale": 0.4
+  },
+  "reaction": "hostile",
+  "name": "Rot Eel",
+  "id": "eiroteel",
+  "family": "grey-touched",
+  "levels": [8, 8],
+  "abilities": ["stock-gameplay:beast/bite"],
+  "tags": ["melee"],
+  "attack": {
+    "speed": 1.4
+  },
+  "health": 0.3,
+  "damage": 0.3,
+  "armor": 0.85,
+  "notes": "Lives in: the lake's heart, where the grey shape calls it up at the dead trunks. An add.",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:17:21Z"
+  }
+}

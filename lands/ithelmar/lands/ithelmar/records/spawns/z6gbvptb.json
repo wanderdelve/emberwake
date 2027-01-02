@@ -1,0 +1,14 @@
+{
+  "id": "z6gbvptb",
+  "creature": "bsbear01",
+  "at": [39002.5, null, 30588.1],
+  "yaw": 301.0,
+  "levels": [8, 9],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "spawnArea": "gogtgbi6",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:59:37Z"
+  }
+}

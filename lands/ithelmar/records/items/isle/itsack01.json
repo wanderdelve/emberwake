@@ -1,0 +1,14 @@
+{
+  "id": "itsack01",
+  "name": "Sack of Glade Seed",
+  "quality": "common",
+  "itemLevel": 5,
+  "stack": 20,
+  "description": "Seed and cones from the glade's old trees, tied up for the seed houses at Vesorrin.",
+  "kind": "quest",
+  "icon": "knapsack",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T02:52:58Z"
+  }
+}

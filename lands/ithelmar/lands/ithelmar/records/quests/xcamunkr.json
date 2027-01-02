@@ -1,0 +1,38 @@
+{
+  "id": "xcamunkr",
+  "name": "The headland shrine",
+  "level": 9,
+  "zone": "fjhixovg",
+  "giver": "2ibk0xwq",
+  "hub": "gsuyltdv",
+  "turnIn": "2ibk0xwq",
+  "after": ["oxd6ib3z"],
+  "text": {
+    "offer": "There's a shrine on the headland, at the end of the path from Selwick. Its lamp has burned every night for longer than the beacon, because the sailors steer by both.\n\nThe poachers put it out.\n\nGo up the headland to the shrine, where the paths from Selwick and the lake meet. Light the lamp on the right of its steps again. I'll watch for it from here tonight, so don't make me wait.",
+    "summary": "Light the lamp beside the headland shrine's steps, where the Selwick and lake paths meet.",
+    "waiting": "I haven't seen the shrine's lamp yet.",
+    "done": "I saw it from the beacon the moment it caught. It was a little gold spark on the headland. The sailors will see it too. Wear this, because the shrine's keepers used to, and there are none left to mind."
+  },
+  "rewards": {
+    "items": [
+      {
+        "item": "isle/cagn01"
+      }
+    ]
+  },
+  "objectives": [
+    {
+      "id": "lamp",
+      "use": "kind:stock-objects:broad007",
+      "area": "3vuxgdpp",
+      "time": 2,
+      "lights": true,
+      "text": "Light the headland shrine's lamp",
+      "mapAreas": ["3vuxgdpp"]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:26:29Z"
+  }
+}

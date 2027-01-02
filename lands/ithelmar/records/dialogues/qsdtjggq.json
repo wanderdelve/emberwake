@@ -1,0 +1,52 @@
+{
+  "id": "qsdtjggq",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "Don't mind me, I'm only lying here with a broken leg. It was a dog with a collar, and it came out of the gorse like a shot.",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "Where did the dog go?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line2": {
+      "text": "It ran south toward the coves, and I heard somebody whistle for it. Nobody on this isle whistles for dogs, because there aren't any dogs.",
+      "at": [300.0, 0.0],
+      "choices": [
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line3": {
+      "text": "The leg's set, and the knitbone stings in a good way. One more day here, and then I'll hobble home to Posy before she comes looking.",
+      "at": [600.0, 0.0],
+      "choices": [
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  },
+  "openings": [
+    {
+      "line": "line3",
+      "when": {
+        "finished": ["1skf5u1o"]
+      }
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T04:14:31Z"
+  }
+}

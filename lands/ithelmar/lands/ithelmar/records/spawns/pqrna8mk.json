@@ -1,0 +1,15 @@
+{
+  "id": "pqrna8mk",
+  "creature": "bswolf01",
+  "at": [37477.2, null, 24327.1],
+  "yaw": 352.0,
+  "levels": [4, 5],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "pack": "28ltcit8",
+  "spawnArea": "40mwg1ro",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:58:12Z"
+  }
+}

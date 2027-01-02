@@ -1,0 +1,14 @@
+{
+  "id": "hbp6pov8",
+  "creature": "eispin01",
+  "at": [37037.0, null, 22887.4],
+  "yaw": 303.0,
+  "levels": [3, 3],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "spawnArea": "rxtrmlb8",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:57:25Z"
+  }
+}

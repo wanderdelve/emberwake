@@ -1,0 +1,18 @@
+{
+  "id": "itgb03",
+  "name": "Buckled Nursery Belt",
+  "quality": "uncommon",
+  "itemLevel": 10,
+  "slot": "waist",
+  "requiredLevel": 1,
+  "icon": "belt-buckles",
+  "stats": {
+    "primary": 1,
+    "stamina": 1
+  },
+  "armorType": "plate",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T02:53:00Z"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "86ayofcn",
+  "creature": "nhfox001",
+  "at": [37805.7, null, 21649.3],
+  "yaw": 311.0,
+  "levels": [2, 3],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "pack": "ztekw8xp",
+  "spawnArea": "sfwzss6n",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:57:33Z"
+  }
+}

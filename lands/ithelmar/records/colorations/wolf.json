@@ -1,0 +1,14 @@
+{
+  "colorations": [
+    {
+      "name": "brindle",
+      "pattern": "standard",
+      "colors": {
+        "coat": "#6a5038",
+        "back": "#2e2218",
+        "belly": "#8e7860",
+        "eyes": "#b88a30"
+      }
+    }
+  ]
+}

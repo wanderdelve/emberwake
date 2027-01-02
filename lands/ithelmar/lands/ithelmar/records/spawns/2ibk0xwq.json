@@ -1,0 +1,15 @@
+{
+  "id": "2ibk0xwq",
+  "npc": "eiwarden",
+  "at": [38138.0, null, 26722.0],
+  "yaw": 90.0,
+  "respawn": 300,
+  "name": "Vaelor",
+  "lean": "masculine",
+  "title": "Beacon Keeper",
+  "dialogue": "aqpyvd33",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:28:26Z"
+  }
+}

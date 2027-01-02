@@ -1,0 +1,27 @@
+{
+  "creatureType": "beast",
+  "look": {
+    "body": "lizard",
+    "coloration": "cinderback",
+    "scale": 1.2
+  },
+  "reaction": "hostile",
+  "name": "Cinderback Lizard",
+  "id": "eicind01",
+  "family": "lizards",
+  "skinnable": true,
+  "levels": [8, 9],
+  "abilities": ["stock-gameplay:beast/bite", "stock-gameplay:beast/hide"],
+  "tags": ["melee"],
+  "notes": "Lives in: the ash shelf, where the shore burned. Ash-grey lizards banded ember red, basking on the warm ash.",
+  "attack": {
+    "speed": 2.2
+  },
+  "health": 0.9,
+  "damage": 0.95,
+  "armor": 1.7,
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T23:57:02Z"
+  }
+}

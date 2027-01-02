@@ -1,0 +1,15 @@
+{
+  "id": "auougevl",
+  "creature": "bswolf01",
+  "at": [42706.3, null, 26740.8],
+  "yaw": 250.0,
+  "levels": [8, 9],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "pack": "cidwvub8",
+  "spawnArea": "ltc4jgax",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:58:51Z"
+  }
+}

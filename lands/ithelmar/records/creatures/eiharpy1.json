@@ -1,0 +1,51 @@
+{
+  "creatureType": "humanoid",
+  "look": {
+    "body": "harpy",
+    "loadouts": [
+      {
+        "weapon": "none",
+        "weaponStyle": "crude",
+        "armor": {
+          "chest": {
+            "type": "leather",
+            "style": "tattered"
+          },
+          "shoulders": {
+            "type": "leather",
+            "style": "tattered"
+          }
+        }
+      },
+      {
+        "weapon": "dagger",
+        "weaponStyle": "crude",
+        "armor": {
+          "chest": {
+            "type": "leather",
+            "style": "tattered"
+          },
+          "shoulders": {
+            "type": "leather",
+            "style": "tattered"
+          }
+        }
+      }
+    ]
+  },
+  "reaction": "hostile",
+  "name": "Cliff Harpy",
+  "id": "eiharpy1",
+  "family": "harpies",
+  "levels": [7, 9],
+  "attack": {
+    "speed": 2
+  },
+  "abilities": ["stock-gameplay:humanoid/strike"],
+  "tags": ["melee"],
+  "notes": "Lives in: the harpy cliffs on the isle's east shore, and the sea stacks below. The stock harpy at the isle's levels.",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:50:42Z"
+  }
+}

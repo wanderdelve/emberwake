@@ -1,0 +1,59 @@
+{
+  "creatureType": "humanoid",
+  "look": {
+    "body": "humanoid",
+    "height": [4, 4.6],
+    "build": [0.6, 1],
+    "limbs": [0.6, 1],
+    "shoulders": [0.6, 1],
+    "jaw": [0.6, 1],
+    "legs": [0.15, 0.3],
+    "head": [0.55, 0.7],
+    "faceLength": [0, 0.2],
+    "nose": ["bulbous", "broad"],
+    "hair": ["short", "bun", "bald"],
+    "beard": ["full", "braided", "long"],
+    "expression": ["frown", "neutral"],
+    "colors": {
+      "primary": ["#3a4a6a", "#4a4a4a", "#5a3a2a"],
+      "secondary": ["#8a7a5a", "#2a2a2a"]
+    },
+    "armor": {
+      "chest": {
+        "type": "leather",
+        "style": "fine",
+        "colors": [
+          ["#3a4a6a", "#4a4a4a"],
+          ["#8a7a5a"]
+        ]
+      },
+      "legs": {
+        "type": "cloth",
+        "style": "fine",
+        "colors": [
+          ["#3a3a44"],
+          ["#2a2a2a"]
+        ]
+      },
+      "feet": {
+        "type": "leather",
+        "style": "fine",
+        "colors": [
+          ["#2a2420"],
+          ["#1a1a1a"]
+        ]
+      }
+    }
+  },
+  "reaction": "friendly",
+  "name": "Deephome Sailor",
+  "id": "esdwarf1",
+  "levels": [10, 10],
+  "says": ["Too much sky up here.", "We sail on the tide. Be aboard or be ashore."],
+  "notes": "Dwarf crew of the boat to Deephome, in dark blue and tarred leather.",
+  "title": "Sailor",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T16:51:09Z"
+  }
+}

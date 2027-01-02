@@ -1,0 +1,15 @@
+{
+  "id": "vew2afdp",
+  "creature": "eigrub01",
+  "at": [38092.8, null, 30296.7],
+  "yaw": 245.0,
+  "levels": [7, 8],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "pack": "ysaiaf7t",
+  "spawnArea": "x3s68htw",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:59:35Z"
+  }
+}

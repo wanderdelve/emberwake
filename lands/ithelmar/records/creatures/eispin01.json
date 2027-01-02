@@ -1,0 +1,26 @@
+{
+  "creatureType": "beast",
+  "look": {
+    "body": "spider",
+    "coloration": "moss",
+    "scale": 0.75
+  },
+  "reaction": "hostile",
+  "name": "Web-spinner",
+  "id": "eispin01",
+  "family": "spiders",
+  "levels": [2, 3],
+  "abilities": ["stock-gameplay:beast/bite"],
+  "tags": ["melee"],
+  "notes": "Lives in: the web hollow north-east of Ithesel. Moss-backed spiders the restless wild has crowded in round the green.",
+  "attack": {
+    "speed": 1.4
+  },
+  "health": 0.85,
+  "damage": 1.15,
+  "armor": 0.85,
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T23:56:58Z"
+  }
+}

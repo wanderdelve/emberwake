@@ -1,0 +1,29 @@
+{
+  "id": "oxd6ib3z",
+  "name": "Lights on the headland",
+  "level": 8,
+  "zone": "fjhixovg",
+  "giver": "2ibk0xwq",
+  "hub": "gsuyltdv",
+  "turnIn": "2ibk0xwq",
+  "after": ["6ceo9nc3"],
+  "text": {
+    "offer": "I keep the beacon for the Deephome boat, so I watch the sea at night. For a month now there have been lights on the south headland where nobody lives, and a boat that never comes to our quay.\n\nSomebody has made a landing.\n\nGo south past the coves to the rise above the headland's west shore, and look down from there. Come back and tell me what you see, and don't let them see you.",
+    "summary": "Look down on the south headland's west shore from the rise above it, then report to Vaelor.",
+    "waiting": "What did you see from the rise?",
+    "done": "A camp, a jetty and a boat? Then it's a proper landing, not a night's shelter. They've been here all summer under my beacon, and I never saw the boat for the dark. I should have looked harder."
+  },
+  "objectives": [
+    {
+      "id": "rise",
+      "reach": "ug7h8ozq",
+      "text": "Look down from the rise above the landing",
+      "doneText": "From the rise you can see the whole cove below. A rough jetty runs out from the shingle, with a long boat tied to it. There are tents, a fire, and timber stacked higher than a house, every log sawn clean. Men move between them with dogs at heel.",
+      "mapAreas": ["ug7h8ozq"]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:25:38Z"
+  }
+}

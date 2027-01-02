@@ -1,0 +1,14 @@
+{
+  "id": "w87j42wn",
+  "creature": "tbboar01",
+  "at": [40240.5, null, 30119.8],
+  "yaw": 145.0,
+  "levels": [8, 9],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "spawnArea": "9tnr0hxg",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:56:08Z"
+  }
+}

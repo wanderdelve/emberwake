@@ -1,0 +1,14 @@
+{
+  "id": "yzwjxb3q",
+  "creature": "eipigl01",
+  "at": [39767.9, null, 21884.1],
+  "yaw": 273.0,
+  "levels": [2, 3],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "spawnArea": "0mfkbgjv",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:57:37Z"
+  }
+}

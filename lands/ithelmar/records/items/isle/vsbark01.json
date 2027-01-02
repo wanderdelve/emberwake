@@ -1,0 +1,14 @@
+{
+  "id": "vsbark01",
+  "name": "Grey Bark",
+  "quality": "common",
+  "itemLevel": 5,
+  "stack": 20,
+  "description": "A strip of bark gone grey and soft. It smells faintly sweet, as a wound does.",
+  "kind": "quest",
+  "icon": "hide-scrap",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:02:45Z"
+  }
+}

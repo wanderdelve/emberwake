@@ -1,0 +1,30 @@
+{
+  "id": "6ceo9nc3",
+  "name": "To the harbour",
+  "level": 6,
+  "zone": "fjhixovg",
+  "giver": "2ura9xtj",
+  "hub": "fdk47f20",
+  "turnIn": "l6sgb4h7",
+  "after": ["c1du436a"],
+  "text": {
+    "offer": "Alfie Dimmock says a dog broke his leg, and that it wore a collar. There are no collared dogs on this isle and there never have been in all the years I have sat on the council.\n\nSomeone has landed who should not have.\n\nOrrenwe keeps the harbour at Caelira, where anyone who comes by boat must pass him. Take the harbour road south-west past the bluff, and tell him what Alfie saw. He will want to hear it.",
+    "summary": "Take the harbour road south-west to Caelira, and tell Orrenwe the harbourmaster about the collared dog.",
+    "waiting": "The harbour road crosses the footbridge below the ford.",
+    "done": "A collared dog on the harbour road? Then somebody landed and didn't come past my quay, and I count every boat. That makes four I didn't count this month. I don't like it, and I'll find out who."
+  },
+  "objectives": [
+    {
+      "id": "orrenwe",
+      "talk": "l6sgb4h7",
+      "text": "Tell Orrenwe at Caelira"
+    }
+  ],
+  "rewards": {
+    "xpScale": 0.5
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:13:13Z"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "knuxgraz",
+  "creature": "eigspid1",
+  "at": [40617.7, null, 27806.8],
+  "yaw": 193.0,
+  "levels": [6, 7],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "spawnArea": "w8mowmym",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:52:04Z"
+  }
+}

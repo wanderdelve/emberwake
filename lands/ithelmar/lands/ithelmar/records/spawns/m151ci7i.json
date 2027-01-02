@@ -1,0 +1,15 @@
+{
+  "id": "m151ci7i",
+  "creature": "bsboar01",
+  "at": [38313.0, null, 24205.7],
+  "yaw": 264.0,
+  "levels": [4, 5],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "pack": "ni990ilt",
+  "spawnArea": "0ymgl88r",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:58:12Z"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "ojlaxvcm",
+  "creature": "eigrub01",
+  "at": [39804.1, null, 29052.1],
+  "yaw": 221.0,
+  "levels": [7, 8],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "spawnArea": "rzmfrrfr",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:59:17Z"
+  }
+}

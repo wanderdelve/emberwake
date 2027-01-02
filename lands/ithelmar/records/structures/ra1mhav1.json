@@ -1,0 +1,229 @@
+{
+  "version": 1,
+  "ground": "ground",
+  "floors": [
+    {
+      "id": "ground",
+      "y": 0,
+      "height": 11,
+      "pieces": [
+        {
+          "op": "add",
+          "rect": [-8, -16, 8, 0]
+        }
+      ],
+      "lines": [
+        {
+          "from": [-8, -16],
+          "to": [8, -16]
+        },
+        {
+          "from": [8, -16],
+          "to": [8, 0]
+        },
+        {
+          "from": [8, 0],
+          "to": [-8, 0]
+        },
+        {
+          "from": [-8, 0],
+          "to": [-8, -16]
+        }
+      ],
+      "walls": [
+        {
+          "from": [-8, -16],
+          "to": [8, -16],
+          "openings": [
+            {
+              "kind": "gap",
+              "width": 10,
+              "height": 10,
+              "along": 3.0
+            }
+          ]
+        },
+        {
+          "from": [8, -16],
+          "to": [8, 0],
+          "openings": [
+            {
+              "kind": "gap",
+              "width": 10,
+              "height": 10,
+              "along": 3.0
+            }
+          ]
+        },
+        {
+          "from": [8, 0],
+          "to": [-8, 0],
+          "openings": [
+            {
+              "kind": "gap",
+              "width": 10,
+              "height": 10,
+              "along": 3.0
+            }
+          ]
+        },
+        {
+          "from": [-8, 0],
+          "to": [-8, -16],
+          "openings": [
+            {
+              "kind": "gap",
+              "width": 10,
+              "height": 10,
+              "along": 3.0
+            }
+          ]
+        }
+      ],
+      "rooms": [
+        {
+          "outline": [
+            [-8, -16],
+            [8, -16],
+            [8, 0],
+            [-8, 0]
+          ],
+          "name": "Shrine"
+        }
+      ],
+      "lights": [],
+      "areas": [
+        [
+          [8, 0],
+          [-8, 0],
+          [-8, -16],
+          [8, -16]
+        ]
+      ]
+    },
+    {
+      "id": "tier",
+      "y": 12,
+      "height": 7,
+      "pieces": [
+        {
+          "op": "add",
+          "rect": [-5, -13, 5, -3]
+        },
+        {
+          "op": "hole",
+          "rect": [-4, -12, 4, -4],
+          "walkable": false
+        }
+      ],
+      "lines": [
+        {
+          "from": [-5, -13],
+          "to": [5, -13]
+        },
+        {
+          "from": [5, -13],
+          "to": [5, -3]
+        },
+        {
+          "from": [5, -3],
+          "to": [-5, -3]
+        },
+        {
+          "from": [-5, -3],
+          "to": [-5, -13]
+        }
+      ],
+      "walls": [
+        {
+          "from": [-5, -13],
+          "to": [5, -13],
+          "openings": []
+        },
+        {
+          "from": [5, -13],
+          "to": [5, -3],
+          "openings": []
+        },
+        {
+          "from": [5, -3],
+          "to": [-5, -3],
+          "openings": []
+        },
+        {
+          "from": [-5, -3],
+          "to": [-5, -13],
+          "openings": []
+        }
+      ],
+      "lights": [],
+      "thickness": 1.0,
+      "areas": [
+        [
+          [5, -3],
+          [-5, -3],
+          [-5, -13],
+          [5, -13]
+        ]
+      ],
+      "holes": [
+        [
+          [-4, -12],
+          [-4, -4],
+          [4, -4],
+          [4, -12]
+        ]
+      ]
+    }
+  ],
+  "connections": [],
+  "roofs": [
+    {
+      "outline": [
+        [-8, -16],
+        [8, -16],
+        [8, 0],
+        [-8, 0]
+      ],
+      "y": 11,
+      "style": "hip",
+      "pitch": 34,
+      "overhang": 5,
+      "kick": 5,
+      "kickPitch": 13.6,
+      "upsweep": 4,
+      "upsweepReach": 8
+    },
+    {
+      "outline": [
+        [-5, -13],
+        [5, -13],
+        [5, -3],
+        [-5, -3]
+      ],
+      "y": 19,
+      "style": "gable",
+      "ridge": 0,
+      "pitch": 58,
+      "overhang": 3,
+      "kick": 3,
+      "kickPitch": 23.200000000000003,
+      "sag": 0.8,
+      "upsweep": 3,
+      "upsweepReach": 6,
+      "horns": 6
+    }
+  ],
+  "name": "Elven shrine",
+  "tags": ["elven", "shrine", "open"],
+  "theme": "ithelmar:elven",
+  "plinth": {
+    "out": 1.5
+  },
+  "collection": "0dzm808y",
+  "id": "ra1mhav1",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T21:29:18Z"
+  }
+}

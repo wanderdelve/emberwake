@@ -1,0 +1,14 @@
+{
+  "id": "gexd3i72",
+  "creature": "bsspid01",
+  "at": [38084.0, null, 25815.2],
+  "yaw": 103.0,
+  "levels": [5, 6],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "spawnArea": "qx8du42o",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:54:10Z"
+  }
+}

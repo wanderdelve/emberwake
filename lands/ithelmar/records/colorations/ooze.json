@@ -1,0 +1,12 @@
+{
+  "colorations": [
+    {
+      "name": "grey",
+      "pattern": "standard",
+      "colors": {
+        "jelly": "#7e7e76",
+        "eyes": "#d8d8cc"
+      }
+    }
+  ]
+}

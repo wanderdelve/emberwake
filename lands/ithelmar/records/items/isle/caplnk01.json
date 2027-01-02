@@ -1,0 +1,14 @@
+{
+  "id": "caplnk01",
+  "name": "Plank of Sella's Timber",
+  "quality": "common",
+  "itemLevel": 5,
+  "stack": 20,
+  "description": "A long plank, pale and close-grained, planed smooth on every side. It smells of fresh sap.",
+  "kind": "quest",
+  "icon": "wood-pile",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:25:23Z"
+  }
+}

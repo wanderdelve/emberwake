@@ -1,0 +1,14 @@
+{
+  "id": "nvc1p2fr",
+  "creature": "eicind01",
+  "at": [40839.9, null, 28893.2],
+  "yaw": 295.0,
+  "levels": [8, 8],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "spawnArea": "716zyqy2",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:54:12Z"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "yajg8sf5",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "You've come to fight the rot like all the others, I suppose. The rot doesn't need fighting. It needs listening to and nobody here will listen.",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "What does it say?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line2": {
+      "text": "That the people should go, and let the isle grow back the way it was. The grey is only the isle asking, and we keep refusing.",
+      "at": [300.0, 0.0],
+      "choices": [
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line3": {
+      "text": "Evanthe thinks she's right, and I think I'm right. Lethwyn thinks we're both wrong, and Lirien went away before anyone could ask her.",
+      "at": [600.0, 0.0],
+      "choices": [
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  },
+  "openings": [
+    {
+      "line": "line3",
+      "when": {
+        "finished": ["g446smn3"]
+      }
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T04:16:01Z"
+  }
+}

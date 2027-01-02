@@ -1,0 +1,14 @@
+{
+  "id": "dwo81gmm",
+  "creature": "eicind01",
+  "at": [42591.3, null, 26942.2],
+  "yaw": 342.0,
+  "levels": [8, 9],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "spawnArea": "lgguap4b",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:55:27Z"
+  }
+}

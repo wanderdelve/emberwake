@@ -1,0 +1,14 @@
+{
+  "id": "zilvgt01",
+  "creature": "eicind01",
+  "at": [42286.3, null, 26978.0],
+  "yaw": 136.0,
+  "levels": [8, 9],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "spawnArea": "tm7gt0dh",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:56:48Z"
+  }
+}

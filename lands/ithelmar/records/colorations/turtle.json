@@ -1,0 +1,65 @@
+{
+  "colorations": [
+    {
+      "name": "grey-touched",
+      "pattern": "grey-touched",
+      "colors": {
+        "coat": "#5e6650",
+        "back": "#454a38",
+        "belly": "#aaa68e",
+        "eyes": "#b4b8b0",
+        "rot": "#94928a"
+      }
+    }
+  ],
+  "patterns": {
+    "grey-touched": {
+      "colors": {
+        "pupil": "#141212",
+        "nose": "#141212"
+      },
+      "areas": {
+        "everything": {
+          "color": "coat",
+          "marks": [
+            {
+              "kind": "patches",
+              "style": "mottled",
+              "color": "rot",
+              "amount": 0.35,
+              "size": 1.5
+            }
+          ]
+        },
+        "back": "back",
+        "crown": "back",
+        "lower": "belly",
+        "limbs": "coat",
+        "shins": {
+          "color": "coat",
+          "tone": 0.85
+        },
+        "eyes": "eyes",
+        "pupils": "pupil",
+        "nose": "nose",
+        "ears": "back",
+        "shell": {
+          "color": "back",
+          "marks": [
+            {
+              "kind": "patches",
+              "style": "mottled",
+              "color": "rot",
+              "amount": 0.35,
+              "size": 1.5
+            }
+          ]
+        },
+        "plastron": {
+          "color": "belly",
+          "tone": 0.9
+        }
+      }
+    }
+  }
+}

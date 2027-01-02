@@ -1,0 +1,14 @@
+{
+  "id": "rcmjmsog",
+  "creature": "eiskua01",
+  "at": [43375.7, null, 25790.4],
+  "yaw": 130.0,
+  "levels": [8, 9],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "spawnArea": "v34pexxg",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:52:21Z"
+  }
+}

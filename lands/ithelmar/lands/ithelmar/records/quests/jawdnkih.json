@@ -1,0 +1,118 @@
+{
+  "id": "jawdnkih",
+  "name": "Honey cakes",
+  "level": 7,
+  "zone": "fjhixovg",
+  "giver": "mf4efsu7",
+  "objectPools": [
+    {
+      "id": "berries",
+      "type": "stock-objects:bwood005",
+      "spots": [
+        {
+          "at": [37934, 30046],
+          "yaw": 0.0,
+          "scale": 1.0
+        },
+        {
+          "at": [37902, 29838],
+          "yaw": 2.4,
+          "scale": 1.0
+        },
+        {
+          "at": [38030, 29838],
+          "yaw": 4.8,
+          "scale": 1.0
+        },
+        {
+          "at": [37998, 29870],
+          "yaw": 0.92,
+          "scale": 1.0
+        },
+        {
+          "at": [37934, 30078],
+          "yaw": 3.32,
+          "scale": 1.0
+        },
+        {
+          "at": [37806, 29902],
+          "yaw": 5.72,
+          "scale": 1.0
+        },
+        {
+          "at": [37854, 29870],
+          "yaw": 1.84,
+          "scale": 1.0
+        },
+        {
+          "at": [37886, 29870],
+          "yaw": 4.24,
+          "scale": 1.0
+        },
+        {
+          "at": [38078, 29902],
+          "yaw": 0.36,
+          "scale": 1.0
+        },
+        {
+          "at": [38046, 29870],
+          "yaw": 2.76,
+          "scale": 1.0
+        }
+      ],
+      "show": 8
+    }
+  ],
+  "hub": "m636jhpq",
+  "turnIn": "mf4efsu7",
+  "after": ["wo5q4gtf"],
+  "text": {
+    "offer": "It's Walt's name-day tomorrow and I've promised him honey cakes, but I've no honey and no berries. Don't tell him.\n\nDaisy won't mind, I'm sure.\n\nTake three combs from the hives in Daisy's yard east along the brook. Then pick four handfuls of hedge berries from the bushes at the orchard's edge. If the honey's good I'll save you a cake, though I can't promise it'll still be warm.",
+    "summary": "Bring Rosa 3 combs of honey from Daisy's hives and 4 handfuls of berries from the orchard's edge.",
+    "waiting": "Honey and berries! Walt mustn't know.",
+    "done": "Perfect, and just in time! Walt came in twice while you were out and sniffed about like a hound. I'll bake tonight. Here's a pie from yesterday's batch, which doesn't count, so eat it now."
+  },
+  "rewards": {
+    "items": [
+      {
+        "item": "stock-gameplay:hearty-meat-pie",
+        "count": 2
+      }
+    ]
+  },
+  "objectives": [
+    {
+      "id": "honey",
+      "bring": "isle/swhony01",
+      "count": 3,
+      "drops": [
+        {
+          "objectKind": "stock-objects:bfarm019",
+          "area": "26zt67bj",
+          "chance": 1,
+          "time": 2
+        }
+      ],
+      "text": "Combs of honey from Daisy's hives",
+      "mapAreas": ["26zt67bj"]
+    },
+    {
+      "id": "berries",
+      "bring": "isle/swbery01",
+      "count": 4,
+      "drops": [
+        {
+          "pool": "berries",
+          "chance": 1,
+          "time": 1.5
+        }
+      ],
+      "text": "Handfuls of hedge berries",
+      "mapAreas": ["pool:berries"]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:41:58Z"
+  }
+}

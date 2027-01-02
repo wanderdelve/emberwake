@@ -1,0 +1,51 @@
+{
+  "id": "mtaxp0g1",
+  "name": "Blossom blight",
+  "level": 8,
+  "zone": "fjhixovg",
+  "giver": "1vbb09xu",
+  "hub": "m636jhpq",
+  "turnIn": "1vbb09xu",
+  "after": ["wo5q4gtf"],
+  "text": {
+    "offer": "Bud moths have got into the orchards south-west of the village, and their grubs are eating the blossom before it sets. No blossom means no fruit, and no fruit means a long hungry winter.\n\nThey're bigger this year.\n\nGo across the footbridge and down to the orchards and kill six of the moths and six of their grubs. Don't shake the trees, because there's little enough blossom left on them as it is.",
+    "summary": "Kill 6 bud moths and 6 grubs in the orchards south-west of Selwick for Milo Fernley.",
+    "waiting": "Moths and grubs, in the orchards. Don't shake the trees!",
+    "done": "That's the worst of them gone, and the blossom that's left might set after all. My cousin Hettie at the glade sent me a recipe for grub pie once. I've never been brave enough to try it. Take these instead."
+  },
+  "rewards": {
+    "choice": [
+      {
+        "item": "isle/swgl01"
+      },
+      {
+        "item": "isle/swgl02"
+      },
+      {
+        "item": "isle/swgl03"
+      }
+    ]
+  },
+  "objectives": [
+    {
+      "id": "moths",
+      "kill": "eimoth01",
+      "count": 6,
+      "area": "ckwo9xjp",
+      "text": "Bud moths in the orchards",
+      "mapAreas": ["ckwo9xjp"]
+    },
+    {
+      "id": "grubs",
+      "kill": "eigrub01",
+      "count": 6,
+      "area": "ckwo9xjp",
+      "text": "Grubs in the orchards",
+      "mapAreas": ["ckwo9xjp"]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:41:29Z"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "cagr01",
+  "name": "Orrenwe's Old Ring",
+  "quality": "uncommon",
+  "itemLevel": 35,
+  "slot": "finger",
+  "requiredLevel": 6,
+  "icon": "ring",
+  "stats": {
+    "primary": 1,
+    "stamina": 1
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:25:24Z"
+  }
+}

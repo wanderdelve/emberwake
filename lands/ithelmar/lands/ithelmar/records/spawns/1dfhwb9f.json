@@ -1,0 +1,26 @@
+{
+  "id": "1dfhwb9f",
+  "npc": "eshalfl1",
+  "at": [38121.4, null, 27189.2],
+  "yaw": 107.0,
+  "respawn": 300,
+  "name": "Bess Tuffin",
+  "lean": "feminine",
+  "title": "Keeper of the Quay House",
+  "innkeeper": true,
+  "mail": true,
+  "rest": [
+    [38068, 27140],
+    [38188, 27140],
+    [38188, 27260],
+    [38068, 27260]
+  ],
+  "vendor": {
+    "sells": ["stock-gameplay:oat-cake", "stock-gameplay:smoked-sausage", "stock-gameplay:roast-fowl", "stock-gameplay:spiced-venison", "stock-gameplay:hearty-meat-pie", "stock-gameplay:well-water", "stock-gameplay:mint-tea", "stock-gameplay:honeyed-milk", "stock-gameplay:mountain-cider", "stock-gameplay:berry-cordial", "stock-gameplay:pear-nectar"]
+  },
+  "dialogue": "3gf5cntj",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:28:40Z"
+  }
+}

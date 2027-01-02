@@ -1,0 +1,14 @@
+{
+  "id": "mq8nylu9",
+  "creature": "eigrub01",
+  "at": [38698.3, null, 30270.6],
+  "yaw": 229.0,
+  "levels": [8, 8],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "spawnArea": "10dwdjzd",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:55:17Z"
+  }
+}

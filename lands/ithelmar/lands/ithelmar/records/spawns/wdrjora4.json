@@ -1,0 +1,13 @@
+{
+  "id": "wdrjora4",
+  "creature": "eihart01",
+  "at": [40550.0, null, 25800.0],
+  "yaw": 120.0,
+  "respawn": 300,
+  "wander": 30,
+  "levels": [7, 7],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:04:08Z"
+  }
+}

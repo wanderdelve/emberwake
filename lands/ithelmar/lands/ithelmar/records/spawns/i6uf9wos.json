@@ -1,0 +1,15 @@
+{
+  "id": "i6uf9wos",
+  "npc": "esdwarf1",
+  "at": [37990.0, 4.0, 26970.0],
+  "yaw": 90.0,
+  "respawn": 300,
+  "name": "Hild Brannoch",
+  "lean": "feminine",
+  "title": "Captain of the Deephome Boat",
+  "dialogue": "m4ux9mvz",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:28:37Z"
+  }
+}

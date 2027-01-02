@@ -1,0 +1,14 @@
+{
+  "id": "pv46afx8",
+  "creature": "eispny01",
+  "at": [39284.1, null, 23497.9],
+  "yaw": 205.0,
+  "levels": [2, 3],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "spawnArea": "nu1e1fss",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:53:48Z"
+  }
+}

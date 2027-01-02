@@ -1,0 +1,26 @@
+{
+  "creatureType": "beast",
+  "look": {
+    "body": "boar",
+    "coloration": "grey-touched"
+  },
+  "reaction": "hostile",
+  "name": "Grey-touched Boar",
+  "id": "eigboar1",
+  "family": "grey-touched",
+  "skinnable": true,
+  "levels": [6, 7],
+  "abilities": ["stock-gameplay:beast/bite"],
+  "tags": ["melee"],
+  "notes": "Lives in: the river's steps and Greywood. A boar the grey rot has reached: dull, blotched grey, its eyes gone milky.",
+  "attack": {
+    "speed": 2.8
+  },
+  "health": 1.25,
+  "damage": 0.9,
+  "armor": 1,
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T00:46:41Z"
+  }
+}

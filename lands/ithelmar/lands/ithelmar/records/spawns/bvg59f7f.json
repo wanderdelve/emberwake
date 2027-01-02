@@ -1,0 +1,19 @@
+{
+  "id": "bvg59f7f",
+  "npc": "eiwarden",
+  "at": [39736.0, null, 27613.0],
+  "yaw": 110.0,
+  "respawn": 300,
+  "name": "Thessan",
+  "lean": "masculine",
+  "title": "Quartermaster",
+  "vendor": {
+    "sells": ["stock-gameplay:cloth-pouch", "stock-gameplay:canvas-satchel", "stock-gameplay:travelers-haversack", "stock-gameplay:mining-pick", "stock-gameplay:skinning-knife", "stock-gameplay:smithing-hammer", "stock-gameplay:fishing-pole", "stock-gameplay:coarse-thread", "stock-gameplay:fine-thread"],
+    "repairs": true
+  },
+  "dialogue": "f5ygorjl",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T04:16:00Z"
+  }
+}

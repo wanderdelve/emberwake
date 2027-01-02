@@ -1,0 +1,14 @@
+{
+  "id": "itleaf01",
+  "name": "Grey Leaf",
+  "quality": "common",
+  "itemLevel": 5,
+  "stack": 20,
+  "description": "A leaf gone the colour of ash. It crumbles at the edges, though it should still be green.",
+  "kind": "quest",
+  "icon": "falling-leaf",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T02:52:58Z"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "incpu8nq",
+  "name": "The hart that limps",
+  "level": 7,
+  "zone": "fjhixovg",
+  "giver": "iw0bk3qh",
+  "hub": "fdk47f20",
+  "turnIn": "iw0bk3qh",
+  "after": ["97dcksgk"],
+  "text": {
+    "offer": "There's an old hart by the river's steps that I've watched for six winters. This spring he went grey down one side, and now he limps and strikes at anything that comes near.\n\nHe's suffering. I won't let that go on.\n\nGo east to the steps and find him, a little apart from the others. End it cleanly if you can, and thank him when it's done. I'd go myself, but he knows my scent and runs.",
+    "summary": "Find the Limping Hart by the river's steps east of Vesorrin, and end his suffering for Isreth.",
+    "waiting": "Is it done? Did you thank him?",
+    "done": "It's done, then. Thank you, and thank him. He gave this town meat for six winters without knowing it, and he deserved a better end than the grey was giving him. Take one of these. I'd rather it went to someone who understands why."
+  },
+  "rewards": {
+    "choice": [
+      {
+        "item": "isle/vsgt01"
+      },
+      {
+        "item": "isle/vsgt02"
+      },
+      {
+        "item": "isle/vsgt03"
+      }
+    ]
+  },
+  "objectives": [
+    {
+      "id": "hart",
+      "kill": "eihart01",
+      "count": 1,
+      "text": "The Limping Hart"
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:03:14Z"
+  }
+}

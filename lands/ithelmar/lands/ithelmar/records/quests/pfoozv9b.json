@@ -1,0 +1,32 @@
+{
+  "id": "pfoozv9b",
+  "name": "The falls",
+  "level": 8,
+  "zone": "fjhixovg",
+  "giver": "jja5tqil",
+  "hub": "gogjlxrl",
+  "turnIn": "jja5tqil",
+  "after": ["hz7sfpsq"],
+  "rewards": {
+    "xpScale": 0.5
+  },
+  "text": {
+    "offer": "You've seen the ash and the glass along this shore. You've seen what's left, anyway.\n\nGo and see the falls.\n\nFollow the trail south along the shelf to where the lake's water drops into the sea. Stand at the top, and watch it for a while. I can't explain what happens there, and I won't try. Come back and tell me if you saw it too, because I'd like to know I'm not the only one who does.",
+    "summary": "Follow the shelf trail south to the top of the falls, and stand there a while for Vaurel.",
+    "waiting": "The falls, south along the shelf. Did you see it?",
+    "done": "You saw the fire, then. My mother stood on this shelf that night with a bucket, as if a bucket could help. She told me of it all my life, and the falls remember it as well as she did. Sit down. I'll make tea."
+  },
+  "objectives": [
+    {
+      "id": "falls",
+      "reach": "5p0gzfjq",
+      "text": "Stand at the top of the falls",
+      "doneText": "The falls roar down into the sea. Then, for a moment, the roar is fire. The whole shore is burning behind you, red under a black sky, and something vast and bright is walking the cliffs, and the trees go up like torches one after another. Then it's only water again, and wind.",
+      "mapAreas": ["5p0gzfjq"]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T04:13:19Z"
+  }
+}

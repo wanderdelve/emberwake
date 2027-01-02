@@ -1,0 +1,14 @@
+{
+  "id": "swhony01",
+  "name": "Comb of Blossom Honey",
+  "quality": "common",
+  "itemLevel": 5,
+  "stack": 20,
+  "description": "A dripping comb of pale honey from Daisy's hives, tasting of apple blossom.",
+  "kind": "quest",
+  "icon": "potion-ball",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:39:58Z"
+  }
+}

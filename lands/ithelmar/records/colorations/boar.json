@@ -1,0 +1,76 @@
+{
+  "colorations": [
+    {
+      "name": "grey-touched",
+      "pattern": "grey-touched",
+      "colors": {
+        "coat": "#52463e",
+        "back": "#35302c",
+        "belly": "#645850",
+        "bare": "#85766e",
+        "eyes": "#b4b8b0",
+        "rot": "#94928a"
+      }
+    }
+  ],
+  "patterns": {
+    "grey-touched": {
+      "colors": {
+        "pupil": "#141212",
+        "hoof": "#2d2828",
+        "tusk": "#e6dbb8"
+      },
+      "areas": {
+        "everything": {
+          "color": "coat",
+          "marks": [
+            {
+              "kind": "patches",
+              "style": "mottled",
+              "color": "rot",
+              "amount": 0.35,
+              "size": 1.5
+            }
+          ]
+        },
+        "back": {
+          "color": "back",
+          "marks": [
+            {
+              "kind": "patches",
+              "style": "mottled",
+              "color": "rot",
+              "amount": 0.35,
+              "size": 1.5
+            }
+          ]
+        },
+        "crown": "back",
+        "lower": "belly",
+        "limbs": {
+          "color": "coat",
+          "marks": [
+            {
+              "kind": "patches",
+              "style": "mottled",
+              "color": "rot",
+              "amount": 0.35,
+              "size": 1.5
+            }
+          ]
+        },
+        "shins": {
+          "color": "coat",
+          "tone": 0.85
+        },
+        "eyes": "eyes",
+        "pupils": "pupil",
+        "nose": "bare",
+        "ears": "back",
+        "tuft": "back",
+        "hooves": "hoof",
+        "tusks": "tusk"
+      }
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "elwfycls",
+  "creature": "eiskua01",
+  "at": [43199.0, null, 25810.1],
+  "yaw": 147.0,
+  "levels": [8, 9],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "spawnArea": "v34pexxg",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:52:21Z"
+  }
+}

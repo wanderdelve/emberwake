@@ -1,0 +1,23 @@
+{
+  "id": "p45fdxtg",
+  "npc": "esgnome1",
+  "at": [39375.3, null, 25106.1],
+  "yaw": 95.0,
+  "respawn": 300,
+  "name": "Pim Fettle",
+  "lean": "masculine",
+  "title": "Wright",
+  "trains": {
+    "profession": "engineering",
+    "upTo": "Journeyman"
+  },
+  "vendor": {
+    "sells": ["stock-gameplay:cloth-pouch", "stock-gameplay:canvas-satchel", "stock-gameplay:travelers-haversack", "stock-gameplay:mining-pick", "stock-gameplay:skinning-knife", "stock-gameplay:smithing-hammer", "stock-gameplay:fishing-pole", "stock-gameplay:coarse-thread", "stock-gameplay:fine-thread"],
+    "repairs": true
+  },
+  "dialogue": "mj3e5dmj",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T04:14:19Z"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "i92ioa8p",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "The ford is mine to watch, and the roads that meet here. Up the river is the lake road, and over the footbridge is the way to the harbour.",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "What's up the river?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line2": {
+      "text": "The river's steps, where it drops out of the hills. Beyond them is the lake, and Ommeth on its north shore, and the grey.",
+      "at": [300.0, 0.0],
+      "choices": [
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line3": {
+      "text": "I watch the river every morning now, and some days the water looks grey. It's only the light, I tell myself, and mostly I believe it.",
+      "at": [600.0, 0.0],
+      "choices": [
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  },
+  "openings": [
+    {
+      "line": "line3",
+      "when": {
+        "finished": ["okefq90w"]
+      }
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T04:14:24Z"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "pev680it",
+  "creature": "eiharpy1",
+  "at": [42364.1, null, 28540.1],
+  "yaw": 56.0,
+  "levels": [8, 9],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "pack": "lqhhcb7s",
+  "spawnArea": "9yatzrhj",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:59:12Z"
+  }
+}

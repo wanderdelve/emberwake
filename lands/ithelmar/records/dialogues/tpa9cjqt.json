@@ -1,0 +1,80 @@
+{
+  "id": "tpa9cjqt",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "Mm, I sing over the ring at dusk so the returned come up gently. Do you remember anything from before?",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "Only a little.",
+          "next": "line2"
+        },
+        {
+          "text": "Why do you sing?",
+          "next": "line3"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line2": {
+      "text": "That's how it starts for everyone. A little, and then a little more, until one morning you find you know your own name for certain.",
+      "at": [300.0, 0.0],
+      "choices": [
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line3": {
+      "text": "The ring likes a tune, or I like to think it does. The returned seem to come up calmer when someone is singing over them.",
+      "at": [600.0, 0.0],
+      "choices": [
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line4": {
+      "text": "I keep thinking about your grey hall full of sleepers, and I've made a song of it. Mm, it won't end properly yet.",
+      "at": [900.0, 0.0],
+      "choices": [
+        {
+          "text": "Why won't it end?",
+          "next": "line5"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line5": {
+      "text": "Because I don't know how your dream ends, and neither do you. Come back when you've remembered more, and we'll finish it together.",
+      "at": [1200.0, 0.0],
+      "choices": [
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  },
+  "openings": [
+    {
+      "line": "line4",
+      "when": {
+        "finished": ["y0j8lxu0"]
+      }
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T02:58:52Z"
+  }
+}

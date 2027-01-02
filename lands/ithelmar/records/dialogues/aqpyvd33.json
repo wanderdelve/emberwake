@@ -1,0 +1,68 @@
+{
+  "id": "aqpyvd33",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "I keep the beacon lit for the Deephome boat, and I watch the sea while I do it. You can see the whole south coast from up here on a clear night.",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "What do you watch for?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line2": {
+      "text": "Weather, mostly, and boats that need a light. Lately it's lights on the headland where there shouldn't be any, and a boat that never comes in.",
+      "at": [300.0, 0.0],
+      "choices": [
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line3": {
+      "text": "The shrine's lamp is burning again. I watched it all night, the two of us keeping the coast between us, the way it used to be.",
+      "at": [600.0, 0.0],
+      "choices": [
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line4": {
+      "text": "The council has the ledger now. Aurenne read it twice and then sat very still for a long time, which I'm told is how she gets angry.",
+      "at": [900.0, 0.0],
+      "choices": [
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  },
+  "openings": [
+    {
+      "line": "line4",
+      "when": {
+        "finished": ["2j31tnd2"]
+      }
+    },
+    {
+      "line": "line3",
+      "when": {
+        "finished": ["xcamunkr"]
+      }
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:30:09Z"
+  }
+}

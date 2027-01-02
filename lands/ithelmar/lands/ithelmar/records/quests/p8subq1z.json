@@ -1,0 +1,117 @@
+{
+  "id": "p8subq1z",
+  "name": "Grey leaves",
+  "level": 3,
+  "zone": "fjhixovg",
+  "giver": "5jzkilbn",
+  "objectPools": [
+    {
+      "id": "leaves",
+      "type": "stock-objects:b01rng7v",
+      "spots": [
+        {
+          "at": [38496, 22766],
+          "yaw": 0.0,
+          "scale": 1.0,
+          "colors": ["#8e8d86", "#a5a49b", "#6f6e68", "#7c7b74"]
+        },
+        {
+          "at": [38432, 22654],
+          "yaw": 2.4,
+          "scale": 1.0,
+          "colors": ["#8e8d86", "#a5a49b", "#6f6e68", "#7c7b74"]
+        },
+        {
+          "at": [38304, 22686],
+          "yaw": 4.8,
+          "scale": 1.0,
+          "colors": ["#8e8d86", "#a5a49b", "#6f6e68", "#7c7b74"]
+        },
+        {
+          "at": [38416, 22750],
+          "yaw": 0.92,
+          "scale": 1.0,
+          "colors": ["#8e8d86", "#a5a49b", "#6f6e68", "#7c7b74"]
+        },
+        {
+          "at": [38256, 22718],
+          "yaw": 3.32,
+          "scale": 1.0,
+          "colors": ["#8e8d86", "#a5a49b", "#6f6e68", "#7c7b74"]
+        },
+        {
+          "at": [38240, 22798],
+          "yaw": 5.72,
+          "scale": 1.0,
+          "colors": ["#8e8d86", "#a5a49b", "#6f6e68", "#7c7b74"]
+        },
+        {
+          "at": [38192, 22734],
+          "yaw": 1.84,
+          "scale": 1.0,
+          "colors": ["#8e8d86", "#a5a49b", "#6f6e68", "#7c7b74"]
+        },
+        {
+          "at": [38384, 22830],
+          "yaw": 4.24,
+          "scale": 1.0,
+          "colors": ["#8e8d86", "#a5a49b", "#6f6e68", "#7c7b74"]
+        },
+        {
+          "at": [38432, 22830],
+          "yaw": 0.36,
+          "scale": 1.0,
+          "colors": ["#8e8d86", "#a5a49b", "#6f6e68", "#7c7b74"]
+        },
+        {
+          "at": [38464, 22846],
+          "yaw": 2.76,
+          "scale": 1.0,
+          "colors": ["#8e8d86", "#a5a49b", "#6f6e68", "#7c7b74"]
+        },
+        {
+          "at": [38368, 22782],
+          "yaw": 5.16,
+          "scale": 1.0,
+          "colors": ["#8e8d86", "#a5a49b", "#6f6e68", "#7c7b74"]
+        },
+        {
+          "at": [38352, 22686],
+          "yaw": 1.28,
+          "scale": 1.0,
+          "colors": ["#8e8d86", "#a5a49b", "#6f6e68", "#7c7b74"]
+        }
+      ],
+      "show": 8
+    }
+  ],
+  "hub": "ia3z0gl4",
+  "turnIn": "5jzkilbn",
+  "after": ["glmgex2o"],
+  "text": {
+    "offer": "Someone brought me a leaf from the brook yesterday, and it was grey. It wasn't dead or dry, but it was grey right through like ash that forgot to fall.\n\nI have counted every kind of leaf on this isle. None of them does that.\n\nFollow the brook's bed west from the green to the wallow, and gather five of the grey leaves along the way. Wash your hands after.",
+    "summary": "Gather 5 grey leaves along the brook's bed between the green and the wallow to the west for Corrith.",
+    "waiting": "Five, I said, from along the brook. Are they all grey?",
+    "done": "All five, and every one of them grey to the stem. This isn't a sickness I know, and I know them all. I'll write to the wardens at Vesorrin. If it's come this far north, somebody downriver has seen it too."
+  },
+  "objectives": [
+    {
+      "id": "leaves",
+      "bring": "isle/itleaf01",
+      "count": 5,
+      "drops": [
+        {
+          "pool": "leaves",
+          "chance": 1,
+          "time": 1.5
+        }
+      ],
+      "text": "Grey leaves by the brook",
+      "mapAreas": ["pool:leaves"]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T02:55:39Z"
+  }
+}

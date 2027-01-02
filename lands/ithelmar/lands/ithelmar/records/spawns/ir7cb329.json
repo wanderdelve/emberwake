@@ -1,0 +1,15 @@
+{
+  "id": "ir7cb329",
+  "npc": "eifolk01",
+  "at": [39364.0, null, 25040.8],
+  "yaw": 47.0,
+  "respawn": 300,
+  "name": "Ilvane",
+  "lean": "feminine",
+  "title": "Seed-warden",
+  "dialogue": "qkqvdenb",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T04:14:06Z"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "vgg6gomt",
+  "creature": "eicind01",
+  "at": [42114.2, null, 27778.4],
+  "yaw": 100.0,
+  "levels": [8, 9],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "pack": "emrfl9y6",
+  "spawnArea": "5p8p9z9b",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:59:04Z"
+  }
+}

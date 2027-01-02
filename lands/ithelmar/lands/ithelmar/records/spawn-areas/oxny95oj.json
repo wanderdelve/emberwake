@@ -1,0 +1,31 @@
+{
+  "id": "oxny95oj",
+  "points": [
+    [39936.0, 29184.0],
+    [40448.0, 29184.0],
+    [40448.0, 29696.0],
+    [39936.0, 29696.0]
+  ],
+  "spawns": [
+    {
+      "creature": "eigstag1",
+      "density": 2.63,
+      "levels": [7, 7],
+      "pack": [1, 2],
+      "respawn": 180.0,
+      "wander": 15.0
+    },
+    {
+      "creature": "eigboar1",
+      "density": 2.63,
+      "levels": [7, 7],
+      "pack": [1, 1],
+      "respawn": 180.0,
+      "wander": 15.0
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:59:24Z"
+  }
+}

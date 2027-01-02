@@ -1,0 +1,144 @@
+{
+  "version": 1,
+  "ground": "ground",
+  "floors": [
+    {
+      "id": "ground",
+      "y": 0,
+      "height": 13,
+      "pieces": [
+        {
+          "op": "add",
+          "rect": [-14, -24, 14, 0]
+        }
+      ],
+      "lines": [
+        {
+          "from": [-14, -24],
+          "to": [14, -24]
+        },
+        {
+          "from": [14, -24],
+          "to": [14, 0]
+        },
+        {
+          "from": [14, 0],
+          "to": [-14, 0]
+        },
+        {
+          "from": [-14, 0],
+          "to": [-14, -24]
+        }
+      ],
+      "walls": [
+        {
+          "from": [-14, -24],
+          "to": [14, -24],
+          "openings": []
+        },
+        {
+          "from": [14, -24],
+          "to": [14, 0],
+          "openings": [
+            {
+              "kind": "window",
+              "width": 3,
+              "height": 7,
+              "sill": 4,
+              "along": 10.5
+            }
+          ]
+        },
+        {
+          "from": [14, 0],
+          "to": [-14, 0],
+          "openings": [
+            {
+              "kind": "gap",
+              "width": 22,
+              "height": 11,
+              "along": 3.0
+            }
+          ]
+        },
+        {
+          "from": [-14, 0],
+          "to": [-14, -24],
+          "openings": [
+            {
+              "kind": "window",
+              "width": 3,
+              "height": 7,
+              "sill": 4,
+              "along": 10.5
+            }
+          ]
+        }
+      ],
+      "rooms": [
+        {
+          "outline": [
+            [-14, -24],
+            [14, -24],
+            [14, 0],
+            [-14, 0]
+          ],
+          "name": "Workshop"
+        }
+      ],
+      "lights": [
+        {
+          "kind": "lamp",
+          "at": [-13.5, -12.0],
+          "up": 8,
+          "yaw": 90
+        },
+        {
+          "kind": "lamp",
+          "at": [13.5, -12.0],
+          "up": 8,
+          "yaw": 270
+        }
+      ],
+      "areas": [
+        [
+          [14, 0],
+          [-14, 0],
+          [-14, -24],
+          [14, -24]
+        ]
+      ]
+    }
+  ],
+  "connections": [],
+  "roofs": [
+    {
+      "outline": [
+        [-14, -24],
+        [14, -24],
+        [14, 0],
+        [-14, 0]
+      ],
+      "y": 13,
+      "style": "hip",
+      "pitch": 34,
+      "overhang": 5,
+      "kick": 5,
+      "kickPitch": 13.6,
+      "upsweep": 5,
+      "upsweepReach": 10
+    }
+  ],
+  "name": "Elven workshop",
+  "tags": ["elven", "work", "town"],
+  "theme": "ithelmar:elven",
+  "plinth": {
+    "out": 1.5
+  },
+  "collection": "0dzm808y",
+  "id": "0rl18a6n",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T21:29:23Z"
+  }
+}

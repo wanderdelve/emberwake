@@ -1,0 +1,54 @@
+{
+  "id": "okefq90w",
+  "name": "What eats the grey",
+  "level": 6,
+  "zone": "fjhixovg",
+  "giver": "w6w1faes",
+  "hub": "fdk47f20",
+  "turnIn": "w6w1faes",
+  "after": ["97dcksgk"],
+  "text": {
+    "offer": "The boars and stags at the steps have gone grey in patches, and they've turned mean. I watched a stag go for a heron yesterday, and stags don't do that.\n\nThe wardens at Ommeth will want to see the hides. Maevra there knows more about sickness than I do.\n\nGo back up to the river's steps. Bring me three pieces of hide from the grey-touched boars and stags, and I'll send them on to the lake.",
+    "summary": "Bring Tavrin 3 grey-touched hides from the boars and stags at the river's steps.",
+    "waiting": "Three hides, from the grey ones. Any luck?",
+    "done": "Three hides, and every one of them cold. A dead beast's hide shouldn't be cold right through on a warm day like this. I'll pack them for Ommeth tonight. Whatever is in the lake, it's coming downriver toward us."
+  },
+  "rewards": {
+    "choice": [
+      {
+        "item": "isle/vsgs01"
+      },
+      {
+        "item": "isle/vsgs02"
+      },
+      {
+        "item": "isle/vsgs03"
+      }
+    ]
+  },
+  "objectives": [
+    {
+      "id": "hides",
+      "bring": "isle/vshide01",
+      "count": 3,
+      "drops": [
+        {
+          "creature": "eigboar1",
+          "area": "gkajqrkt",
+          "chance": 0.5
+        },
+        {
+          "creature": "eigstag1",
+          "area": "gkajqrkt",
+          "chance": 0.5
+        }
+      ],
+      "text": "Grey-touched hides",
+      "mapAreas": ["gkajqrkt"]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:03:12Z"
+  }
+}

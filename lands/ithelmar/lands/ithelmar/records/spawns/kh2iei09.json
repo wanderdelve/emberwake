@@ -1,0 +1,14 @@
+{
+  "id": "kh2iei09",
+  "creature": "eispny01",
+  "at": [37123.9, null, 22372.1],
+  "yaw": 223.0,
+  "levels": [3, 3],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "spawnArea": "kbdi4fbq",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:54:05Z"
+  }
+}

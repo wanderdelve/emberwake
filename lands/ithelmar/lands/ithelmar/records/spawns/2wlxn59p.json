@@ -1,0 +1,14 @@
+{
+  "id": "2wlxn59p",
+  "creature": "bsspid01",
+  "at": [39384.6, null, 25950.0],
+  "yaw": 263.0,
+  "levels": [5, 6],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "spawnArea": "swac3pzo",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:54:59Z"
+  }
+}

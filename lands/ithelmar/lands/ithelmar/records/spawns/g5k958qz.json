@@ -1,0 +1,22 @@
+{
+  "id": "g5k958qz",
+  "npc": "eifolk01",
+  "at": [39248.0, null, 25095.7],
+  "yaw": 275.0,
+  "respawn": 300,
+  "name": "Thirwen",
+  "lean": "feminine",
+  "title": "Healer",
+  "trains": {
+    "profession": "first-aid",
+    "upTo": "Journeyman"
+  },
+  "vendor": {
+    "sells": ["stock-gameplay:linen-cloth", "stock-gameplay:health-potion"]
+  },
+  "dialogue": "3z3m0m56",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T04:15:17Z"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "e7pb8540",
+  "creature": "eisnapt1",
+  "at": [38725.0, null, 25500.8],
+  "yaw": 88.0,
+  "levels": [5, 5],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "spawnArea": "w4si515p",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:51:55Z"
+  }
+}

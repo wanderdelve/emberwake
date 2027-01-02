@@ -1,0 +1,78 @@
+{
+  "id": "uwce59k8",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "I hunt for the town, and I teach the skinning of what's hunted. We take what we need and we thank what we take.",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "Show me what you have.",
+          "do": "vendor"
+        },
+        {
+          "text": "Teach me skinning.",
+          "do": "train"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line2": {
+      "text": "I went up to the steps this morning and sat where the hart used to drink. Nothing came down to the water while I was there.",
+      "at": [300.0, 0.0],
+      "choices": [
+        {
+          "text": "Show me what you have.",
+          "do": "vendor"
+        },
+        {
+          "text": "Teach me skinning.",
+          "do": "train"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line3": {
+      "text": "The vale's quieter. The bears that are left look fatter already, which is as it should be, though I don't enjoy being right about it.",
+      "at": [600.0, 0.0],
+      "choices": [
+        {
+          "text": "Show me what you have.",
+          "do": "vendor"
+        },
+        {
+          "text": "Teach me skinning.",
+          "do": "train"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  },
+  "openings": [
+    {
+      "line": "line3",
+      "when": {
+        "finished": ["9fw3iq8l"]
+      }
+    },
+    {
+      "line": "line2",
+      "when": {
+        "finished": ["incpu8nq"]
+      }
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T04:14:39Z"
+  }
+}

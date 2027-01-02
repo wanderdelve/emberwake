@@ -1,0 +1,40 @@
+{
+  "id": "tecwzhg7",
+  "name": "Too clean, too old",
+  "level": 7,
+  "zone": "fjhixovg",
+  "giver": "l6sgb4h7",
+  "hub": "gsuyltdv",
+  "turnIn": "wbi4a15h",
+  "after": ["b0j9yow5"],
+  "text": {
+    "offer": "I'm sure of it, but I've been wrong before, and I won't go accusing a trader on my own say. Tibbet has worked wood all his life.\n\nShow him the plank.\n\nHe's down at the boat slip on the shingle, west of the green. Ask him what it is and how old it is, and whether it was cut or blown down. Say nothing to Sella, whatever he tells you.",
+    "summary": "Show Sella's plank to Tibbet Crank at the boat slip west of Caelira's green.",
+    "waiting": "Tibbet's at the slip. Show him the plank.",
+    "done": "Where did you get this? It's giant sycamore from the south woods, four hundred years old at least, and it was felled with a saw, not blown down. Nobody here would cut one of those. Nobody here would dare."
+  },
+  "rewards": {
+    "items": [
+      {
+        "item": "isle/cagr01"
+      }
+    ]
+  },
+  "objectives": [
+    {
+      "id": "plank",
+      "bring": "isle/caplnk01",
+      "count": 1,
+      "text": "Sella's plank"
+    }
+  ],
+  "given": [
+    {
+      "item": "isle/caplnk01"
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:27:12Z"
+  }
+}

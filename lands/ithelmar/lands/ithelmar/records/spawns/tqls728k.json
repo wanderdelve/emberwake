@@ -1,0 +1,14 @@
+{
+  "id": "tqls728k",
+  "creature": "eispny01",
+  "at": [39420.4, null, 21299.4],
+  "yaw": 150.0,
+  "levels": [2, 3],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "spawnArea": "r0p4g3aq",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:55:05Z"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "2p962wbh",
+  "creature": "eihound1",
+  "at": [38456.0, null, 26611.9],
+  "yaw": 83.0,
+  "levels": [7, 7],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "spawnArea": "pqo4oqh3",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:54:31Z"
+  }
+}

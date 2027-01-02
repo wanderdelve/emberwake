@@ -1,0 +1,81 @@
+{
+  "creatureType": "humanoid",
+  "look": {
+    "body": "humanoid",
+    "build": [0.6, 0.9],
+    "height": [5.6, 6.3],
+    "hair": ["short", "receding", "ponytail", "long", "bald", "mullet"],
+    "beard": ["none", "none", "stubble", "full", "goatee"],
+    "expression": ["frown", "smirk", "default"],
+    "colors": {
+      "skin": ["#f3d6bd", "#e8c2a0", "#e0b48c", "#d1a077", "#be8558", "#a56d48", "#8d5a3a", "#6b4029", "#4f2f1f"],
+      "hair": ["#2a1e16", "#3a2a1a", "#4a3020", "#5e4030", "#7a5a3a", "#9a7a50", "#6b6b6b"],
+      "primary": ["#5a4e3a", "#4a4636", "#6a5840", "#3e3a2e", "#5e5444", "#4a3e30"],
+      "secondary": ["#5a4e3a", "#4a4636", "#6a5840", "#3e3a2e", "#5e5444", "#4a3e30"]
+    },
+    "loadouts": [
+      {
+        "weapon": "greataxe",
+        "weaponStyle": "crude",
+        "armor": {
+          "chest": {
+            "type": "leather",
+            "style": "tattered",
+            "colors": [
+              ["#5a4e3a", "#4a4636", "#6a5840", "#3e3a2e", "#5e5444", "#4a3e30"],
+              ["#5a4e3a", "#4a4636", "#6a5840", "#3e3a2e", "#5e5444", "#4a3e30"]
+            ]
+          },
+          "legs": {
+            "type": "cloth",
+            "style": "tattered",
+            "colors": [
+              ["#5a4e3a", "#4a4636", "#6a5840", "#3e3a2e", "#5e5444", "#4a3e30"],
+              ["#5a4e3a", "#4a4636", "#6a5840", "#3e3a2e", "#5e5444", "#4a3e30"]
+            ]
+          }
+        }
+      },
+      {
+        "weapon": "axe",
+        "weaponStyle": "crude",
+        "armor": {
+          "chest": {
+            "type": "cloth",
+            "style": "tattered",
+            "colors": [
+              ["#5a4e3a", "#4a4636", "#6a5840", "#3e3a2e", "#5e5444", "#4a3e30"],
+              ["#5a4e3a", "#4a4636", "#6a5840", "#3e3a2e", "#5e5444", "#4a3e30"]
+            ]
+          },
+          "hands": {
+            "type": "leather",
+            "style": "tattered",
+            "colors": [
+              ["#5a4e3a", "#4a4636", "#6a5840", "#3e3a2e", "#5e5444", "#4a3e30"],
+              ["#5a4e3a", "#4a4636", "#6a5840", "#3e3a2e", "#5e5444", "#4a3e30"]
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "reaction": "hostile",
+  "name": "Poacher Feller",
+  "id": "eifell01",
+  "family": "poachers",
+  "levels": [8, 9],
+  "abilities": ["stock-gameplay:humanoid/strike"],
+  "tags": ["melee"],
+  "notes": "Lives in: the poachers' landing on the headland. Mainland woodcutters felling the isle's old trees for the buyer.",
+  "attack": {
+    "speed": 2.8
+  },
+  "health": 1.25,
+  "damage": 0.9,
+  "armor": 1,
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T23:57:00Z"
+  }
+}

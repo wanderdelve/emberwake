@@ -1,0 +1,14 @@
+{
+  "id": "stmsvlms",
+  "creature": "nhfox001",
+  "at": [38785.8, null, 22624.8],
+  "yaw": 125.0,
+  "levels": [1, 2],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "spawnArea": "2bz2sb25",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:51:51Z"
+  }
+}

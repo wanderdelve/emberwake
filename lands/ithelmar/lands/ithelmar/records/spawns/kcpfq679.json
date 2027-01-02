@@ -1,0 +1,14 @@
+{
+  "id": "kcpfq679",
+  "creature": "eihound1",
+  "at": [38770.1, null, 28949.4],
+  "yaw": 312.0,
+  "levels": [7, 8],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "spawnArea": "659w4dwn",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:54:51Z"
+  }
+}

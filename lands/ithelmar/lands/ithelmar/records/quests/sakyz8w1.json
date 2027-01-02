@@ -1,0 +1,43 @@
+{
+  "id": "sakyz8w1",
+  "name": "Harpies",
+  "level": 8,
+  "zone": "fjhixovg",
+  "giver": "jja5tqil",
+  "hub": "gogjlxrl",
+  "turnIn": "jja5tqil",
+  "after": ["hz7sfpsq"],
+  "text": {
+    "offer": "The harpies on the cliffs north of here used to keep to themselves. This year they come down the shelf at dusk, screeching, and they've taken to stealing washing off my line.\n\nI have very little washing.\n\nGo north along the shelf trail to the harpy cliffs and drive off eight of them. Don't go too near the edge while you fight, because they like to knock people off it, and it's a long way down.",
+    "summary": "Drive off 8 cliff harpies on the harpy cliffs, north along the shelf from Vauresse, for Vaurel.",
+    "waiting": "Harpies, north along the shelf. Still screeching?",
+    "done": "Quiet at last, and my shirts will stay on the line tonight. I've had this hat longer than most of the trees on this shore, and you're welcome to it. It's the only thing in the house that never blew away."
+  },
+  "rewards": {
+    "choice": [
+      {
+        "item": "isle/vrgh01"
+      },
+      {
+        "item": "isle/vrgh02"
+      },
+      {
+        "item": "isle/vrgh03"
+      }
+    ]
+  },
+  "objectives": [
+    {
+      "id": "harpies",
+      "kill": "eiharpy1",
+      "count": 8,
+      "area": "orqq2pg5",
+      "text": "Cliff harpies on the harpy cliffs",
+      "mapAreas": ["orqq2pg5"]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T04:13:15Z"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "omgt01",
+  "name": "Maevra's Failed Charm",
+  "quality": "uncommon",
+  "itemLevel": 35,
+  "slot": "trinket",
+  "requiredLevel": 6,
+  "icon": "gem-pendant",
+  "stats": {
+    "primary": 1,
+    "stamina": 1
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:33:10Z"
+  }
+}

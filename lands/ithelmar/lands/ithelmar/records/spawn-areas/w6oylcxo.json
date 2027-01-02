@@ -1,0 +1,31 @@
+{
+  "id": "w6oylcxo",
+  "points": [
+    [40448.0, 29696.0],
+    [40960.0, 29696.0],
+    [40960.0, 30208.0],
+    [40448.0, 30208.0]
+  ],
+  "spawns": [
+    {
+      "creature": "bswolf01",
+      "density": 2.63,
+      "levels": [8, 9],
+      "pack": [1, 2],
+      "respawn": 180.0,
+      "wander": 15.0
+    },
+    {
+      "creature": "tbboar01",
+      "density": 2.63,
+      "levels": [8, 9],
+      "pack": [1, 1],
+      "respawn": 180.0,
+      "wander": 15.0
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:59:32Z"
+  }
+}

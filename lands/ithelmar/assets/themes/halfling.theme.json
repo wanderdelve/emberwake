@@ -1,0 +1,33 @@
+{
+  "id": "halfling",
+  "name": "Halfling",
+  "walls": {
+    "outside": {"preset": "plaster", "color": "#dcc28a"},
+    "inside": {"preset": "plaster", "color": "#e4d2a6"}
+  },
+  "floor": {"color": "#a07a4e", "tile": {"image": "biplank0", "every": 3.0, "jitter": 0.15}},
+  "ceiling": {"color": "#8c6a42", "tile": {"image": "biacros0", "every": 3.0, "jitter": 0.15}},
+  "roof": {"color": "#c9a24a", "tile": {"image": "bithtch0", "every": 3.5, "jitter": 0.12}},
+  "stairs": {"color": "#a8743a", "tile": {"image": "bigrain0", "every": 2.5, "jitter": 0.15}},
+  "ramp": {"color": "#8e98a2", "tile": {"image": "bistone0", "every": 4.0, "jitter": 0.12}},
+  "foundation": {"color": "#8a8a80", "tile": {"image": "bistone0", "every": 3.0, "jitter": 0.15}},
+  "trim": {
+    "surface": {"color": "#3a5a32", "tile": {"image": "bigrain0", "every": 2.5, "jitter": 0.15}},
+    "corners": false,
+    "beams": false,
+    "sills": true,
+    "base": {"color": "#8a8a80", "tile": {"image": "bistone0", "every": 3.0, "jitter": 0.15}},
+    "baseHeight": 1.5,
+    "baseProud": 0.3,
+    "inside": {"baseboard": false}
+  },
+  "door": "stock-objects:round-door",
+  "window": "stock-objects:round-leaded",
+  "light": "candle",
+  "thickness": {"wall": 1, "floor": 1, "roof": 1},
+  "scatter": {
+    "walls": {"damp": 0.15},
+    "floors": {"straw": 0.1},
+    "ceilings": {"soot": 0.3}
+  }
+}

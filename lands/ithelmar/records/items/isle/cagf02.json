@@ -1,0 +1,18 @@
+{
+  "id": "cagf02",
+  "name": "Cove-runner Boots",
+  "quality": "uncommon",
+  "itemLevel": 40,
+  "slot": "feet",
+  "armorType": "leather",
+  "requiredLevel": 7,
+  "icon": "boots",
+  "stats": {
+    "primary": 1,
+    "stamina": 1
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:25:25Z"
+  }
+}

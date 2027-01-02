@@ -1,0 +1,14 @@
+{
+  "id": "vyai48my",
+  "creature": "eispin01",
+  "at": [37100.9, null, 22823.5],
+  "yaw": 148.0,
+  "levels": [3, 3],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "spawnArea": "rxtrmlb8",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:57:25Z"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "fsxa3dtk",
+  "creature": "eispny01",
+  "at": [39958.8, null, 22384.6],
+  "yaw": 287.0,
+  "levels": [2, 2],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "spawnArea": "td9cbw4u",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:51:52Z"
+  }
+}

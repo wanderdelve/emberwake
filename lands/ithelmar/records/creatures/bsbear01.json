@@ -8,7 +8,7 @@
     "body": "bear"
   },
   "reaction": "hostile",
-  "levels": [5, 9],
+  "levels": [4, 10],
   "attack": {
     "speed": 2.8
   },
@@ -17,5 +17,9 @@
   "health": 1.25,
   "damage": 0.9,
   "armor": 1.0,
-  "notes": "Lives in: the wooded hills of the Northern heartland's plain, alone."
+  "notes": "Lives in: the wooded hills of the Northern heartland's plain, alone.",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:51:39Z"
+  }
 }

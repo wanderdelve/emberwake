@@ -1,0 +1,36 @@
+{
+  "id": "3n59advl",
+  "name": "Wolf pelts",
+  "level": 6,
+  "zone": "fjhixovg",
+  "giver": "kc1yg1o5",
+  "hub": "fdk47f20",
+  "turnIn": "kc1yg1o5",
+  "after": ["n31e5jau"],
+  "text": {
+    "offer": "The longhouse hangs wolf pelts on its walls each winter against the wind off the sea. This year's are worn through. The council sits with its cloaks on.\n\nThe wood wolves in Westwood have good winter coats already.\n\nGo north-west past the torn ring into Westwood, and bring me six pelts. Cut round the legs and down the belly, not across the back, so that none of it goes to waste.",
+    "summary": "Bring Sorael 6 wood wolf pelts from Westwood, north-west of Vesorrin.",
+    "waiting": "Round the legs, down the belly. How many so far?",
+    "done": "Six pelts, and cut the way I asked. The council will sit warm this winter. I'll use the trimmings for gloves and the sinew for thread, so nothing of them is wasted. That's the least we owe a wolf."
+  },
+  "objectives": [
+    {
+      "id": "pelts",
+      "bring": "isle/vspelt01",
+      "count": 6,
+      "drops": [
+        {
+          "creature": "bswolf01",
+          "area": "72nor0io",
+          "chance": 0.6
+        }
+      ],
+      "text": "Wood wolf pelts",
+      "mapAreas": ["72nor0io"]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:07:29Z"
+  }
+}

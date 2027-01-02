@@ -1,0 +1,17 @@
+{
+  "id": "cagn01",
+  "name": "Headland Shrine Pendant",
+  "quality": "uncommon",
+  "itemLevel": 45,
+  "slot": "neck",
+  "requiredLevel": 8,
+  "icon": "gem-pendant",
+  "stats": {
+    "primary": 1,
+    "stamina": 1
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:25:24Z"
+  }
+}

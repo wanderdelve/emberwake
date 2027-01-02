@@ -1,0 +1,14 @@
+{
+  "id": "hcvva915",
+  "creature": "eifell01",
+  "at": [39154.0, null, 31173.1],
+  "yaw": 221.0,
+  "levels": [8, 9],
+  "respawn": 180.0,
+  "wander": 0.0,
+  "spawnArea": "p4e2s2eo",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:52:16Z"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "colorations": [
+    {
+      "name": "grey-touched",
+      "pattern": "standard",
+      "colors": {
+        "scales": "#5e605a",
+        "belly": "#a09e94",
+        "markings": "#44443f",
+        "eyes": "#d4d4c8",
+        "speck": "#a4a29a"
+      }
+    }
+  ]
+}

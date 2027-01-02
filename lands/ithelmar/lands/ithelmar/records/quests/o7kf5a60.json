@@ -1,0 +1,42 @@
+{
+  "id": "o7kf5a60",
+  "name": "Driven back",
+  "level": 8,
+  "zone": "fjhixovg",
+  "giver": "d5drnnmb",
+  "hub": "4rfv7li7",
+  "turnIn": "d5drnnmb",
+  "after": ["kn1p8f2d"],
+  "text": {
+    "offer": "I've made up my mind. We can't kill whatever lives at the heart, and I won't pretend we can. But we can hurt it enough to send it down, and buy the shore a season.\n\nIt will fight back.\n\nGo out to the shelf again and draw it up. Keep out of its reach when it lashes, and kill whatever it calls up from the trunks. When it's hurt enough, it will sink, and that will do.",
+    "summary": "Draw up the grey shape at the lake's heart and fight it until it sinks back into the deep.",
+    "waiting": "Has it sunk back? Are you hurt?",
+    "done": "It sank, and the water went still behind it. That isn't a victory, and I won't call it one. It will come up again. But the shore will have a season, and Greywood might keep its green trees till spring."
+  },
+  "rewards": {
+    "choice": [
+      {
+        "item": "isle/omgc01"
+      },
+      {
+        "item": "isle/omgc02"
+      },
+      {
+        "item": "isle/omgc03"
+      }
+    ]
+  },
+  "objectives": [
+    {
+      "id": "shape",
+      "kill": "eigshape",
+      "count": 1,
+      "text": "Drive back the grey shape",
+      "mapAreas": ["mso6hzni"]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:34:14Z"
+  }
+}

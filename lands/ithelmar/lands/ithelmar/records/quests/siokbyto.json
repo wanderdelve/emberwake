@@ -1,0 +1,31 @@
+{
+  "id": "siokbyto",
+  "name": "Pulled up again",
+  "level": 4,
+  "zone": "fjhixovg",
+  "giver": "ccng1acf",
+  "hub": "fdk47f20",
+  "turnIn": "97maa7kv",
+  "after": ["n31e5jau"],
+  "text": {
+    "offer": "Oh, you mustn't step there, there are seedlings! Forgive me. Somebody came into the nursery last night and pulled up a whole row of young trees, and now I can't stop looking at the beds.\n\nThey left bare footprints in the wet ground.\n\nFollow the footprints north-west out of the yard and into the woods. Find where the saplings went, and please come back and tell me if they're alive.",
+    "summary": "Follow the bare footprints north-west from the nursery to find the missing saplings.",
+    "waiting": "Did you find them? Are they still alive?",
+    "done": "You followed the footprints here? Then you've found the ring, and me in it. I didn't take the saplings to hurt them... wait, do you hear that? No, it's gone again."
+  },
+  "objectives": [
+    {
+      "id": "ring",
+      "reach": "kifpo7qi",
+      "text": "Follow the footprints north-west",
+      "mapAreas": ["kifpo7qi"]
+    }
+  ],
+  "rewards": {
+    "xpScale": 0.5
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:12:47Z"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "swgs02",
+  "name": "Houndhide Shoulderpads",
+  "quality": "uncommon",
+  "itemLevel": 40,
+  "slot": "shoulders",
+  "armorType": "leather",
+  "requiredLevel": 7,
+  "icon": "mail-shirt",
+  "stats": {
+    "primary": 1,
+    "stamina": 1
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:40:00Z"
+  }
+}

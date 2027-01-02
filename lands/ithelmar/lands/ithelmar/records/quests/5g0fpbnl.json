@@ -1,0 +1,45 @@
+{
+  "id": "5g0fpbnl",
+  "name": "On the shore",
+  "level": 7,
+  "zone": "fjhixovg",
+  "giver": "2vft6qew",
+  "hub": "4rfv7li7",
+  "turnIn": "2vft6qew",
+  "after": ["fsc5ylrk"],
+  "text": {
+    "offer": "From up on the watch I can see the whole south shore, and lately it moves. Grey eels come up into the shallows, and the snappers with them, and neither used to leave the deep.\n\nThey're coming out of the lake.\n\nGo round to the south shore and kill five of the eels and five of the snappers. I'll watch from the tower, so wave if you need me. I won't come, but I'll wave back.",
+    "summary": "Kill 5 grey eels and 5 grey-touched snappers on the lake's south shore for Kestrin.",
+    "waiting": "Still moving on the south shore?",
+    "done": "I watched every one of them and I'll tell you something odd. They came up out of the water to meet you, and none of them tried to run. Beasts run when they're losing but these were sent. Take this ring, since it belongs to the watch."
+  },
+  "rewards": {
+    "items": [
+      {
+        "item": "isle/omgr01"
+      }
+    ]
+  },
+  "objectives": [
+    {
+      "id": "eels",
+      "kill": "eigeel01",
+      "count": 5,
+      "area": "77lvsncz",
+      "text": "Grey eels on the south shore",
+      "mapAreas": ["77lvsncz"]
+    },
+    {
+      "id": "snappers",
+      "kill": "eigsnap1",
+      "count": 5,
+      "area": "77lvsncz",
+      "text": "Grey-touched snappers on the south shore",
+      "mapAreas": ["77lvsncz"]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:34:41Z"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "xc3reoj1",
+  "name": "A cure that isn't",
+  "level": 7,
+  "zone": "fjhixovg",
+  "giver": "n0yuxfxa",
+  "hub": "4rfv7li7",
+  "turnIn": "n0yuxfxa",
+  "after": ["bjnw8pxa"],
+  "given": [
+    {
+      "item": "isle/omsalv01"
+    }
+  ],
+  "text": {
+    "offer": "If it's using the trees, it might be using the beasts as well, and a sickness I can treat. This salve heals most things a beast can catch.\n\nLet's find out.\n\nGo back into Greywood and rub the salve into four of the grey-touched boars or stags. They won't thank you for it, so be quick. Then come back and tell me whether the grey fades, or spreads, or does nothing.",
+    "summary": "Use Maevra's salve on 4 grey-touched boars or stags in Greywood, then report back to her.",
+    "waiting": "Did the grey fade at all?",
+    "done": "It didn't even slow down? Then it isn't a sickness, because a sickness answers to something. This is a thing with a will of its own, and it's coming up out of the lake. Keep this charm. It didn't work either."
+  },
+  "rewards": {
+    "items": [
+      {
+        "item": "isle/omgt01"
+      }
+    ]
+  },
+  "objectives": [
+    {
+      "id": "salve",
+      "act": [
+        {
+          "item": "isle/omsalv01",
+          "creature": "eigboar1",
+          "area": "xdv3mcx3"
+        },
+        {
+          "item": "isle/omsalv01",
+          "creature": "eigstag1",
+          "area": "xdv3mcx3"
+        }
+      ],
+      "count": 4,
+      "text": "Grey-touched beasts salved",
+      "mapAreas": ["xdv3mcx3"],
+      "doneText": "The salve sinks in, and for a moment the grey patch looks paler. Then it darkens again and spreads a finger's width further, as if the salve had fed it."
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:34:03Z"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "omgb01",
+  "name": "Rot-warden's Sash",
+  "quality": "uncommon",
+  "itemLevel": 35,
+  "slot": "waist",
+  "requiredLevel": 6,
+  "icon": "belt-buckles",
+  "stats": {
+    "primary": 1,
+    "stamina": 1
+  },
+  "armorType": "cloth",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:33:09Z"
+  }
+}

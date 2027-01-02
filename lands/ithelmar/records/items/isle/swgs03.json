@@ -1,0 +1,18 @@
+{
+  "id": "swgs03",
+  "name": "Gap-watch Pauldrons",
+  "quality": "uncommon",
+  "itemLevel": 40,
+  "slot": "shoulders",
+  "armorType": "plate",
+  "requiredLevel": 7,
+  "icon": "scale-mail",
+  "stats": {
+    "primary": 1,
+    "stamina": 1
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:40:00Z"
+  }
+}

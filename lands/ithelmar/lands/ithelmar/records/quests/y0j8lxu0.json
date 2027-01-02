@@ -1,0 +1,31 @@
+{
+  "id": "y0j8lxu0",
+  "name": "What you remember",
+  "level": 1,
+  "zone": "fjhixovg",
+  "giver": "8buqvsc7",
+  "hub": "ia3z0gl4",
+  "turnIn": "8buqvsc7",
+  "after": ["vx3epvvv"],
+  "text": {
+    "offer": "Mm. Do you remember anything yet? The returned often do, a little, when they sit by the pool they came up from.\n\nIt isn't a trick, and it doesn't hurt. You kneel at the water in the waking ring and look until something looks back.\n\nGo and kneel at the sacred pool in the heart of the ring, just west of the green. Then come and tell me what you saw. I like to know.",
+    "summary": "Kneel at the sacred pool in the waking ring, just west of the green, then tell Seraine what you saw.",
+    "waiting": "Did the water show you anything? Take your time.",
+    "done": "A grey place with no sky, where everyone sleeps? How strange. Mm. Most of the returned see trees, or a hearth, or a face they loved. Perhaps you lived somewhere very far away. I'll sing over it tonight and see if it means anything."
+  },
+  "objectives": [
+    {
+      "id": "pool",
+      "use": "kind:stock-objects:0j91r3il",
+      "area": "d3w1zu3f",
+      "time": 3,
+      "text": "Kneel at the sacred pool",
+      "doneText": "You kneel and look down into the water. For a moment there's no glade at all, only a grey hall without walls or sky, where rows of people lie asleep and breathe together. One of them is you. Then the pool shows you only your own face again.",
+      "mapAreas": ["d3w1zu3f"]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T02:53:24Z"
+  }
+}

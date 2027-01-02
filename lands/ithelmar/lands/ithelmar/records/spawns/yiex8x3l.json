@@ -1,0 +1,14 @@
+{
+  "id": "yiex8x3l",
+  "creature": "eihound1",
+  "at": [39244.4, null, 29126.8],
+  "yaw": 184.0,
+  "levels": [8, 8],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "spawnArea": "eplj24v3",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:52:10Z"
+  }
+}

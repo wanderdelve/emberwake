@@ -1,0 +1,37 @@
+{
+  "id": "rcj9p5qf",
+  "name": "Dogs on the beach",
+  "level": 7,
+  "zone": "fjhixovg",
+  "giver": "l6sgb4h7",
+  "hub": "gsuyltdv",
+  "turnIn": "l6sgb4h7",
+  "after": ["6ceo9nc3"],
+  "text": {
+    "offer": "Alfie's collared dog wasn't alone. There are a dozen of them loose in the upper coves, big hounds with brass on their collars, and every one of them came off a boat I didn't count.\n\nThey've had two of Clem's goats already.\n\nGo south past the shingle to the upper coves, and put down eight of the hounds. Whoever brought them will miss them, and I want them to know they've been noticed.",
+    "summary": "Put down 8 poachers' hounds in the upper coves south of Caelira for Orrenwe.",
+    "waiting": "The hounds, in the upper coves. How many so far?",
+    "done": "Eight hounds, and all of them with brass collars. Brass costs money, so somebody is spending a great deal to hunt on an isle that doesn't sell its game. Take this cloak. The harbour watch used to wear them, back when there was a watch."
+  },
+  "rewards": {
+    "items": [
+      {
+        "item": "isle/cagk01"
+      }
+    ]
+  },
+  "objectives": [
+    {
+      "id": "hounds",
+      "kill": "eihound1",
+      "count": 8,
+      "area": "9zd1vgxj",
+      "text": "Poachers' hounds in the upper coves",
+      "mapAreas": ["9zd1vgxj"]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:25:30Z"
+  }
+}

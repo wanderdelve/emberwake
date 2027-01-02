@@ -1,0 +1,30 @@
+{
+  "id": "525zjxo3",
+  "name": "Mud-snappers",
+  "level": 5,
+  "zone": "fjhixovg",
+  "giver": "0x3vjq87",
+  "hub": "fdk47f20",
+  "turnIn": "0x3vjq87",
+  "after": ["n31e5jau"],
+  "text": {
+    "offer": "I'd have fish for sale, if only the snapping turtles would leave my lines alone. They come up out of the reeds and take the catch right off the hook, and then they take the hook as well.\n\nI've lost eleven hooks this month. Eleven!\n\nGo down to the reed bank south-west of the ford, where the river goes slow. Kill six of the snappers, and I'll sell you fish at a fair price.",
+    "summary": "Kill 6 snapping turtles at the reed bank south-west of the ford for Posy Dimmock.",
+    "waiting": "Are the snappers still at my lines?",
+    "done": "Six snappers, and my lines will stay whole for a week at least! There, I feel better already. Alfie would have laughed at me for fretting about hooks. He always said the river gives back what it takes, in the end."
+  },
+  "objectives": [
+    {
+      "id": "snappers",
+      "kill": "eisnapt1",
+      "count": 6,
+      "area": "t4mfpwdp",
+      "text": "Snapping turtles at the reed bank",
+      "mapAreas": ["t4mfpwdp"]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:07:08Z"
+  }
+}

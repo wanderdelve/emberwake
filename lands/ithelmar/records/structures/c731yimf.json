@@ -1,0 +1,241 @@
+{
+  "version": 1,
+  "ground": "deck",
+  "floors": [
+    {
+      "id": "deck",
+      "name": "main deck",
+      "y": 5.5,
+      "height": 8,
+      "areas": [
+        [
+          [11.7, -14.75],
+          [13.5, -14.7],
+          [21.3, -14.09],
+          [22.5, -13.99],
+          [23.25, -13.99],
+          [31.7, -12.47],
+          [33, -12.23],
+          [43.14, -9.19],
+          [44.59, -8.7],
+          [48.59, -6.28],
+          [51.15, -4.52],
+          [53, -2.53],
+          [53, 2.53],
+          [51.15, 4.52],
+          [48.59, 6.28],
+          [44.59, 8.7],
+          [43.14, 9.19],
+          [33, 12.23],
+          [31.7, 12.47],
+          [23.25, 13.99],
+          [22.5, 13.99],
+          [21.3, 14.09],
+          [13.5, 14.7],
+          [11.7, 14.75],
+          [0, 15.06],
+          [-27, 15.06],
+          [-28.2, 14.91],
+          [-36, 13.99],
+          [-37.35, 13.65],
+          [-46.45, 11.52],
+          [-47.18, 11.13],
+          [-50, 9.8],
+          [-50, -9.8],
+          [-47.18, -11.13],
+          [-46.45, -11.52],
+          [-37.35, -13.65],
+          [-36, -13.99],
+          [-28.2, -14.91],
+          [-27, -15.06],
+          [0, -15.06]
+        ]
+      ],
+      "walls": [],
+      "pieces": [
+        {
+          "op": "add",
+          "rect": [-50, -16, 53, 16]
+        }
+      ],
+      "objects": [
+        {
+          "type": "stock-objects:b089lokm",
+          "at": [18, 0],
+          "yaw": 0.0,
+          "scale": 1.4,
+          "height": 30.0,
+          "footprint": {
+            "rect": [2.8, 2.8]
+          }
+        },
+        {
+          "type": "stock-objects:b089lokm",
+          "at": [-12, 0],
+          "yaw": 0.0,
+          "scale": 1.6,
+          "height": 30.0,
+          "footprint": {
+            "rect": [2.8, 2.8]
+          }
+        },
+        {
+          "type": "stock-objects:b1q552oi",
+          "at": [-40, 0],
+          "yaw": 1.5708,
+          "scale": 1,
+          "height": 6.0,
+          "footprint": {
+            "rect": [3.59, 1.5]
+          }
+        },
+        {
+          "type": "stock-objects:b18xh5g9",
+          "at": [50, 0],
+          "yaw": 1.5708,
+          "scale": 1,
+          "height": 5.05,
+          "footprint": {
+            "rect": [1.91, 3.02]
+          }
+        },
+        {
+          "type": "stock-objects:bfort014",
+          "at": [2, -8],
+          "yaw": 0.0,
+          "scale": 1,
+          "height": 5.24,
+          "footprint": {
+            "rect": [5.46, 3.0]
+          }
+        },
+        {
+          "type": "stock-objects:bcave016",
+          "at": [4, 8],
+          "yaw": 0.2618,
+          "scale": 1,
+          "height": 3.8,
+          "footprint": {
+            "rect": [4.8, 3.0]
+          }
+        },
+        {
+          "type": "stock-objects:bvill002",
+          "at": [-26, 9],
+          "yaw": 0.0,
+          "scale": 1,
+          "height": 6.01,
+          "footprint": {
+            "rect": [4.5, 2.6]
+          }
+        },
+        {
+          "type": "stock-objects:bfort014",
+          "at": [30, 7],
+          "yaw": -0.1745,
+          "scale": 1,
+          "height": 5.24,
+          "footprint": {
+            "rect": [5.46, 3.0]
+          }
+        },
+        {
+          "type": "stock-objects:iyan4rs2",
+          "at": [18, 0],
+          "yaw": 0.0,
+          "scale": 1,
+          "up": 24.6,
+          "colors": ["#e6ecea", "#3f8a84", "#2e2636"],
+          "height": 7.07,
+          "footprint": {
+            "open": 1.0
+          }
+        },
+        {
+          "type": "stock-objects:fpbmbgpn",
+          "at": [18, 0],
+          "yaw": 0.0,
+          "scale": 1,
+          "up": 40.2,
+          "colors": ["#e6ecea", "#3f8a84", "#2e2636"],
+          "height": 7.07,
+          "footprint": {
+            "open": 1.0
+          }
+        },
+        {
+          "type": "stock-objects:3ads78hl",
+          "at": [-12, 0],
+          "yaw": 0.0,
+          "scale": 1,
+          "up": 28.6,
+          "colors": ["#e6ecea", "#3f8a84", "#2e2636"],
+          "height": 9.07,
+          "footprint": {
+            "open": 1.0
+          }
+        },
+        {
+          "type": "stock-objects:aqzkiimo",
+          "at": [-12, 0],
+          "yaw": 0.0,
+          "scale": 1,
+          "up": 47.8,
+          "colors": ["#e6ecea", "#3f8a84", "#2e2636"],
+          "height": 9.07,
+          "footprint": {
+            "open": 1.0
+          }
+        },
+        {
+          "type": "stock-objects:b089lokm",
+          "at": [-36, 0],
+          "yaw": 0.0,
+          "scale": 1.1,
+          "height": 30.0,
+          "footprint": {
+            "rect": [2.8, 2.8]
+          }
+        },
+        {
+          "type": "stock-objects:2t9t4ujp",
+          "at": [-36, 0],
+          "yaw": 0.0,
+          "scale": 1,
+          "up": 22,
+          "colors": ["#e6ecea", "#3f8a84", "#2e2636"],
+          "height": 9.04,
+          "footprint": {
+            "open": 1.0
+          }
+        },
+        {
+          "type": "stock-objects:790iz596",
+          "at": [52, 0],
+          "yaw": 0.0,
+          "scale": 1,
+          "up": 8,
+          "colors": ["#e6ecea", "#3f8a84", "#2e2636"],
+          "height": 23.46,
+          "footprint": {
+            "open": 1.0
+          }
+        }
+      ]
+    }
+  ],
+  "connections": [],
+  "roofs": [],
+  "name": "Elven seed ship",
+  "kind": "ship",
+  "theme": "ithelmar:elven",
+  "hull": {
+    "shape": "stock-objects:carrack",
+    "scale": 0.75
+  },
+  "id": "c731yimf",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-31T20:52:59Z"
+  }
+}

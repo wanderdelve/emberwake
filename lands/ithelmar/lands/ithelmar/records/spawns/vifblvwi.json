@@ -1,0 +1,14 @@
+{
+  "id": "vifblvwi",
+  "creature": "nhfox001",
+  "at": [37863.2, null, 22539.4],
+  "yaw": 301.0,
+  "levels": [2, 3],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "spawnArea": "t01xm7st",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:54:53Z"
+  }
+}

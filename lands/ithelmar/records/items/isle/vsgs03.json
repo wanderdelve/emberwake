@@ -1,0 +1,18 @@
+{
+  "id": "vsgs03",
+  "name": "Upriver Pauldrons",
+  "quality": "uncommon",
+  "itemLevel": 30,
+  "slot": "shoulders",
+  "armorType": "plate",
+  "requiredLevel": 5,
+  "icon": "scale-mail",
+  "stats": {
+    "primary": 1,
+    "stamina": 1
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:02:49Z"
+  }
+}

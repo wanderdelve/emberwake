@@ -1,0 +1,15 @@
+{
+  "id": "uzlrh0xq",
+  "npc": "eshuman1",
+  "at": [38849.0, null, 29327.0],
+  "yaw": 45.0,
+  "respawn": 300,
+  "name": "Dace",
+  "lean": "masculine",
+  "title": "Poacher Scout",
+  "dialogue": "4nm42y2r",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:43:46Z"
+  }
+}

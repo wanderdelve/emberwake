@@ -1,0 +1,14 @@
+{
+  "id": "adaqm64v",
+  "creature": "eicind01",
+  "at": [42210.4, null, 28383.1],
+  "yaw": 175.0,
+  "levels": [8, 9],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "spawnArea": "23wv67mq",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:55:32Z"
+  }
+}

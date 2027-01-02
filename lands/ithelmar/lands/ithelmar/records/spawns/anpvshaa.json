@@ -1,0 +1,15 @@
+{
+  "id": "anpvshaa",
+  "creature": "tbboar01",
+  "at": [40648.4, null, 30805.9],
+  "yaw": 176.0,
+  "levels": [9, 10],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "pack": "e3q2e0op",
+  "spawnArea": "0svxwt8m",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:59:40Z"
+  }
+}

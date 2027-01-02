@@ -1,0 +1,14 @@
+{
+  "id": "omoil001",
+  "name": "Cask of Lamp Oil",
+  "quality": "common",
+  "itemLevel": 5,
+  "stack": 20,
+  "description": "A small cask of lamp oil from the lake lodge, sealed with wax and addressed to Vaurel.",
+  "kind": "quest",
+  "icon": "potion-ball",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:33:09Z"
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "id": "glmgex2o",
+  "name": "Fallen seed",
+  "level": 2,
+  "zone": "fjhixovg",
+  "giver": "5jzkilbn",
+  "objectPools": [
+    {
+      "id": "cones",
+      "type": "stock-objects:b1r88ekj",
+      "spots": [
+        {
+          "at": [38844, 22316],
+          "yaw": 0.0,
+          "scale": 1.0
+        },
+        {
+          "at": [38796, 22332],
+          "yaw": 2.4,
+          "scale": 1.0
+        },
+        {
+          "at": [38988, 22716],
+          "yaw": 4.8,
+          "scale": 1.0
+        },
+        {
+          "at": [38892, 22380],
+          "yaw": 0.92,
+          "scale": 1.0
+        },
+        {
+          "at": [38668, 22620],
+          "yaw": 3.32,
+          "scale": 1.0
+        },
+        {
+          "at": [38988, 22796],
+          "yaw": 5.72,
+          "scale": 1.0
+        },
+        {
+          "at": [38716, 22668],
+          "yaw": 1.84,
+          "scale": 1.0
+        },
+        {
+          "at": [38796, 22492],
+          "yaw": 4.24,
+          "scale": 1.0
+        },
+        {
+          "at": [38908, 22716],
+          "yaw": 0.36,
+          "scale": 1.0
+        },
+        {
+          "at": [38716, 22620],
+          "yaw": 2.76,
+          "scale": 1.0
+        },
+        {
+          "at": [38892, 22636],
+          "yaw": 5.16,
+          "scale": 1.0
+        },
+        {
+          "at": [38796, 22364],
+          "yaw": 1.28,
+          "scale": 1.0
+        },
+        {
+          "at": [39036, 22396],
+          "yaw": 3.68,
+          "scale": 1.0
+        },
+        {
+          "at": [39100, 22508],
+          "yaw": 6.08,
+          "scale": 1.0
+        }
+      ],
+      "show": 10
+    }
+  ],
+  "hub": "ia3z0gl4",
+  "turnIn": "5jzkilbn",
+  "after": ["vx3epvvv"],
+  "text": {
+    "offer": "The old trees drop their cones in the first cold, and every one of them is worth more than I could tell you. We send them across the water so the mainland can grow again, and the glade's share is short.\n\nThey aren't pine cones, whatever you've heard. Pines are a different tree entirely.\n\nGather eight of the fallen cones from under the old trees west and north of the green, and bring them to me.",
+    "summary": "Gather 8 fallen cones under the old trees west and north of the green for Corrith.",
+    "waiting": "That's how many, so far? I did say eight.",
+    "done": "All eight are closed! You'd be surprised how many people bring me the open ones, which are empty. These will go down to Vesorrin with the rest. In a few years they'll be trees on the other side of the water."
+  },
+  "objectives": [
+    {
+      "id": "cones",
+      "bring": "isle/itcone01",
+      "count": 8,
+      "drops": [
+        {
+          "pool": "cones",
+          "chance": 1,
+          "time": 1.5
+        }
+      ],
+      "text": "Fallen cones",
+      "mapAreas": ["pool:cones"]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T02:55:34Z"
+  }
+}

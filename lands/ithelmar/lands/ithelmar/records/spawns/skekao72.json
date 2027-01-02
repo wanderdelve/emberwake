@@ -1,0 +1,14 @@
+{
+  "id": "skekao72",
+  "creature": "eigstag1",
+  "at": [40229.2, null, 26863.8],
+  "yaw": 235.0,
+  "levels": [6, 7],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "spawnArea": "0449f7ir",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:52:35Z"
+  }
+}

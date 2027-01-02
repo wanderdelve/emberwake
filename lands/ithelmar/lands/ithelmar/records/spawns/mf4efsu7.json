@@ -1,0 +1,30 @@
+{
+  "id": "mf4efsu7",
+  "npc": "eshalfl1",
+  "at": [38206.6, null, 29645.4],
+  "yaw": 284.0,
+  "respawn": 300,
+  "name": "Rosa Kindburr",
+  "lean": "feminine",
+  "title": "Innkeeper",
+  "innkeeper": true,
+  "mail": true,
+  "rest": [
+    [38164, 29605],
+    [38244, 29605],
+    [38244, 29685],
+    [38164, 29685]
+  ],
+  "trains": {
+    "profession": "cooking",
+    "upTo": "Journeyman"
+  },
+  "vendor": {
+    "sells": ["stock-gameplay:oat-cake", "stock-gameplay:hearty-meat-pie", "stock-gameplay:roast-fowl", "stock-gameplay:well-water", "stock-gameplay:honeyed-milk", "stock-gameplay:mountain-cider", "stock-gameplay:pear-nectar", "stock-gameplay:flour", "stock-gameplay:salt", "stock-gameplay:mild-spices", "stock-gameplay:cooking-oil"]
+  },
+  "dialogue": "kp8ex27k",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:43:28Z"
+  }
+}

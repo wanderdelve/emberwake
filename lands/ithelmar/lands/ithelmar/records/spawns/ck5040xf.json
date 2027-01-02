@@ -1,0 +1,14 @@
+{
+  "id": "ck5040xf",
+  "creature": "bswolf01",
+  "at": [37241.7, null, 24642.1],
+  "yaw": 44.0,
+  "levels": [5, 6],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "spawnArea": "ku31s92f",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:56:02Z"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "creatureType": "beast",
+  "look": {
+    "body": "moth",
+    "coloration": "bud moth"
+  },
+  "reaction": "hostile",
+  "name": "Bud Moth",
+  "id": "eimoth01",
+  "family": "moths",
+  "levels": [7, 8],
+  "abilities": ["stock-gameplay:beast/bite"],
+  "tags": ["melee"],
+  "notes": "Lives in: the orchards. Pale moths the restless wild has swarmed over the blossom, laying grubs in the buds.",
+  "attack": {
+    "speed": 1.6
+  },
+  "health": 0.7,
+  "damage": 1.1,
+  "armor": 0.6,
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:07:54Z"
+  }
+}

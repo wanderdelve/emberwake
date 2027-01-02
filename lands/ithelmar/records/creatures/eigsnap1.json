@@ -1,0 +1,26 @@
+{
+  "creatureType": "beast",
+  "look": {
+    "body": "turtle",
+    "coloration": "grey-touched"
+  },
+  "reaction": "hostile",
+  "name": "Grey-touched Snapper",
+  "id": "eigsnap1",
+  "family": "grey-touched",
+  "skinnable": true,
+  "levels": [7, 7],
+  "abilities": ["stock-gameplay:beast/bite", "stock-gameplay:beast/hide"],
+  "tags": ["melee"],
+  "notes": "Lives in: the south shore. A snapping turtle the grey rot has reached, its shell blotched grey.",
+  "attack": {
+    "speed": 2.2
+  },
+  "health": 0.9,
+  "damage": 0.95,
+  "armor": 1.7,
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T00:46:42Z"
+  }
+}

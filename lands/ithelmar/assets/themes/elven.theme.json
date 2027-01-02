@@ -1,0 +1,33 @@
+{
+  "id": "elven",
+  "name": "Forest elf",
+  "walls": {
+    "outside": {"color": "#4a3d52", "tile": {"image": "biboard0", "every": 4.0, "jitter": 0.12}},
+    "inside": {"color": "#6a5a66", "tile": {"image": "biboard0", "every": 4.0, "jitter": 0.12}}
+  },
+  "floor": {"color": "#8a7a68", "tile": {"image": "biplank0", "every": 4.0, "jitter": 0.12}},
+  "ceiling": {"color": "#4a3d52", "tile": {"image": "biboard0", "every": 3.0, "jitter": 0.12}},
+  "roof": {"color": "#3f8a84", "tile": {"image": "bishngl0", "every": 3.0, "jitter": 0.12}},
+  "stairs": {"color": "#8a7a68", "tile": {"image": "biplank0", "every": 3.0, "jitter": 0.12}},
+  "ramp": {"color": "#8a7a68", "tile": {"image": "biplank0", "every": 4.0, "jitter": 0.12}},
+  "foundation": {"color": "#b8c8b0", "tile": {"image": "biblock0", "every": 4.0, "jitter": 0.1}},
+  "trim": {
+    "surface": {"color": "#2e2636", "tile": {"image": "bigrain0", "every": 2.5, "jitter": 0.12}},
+    "corners": true,
+    "beams": true,
+    "sills": true,
+    "cornerProud": 0.5,
+    "base": {"color": "#b8c8b0", "tile": {"image": "biblock0", "every": 3.0, "jitter": 0.1}},
+    "baseHeight": 2.5,
+    "baseProud": 0.4,
+    "inside": {"baseboard": true}
+  },
+  "door": "stock-objects:round-door",
+  "window": "stock-objects:latticed",
+  "fire": "#9fd6ff",
+  "light": "lamp",
+  "thickness": {"wall": 1, "floor": 1, "roof": 1},
+  "scatter": {
+    "walls": {"moss": 0.15}
+  }
+}

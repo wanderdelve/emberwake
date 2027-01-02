@@ -1,0 +1,14 @@
+{
+  "id": "edgoo2fv",
+  "creature": "eicind01",
+  "at": [42880.5, null, 27520.5],
+  "yaw": 216.0,
+  "levels": [8, 9],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "spawnArea": "cecui91z",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:58:56Z"
+  }
+}

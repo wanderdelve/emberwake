@@ -1,0 +1,14 @@
+{
+  "id": "llthmx4b",
+  "creature": "bsboar01",
+  "at": [38909.1, null, 27663.0],
+  "yaw": 304.0,
+  "levels": [6, 7],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "spawnArea": "gfz8mfes",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:54:36Z"
+  }
+}

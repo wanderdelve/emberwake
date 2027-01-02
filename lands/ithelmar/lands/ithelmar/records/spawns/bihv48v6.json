@@ -1,0 +1,14 @@
+{
+  "id": "bihv48v6",
+  "creature": "eipigl01",
+  "at": [39143.4, null, 21127.3],
+  "yaw": 286.0,
+  "levels": [2, 3],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "spawnArea": "gybd7532",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:56:49Z"
+  }
+}

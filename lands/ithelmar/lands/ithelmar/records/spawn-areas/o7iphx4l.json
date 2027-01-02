@@ -1,0 +1,30 @@
+{
+  "id": "o7iphx4l",
+  "points": [
+    [39936.0, 24064.0],
+    [40448.0, 24064.0],
+    [40448.0, 24576.0],
+    [39936.0, 24576.0]
+  ],
+  "spawns": [
+    {
+      "creature": "bswolf01",
+      "density": 4.26,
+      "levels": [5, 6],
+      "pack": [1, 2],
+      "respawn": 180.0,
+      "wander": 15.0
+    },
+    {
+      "creature": "stock-gameplay:deer",
+      "density": 0.4,
+      "levels": [4, 5],
+      "respawn": 180.0,
+      "wander": 30.0
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:58:14Z"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "creatureType": "humanoid",
+  "look": {
+    "body": "humanoid",
+    "height": [5.4, 7],
+    "build": [-0.2, 0.5],
+    "limbs": [-0.2, 0.5],
+    "shoulders": [-0.2, 0.55],
+    "waist": [-0.2, 0.45],
+    "hips": [-0.2, 0.55],
+    "jaw": [0, 0.5],
+    "faceLength": [0.6, 0.9],
+    "chin": [0.5, 1],
+    "ears": ["tipped", "swept", "leaf", "lofty", "trailing"],
+    "beard": "none",
+    "expression": ["neutral", "neutral", "smile"],
+    "colors": {
+      "primary": ["#d8cfb0", "#c8c09a", "#b8c4a0", "#a8b89a", "#7a9a6a", "#8a6a4a"],
+      "secondary": ["#5a6a4a", "#6a5a3a"]
+    },
+    "armor": {
+      "chest": {
+        "type": "cloth",
+        "style": "fine",
+        "colors": [
+          ["#d8cfb0", "#c8c09a", "#b8c4a0", "#a8b89a", "#7a9a6a"],
+          ["#6a7a4a"]
+        ]
+      },
+      "legs": {
+        "type": "cloth",
+        "style": "fine",
+        "colors": [
+          ["#5a5a44", "#6a6048"],
+          ["#4a4030"]
+        ]
+      },
+      "feet": {
+        "type": "leather",
+        "style": "fine",
+        "colors": [
+          ["#5a4a36"],
+          ["#3a3026"]
+        ]
+      }
+    },
+    "hair": ["long", "bun", "ponytail", "braids", "short", "topknot"]
+  },
+  "reaction": "friendly",
+  "name": "Elven Folk",
+  "id": "eifolk01",
+  "levels": [8, 8],
+  "says": ["The seed came up well this year.", "Mind the roots on the path."],
+  "notes": "Elves of the isle's hubs at their work: cloth in cream, pale green and russet.",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T16:51:08Z"
+  }
+}

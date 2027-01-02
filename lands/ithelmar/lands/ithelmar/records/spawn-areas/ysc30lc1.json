@@ -1,0 +1,31 @@
+{
+  "id": "ysc30lc1",
+  "points": [
+    [41472.0, 26112.0],
+    [41984.0, 26112.0],
+    [41984.0, 26624.0],
+    [41472.0, 26624.0]
+  ],
+  "spawns": [
+    {
+      "creature": "bswolf01",
+      "density": 2.28,
+      "levels": [7, 8],
+      "pack": [1, 2],
+      "respawn": 180.0,
+      "wander": 15.0
+    },
+    {
+      "creature": "eicind01",
+      "density": 2.28,
+      "levels": [8, 8],
+      "pack": [1, 1],
+      "respawn": 180.0,
+      "wander": 15.0
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:58:46Z"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "lkxpiufa",
+  "name": "Gone ahead",
+  "level": 4,
+  "zone": "fjhixovg",
+  "giver": "97maa7kv",
+  "hub": "fdk47f20",
+  "turnIn": "ir7cb329",
+  "after": ["5jnz1h0l"],
+  "given": [
+    {
+      "item": "isle/vslett01"
+    }
+  ],
+  "text": {
+    "offer": "Lirien went across to the mainland last month. She listened longer than any of us, and the voice told her to go, so she went.\n\nShe left a letter for Ilvane. I was meant to take it weeks ago, but I kept... Sorry. I kept forgetting.\n\nWould you carry it to Ilvane at the seed houses, east of the green? She'll want to send it across with the next seed.",
+    "summary": "Carry Lirien's letter from the torn ring to Ilvane at the seed houses in Vesorrin.",
+    "waiting": "Ilvane is at the seed houses. She's always there.",
+    "done": "A letter from Lirien, after a month! That girl had better be eating properly. She says the voice sent her across to find more like her. I'll send it back with the Deephome boat, but I don't like what it says."
+  },
+  "objectives": [
+    {
+      "id": "letter",
+      "bring": "isle/vslett01",
+      "count": 1,
+      "text": "Lirien's letter"
+    }
+  ],
+  "rewards": {
+    "xpScale": 0.5
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:13:09Z"
+  }
+}

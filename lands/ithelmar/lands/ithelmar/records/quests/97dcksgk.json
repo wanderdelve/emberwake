@@ -1,0 +1,129 @@
+{
+  "id": "97dcksgk",
+  "name": "Grey upstream",
+  "level": 6,
+  "zone": "fjhixovg",
+  "giver": "w6w1faes",
+  "objectPools": [
+    {
+      "id": "bark",
+      "type": "stock-objects:bmill010",
+      "spots": [
+        {
+          "at": [40438, 25478],
+          "yaw": 0.0,
+          "scale": 1.0,
+          "colors": ["#8e8d86", "#a5a49b", "#6f6e68", "#7c7b74"]
+        },
+        {
+          "at": [40470, 25398],
+          "yaw": 2.4,
+          "scale": 1.0,
+          "colors": ["#8e8d86", "#a5a49b", "#6f6e68", "#7c7b74"]
+        },
+        {
+          "at": [40134, 25574],
+          "yaw": 4.8,
+          "scale": 1.0,
+          "colors": ["#8e8d86", "#a5a49b", "#6f6e68", "#7c7b74"]
+        },
+        {
+          "at": [40390, 25510],
+          "yaw": 0.92,
+          "scale": 1.0,
+          "colors": ["#8e8d86", "#a5a49b", "#6f6e68", "#7c7b74"]
+        },
+        {
+          "at": [40262, 25702],
+          "yaw": 3.32,
+          "scale": 1.0,
+          "colors": ["#8e8d86", "#a5a49b", "#6f6e68", "#7c7b74"]
+        },
+        {
+          "at": [40262, 25526],
+          "yaw": 5.72,
+          "scale": 1.0,
+          "colors": ["#8e8d86", "#a5a49b", "#6f6e68", "#7c7b74"]
+        },
+        {
+          "at": [40166, 25558],
+          "yaw": 1.84,
+          "scale": 1.0,
+          "colors": ["#8e8d86", "#a5a49b", "#6f6e68", "#7c7b74"]
+        },
+        {
+          "at": [40326, 25430],
+          "yaw": 4.24,
+          "scale": 1.0,
+          "colors": ["#8e8d86", "#a5a49b", "#6f6e68", "#7c7b74"]
+        },
+        {
+          "at": [40006, 25430],
+          "yaw": 0.36,
+          "scale": 1.0,
+          "colors": ["#8e8d86", "#a5a49b", "#6f6e68", "#7c7b74"]
+        },
+        {
+          "at": [40342, 25686],
+          "yaw": 2.76,
+          "scale": 1.0,
+          "colors": ["#8e8d86", "#a5a49b", "#6f6e68", "#7c7b74"]
+        },
+        {
+          "at": [40150, 25686],
+          "yaw": 5.16,
+          "scale": 1.0,
+          "colors": ["#8e8d86", "#a5a49b", "#6f6e68", "#7c7b74"]
+        },
+        {
+          "at": [40182, 25526],
+          "yaw": 1.28,
+          "scale": 1.0,
+          "colors": ["#8e8d86", "#a5a49b", "#6f6e68", "#7c7b74"]
+        },
+        {
+          "at": [40198, 25350],
+          "yaw": 3.68,
+          "scale": 1.0,
+          "colors": ["#8e8d86", "#a5a49b", "#6f6e68", "#7c7b74"]
+        },
+        {
+          "at": [40134, 25622],
+          "yaw": 6.08,
+          "scale": 1.0,
+          "colors": ["#8e8d86", "#a5a49b", "#6f6e68", "#7c7b74"]
+        }
+      ],
+      "show": 10
+    }
+  ],
+  "hub": "fdk47f20",
+  "turnIn": "w6w1faes",
+  "after": ["n31e5jau"],
+  "text": {
+    "offer": "Corrith's letters came down from the glade, about grey leaves. I've seen grey bark too, upriver at the steps where the water drops toward the lake road.\n\nIt started on two trees. Now it's on most of the alders there, and it goes soft under your thumb.\n\nGo east up the river to the steps, and strip five pieces of the grey bark where it's peeling. Bring them to me at the watchtower, and watch for the beasts.",
+    "summary": "Strip 5 pieces of grey bark at the river's steps east of Vesorrin and bring them to Tavrin.",
+    "waiting": "Did you get the bark? The steps are east, up the river.",
+    "done": "Five pieces, and they're all soft right through. That isn't rot as I know it. Rot goes brown and smells of mushrooms, and this smells almost sweet. The beasts up there were eating it, weren't they? I thought so."
+  },
+  "objectives": [
+    {
+      "id": "bark",
+      "bring": "isle/vsbark01",
+      "count": 5,
+      "drops": [
+        {
+          "pool": "bark",
+          "chance": 1,
+          "time": 2
+        }
+      ],
+      "text": "Grey bark",
+      "mapAreas": ["pool:bark"]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:03:09Z"
+  }
+}

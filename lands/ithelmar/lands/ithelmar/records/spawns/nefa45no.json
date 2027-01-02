@@ -1,0 +1,14 @@
+{
+  "id": "nefa45no",
+  "creature": "bsbear01",
+  "at": [41086.7, null, 29822.7],
+  "yaw": 161.0,
+  "levels": [8, 9],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "spawnArea": "b6a6yp5v",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:59:33Z"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "hmdrp498",
+  "creature": "eigboar1",
+  "at": [40352.3, null, 29310.7],
+  "yaw": 227.0,
+  "levels": [7, 7],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "spawnArea": "oxny95oj",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:59:24Z"
+  }
+}

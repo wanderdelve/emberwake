@@ -1,0 +1,69 @@
+{
+  "creatureType": "aberration",
+  "look": {
+    "body": "ooze",
+    "coloration": "grey",
+    "scale": 2.5
+  },
+  "reaction": "hostile",
+  "name": "The Grey Shape",
+  "id": "eigshape",
+  "family": "grey-touched",
+  "levels": [8, 8],
+  "yields": true,
+  "attack": {
+    "speed": 2.6
+  },
+  "health": 2.5,
+  "damage": 0.22,
+  "armor": 0.6,
+  "tags": ["melee"],
+  "abilities": ["greyshape/sweep", "greyshape/roots"],
+  "tactics": {
+    "type": "priority",
+    "abilities": ["greyshape/sweep", "greyshape/roots"]
+  },
+  "intermissions": [
+    {
+      "name": "Under the water",
+      "starts": {
+        "healthBelow": 60
+      },
+      "ends": {
+        "addsDead": true,
+        "phaseSeconds": 30
+      },
+      "enter": "greyshape/riseEels",
+      "spot": "deep",
+      "away": true
+    }
+  ],
+  "phases": [
+    {
+      "name": "Grey sap",
+      "starts": {
+        "healthBelow": 58
+      },
+      "tactics": {
+        "type": "priority",
+        "abilities": ["greyshape/callEel", "greyshape/sap", "greyshape/sweep"]
+      }
+    },
+    {
+      "name": "Fading",
+      "starts": {
+        "healthBelow": 25
+      },
+      "untouchable": 2,
+      "tactics": {
+        "type": "priority",
+        "abilities": ["greyshape/sap", "greyshape/sweep"]
+      }
+    }
+  ],
+  "notes": "Lives in: the lake's heart. What the drowned mind under the lake sends up through the water: a great grey ooze. Fought off, it yields and sinks back; the mind itself isn't fought. It sweeps in front of itself, warned 2 s ahead, and roots you; at 60% it sinks out of reach at its deep spot while three rot eels rise at the dead trunks, back when they're dead or 30 s pass; after that it spits pools of grey sap and calls an eel every 20 s. Tuned in the bot sim at level 8 with no solo-pull multiplier: place it without soloPull. Its placement needs spots deep, trunk1, trunk2 and trunk3, and a leash round the shelf.",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:17:22Z"
+  }
+}

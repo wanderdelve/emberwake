@@ -1,0 +1,15 @@
+{
+  "id": "osn4ox2x",
+  "creature": "eipigl01",
+  "at": [39845.2, null, 21628.1],
+  "yaw": 15.0,
+  "levels": [2, 3],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "pack": "pf9bfbxn",
+  "spawnArea": "0mfkbgjv",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:57:37Z"
+  }
+}

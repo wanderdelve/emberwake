@@ -1,0 +1,29 @@
+{
+  "id": "shack",
+  "name": "Shore shack",
+  "walls": {
+    "outside": {"preset": "floorboards", "color": "#86705a"},
+    "inside": {"preset": "woodgrain", "color": "#8a6c4a"}
+  },
+  "floor": {"color": "#8e7656", "tile": {"image": "biplank0", "every": 3.5, "jitter": 0.2}},
+  "ceiling": {"color": "#6a5a44", "tile": {"image": "biacros0", "every": 3.0, "jitter": 0.2}},
+  "roof": {"color": "#6e6a62", "tile": {"image": "bishngl0", "every": 3.0, "jitter": 0.25}},
+  "stairs": {"color": "#8a6c4a", "tile": {"image": "bigrain0", "every": 2.5, "jitter": 0.15}},
+  "ramp": {"color": "#8e98a2", "tile": {"image": "bistone0", "every": 4.0, "jitter": 0.12}},
+  "foundation": {"color": "#7a766e", "tile": {"image": "bistone0", "every": 3.0, "jitter": 0.15}},
+  "trim": {
+    "surface": {"color": "#5e5040", "tile": {"image": "bigrain0", "every": 2.5, "jitter": 0.2}},
+    "corners": false,
+    "beams": false,
+    "sills": true
+  },
+  "door": "stock-objects:planked",
+  "window": "stock-objects:shuttered",
+  "light": "candle",
+  "thickness": {"wall": 1, "floor": 1, "roof": 1},
+  "scatter": {
+    "walls": {"damp": 0.2, "cobwebs": 0.2},
+    "floors": {"stains": 0.3, "straw": 0.15},
+    "ceilings": {"soot": 0.4, "cobwebs": 0.3}
+  }
+}

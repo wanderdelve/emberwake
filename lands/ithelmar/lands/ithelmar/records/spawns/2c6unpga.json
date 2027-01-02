@@ -1,0 +1,15 @@
+{
+  "id": "2c6unpga",
+  "creature": "tbboar01",
+  "at": [40026.5, null, 29822.7],
+  "yaw": 179.0,
+  "levels": [8, 9],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "pack": "12saose9",
+  "spawnArea": "a8v96a06",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:59:31Z"
+  }
+}

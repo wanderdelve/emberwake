@@ -1,0 +1,396 @@
+{
+  "version": 1,
+  "ground": "ground",
+  "floors": [
+    {
+      "id": "ground",
+      "y": 0,
+      "height": 14.0,
+      "pieces": [
+        {
+          "op": "add",
+          "rect": [-20, -64, 20, 0]
+        }
+      ],
+      "lines": [
+        {
+          "from": [-20, -64],
+          "to": [20, -64]
+        },
+        {
+          "from": [20, -64],
+          "to": [20, 0]
+        },
+        {
+          "from": [20, 0],
+          "to": [-20, 0]
+        },
+        {
+          "from": [-20, 0],
+          "to": [-20, -64]
+        }
+      ],
+      "walls": [
+        {
+          "from": [-20, -64],
+          "to": [20, -64],
+          "openings": [
+            {
+              "kind": "window",
+              "width": 3,
+              "height": 7,
+              "sill": 4,
+              "along": 10.5
+            },
+            {
+              "kind": "window",
+              "width": 3,
+              "height": 7,
+              "sill": 4,
+              "along": 26.5
+            }
+          ]
+        },
+        {
+          "from": [20, -64],
+          "to": [20, 0],
+          "openings": [
+            {
+              "kind": "window",
+              "width": 3,
+              "height": 7,
+              "sill": 4,
+              "along": 10.5
+            },
+            {
+              "kind": "window",
+              "width": 3,
+              "height": 7,
+              "sill": 4,
+              "along": 30.5
+            },
+            {
+              "kind": "window",
+              "width": 3,
+              "height": 7,
+              "sill": 4,
+              "along": 50.5
+            }
+          ]
+        },
+        {
+          "from": [20, 0],
+          "to": [-20, 0],
+          "openings": [
+            {
+              "kind": "doorway",
+              "width": 10,
+              "height": 12,
+              "door": {
+                "open": 0.5
+              },
+              "along": 15.0
+            }
+          ]
+        },
+        {
+          "from": [-20, 0],
+          "to": [-20, -64],
+          "openings": [
+            {
+              "kind": "window",
+              "width": 3,
+              "height": 7,
+              "sill": 4,
+              "along": 10.5
+            },
+            {
+              "kind": "window",
+              "width": 3,
+              "height": 7,
+              "sill": 4,
+              "along": 30.5
+            },
+            {
+              "kind": "window",
+              "width": 3,
+              "height": 7,
+              "sill": 4,
+              "along": 50.5
+            }
+          ]
+        }
+      ],
+      "rooms": [
+        {
+          "outline": [
+            [-20, -64],
+            [20, -64],
+            [20, 0],
+            [-20, 0]
+          ],
+          "name": "Hall"
+        }
+      ],
+      "lights": [
+        {
+          "kind": "lamp",
+          "at": [-19.5, -32.0],
+          "up": 8,
+          "yaw": 90
+        },
+        {
+          "kind": "lamp",
+          "at": [19.5, -32.0],
+          "up": 8,
+          "yaw": 270
+        }
+      ],
+      "areas": [
+        [
+          [20, 0],
+          [-20, 0],
+          [-20, -64],
+          [20, -64]
+        ]
+      ],
+      "doors": [
+        {
+          "type": "door",
+          "at": [4.9, -5.5],
+          "up": 0.0,
+          "yaw": 1.571,
+          "scale": 1,
+          "height": 12.0,
+          "footprint": {
+            "rect": [10.0, 0.2]
+          },
+          "opening": [2, 0]
+        }
+      ]
+    },
+    {
+      "id": "upper",
+      "y": 17.887,
+      "height": 12,
+      "pieces": [
+        {
+          "op": "add",
+          "rect": [-15, -59, 15, -5]
+        },
+        {
+          "op": "hole",
+          "rect": [-14, -31.316896510732636, -9, -19.592603429829687]
+        }
+      ],
+      "lines": [
+        {
+          "from": [-15, -59],
+          "to": [15, -59]
+        },
+        {
+          "from": [15, -59],
+          "to": [15, -5]
+        },
+        {
+          "from": [15, -5],
+          "to": [-15, -5]
+        },
+        {
+          "from": [-15, -5],
+          "to": [-15, -59]
+        }
+      ],
+      "walls": [
+        {
+          "from": [-15, -59],
+          "to": [15, -59],
+          "openings": [
+            {
+              "kind": "window",
+              "width": 3,
+              "height": 7,
+              "sill": 4,
+              "along": 13.5
+            }
+          ]
+        },
+        {
+          "from": [15, -59],
+          "to": [15, -5],
+          "openings": [
+            {
+              "kind": "window",
+              "width": 3,
+              "height": 7,
+              "sill": 4,
+              "along": 10.5
+            },
+            {
+              "kind": "window",
+              "width": 3,
+              "height": 7,
+              "sill": 4,
+              "along": 25.5
+            },
+            {
+              "kind": "window",
+              "width": 3,
+              "height": 7,
+              "sill": 4,
+              "along": 40.5
+            }
+          ]
+        },
+        {
+          "from": [15, -5],
+          "to": [-15, -5],
+          "openings": [
+            {
+              "kind": "window",
+              "width": 3,
+              "height": 7,
+              "sill": 4,
+              "along": 6.5
+            },
+            {
+              "kind": "window",
+              "width": 3,
+              "height": 7,
+              "sill": 4,
+              "along": 20.5
+            }
+          ]
+        },
+        {
+          "from": [-15, -5],
+          "to": [-15, -59],
+          "openings": [
+            {
+              "kind": "window",
+              "width": 3,
+              "height": 7,
+              "sill": 4,
+              "along": 10.5
+            },
+            {
+              "kind": "window",
+              "width": 3,
+              "height": 7,
+              "sill": 4,
+              "along": 25.5
+            },
+            {
+              "kind": "window",
+              "width": 3,
+              "height": 7,
+              "sill": 4,
+              "along": 40.5
+            }
+          ]
+        }
+      ],
+      "rooms": [
+        {
+          "outline": [
+            [-15, -59],
+            [15, -59],
+            [15, -5],
+            [-15, -5]
+          ],
+          "name": "Rooms"
+        }
+      ],
+      "lights": [
+        {
+          "kind": "lamp",
+          "at": [-14.5, -32.0],
+          "up": 8,
+          "yaw": 90
+        },
+        {
+          "kind": "lamp",
+          "at": [14.5, -32.0],
+          "up": 8,
+          "yaw": 270
+        }
+      ],
+      "thickness": 1.0,
+      "areas": [
+        [
+          [15, -5],
+          [-15, -5],
+          [-15, -59],
+          [15, -59]
+        ]
+      ],
+      "holes": [
+        [
+          [-14, -31],
+          [-14, -20],
+          [-9, -20],
+          [-9, -31]
+        ]
+      ]
+    }
+  ],
+  "connections": [
+    {
+      "kind": "stairs",
+      "lower": "ground",
+      "upper": "upper",
+      "foot": [-11.5, -10.0],
+      "head": [-11.5, -31.316896510732636],
+      "width": 5
+    }
+  ],
+  "roofs": [
+    {
+      "outline": [
+        [-20, -64],
+        [20, -64],
+        [20, 0],
+        [-20, 0]
+      ],
+      "y": 14.0,
+      "style": "hip",
+      "pitch": 30,
+      "overhang": 6,
+      "kick": 6,
+      "kickPitch": 12.0,
+      "upsweep": 6,
+      "upsweepReach": 14,
+      "top": 16.887
+    },
+    {
+      "outline": [
+        [-15, -59],
+        [15, -59],
+        [15, -5],
+        [-15, -5]
+      ],
+      "y": 29.887,
+      "style": "hip",
+      "pitch": 45,
+      "overhang": 5,
+      "kick": 5,
+      "kickPitch": 18.0,
+      "sag": 1.5,
+      "upsweep": 6,
+      "upsweepReach": 12,
+      "horns": 9
+    }
+  ],
+  "name": "Elven longhouse",
+  "tags": ["elven", "inn", "town"],
+  "theme": "ithelmar:elven",
+  "plinth": {
+    "out": 1.5
+  },
+  "collection": "0dzm808y",
+  "id": "032rtdsl",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T21:29:22Z"
+  }
+}

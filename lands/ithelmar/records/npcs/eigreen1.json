@@ -1,0 +1,52 @@
+{
+  "creatureType": "humanoid",
+  "look": {
+    "body": "humanoid",
+    "height": [5.2, 6],
+    "build": [-0.2, 0.5],
+    "limbs": [-0.2, 0.5],
+    "shoulders": [-0.2, 0.55],
+    "waist": [-0.2, 0.45],
+    "hips": [-0.2, 0.55],
+    "jaw": [0, 0.5],
+    "faceLength": [0.6, 0.9],
+    "chin": [0.5, 1],
+    "ears": ["tipped", "swept", "leaf", "lofty", "trailing"],
+    "beard": "none",
+    "expression": ["neutral", "neutral", "smile"],
+    "colors": {
+      "primary": ["#6a9a3a", "#5a8a3a", "#7aaa4a"],
+      "secondary": ["#4a6a2a"]
+    },
+    "armor": {
+      "chest": {
+        "type": "cloth",
+        "style": "tattered",
+        "colors": [
+          ["#6a9a3a", "#5a8a3a"],
+          ["#4a6a2a"]
+        ]
+      },
+      "legs": {
+        "type": "cloth",
+        "style": "tattered",
+        "colors": [
+          ["#4a5a30"],
+          ["#3a4a2a"]
+        ]
+      }
+    },
+    "hair": ["long", "braids", "dreadlocks", "pigtails"],
+    "trappings": ["leaves"]
+  },
+  "reaction": "friendly",
+  "name": "Young Green",
+  "id": "eigreen1",
+  "levels": [6, 6],
+  "says": ["Shh. They're talking.", "Can't you hear it? Under the ground."],
+  "notes": "Young elves who've gone off to listen to the plants: leaf-green, ragged, twigs in their hair.",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T16:51:09Z"
+  }
+}

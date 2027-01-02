@@ -1,0 +1,52 @@
+{
+  "id": "m4ux9mvz",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "Mind the ropes, because they're tarred. This is the Deephome boat and I'm her master. She carries seed east and stone west, and she hasn't sunk yet.",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "Where is Deephome?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line2": {
+      "text": "East over the strait, up in the peaks where my people dig. It's a cold crossing and a colder landing, but the beer's better than anything here.",
+      "at": [300.0, 0.0],
+      "choices": [
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line3": {
+      "text": "The crate's stowed and my crew is nearly sober. We'll sail on the next good tide, and there's a berth for you whenever you want one.",
+      "at": [600.0, 0.0],
+      "choices": [
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  },
+  "openings": [
+    {
+      "line": "line3",
+      "when": {
+        "finished": ["gfoc1ddr"]
+      }
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:29:56Z"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "creatureType": "beast",
+  "look": {
+    "body": "grub",
+    "coloration": "orchard"
+  },
+  "reaction": "hostile",
+  "name": "Orchard Grub",
+  "id": "eigrub01",
+  "family": "moths",
+  "levels": [7, 8],
+  "abilities": ["stock-gameplay:beast/bite"],
+  "tags": ["melee"],
+  "notes": "Lives in: the orchards. The bud moths' fat green caterpillars, eating the blossom and the young fruit.",
+  "attack": {
+    "speed": 1.6
+  },
+  "health": 0.7,
+  "damage": 1.1,
+  "armor": 0.6,
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:07:54Z"
+  }
+}

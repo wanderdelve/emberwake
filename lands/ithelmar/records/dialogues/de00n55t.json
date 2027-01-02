@@ -1,0 +1,88 @@
+{
+  "id": "de00n55t",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "Welcome back to the glade. The ring gives us the returned a few at a time, and each of them comes up blinking at the same old trees. Sit a while, if you like.",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "What is this place?",
+          "next": "line2"
+        },
+        {
+          "text": "Who are the returned?",
+          "next": "line3"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line2": {
+      "text": "This is the glade of Ithesel, where the isle's seed is gathered. The old trees here came through the burning when the rest of the land did not.",
+      "at": [300.0, 0.0],
+      "choices": [
+        {
+          "text": "And the returned?",
+          "next": "line3"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line3": {
+      "text": "We believe the dead come back to us through the ring, with their old lives folded up inside them. You'll find your own in time, I think.",
+      "at": [600.0, 0.0],
+      "choices": [
+        {
+          "text": "Tell me about the glade.",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line4": {
+      "text": "Nimrae is still up on her hill, listening. I'll go up and sit with her tonight, though I doubt she'll come down while the voice keeps talking.",
+      "at": [900.0, 0.0],
+      "choices": [
+        {
+          "text": "What voice?",
+          "next": "line5"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line5": {
+      "text": "I don't know what it is. It isn't the trees, because I've known the trees for longer than Nimrae's family has had a name.",
+      "at": [1200.0, 0.0],
+      "choices": [
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  },
+  "openings": [
+    {
+      "line": "line4",
+      "when": {
+        "finished": ["mlhhs4qu"]
+      }
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T02:58:48Z"
+  }
+}

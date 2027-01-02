@@ -1,0 +1,18 @@
+{
+  "id": "swgs01",
+  "name": "Halfling Shawl",
+  "quality": "uncommon",
+  "itemLevel": 40,
+  "slot": "shoulders",
+  "armorType": "cloth",
+  "requiredLevel": 7,
+  "icon": "mail-shirt",
+  "stats": {
+    "primary": 1,
+    "stamina": 1
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:40:00Z"
+  }
+}

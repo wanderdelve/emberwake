@@ -1,0 +1,15 @@
+{
+  "id": "cxyrca78",
+  "creature": "eispny01",
+  "at": [38238.5, null, 21389.3],
+  "yaw": 240.0,
+  "levels": [2, 3],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "pack": "vr2mz4fi",
+  "spawnArea": "inwlsz0v",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:57:30Z"
+  }
+}

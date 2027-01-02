@@ -1,0 +1,36 @@
+{
+  "id": "hz7sfpsq",
+  "name": "Over the saddle",
+  "level": 8,
+  "zone": "fjhixovg",
+  "giver": "0zl9dv1r",
+  "hub": "4rfv7li7",
+  "turnIn": "jja5tqil",
+  "after": ["kn1p8f2d"],
+  "given": [
+    {
+      "item": "isle/omoil001"
+    }
+  ],
+  "rewards": {
+    "xpScale": 0.5
+  },
+  "text": {
+    "offer": "Vaurel keeps the rest house on the far side of the spine, at the edge of the ash. I've known him since I was a boy, and he seemed old even then.\n\nHe's run out of lamp oil.\n\nTake him this cask. The road to Vauresse leaves the ford at Vesorrin and runs east along the valley, then climbs the saddle to the shelf. Tell him Dunstan says his lamps were always too bright anyway.",
+    "summary": "Carry Dunstan's cask of lamp oil to Vaurel at the rest house in Vauresse, over the saddle.",
+    "waiting": "Vaurel, over the saddle. The road from the ford.",
+    "done": "Oil from Dunstan! And a message, I expect, about my lamps being too bright. He's said that since he was a boy. Sit down and rest. Nobody comes over the saddle without needing to."
+  },
+  "objectives": [
+    {
+      "id": "oil",
+      "bring": "isle/omoil001",
+      "count": 1,
+      "text": "Dunstan's cask of lamp oil"
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T04:13:54Z"
+  }
+}

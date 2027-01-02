@@ -1,0 +1,18 @@
+{
+  "id": "vsgh02",
+  "name": "Vale Hunter's Cap",
+  "quality": "uncommon",
+  "itemLevel": 30,
+  "slot": "head",
+  "armorType": "leather",
+  "requiredLevel": 5,
+  "icon": "mail-shirt",
+  "stats": {
+    "primary": 1,
+    "stamina": 1
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:02:50Z"
+  }
+}

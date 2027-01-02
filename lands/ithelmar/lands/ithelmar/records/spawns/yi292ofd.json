@@ -1,0 +1,14 @@
+{
+  "id": "yi292ofd",
+  "creature": "eigeel01",
+  "at": [40509.7, null, 28819.2],
+  "yaw": 53.0,
+  "levels": [7, 7],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "spawnArea": "83hbsxii",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:52:07Z"
+  }
+}

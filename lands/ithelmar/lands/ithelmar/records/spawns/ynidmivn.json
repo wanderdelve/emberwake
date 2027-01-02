@@ -1,0 +1,14 @@
+{
+  "id": "ynidmivn",
+  "creature": "eigspid1",
+  "at": [39612.9, null, 26291.7],
+  "yaw": 97.0,
+  "levels": [6, 6],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "spawnArea": "mc0qco34",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:55:05Z"
+  }
+}

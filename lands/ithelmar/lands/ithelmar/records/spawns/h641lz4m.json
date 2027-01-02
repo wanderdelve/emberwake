@@ -1,0 +1,14 @@
+{
+  "id": "h641lz4m",
+  "creature": "nhfox001",
+  "at": [38004.8, null, 21342.5],
+  "yaw": 263.0,
+  "levels": [2, 3],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "spawnArea": "inwlsz0v",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:57:30Z"
+  }
+}

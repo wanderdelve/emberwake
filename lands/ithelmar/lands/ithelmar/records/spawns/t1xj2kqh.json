@@ -1,0 +1,15 @@
+{
+  "id": "t1xj2kqh",
+  "npc": "eigreen1",
+  "at": [39836.0, null, 23290.0],
+  "yaw": 110.0,
+  "respawn": 300,
+  "name": "Nimrae",
+  "lean": "feminine",
+  "title": "Young Green",
+  "dialogue": "8lfwin0e",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T02:58:28Z"
+  }
+}

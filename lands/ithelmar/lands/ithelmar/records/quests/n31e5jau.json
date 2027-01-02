@@ -1,0 +1,36 @@
+{
+  "id": "n31e5jau",
+  "name": "To Vesorrin",
+  "level": 4,
+  "zone": "fjhixovg",
+  "giver": "tzbctmeh",
+  "hub": "ia3z0gl4",
+  "turnIn": "ir7cb329",
+  "after": ["1fnwb5fm"],
+  "given": [
+    {
+      "item": "isle/itsack01"
+    }
+  ],
+  "text": {
+    "offer": "You've found your feet, and the glade has little left to teach you. The rest of the isle has need of you more than we do now.\n\nThis sack holds the glade's seed for the season. It goes to the seed houses at Vesorrin, where Ilvane keeps the stores, and she'll be glad of another pair of hands besides.\n\nTake the footpath south through the gap in the spur, down to the ford. It's a gentle walk.",
+    "summary": "Take the sack of glade seed south through the gap to Ilvane at the seed houses in Vesorrin.",
+    "waiting": "The path south goes through the gap. Ilvane is at the seed houses.",
+    "done": "The glade's seed has come at last! Put it on the bench with the others. I had six things to do before supper and now I have seven, but that's the good kind. So you're one of Maelis's returned. We can certainly use you."
+  },
+  "objectives": [
+    {
+      "id": "sack",
+      "bring": "isle/itsack01",
+      "count": 1,
+      "text": "The sack of glade seed"
+    }
+  ],
+  "rewards": {
+    "xpScale": 0.5
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:12:20Z"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "vsspln01",
+  "name": "Thirwen's Splint",
+  "quality": "common",
+  "itemLevel": 5,
+  "stack": 20,
+  "description": "Two smooth lengths of ash and a roll of linen, for a broken leg.",
+  "kind": "quest",
+  "icon": "wood-pile",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:02:46Z"
+  }
+}

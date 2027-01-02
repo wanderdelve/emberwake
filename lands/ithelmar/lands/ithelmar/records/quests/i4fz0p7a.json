@@ -1,0 +1,30 @@
+{
+  "id": "i4fz0p7a",
+  "name": "The stranger at the gap",
+  "level": 7,
+  "zone": "fjhixovg",
+  "giver": "5q3vlwhx",
+  "hub": "m636jhpq",
+  "turnIn": "w32fxci6",
+  "after": ["wo5q4gtf"],
+  "rewards": {
+    "xpScale": 0.5
+  },
+  "text": {
+    "offer": "Welcome to Selwick, which nobody ever finds and which somebody found last week. Hob keeps the gap and Hob caught a stranger creeping through it with a bag of wire.\n\nWe don't have strangers here.\n\nGo up the path to the gap watch north-east of the green and see what Hob caught. Hob is a good lad, but he's never caught anything bigger than a trout before. He may be a little excited.",
+    "summary": "Go up to the gap watch north-east of Selwick's green, and see the stranger Hob Tansley caught.",
+    "waiting": "The gap watch, up the path. Hob's there.",
+    "done": "You came! He's over there tied to the fence post, and he hasn't said a word that wasn't rude. I caught him by the collar just like that. Well, he tripped first, but I was right there."
+  },
+  "objectives": [
+    {
+      "id": "hob",
+      "talk": "w32fxci6",
+      "text": "See Hob at the gap watch"
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:41:05Z"
+  }
+}

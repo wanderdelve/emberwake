@@ -1,0 +1,14 @@
+{
+  "id": "hokoclv6",
+  "creature": "bswolf01",
+  "at": [36950.6, null, 24142.4],
+  "yaw": 272.0,
+  "levels": [4, 5],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "spawnArea": "l5x2fxtd",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:54:58Z"
+  }
+}

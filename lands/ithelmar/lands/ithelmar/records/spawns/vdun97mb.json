@@ -1,0 +1,14 @@
+{
+  "id": "vdun97mb",
+  "creature": "bsspid01",
+  "at": [37458.6, null, 24691.7],
+  "yaw": 204.0,
+  "levels": [5, 6],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "spawnArea": "schsv2f3",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:58:19Z"
+  }
+}

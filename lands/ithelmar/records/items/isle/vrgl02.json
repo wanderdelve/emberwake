@@ -1,0 +1,18 @@
+{
+  "id": "vrgl02",
+  "name": "Cinderhide Leggings",
+  "quality": "uncommon",
+  "itemLevel": 45,
+  "slot": "legs",
+  "armorType": "leather",
+  "requiredLevel": 8,
+  "icon": "mail-shirt",
+  "stats": {
+    "primary": 1,
+    "stamina": 1
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:49:07Z"
+  }
+}

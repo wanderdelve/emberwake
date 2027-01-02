@@ -1,0 +1,66 @@
+{
+  "id": "qkqvdenb",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "You've come at a busy time, which is every time. The seed houses hold the whole isle's gathering, and I'm the one who counts it.",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "What is the seed for?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line2": {
+      "text": "Most of it goes across to Deephome on the boat, for the mainland's burned country. The rest we keep, in case the isle ever needs to start again.",
+      "at": [300.0, 0.0],
+      "choices": [
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line3": {
+      "text": "I've read Lirien's letter four times now. She writes that the voice told her to find others who listen, and that worries me more than beetles.",
+      "at": [600.0, 0.0],
+      "choices": [
+        {
+          "text": "Who is Lirien?",
+          "next": "line4"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line4": {
+      "text": "She's one of the young Greens, the ones who listen to the trees. She was always the quietest of them, and the most certain.",
+      "at": [900.0, 0.0],
+      "choices": [
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  },
+  "openings": [
+    {
+      "line": "line3",
+      "when": {
+        "finished": ["lkxpiufa"]
+      }
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T04:14:05Z"
+  }
+}

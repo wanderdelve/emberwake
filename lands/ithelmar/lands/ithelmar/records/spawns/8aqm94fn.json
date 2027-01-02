@@ -1,0 +1,15 @@
+{
+  "id": "8aqm94fn",
+  "npc": "eielder1",
+  "at": [39980.0, null, 27240.0],
+  "yaw": 110.0,
+  "respawn": 300,
+  "name": "Evanthe",
+  "lean": "feminine",
+  "title": "Shrine Tender",
+  "dialogue": "mgc6in3f",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T04:15:58Z"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "13xa31i2",
+  "points": [
+    [41472.0, 22528.0],
+    [41984.0, 22528.0],
+    [41984.0, 23040.0],
+    [41472.0, 23040.0]
+  ],
+  "spawns": [
+    {
+      "creature": "eicind01",
+      "density": 2.5,
+      "levels": [8, 8],
+      "pack": [1, 2],
+      "respawn": 180.0,
+      "wander": 15.0
+    },
+    {
+      "creature": "bswolf01",
+      "density": 2.5,
+      "levels": [5, 6],
+      "pack": [1, 1],
+      "respawn": 180.0,
+      "wander": 15.0
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:57:52Z"
+  }
+}

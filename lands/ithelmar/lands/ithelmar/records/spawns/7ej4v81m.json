@@ -1,0 +1,15 @@
+{
+  "id": "7ej4v81m",
+  "npc": "eshalfl1",
+  "at": [38727.0, null, 26546.0],
+  "yaw": 153.0,
+  "respawn": 300,
+  "name": "Alfie Dimmock",
+  "lean": "masculine",
+  "title": "Fisher",
+  "dialogue": "qsdtjggq",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T04:14:33Z"
+  }
+}

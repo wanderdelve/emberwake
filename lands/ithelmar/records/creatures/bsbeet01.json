@@ -7,7 +7,7 @@
     "body": "beetle"
   },
   "reaction": "hostile",
-  "levels": [5, 9],
+  "levels": [4, 9],
   "attack": {
     "speed": 2.2
   },
@@ -16,5 +16,9 @@
   "health": 0.9,
   "damage": 0.95,
   "armor": 1.7,
-  "notes": "Lives in: the wooded hills of the Northern heartland's plain, round fallen logs."
+  "notes": "Lives in: the wooded hills of the Northern heartland's plain, round fallen logs.",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:14:36Z"
+  }
 }

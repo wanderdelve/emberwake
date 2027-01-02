@@ -1,0 +1,52 @@
+{
+  "id": "fbaclyp4",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "If you've come to tell me about voices, don't. I tend saplings, and saplings want water, shade and somebody who isn't listening to trees.",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "Do you hear the voice?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line2": {
+      "text": "No, and I'm glad of it. The ones who hear it stop eating and start pulling up my trees, which tells me all I need to know.",
+      "at": [300.0, 0.0],
+      "choices": [
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line3": {
+      "text": "They've all taken, so you have good hands. If the Lethwyn boy comes near them again, I'll plant him in the ring myself.",
+      "at": [600.0, 0.0],
+      "choices": [
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  },
+  "openings": [
+    {
+      "line": "line3",
+      "when": {
+        "finished": ["twtqeogx"]
+      }
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T04:14:41Z"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "vsgt03",
+  "name": "Clean-kill Greatsword",
+  "quality": "uncommon",
+  "itemLevel": 35,
+  "slot": "twoHand",
+  "requiredLevel": 6,
+  "weaponType": "greatsword",
+  "icon": "two-handed-sword",
+  "stats": {
+    "primary": 1,
+    "stamina": 1
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:02:49Z"
+  }
+}

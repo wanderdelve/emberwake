@@ -1,0 +1,14 @@
+{
+  "id": "3kd66cpl",
+  "creature": "eigspid1",
+  "at": [39432.7, null, 27600.2],
+  "yaw": 27.0,
+  "levels": [7, 7],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "spawnArea": "dss33ysg",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:54:24Z"
+  }
+}

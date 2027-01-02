@@ -1,0 +1,15 @@
+{
+  "id": "4gd17rak",
+  "creature": "bsboar01",
+  "at": [38285.3, null, 28417.1],
+  "yaw": 279.0,
+  "levels": [6, 7],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "pack": "ixs4vwcx",
+  "spawnArea": "lehkxhgk",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:59:06Z"
+  }
+}

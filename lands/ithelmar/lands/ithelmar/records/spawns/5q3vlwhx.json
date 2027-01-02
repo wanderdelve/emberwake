@@ -1,0 +1,15 @@
+{
+  "id": "5q3vlwhx",
+  "npc": "eshalfl1",
+  "at": [38250.0, null, 29645.0],
+  "yaw": 180.0,
+  "respawn": 300,
+  "name": "Hollis Thistlecombe",
+  "lean": "masculine",
+  "title": "Speaker",
+  "dialogue": "1bkvr73c",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:43:22Z"
+  }
+}

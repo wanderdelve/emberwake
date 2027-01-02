@@ -1,0 +1,26 @@
+{
+  "id": "0zl9dv1r",
+  "npc": "eshalfl1",
+  "at": [39886.3, null, 27628.7],
+  "yaw": 267.0,
+  "respawn": 300,
+  "name": "Dunstan Hobday",
+  "lean": "masculine",
+  "title": "Keeper of the Lake Lodge",
+  "innkeeper": true,
+  "mail": true,
+  "rest": [
+    [39820, 27618],
+    [39900, 27618],
+    [39900, 27698],
+    [39820, 27698]
+  ],
+  "vendor": {
+    "sells": ["stock-gameplay:oat-cake", "stock-gameplay:smoked-sausage", "stock-gameplay:roast-fowl", "stock-gameplay:spiced-venison", "stock-gameplay:hearty-meat-pie", "stock-gameplay:well-water", "stock-gameplay:mint-tea", "stock-gameplay:honeyed-milk", "stock-gameplay:mountain-cider", "stock-gameplay:berry-cordial", "stock-gameplay:pear-nectar"]
+  },
+  "dialogue": "f7i0ps8k",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T04:15:35Z"
+  }
+}

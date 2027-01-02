@@ -1,0 +1,34 @@
+{
+  "id": "2cpc1b9x",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "I write down every kind of seed that comes through the houses, where it was gathered and by whom. A thousand years of it, on these shelves.",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "A thousand years?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line2": {
+      "text": "Since before the burning. The oldest pages are in a hand nobody writes anymore, and they list trees that don't grow anywhere now.",
+      "at": [300.0, 0.0],
+      "choices": [
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T04:14:44Z"
+  }
+}

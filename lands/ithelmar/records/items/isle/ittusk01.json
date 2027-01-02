@@ -1,0 +1,14 @@
+{
+  "id": "ittusk01",
+  "name": "Piglet Tusk",
+  "quality": "common",
+  "itemLevel": 5,
+  "stack": 20,
+  "description": "A short, curved tusk from a boar piglet, still gritty with soil from the seedling beds.",
+  "kind": "quest",
+  "icon": "broken-bone",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T02:50:29Z"
+  }
+}

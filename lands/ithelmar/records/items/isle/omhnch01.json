@@ -1,0 +1,14 @@
+{
+  "id": "omhnch01",
+  "name": "Hill Boar Haunch",
+  "quality": "common",
+  "itemLevel": 5,
+  "stack": 20,
+  "description": "A heavy haunch of hill boar, dark and lean, with the bristles still on.",
+  "kind": "quest",
+  "icon": "meat",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:33:08Z"
+  }
+}

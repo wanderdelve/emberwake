@@ -1,0 +1,31 @@
+{
+  "id": "u3b7cwex",
+  "points": [
+    [42496.0, 23552.0],
+    [43008.0, 23552.0],
+    [43008.0, 24064.0],
+    [42496.0, 24064.0]
+  ],
+  "spawns": [
+    {
+      "creature": "eicind01",
+      "density": 0.84,
+      "levels": [8, 8],
+      "pack": [1, 2],
+      "respawn": 180.0,
+      "wander": 15.0
+    },
+    {
+      "creature": "eiharpy1",
+      "density": 0.84,
+      "levels": [7, 8],
+      "pack": [1, 1],
+      "respawn": 180.0,
+      "wander": 15.0
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:58:10Z"
+  }
+}

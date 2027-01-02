@@ -1,0 +1,43 @@
+{
+  "id": "6xmihvfx",
+  "name": "Warm ground",
+  "level": 9,
+  "zone": "fjhixovg",
+  "giver": "jja5tqil",
+  "hub": "gogjlxrl",
+  "turnIn": "jja5tqil",
+  "after": ["hz7sfpsq"],
+  "text": {
+    "offer": "The ash shelf south of here has stayed warm since the burning. Nothing else on this coast does that, and lately the cinderback lizards have found it.\n\nThey dig in the ash to sleep.\n\nI've been planting ash seedlings along the shelf for thirty years, and the lizards dig them up as fast as I put them down. Go south along the trail and kill eight of them. The rest might take the hint.",
+    "summary": "Kill 8 cinderback lizards on the warm ash shelf south of Vauresse for Vaurel.",
+    "waiting": "The ash shelf, south. Fewer lizards?",
+    "done": "Eight fewer lizards, and my seedlings can get some sleep now too. Thirty years of planting, and some of those ash trees are taller than me at last. Take these. They're scorched, but they'll last."
+  },
+  "rewards": {
+    "choice": [
+      {
+        "item": "isle/vrgl01"
+      },
+      {
+        "item": "isle/vrgl02"
+      },
+      {
+        "item": "isle/vrgl03"
+      }
+    ]
+  },
+  "objectives": [
+    {
+      "id": "lizards",
+      "kill": "eicind01",
+      "count": 8,
+      "area": "9wmh8clf",
+      "text": "Cinderback lizards on the ash shelf",
+      "mapAreas": ["9wmh8clf"]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:49:30Z"
+  }
+}

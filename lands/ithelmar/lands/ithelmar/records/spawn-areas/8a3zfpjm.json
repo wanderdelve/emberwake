@@ -1,0 +1,31 @@
+{
+  "id": "8a3zfpjm",
+  "points": [
+    [41472.0, 29696.0],
+    [41984.0, 29696.0],
+    [41984.0, 30208.0],
+    [41472.0, 30208.0]
+  ],
+  "spawns": [
+    {
+      "creature": "bswolf01",
+      "density": 2.09,
+      "levels": [8, 9],
+      "pack": [1, 2],
+      "respawn": 180.0,
+      "wander": 15.0
+    },
+    {
+      "creature": "eifell01",
+      "density": 2.09,
+      "levels": [8, 9],
+      "pack": [1, 1],
+      "respawn": 180.0,
+      "wander": 0.0
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:59:34Z"
+  }
+}

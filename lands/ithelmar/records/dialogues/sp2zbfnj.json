@@ -1,0 +1,66 @@
+{
+  "id": "sp2zbfnj",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "Stand up straight when you talk to a warden. Your weight is on your heels again, and a fox could push you over.",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "Who are the wardens?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line2": {
+      "text": "We keep the glade and the ring, and we teach the returned to stand on their own feet. Most of us are spread thin across the isle this year.",
+      "at": [300.0, 0.0],
+      "choices": [
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line3": {
+      "text": "The hollow's quieter since you went up there. I still don't like what's driving the web-spinners down, though, and neither should you.",
+      "at": [600.0, 0.0],
+      "choices": [
+        {
+          "text": "What's driving them?",
+          "next": "line4"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line4": {
+      "text": "I'd guess it's something in the high woods to the south-east. The wardens at Ommeth write of grey trees round the lake, and I don't like that either.",
+      "at": [900.0, 0.0],
+      "choices": [
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  },
+  "openings": [
+    {
+      "line": "line3",
+      "when": {
+        "finished": ["a7nlvjis"]
+      }
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T02:58:50Z"
+  }
+}

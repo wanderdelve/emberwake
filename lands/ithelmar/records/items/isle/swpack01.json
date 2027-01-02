@@ -1,0 +1,14 @@
+{
+  "id": "swpack01",
+  "name": "Kit's Pack",
+  "quality": "common",
+  "itemLevel": 5,
+  "stack": 20,
+  "description": "A well-patched pack, far heavier than it looks, with a kettle tied on the outside.",
+  "kind": "quest",
+  "icon": "knapsack",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:39:58Z"
+  }
+}

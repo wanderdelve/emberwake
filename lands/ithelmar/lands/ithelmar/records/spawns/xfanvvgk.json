@@ -1,0 +1,15 @@
+{
+  "id": "xfanvvgk",
+  "npc": "eshalfl1",
+  "at": [38570.0, null, 29455.0],
+  "yaw": 175.0,
+  "respawn": 300,
+  "name": "Daisy Lark",
+  "lean": "feminine",
+  "title": "Beekeeper",
+  "dialogue": "o1t85xxt",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:43:36Z"
+  }
+}

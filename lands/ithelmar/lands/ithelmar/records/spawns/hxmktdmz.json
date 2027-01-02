@@ -1,0 +1,15 @@
+{
+  "id": "hxmktdmz",
+  "creature": "bsbear01",
+  "at": [40082.6, null, 23810.6],
+  "yaw": 21.0,
+  "levels": [4, 5],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "pack": "pfl5e1nv",
+  "spawnArea": "vnione0i",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:58:05Z"
+  }
+}

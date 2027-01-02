@@ -1,0 +1,14 @@
+{
+  "id": "ssdy4u5d",
+  "creature": "eispin01",
+  "at": [37446.8, null, 21516.5],
+  "yaw": 328.0,
+  "levels": [3, 3],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "spawnArea": "6za3x4x7",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:54:37Z"
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "id": "1skf5u1o",
+  "name": "A splint for Alfie",
+  "level": 6,
+  "zone": "fjhixovg",
+  "giver": "g5k958qz",
+  "objectPools": [
+    {
+      "id": "knit",
+      "type": "stock-objects:b1jyvy60",
+      "spots": [
+        {
+          "at": [38944, 25824],
+          "yaw": 0.0,
+          "scale": 1.0
+        },
+        {
+          "at": [39056, 25568],
+          "yaw": 2.4,
+          "scale": 1.0
+        },
+        {
+          "at": [39072, 25664],
+          "yaw": 4.8,
+          "scale": 1.0
+        },
+        {
+          "at": [38752, 25744],
+          "yaw": 0.92,
+          "scale": 1.0
+        },
+        {
+          "at": [38768, 25776],
+          "yaw": 3.32,
+          "scale": 1.0
+        },
+        {
+          "at": [38896, 25552],
+          "yaw": 5.72,
+          "scale": 1.0
+        },
+        {
+          "at": [38944, 25920],
+          "yaw": 1.84,
+          "scale": 1.0
+        },
+        {
+          "at": [38912, 25616],
+          "yaw": 4.24,
+          "scale": 1.0
+        },
+        {
+          "at": [38720, 25712],
+          "yaw": 0.36,
+          "scale": 1.0
+        },
+        {
+          "at": [38912, 25776],
+          "yaw": 2.76,
+          "scale": 1.0
+        },
+        {
+          "at": [38720, 25856],
+          "yaw": 5.16,
+          "scale": 1.0
+        },
+        {
+          "at": [38864, 25760],
+          "yaw": 1.28,
+          "scale": 1.0
+        }
+      ],
+      "show": 8
+    }
+  ],
+  "hub": "fdk47f20",
+  "turnIn": "7ej4v81m",
+  "after": ["c1du436a"],
+  "given": [
+    {
+      "item": "isle/vsspln01"
+    }
+  ],
+  "text": {
+    "offer": "Sit down a moment and breathe. A broken leg three days old needs setting and binding and a week off it, and Alfie will argue about all three.\n\nTake this splint, which I made for the last fool who fell off the watchtower.\n\nOn your way down to him, gather five knitbone leaves along the river below the ford where it bends south. Bind them under the splint and tell him to stay still!",
+    "summary": "Gather 5 knitbone leaves by the river below the ford, then take them and Thirwen's splint to Alfie.",
+    "waiting": "Knitbone grows by the river. Sit, if you're tired.",
+    "done": "Is that a splint and knitbone as well? Ow, that stings! It's a good sting though, so thank you twice over. I'll lie here a day more and then hobble home to Posy before she comes looking."
+  },
+  "rewards": {
+    "choice": [
+      {
+        "item": "isle/vsgc01"
+      },
+      {
+        "item": "isle/vsgc02"
+      },
+      {
+        "item": "isle/vsgc03"
+      }
+    ]
+  },
+  "objectives": [
+    {
+      "id": "knit",
+      "bring": "isle/vsknit01",
+      "count": 5,
+      "drops": [
+        {
+          "pool": "knit",
+          "chance": 1,
+          "time": 1.5
+        }
+      ],
+      "text": "Knitbone leaves",
+      "mapAreas": ["pool:knit"]
+    },
+    {
+      "id": "splint",
+      "bring": "isle/vsspln01",
+      "count": 1,
+      "text": "Thirwen's splint"
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:08:18Z"
+  }
+}

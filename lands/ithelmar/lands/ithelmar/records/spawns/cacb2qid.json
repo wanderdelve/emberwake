@@ -1,0 +1,14 @@
+{
+  "id": "cacb2qid",
+  "creature": "eipigl01",
+  "at": [40419.7, null, 22758.9],
+  "yaw": 279.0,
+  "levels": [3, 3],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "spawnArea": "ql3w3c6q",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:54:45Z"
+  }
+}

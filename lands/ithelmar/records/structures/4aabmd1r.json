@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "ground": "ground",
+  "floors": [
+    {
+      "id": "ground",
+      "y": 0,
+      "height": 10.0,
+      "pieces": [
+        {
+          "op": "add",
+          "rect": [-16.0, -32.0, 16.0, 0]
+        },
+        {
+          "op": "cut",
+          "rect": [-15.65, -0.65, -15.35, -0.35]
+        },
+        {
+          "op": "cut",
+          "rect": [15.35, -0.65, 15.65, -0.35]
+        }
+      ],
+      "lines": [
+        {
+          "from": [-16.0, -8.0],
+          "to": [-16.0, -32.0]
+        },
+        {
+          "from": [-16.0, -32.0],
+          "to": [16.0, -32.0]
+        },
+        {
+          "from": [16.0, -32.0],
+          "to": [16.0, -8.0]
+        },
+        {
+          "from": [16.0, -8.0],
+          "to": [-16.0, -8.0]
+        },
+        {
+          "from": [-15.65, -0.65],
+          "to": [-15.35, -0.65]
+        },
+        {
+          "from": [-15.35, -0.65],
+          "to": [-15.35, -0.35]
+        },
+        {
+          "from": [-15.35, -0.35],
+          "to": [-15.65, -0.35]
+        },
+        {
+          "from": [-15.65, -0.35],
+          "to": [-15.65, -0.65]
+        },
+        {
+          "from": [15.35, -0.65],
+          "to": [15.65, -0.65]
+        },
+        {
+          "from": [15.65, -0.65],
+          "to": [15.65, -0.35]
+        },
+        {
+          "from": [15.65, -0.35],
+          "to": [15.35, -0.35]
+        },
+        {
+          "from": [15.35, -0.35],
+          "to": [15.35, -0.65]
+        }
+      ],
+      "walls": [
+        {
+          "from": [-16, -8],
+          "to": [-16, -32],
+          "openings": [
+            {
+              "kind": "window",
+              "width": 3.0,
+              "height": 3.4,
+              "sill": 3.4,
+              "along": 3.0
+            }
+          ],
+          "paint": {
+            "left": {
+              "preset": "floorboards",
+              "color": "#77705f"
+            },
+            "right": {
+              "preset": "floorboards",
+              "color": "#77705f"
+            }
+          }
+        },
+        {
+          "from": [-16, -32],
+          "to": [16, -32],
+          "openings": [
+            {
+              "kind": "window",
+              "width": 2.4,
+              "height": 2.8,
+              "sill": 4.0,
+              "along": 21.2
+            }
+          ],
+          "paint": {
+            "left": {
+              "preset": "woodgrain",
+              "color": "#5e5040"
+            },
+            "right": {
+              "preset": "woodgrain",
+              "color": "#5e5040"
+            }
+          }
+        },
+        {
+          "from": [16, -32],
+          "to": [16, -8],
+          "openings": [
+            {
+              "kind": "window",
+              "width": 3.0,
+              "height": 3.4,
+              "sill": 3.4,
+              "along": 12.5
+            }
+          ],
+          "paint": {
+            "left": {
+              "preset": "floorboards",
+              "color": "#8e7654"
+            },
+            "right": {
+              "preset": "floorboards",
+              "color": "#8e7654"
+            }
+          }
+        },
+        {
+          "from": [16, -8],
+          "to": [-16, -8],
+          "openings": [
+            {
+              "kind": "doorway",
+              "width": 5.0,
+              "height": 8.0,
+              "door": {
+                "open": 0.4
+              },
+              "along": 20.5
+            },
+            {
+              "kind": "window",
+              "width": 3.0,
+              "height": 3.4,
+              "sill": 3.4,
+              "along": 7.5
+            }
+          ],
+          "paint": {
+            "left": {
+              "preset": "floorboards",
+              "color": "#86705a"
+            },
+            "right": {
+              "preset": "floorboards",
+              "color": "#86705a"
+            }
+          }
+        },
+        {
+          "from": [-16, -1],
+          "to": [-15, -1],
+          "paint": {
+            "left": {
+              "preset": "woodgrain",
+              "color": "#5a4a38"
+            },
+            "right": {
+              "preset": "woodgrain",
+              "color": "#5a4a38"
+            }
+          }
+        },
+        {
+          "from": [-15, -1],
+          "to": [-15, 0],
+          "paint": {
+            "left": {
+              "preset": "woodgrain",
+              "color": "#5a4a38"
+            },
+            "right": {
+              "preset": "woodgrain",
+              "color": "#5a4a38"
+            }
+          }
+        },
+        {
+          "from": [-15, 0],
+          "to": [-16, 0],
+          "paint": {
+            "left": {
+              "preset": "woodgrain",
+              "color": "#5a4a38"
+            },
+            "right": {
+              "preset": "woodgrain",
+              "color": "#5a4a38"
+            }
+          }
+        },
+        {
+          "from": [-16, 0],
+          "to": [-16, -1],
+          "paint": {
+            "left": {
+              "preset": "woodgrain",
+              "color": "#5a4a38"
+            },
+            "right": {
+              "preset": "woodgrain",
+              "color": "#5a4a38"
+            }
+          }
+        },
+        {
+          "from": [15, -1],
+          "to": [16, -1],
+          "paint": {
+            "left": {
+              "preset": "woodgrain",
+              "color": "#5a4a38"
+            },
+            "right": {
+              "preset": "woodgrain",
+              "color": "#5a4a38"
+            }
+          }
+        },
+        {
+          "from": [16, -1],
+          "to": [16, 0],
+          "paint": {
+            "left": {
+              "preset": "woodgrain",
+              "color": "#5a4a38"
+            },
+            "right": {
+              "preset": "woodgrain",
+              "color": "#5a4a38"
+            }
+          }
+        },
+        {
+          "from": [16, 0],
+          "to": [15, 0],
+          "paint": {
+            "left": {
+              "preset": "woodgrain",
+              "color": "#5a4a38"
+            },
+            "right": {
+              "preset": "woodgrain",
+              "color": "#5a4a38"
+            }
+          }
+        },
+        {
+          "from": [15, 0],
+          "to": [15, -1],
+          "paint": {
+            "left": {
+              "preset": "woodgrain",
+              "color": "#5a4a38"
+            },
+            "right": {
+              "preset": "woodgrain",
+              "color": "#5a4a38"
+            }
+          }
+        }
+      ],
+      "rooms": [
+        {
+          "outline": [
+            [-16.0, -32.0],
+            [16.0, -32.0],
+            [16.0, -8.0],
+            [-16.0, -8.0]
+          ],
+          "name": "Common room"
+        },
+        {
+          "outline": [
+            [-16.0, -8.0],
+            [16.0, -8.0],
+            [16.0, 0],
+            [-16.0, 0]
+          ],
+          "name": "Porch",
+          "theme": "stock-objects:deck"
+        }
+      ],
+      "holes": [
+        [
+          [-16, -1],
+          [-16, 0],
+          [-15, 0],
+          [-15, -1]
+        ],
+        [
+          [15, -1],
+          [15, 0],
+          [16, 0],
+          [16, -1]
+        ]
+      ],
+      "lights": [
+        {
+          "kind": "lamp",
+          "at": [-6, -31.1],
+          "up": 7,
+          "yaw": 180
+        },
+        {
+          "kind": "lamp",
+          "at": [6, -31.1],
+          "up": 7,
+          "yaw": 180
+        },
+        {
+          "kind": "lamp",
+          "at": [-12.5, -8.2],
+          "up": 7.5,
+          "yaw": 0
+        }
+      ],
+      "objects": [
+        {
+          "type": "stock-objects:85x3qg2n",
+          "at": [-12.0, -23.0],
+          "up": 13.31,
+          "yaw": 0,
+          "scale": 1,
+          "height": 4.75,
+          "footprint": {
+            "rect": [2.9, 2.9]
+          }
+        },
+        {
+          "type": "stock-objects:bband003",
+          "at": [-21.4, -24.5],
+          "up": -1.0,
+          "yaw": 90,
+          "scale": 1.6,
+          "height": 5.58,
+          "footprint": {
+            "rect": [8.0, 7.03]
+          }
+        }
+      ],
+      "areas": [
+        [
+          [16, 0],
+          [-16, 0],
+          [-16, -32],
+          [16, -32]
+        ]
+      ]
+    }
+  ],
+  "connections": [],
+  "roofs": [
+    {
+      "outline": [
+        [-16.0, -32.0],
+        [16.0, -32.0],
+        [16.0, -8.0],
+        [-16.0, -8.0]
+      ],
+      "y": 10.0,
+      "style": "gable",
+      "pitch": 20,
+      "overhang": 1.2,
+      "ridge": 0,
+      "sag": 0.9,
+      "surface": {
+        "preset": "floorboards",
+        "color": "#6a5e4e"
+      }
+    },
+    {
+      "outline": [
+        [-16.0, -8.0],
+        [16.0, -8.0],
+        [16.0, 0],
+        [-16.0, 0]
+      ],
+      "y": 8.8,
+      "style": "shed",
+      "pitch": 7,
+      "overhang": 0.8,
+      "ridge": 90,
+      "surface": "rustyIronPlate"
+    }
+  ],
+  "name": "Shore shack",
+  "tags": ["inn", "shack", "home", "small"],
+  "theme": "ithelmar:shack",
+  "plinth": {
+    "out": 0.6,
+    "height": 1.0
+  },
+  "collection": "z2h60n77",
+  "id": "4aabmd1r",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T04:02:57Z"
+  }
+}

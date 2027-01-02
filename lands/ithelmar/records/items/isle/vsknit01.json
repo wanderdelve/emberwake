@@ -1,0 +1,14 @@
+{
+  "id": "vsknit01",
+  "name": "Knitbone Leaf",
+  "quality": "common",
+  "itemLevel": 5,
+  "stack": 20,
+  "description": "A broad, furry leaf that Thirwen binds round broken bones.",
+  "kind": "quest",
+  "icon": "oak-leaf",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:02:46Z"
+  }
+}

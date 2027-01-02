@@ -1,0 +1,14 @@
+{
+  "id": "ocsrgdny",
+  "creature": "eicind01",
+  "at": [42753.6, null, 23752.4],
+  "yaw": 48.0,
+  "levels": [8, 8],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "spawnArea": "u3b7cwex",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:58:10Z"
+  }
+}

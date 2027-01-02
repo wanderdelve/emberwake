@@ -1,0 +1,15 @@
+{
+  "id": "mzzkrhso",
+  "creature": "bswolf01",
+  "at": [37769.3, null, 23905.8],
+  "yaw": 66.0,
+  "levels": [4, 5],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "pack": "ddtcnvfl",
+  "spawnArea": "n1vi399i",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:58:01Z"
+  }
+}

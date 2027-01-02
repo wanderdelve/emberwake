@@ -1,0 +1,14 @@
+{
+  "id": "vspelt01",
+  "name": "Wood Wolf Pelt",
+  "quality": "common",
+  "itemLevel": 5,
+  "stack": 20,
+  "description": "A thick grey-brown pelt from a wood wolf, cut cleanly at the legs.",
+  "kind": "quest",
+  "icon": "shaggy-hide",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:02:47Z"
+  }
+}

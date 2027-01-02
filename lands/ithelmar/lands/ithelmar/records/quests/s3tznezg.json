@@ -1,0 +1,44 @@
+{
+  "id": "s3tznezg",
+  "name": "Marked trees",
+  "level": 8,
+  "zone": "fjhixovg",
+  "giver": "l6sgb4h7",
+  "hub": "gsuyltdv",
+  "turnIn": "l6sgb4h7",
+  "after": ["tecwzhg7"],
+  "text": {
+    "offer": "Tibbet says the plank is giant sycamore, felled with a saw this spring. If they've cut one, they've marked others for the next boat.\n\nPoachers mark their trees with a scored ring.\n\nGo east of the landing into the old stand of giant sycamores, and scrape the marks off five of them. Without the marks they'll waste days finding the right trees again, and every day is one more the trees keep standing.",
+    "summary": "Scrape the poachers' marks off 5 giant sycamores in the old stand east of the landing.",
+    "waiting": "Five of the giants, marks scraped off. How many so far?",
+    "done": "Five giants are unmarked now and the fellers will have to start again from nothing. It won't stop them for good. Still, a tree that stands another season is a tree that stands, and there's nothing small about that."
+  },
+  "rewards": {
+    "choice": [
+      {
+        "item": "isle/cagf01"
+      },
+      {
+        "item": "isle/cagf02"
+      },
+      {
+        "item": "isle/cagf03"
+      }
+    ]
+  },
+  "objectives": [
+    {
+      "id": "marks",
+      "use": "kind:stock-objects:b0mhyiuy",
+      "area": "yrtdhz83",
+      "count": 5,
+      "time": 3,
+      "text": "Marks scraped off giant sycamores",
+      "mapAreas": ["yrtdhz83"]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:26:27Z"
+  }
+}

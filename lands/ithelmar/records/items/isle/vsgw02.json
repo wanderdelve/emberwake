@@ -1,0 +1,18 @@
+{
+  "id": "vsgw02",
+  "name": "Beetle-plate Bracers",
+  "quality": "uncommon",
+  "itemLevel": 25,
+  "slot": "wrists",
+  "requiredLevel": 4,
+  "icon": "bracer",
+  "stats": {
+    "primary": 1,
+    "stamina": 1
+  },
+  "armorType": "leather",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:02:47Z"
+  }
+}

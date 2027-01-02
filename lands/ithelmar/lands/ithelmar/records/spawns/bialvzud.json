@@ -1,0 +1,14 @@
+{
+  "id": "bialvzud",
+  "creature": "eiskua01",
+  "at": [43159.7, null, 25849.3],
+  "yaw": 221.0,
+  "levels": [8, 9],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "spawnArea": "v34pexxg",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:52:21Z"
+  }
+}

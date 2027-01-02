@@ -1,0 +1,12 @@
+{
+  "id": "gsuyltdv",
+  "name": "Caelira",
+  "at": [38060.0, 27170.0],
+  "type": "outpost",
+  "levels": [6, 10],
+  "goal": 1.4,
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T02:54:43Z"
+  }
+}

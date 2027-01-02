@@ -1,0 +1,36 @@
+{
+  "id": "s0n89j7g",
+  "name": "The wandertrail",
+  "level": 8,
+  "zone": "fjhixovg",
+  "giver": "u1zqt1sv",
+  "hub": "m636jhpq",
+  "turnIn": "1dfhwb9f",
+  "after": ["esgt3q6d"],
+  "given": [
+    {
+      "item": "isle/swpack01"
+    }
+  ],
+  "rewards": {
+    "xpScale": 0.5
+  },
+  "text": {
+    "offer": "I'm off to see the world at last, or the mainland anyway. Uncle Hollis says it's the same thing, only wetter and with more people in it.\n\nI need a boat first.\n\nCould you carry my pack down to Bess at the quay house in Caelira, so it's waiting when the boat comes? I'll follow once I've said goodbye to everyone. It's heavier than it looks, because I packed the kettle.",
+    "summary": "Carry Kit Thistlecombe's pack to Bess Tuffin at the quay house in Caelira, to wait for a boat.",
+    "waiting": "Bess, at the quay house in Caelira.",
+    "done": "Kit's pack, is it? I'll keep it behind the bar till the boat comes. Kit won't be far behind once she's said her goodbyes. Mind you, in Selwick that could take a month."
+  },
+  "objectives": [
+    {
+      "id": "pack",
+      "bring": "isle/swpack01",
+      "count": 1,
+      "text": "Kit's pack"
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:42:00Z"
+  }
+}

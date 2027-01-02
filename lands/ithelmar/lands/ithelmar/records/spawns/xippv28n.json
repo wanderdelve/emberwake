@@ -1,0 +1,14 @@
+{
+  "id": "xippv28n",
+  "creature": "bsbear01",
+  "at": [40721.3, null, 26128.8],
+  "yaw": 225.0,
+  "levels": [6, 7],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "spawnArea": "q1a3v8nr",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:53:27Z"
+  }
+}

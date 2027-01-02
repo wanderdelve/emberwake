@@ -2,7 +2,9 @@
 name: Elves
 type: people
 status: canon
-tags: [framework, great-power]
+tags:
+- framework
+- great-power
 summary: Stability, nature and song.
 ---
 
@@ -25,3 +27,7 @@ On [[ithelmar]], they hold a high forest between the two human colonies, and an 
 ## Ithelmar now
 
 They see [[ithelmar]] as scarred but regrowing, and feel a deep responsibility to heal the damage their forebears did in [[lights-bane]]. Most young elves practically worship Nature these days, to their elders' consternation.
+
+## Wakers
+
+Wakers wake as elves and [[halflings]] in a glade on the elves' island, which lies near a tear in the Dream. The elves take it for reincarnation, and the Wakers' vague images for memories of a past life. Human talk of the Dream doesn't surprise them: the glimmerfolk, as elves call [[humans]], live short lives and need their stories. See [[the-sleepers]].

@@ -1,0 +1,30 @@
+{
+  "id": "fsc5ylrk",
+  "name": "To the lake",
+  "level": 6,
+  "zone": "fjhixovg",
+  "giver": "2ura9xtj",
+  "hub": "fdk47f20",
+  "turnIn": "d5drnnmb",
+  "after": ["okefq90w"],
+  "text": {
+    "offer": "The council has read the reports from Tavrin and Corrith, and we have reached a view. It is a slow view as ours always are, but it is not a comfortable one.\n\nThe grey comes from the lake.\n\nIselde keeps the rot-wardens at Ommeth on the lake's north shore. Take the lake road east from the ford, past the steps and over the rise, and put yourself at her service.",
+    "summary": "Take the lake road east from Vesorrin to Ommeth, and report to Iselde of the rot-wardens.",
+    "waiting": "The lake road runs east from the ford.",
+    "done": "The council sent you? Good. I asked them for wardens and they sent me one of the returned, which is better than nothing. I've more grey trees than I have hands. Stay close to the camp until you know the shore."
+  },
+  "objectives": [
+    {
+      "id": "iselde",
+      "talk": "d5drnnmb",
+      "text": "Report to Iselde at Ommeth"
+    }
+  ],
+  "rewards": {
+    "xpScale": 0.5
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:13:10Z"
+  }
+}

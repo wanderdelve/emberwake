@@ -1,0 +1,59 @@
+{
+  "id": "gfoc1ddr",
+  "name": "Passage to Deephome",
+  "level": 10,
+  "zone": "fjhixovg",
+  "giver": "i6uf9wos",
+  "objectPools": [
+    {
+      "id": "crates",
+      "type": "stock-objects:bvill003",
+      "spots": [
+        {
+          "at": [38084, 27089],
+          "yaw": 0.0,
+          "scale": 1.0
+        },
+        {
+          "at": [38091, 27087],
+          "yaw": 2.4,
+          "scale": 1.0
+        },
+        {
+          "at": [38097, 27090],
+          "yaw": 4.8,
+          "scale": 1.0
+        }
+      ]
+    }
+  ],
+  "hub": "gsuyltdv",
+  "turnIn": "i6uf9wos",
+  "after": ["2j31tnd2"],
+  "text": {
+    "offer": "You're the one who sent the poachers running? Good. Then you can carry a crate, because my crew is drunk and the tide won't wait for them.\n\nSeed for Deephome, from the shed.\n\nBring one of the crates stacked outside the seed shed by the jetty, and stow it with me aboard. If you've a mind to see the peaks, there's a berth going, and I don't charge those who load their own passage.",
+    "summary": "Carry a seed crate from outside Caelira's seed shed to Captain Hild Brannoch at the jetty.",
+    "waiting": "The crate, from outside the shed. Tide's turning.",
+    "done": "That's the last of it stowed, and not a cutting crushed. The boat sails when the tide does. There's always a berth for a hand like you, whenever you want to see Deephome."
+  },
+  "objectives": [
+    {
+      "id": "crate",
+      "bring": "isle/cacrat01",
+      "count": 1,
+      "drops": [
+        {
+          "pool": "crates",
+          "chance": 1,
+          "time": 2
+        }
+      ],
+      "text": "A seed crate",
+      "mapAreas": ["pool:crates"]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:25:53Z"
+  }
+}

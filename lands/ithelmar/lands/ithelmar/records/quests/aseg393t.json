@@ -1,0 +1,87 @@
+{
+  "id": "aseg393t",
+  "name": "The scout's snares",
+  "level": 8,
+  "zone": "fjhixovg",
+  "giver": "w32fxci6",
+  "objectPools": [
+    {
+      "id": "snares",
+      "type": "stock-objects:b12lf7ly",
+      "spots": [
+        {
+          "at": [38886, 29316],
+          "yaw": 0.0,
+          "scale": 1.0
+        },
+        {
+          "at": [38898, 29286],
+          "yaw": 2.4,
+          "scale": 1.0
+        },
+        {
+          "at": [38964, 29275],
+          "yaw": 4.8,
+          "scale": 1.0
+        },
+        {
+          "at": [39034, 29246],
+          "yaw": 0.92,
+          "scale": 1.0
+        },
+        {
+          "at": [39072, 29224],
+          "yaw": 3.32,
+          "scale": 1.0
+        },
+        {
+          "at": [39128, 29178],
+          "yaw": 5.72,
+          "scale": 1.0
+        }
+      ]
+    }
+  ],
+  "hub": "m636jhpq",
+  "turnIn": "w32fxci6",
+  "after": ["i4fz0p7a"],
+  "text": {
+    "offer": "He set snares all along the path through the gap before I caught him. Wire ones, big enough for a deer or a halfling, and he won't say how many.\n\nI counted six from here.\n\nWalk the path up through the gap toward Ommeth and lift every snare you find beside it. Bring them back so he can't set them again. Mind your ankles, because I nearly lost a boot to one this morning.",
+    "summary": "Lift 6 poacher's snares set beside the path through the hidden gap, and bring them to Hob.",
+    "waiting": "Six snares by the path. Found them all?",
+    "done": "Six snares, and every one of them oiled and pegged. He meant to take deer and probably Daisy's goats and maybe Daisy too for all I know. I'll hang them over the gap watch door so he has to look at them."
+  },
+  "rewards": {
+    "choice": [
+      {
+        "item": "isle/swgw01"
+      },
+      {
+        "item": "isle/swgw02"
+      },
+      {
+        "item": "isle/swgw03"
+      }
+    ]
+  },
+  "objectives": [
+    {
+      "id": "snares",
+      "bring": "isle/swsnar01",
+      "count": 6,
+      "drops": [
+        {
+          "pool": "snares",
+          "chance": 1,
+          "time": 2
+        }
+      ],
+      "text": "Snares lifted",
+      "mapAreas": ["pool:snares"]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:41:17Z"
+  }
+}

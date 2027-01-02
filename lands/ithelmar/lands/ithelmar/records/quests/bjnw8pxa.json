@@ -1,0 +1,105 @@
+{
+  "id": "bjnw8pxa",
+  "name": "Grey sap",
+  "level": 7,
+  "zone": "fjhixovg",
+  "giver": "n0yuxfxa",
+  "objectPools": [
+    {
+      "id": "snags",
+      "type": "stock-objects:b023cvqj",
+      "spots": [
+        {
+          "at": [40841, 27863],
+          "yaw": 0.0,
+          "scale": 1.0
+        },
+        {
+          "at": [40649, 27607],
+          "yaw": 2.4,
+          "scale": 1.0
+        },
+        {
+          "at": [40681, 27991],
+          "yaw": 4.8,
+          "scale": 1.0
+        },
+        {
+          "at": [40393, 27783],
+          "yaw": 0.92,
+          "scale": 1.0
+        },
+        {
+          "at": [40809, 27911],
+          "yaw": 3.32,
+          "scale": 1.0
+        },
+        {
+          "at": [40601, 27799],
+          "yaw": 5.72,
+          "scale": 1.0
+        },
+        {
+          "at": [40649, 27559],
+          "yaw": 1.84,
+          "scale": 1.0
+        },
+        {
+          "at": [40857, 27815],
+          "yaw": 4.24,
+          "scale": 1.0
+        },
+        {
+          "at": [40729, 27559],
+          "yaw": 0.36,
+          "scale": 1.0
+        },
+        {
+          "at": [40681, 27511],
+          "yaw": 2.76,
+          "scale": 1.0
+        },
+        {
+          "at": [40713, 27975],
+          "yaw": 5.16,
+          "scale": 1.0
+        },
+        {
+          "at": [40633, 27639],
+          "yaw": 1.28,
+          "scale": 1.0
+        }
+      ],
+      "show": 10
+    }
+  ],
+  "hub": "4rfv7li7",
+  "turnIn": "n0yuxfxa",
+  "after": ["fsc5ylrk"],
+  "text": {
+    "offer": "I study what the rot does because nobody else here has the stomach for it. The dead trees in Greywood split open as they grey and something weeps out of the splits.\n\nIt isn't sap, I'm sure of that.\n\nGo into Greywood and fill five flasks from the split trunks, the pale dead ones. Keep the flasks stoppered and keep your hands dry, because I don't yet know what it does to skin.",
+    "summary": "Fill 5 flasks of grey sap from the split dead trunks in Greywood for Maevra.",
+    "waiting": "Five flasks from the split trunks. Stoppered?",
+    "done": "Cold, and it doesn't freeze, and it doesn't burn. I dropped some on a leaf and the leaf went grey by the time I'd counted ten. Whatever this is, it isn't a sickness of the tree. It's something using the tree."
+  },
+  "objectives": [
+    {
+      "id": "sap",
+      "bring": "isle/omsap001",
+      "count": 5,
+      "drops": [
+        {
+          "pool": "snags",
+          "chance": 1,
+          "time": 2
+        }
+      ],
+      "text": "Flasks of grey sap",
+      "mapAreas": ["pool:snags"]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:34:02Z"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "mdrvbr28",
+  "creature": "nhfox001",
+  "at": [41207.9, null, 22197.8],
+  "yaw": 85.0,
+  "levels": [4, 4],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "spawnArea": "k576caut",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:57:45Z"
+  }
+}

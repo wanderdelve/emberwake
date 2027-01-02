@@ -1,0 +1,52 @@
+{
+  "id": "pjied7du",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "Stop right there and say who you are! Oh, it's only you again. I keep the gap watch and I caught a real poacher this week for the first time in my whole life!",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "Tell me about the poacher.",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line2": {
+      "text": "He calls himself Dace, and he's not nearly as frightening as he thinks. He tripped over a root, and I was standing right there.",
+      "at": [300.0, 0.0],
+      "choices": [
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line3": {
+      "text": "No snares by the path, and no howling in the gap! I'd say it's the quietest the watch has been since I got here, which was Tuesday.",
+      "at": [600.0, 0.0],
+      "choices": [
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  },
+  "openings": [
+    {
+      "line": "line3",
+      "when": {
+        "finished": ["49wnppvt", "aseg393t"]
+      }
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:45:20Z"
+  }
+}

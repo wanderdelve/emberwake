@@ -1,0 +1,15 @@
+{
+  "id": "vl96lrdk",
+  "creature": "eigboar1",
+  "at": [40762.8, null, 28532.1],
+  "yaw": 21.0,
+  "levels": [7, 7],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "pack": "1eucfe41",
+  "spawnArea": "7fupcyho",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:59:09Z"
+  }
+}

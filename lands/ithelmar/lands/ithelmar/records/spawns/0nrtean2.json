@@ -1,0 +1,15 @@
+{
+  "id": "0nrtean2",
+  "creature": "eicind01",
+  "at": [42686.8, null, 27993.8],
+  "yaw": 160.0,
+  "levels": [8, 9],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "pack": "y7tawo7k",
+  "spawnArea": "4yqlhz8t",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:59:04Z"
+  }
+}

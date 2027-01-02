@@ -1,0 +1,18 @@
+{
+  "id": "cagk01",
+  "name": "Harbour Watch Cloak",
+  "quality": "uncommon",
+  "itemLevel": 35,
+  "slot": "back",
+  "requiredLevel": 6,
+  "icon": "cape",
+  "stats": {
+    "primary": 1,
+    "stamina": 1
+  },
+  "armorType": "cloth",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:25:24Z"
+  }
+}

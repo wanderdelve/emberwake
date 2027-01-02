@@ -1,0 +1,14 @@
+{
+  "id": "ztoftpk4",
+  "creature": "eispin01",
+  "at": [38548.7, null, 21372.1],
+  "yaw": 104.0,
+  "levels": [2, 3],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "spawnArea": "3v15rt61",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:57:28Z"
+  }
+}

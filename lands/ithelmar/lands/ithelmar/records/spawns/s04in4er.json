@@ -1,0 +1,15 @@
+{
+  "id": "s04in4er",
+  "creature": "nhfox001",
+  "at": [38004.8, null, 22226.3],
+  "yaw": 152.0,
+  "levels": [2, 3],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "pack": "z61xrovh",
+  "spawnArea": "99zpz962",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:57:43Z"
+  }
+}

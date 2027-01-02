@@ -1,0 +1,91 @@
+{
+  "id": "twtqeogx",
+  "name": "Put back",
+  "level": 6,
+  "zone": "fjhixovg",
+  "giver": "zk5ncdx8",
+  "objectPools": [
+    {
+      "id": "roots",
+      "type": "stock-objects:b1nj0774",
+      "spots": [
+        {
+          "at": [39034, 24748],
+          "yaw": 0.0,
+          "scale": 1.0
+        },
+        {
+          "at": [39018, 24780],
+          "yaw": 2.4,
+          "scale": 1.0
+        },
+        {
+          "at": [39062, 24780],
+          "yaw": 4.8,
+          "scale": 1.0
+        },
+        {
+          "at": [38986, 24744],
+          "yaw": 0.92,
+          "scale": 1.0
+        },
+        {
+          "at": [39018, 24720],
+          "yaw": 3.32,
+          "scale": 1.0
+        },
+        {
+          "at": [38986, 24776],
+          "yaw": 5.72,
+          "scale": 1.0
+        },
+        {
+          "at": [39070, 24740],
+          "yaw": 1.84,
+          "scale": 1.0
+        },
+        {
+          "at": [39038, 24804],
+          "yaw": 4.24,
+          "scale": 1.0
+        }
+      ]
+    }
+  ],
+  "hub": "fdk47f20",
+  "turnIn": "zk5ncdx8",
+  "after": ["5jnz1h0l"],
+  "text": {
+    "offer": "So the Lethwyn boy pulled them up because a voice told him to. I've no patience for voices, but the saplings are what matter now.\n\nSaplings don't care who's right. They care whether their roots are in the ground by nightfall, and most of those will live if somebody is quick.\n\nGo back to the torn ring north-west of the yard. Replant six of the saplings where their roots lie, and pack the earth down hard.",
+    "summary": "Replant 6 torn saplings in the torn ring north-west of the nursery, then return to Olisse.",
+    "waiting": "Six of them, firm in the ground. Well?",
+    "done": "All six back in the ground? Good hands, then. They'll wilt for a week and then forget it ever happened, which is more than I can say for Velisse. The boy will do it again, mind. Voices don't stop because you tell them to."
+  },
+  "rewards": {
+    "choice": [
+      {
+        "item": "isle/vsgl01"
+      },
+      {
+        "item": "isle/vsgl02"
+      },
+      {
+        "item": "isle/vsgl03"
+      }
+    ]
+  },
+  "objectives": [
+    {
+      "id": "roots",
+      "use": "pool:roots",
+      "count": 6,
+      "time": 2,
+      "text": "Saplings replanted",
+      "mapAreas": ["pool:roots"]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:55:10Z"
+  }
+}

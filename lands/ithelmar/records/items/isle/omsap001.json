@@ -1,0 +1,14 @@
+{
+  "id": "omsap001",
+  "name": "Grey Sap",
+  "quality": "common",
+  "itemLevel": 5,
+  "stack": 20,
+  "description": "A stoppered flask of thin grey sap. It doesn't run like sap, and it's cold whatever you do.",
+  "kind": "quest",
+  "icon": "potion-ball",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:33:08Z"
+  }
+}

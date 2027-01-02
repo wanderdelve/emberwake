@@ -1,0 +1,54 @@
+{
+  "id": "zga4pzxt",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "Fish for sale, fresh this morning, or nearly! I can show you how to catch your own, too, if you've the patience for it.",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "Show me what you have.",
+          "do": "vendor"
+        },
+        {
+          "text": "Teach me fishing.",
+          "do": "train"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line2": {
+      "text": "Alfie's lying under the bluff with a splint on, and he says he's staying there a day more. I'm going to shout at him a little.",
+      "at": [300.0, 0.0],
+      "choices": [
+        {
+          "text": "Show me what you have.",
+          "do": "vendor"
+        },
+        {
+          "text": "Teach me fishing.",
+          "do": "train"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  },
+  "openings": [
+    {
+      "line": "line2",
+      "when": {
+        "finished": ["c1du436a"]
+      }
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T04:14:27Z"
+  }
+}

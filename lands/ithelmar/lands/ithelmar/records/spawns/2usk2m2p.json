@@ -1,0 +1,14 @@
+{
+  "id": "2usk2m2p",
+  "creature": "eispin01",
+  "at": [41373.1, null, 22131.7],
+  "yaw": 164.0,
+  "levels": [3, 3],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "spawnArea": "k576caut",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:57:45Z"
+  }
+}

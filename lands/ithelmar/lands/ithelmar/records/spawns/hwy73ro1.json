@@ -1,0 +1,14 @@
+{
+  "id": "hwy73ro1",
+  "creature": "eiskua01",
+  "at": [41756.0, null, 22488.0],
+  "yaw": 81.0,
+  "levels": [8, 8],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "spawnArea": "a1yam9jy",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:54:19Z"
+  }
+}

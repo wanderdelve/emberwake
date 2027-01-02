@@ -1,0 +1,14 @@
+{
+  "id": "md47i22n",
+  "creature": "hocrab01",
+  "at": [37717.2, null, 27777.2],
+  "yaw": 71.0,
+  "levels": [6, 7],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "spawnArea": "fbyzbv0m",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:52:01Z"
+  }
+}

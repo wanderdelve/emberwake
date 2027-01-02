@@ -1,0 +1,31 @@
+{
+  "id": "ccnef40h",
+  "points": [
+    [39424.0, 29184.0],
+    [39936.0, 29184.0],
+    [39936.0, 29696.0],
+    [39424.0, 29696.0]
+  ],
+  "spawns": [
+    {
+      "creature": "eimoth01",
+      "density": 2.63,
+      "levels": [7, 8],
+      "pack": [1, 2],
+      "respawn": 180.0,
+      "wander": 15.0
+    },
+    {
+      "creature": "bswolf01",
+      "density": 2.63,
+      "levels": [7, 8],
+      "pack": [1, 1],
+      "respawn": 180.0,
+      "wander": 15.0
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:59:23Z"
+  }
+}

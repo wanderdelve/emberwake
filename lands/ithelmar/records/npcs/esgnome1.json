@@ -1,0 +1,59 @@
+{
+  "creatureType": "humanoid",
+  "look": {
+    "body": "humanoid",
+    "height": [2.8, 3.4],
+    "legs": [0.25, 0.35],
+    "head": [0.8, 0.95],
+    "faceLength": [0.4, 0.5],
+    "eyeSize": [0.8, 1],
+    "nose": ["large", "bulbous", "human"],
+    "ears": ["pointed", "long"],
+    "hair": ["short", "bun", "ponytail"],
+    "face": [
+      ["glasses"],
+      []
+    ],
+    "expression": ["grin", "smirk", "neutral"],
+    "colors": {
+      "primary": ["#6a5a4a", "#5a5a5a", "#7a4a3a"],
+      "secondary": ["#3a3a3a", "#8a6a2a"]
+    },
+    "armor": {
+      "chest": {
+        "type": "leather",
+        "style": "fine",
+        "colors": [
+          ["#6a5a4a", "#7a4a3a"],
+          ["#8a6a2a"]
+        ]
+      },
+      "legs": {
+        "type": "cloth",
+        "style": "fine",
+        "colors": [
+          ["#4a4a52"],
+          ["#3a3a3a"]
+        ]
+      },
+      "feet": {
+        "type": "leather",
+        "style": "fine",
+        "colors": [
+          ["#3a3026"],
+          ["#2a2a2a"]
+        ]
+      }
+    }
+  },
+  "reaction": "friendly",
+  "name": "Isle Gnome",
+  "id": "esgnome1",
+  "levels": [8, 8],
+  "says": ["Don't touch that. Or do, but stand back.", "Elves build with trees. I build with hinges."],
+  "notes": "The few gnomes on the isle: leather aprons and soot, goggles pushed up.",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T16:51:09Z"
+  }
+}

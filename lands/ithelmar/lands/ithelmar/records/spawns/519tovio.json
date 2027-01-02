@@ -1,0 +1,14 @@
+{
+  "id": "519tovio",
+  "creature": "nhfox001",
+  "at": [40333.3, null, 21854.5],
+  "yaw": 199.0,
+  "levels": [2, 3],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "spawnArea": "c7g46h7y",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:57:38Z"
+  }
+}

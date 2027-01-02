@@ -1,0 +1,49 @@
+{
+  "creatureType": "humanoid",
+  "look": {
+    "body": "humanoid",
+    "height": [3.2, 3.8],
+    "build": [0.5, 0.85],
+    "legs": [0.3, 0.4],
+    "head": [0.65, 0.75],
+    "faceLength": [0.35, 0.5],
+    "eyeSize": [0.65, 0.85],
+    "feet": [0.85, 1],
+    "ears": "peaked",
+    "hair": ["short", "bun", "long", "bob"],
+    "beard": ["none", "none", "none", "full"],
+    "expression": ["smile", "grin", "neutral"],
+    "colors": {
+      "primary": ["#8a6a3a", "#6a7a3a", "#a05a3a", "#c8a050"],
+      "secondary": ["#4a3a28", "#5a4a30"]
+    },
+    "armor": {
+      "chest": {
+        "type": "cloth",
+        "style": "fine",
+        "colors": [
+          ["#8a6a3a", "#6a7a3a", "#a05a3a", "#c8a050"],
+          ["#4a3a28"]
+        ]
+      },
+      "legs": {
+        "type": "cloth",
+        "style": "fine",
+        "colors": [
+          ["#5a4a38", "#6a5a40"],
+          ["#3a3028"]
+        ]
+      }
+    }
+  },
+  "reaction": "friendly",
+  "name": "Isle Halfling",
+  "id": "eshalfl1",
+  "levels": [8, 8],
+  "says": ["Have you eaten? You look like you haven't eaten.", "Fine weather for it, whatever it is."],
+  "notes": "The isle's halflings, barefoot, in warm browns, mustard and rust.",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T16:51:09Z"
+  }
+}

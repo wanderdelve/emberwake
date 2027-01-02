@@ -1,0 +1,14 @@
+{
+  "id": "fumrlfr6",
+  "creature": "eigspid1",
+  "at": [39802.8, null, 25823.7],
+  "yaw": 185.0,
+  "levels": [6, 6],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "spawnArea": "o3eymdzz",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:53:53Z"
+  }
+}

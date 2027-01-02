@@ -1,0 +1,14 @@
+{
+  "id": "vreggs01",
+  "name": "Seabird Egg",
+  "quality": "common",
+  "itemLevel": 5,
+  "stack": 20,
+  "description": "A speckled egg the size of your fist, still warm from the nest.",
+  "kind": "quest",
+  "icon": "egg-clutch",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:49:06Z"
+  }
+}

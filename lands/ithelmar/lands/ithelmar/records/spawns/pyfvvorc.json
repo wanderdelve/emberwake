@@ -1,0 +1,14 @@
+{
+  "id": "pyfvvorc",
+  "creature": "eigspid1",
+  "at": [41101.7, null, 27049.0],
+  "yaw": 270.0,
+  "levels": [7, 7],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "spawnArea": "deaayoxc",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:58:49Z"
+  }
+}

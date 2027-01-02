@@ -1,0 +1,15 @@
+{
+  "id": "cwrhrb2h",
+  "creature": "eigrub01",
+  "at": [39261.1, null, 28267.4],
+  "yaw": 224.0,
+  "levels": [7, 8],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "pack": "6343u7ex",
+  "spawnArea": "07sepcwb",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:59:08Z"
+  }
+}

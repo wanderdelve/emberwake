@@ -1,0 +1,14 @@
+{
+  "id": "v7kv276s",
+  "creature": "eipigl01",
+  "at": [40412.4, null, 22391.8],
+  "yaw": 135.0,
+  "levels": [2, 3],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "spawnArea": "650xbpov",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:54:25Z"
+  }
+}

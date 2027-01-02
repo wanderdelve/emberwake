@@ -1,0 +1,62 @@
+{
+  "creatureType": "humanoid",
+  "look": {
+    "body": "humanoid",
+    "height": [5.4, 7],
+    "build": [-0.2, 0.5],
+    "limbs": [-0.2, 0.5],
+    "shoulders": [-0.2, 0.55],
+    "waist": [-0.2, 0.45],
+    "hips": [-0.2, 0.55],
+    "jaw": [0, 0.5],
+    "faceLength": [0.6, 0.9],
+    "chin": [0.5, 1],
+    "ears": ["tipped", "swept", "leaf", "lofty", "trailing"],
+    "beard": "none",
+    "expression": ["neutral", "neutral", "smile"],
+    "colors": {
+      "primary": ["#4f6a3a", "#5e7444", "#3f5a3a", "#6a7a4a"],
+      "secondary": ["#5a4a36", "#4a3e2e"]
+    },
+    "armor": {
+      "chest": {
+        "type": "leather",
+        "style": "fine",
+        "colors": [
+          ["#4f6a3a", "#5e7444", "#3f5a3a", "#6a7a4a"],
+          ["#5a4a36", "#4a3e2e"]
+        ]
+      },
+      "legs": {
+        "type": "leather",
+        "style": "fine",
+        "colors": [
+          ["#4a4030"],
+          ["#5a4a36", "#4a3e2e"]
+        ]
+      },
+      "feet": {
+        "type": "leather",
+        "style": "fine",
+        "colors": [
+          ["#3a3026"],
+          ["#5a4a36", "#4a3e2e"]
+        ]
+      }
+    },
+    "hair": ["long", "ponytail", "braids", "bun"],
+    "weapon": "bow",
+    "sheathed": true
+  },
+  "reaction": "friendly",
+  "name": "Elven Warden",
+  "id": "eiwarden",
+  "levels": [10, 10],
+  "says": ["The woods are quiet today. I don't trust quiet.", "Keep to the paths after dark."],
+  "notes": "The isle's wardens: leather in moss and bark, a bow slung.",
+  "title": "Warden",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T16:51:08Z"
+  }
+}

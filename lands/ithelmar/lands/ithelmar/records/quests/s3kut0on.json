@@ -1,0 +1,36 @@
+{
+  "id": "s3kut0on",
+  "name": "What Vesorrin didn't send, again",
+  "level": 8,
+  "zone": "fjhixovg",
+  "giver": "bvg59f7f",
+  "hub": "4rfv7li7",
+  "turnIn": "bvg59f7f",
+  "after": ["9327t9tc"],
+  "text": {
+    "offer": "The meal came back with you, but the meat never left Vesorrin at all because somebody forgot, and I'd like very much to know who that was.\n\nThe wardens need meat.\n\nThe south hills beyond the south shore are thick with hill boar. Bring me six good haunches. They're bigger and meaner than the boars you're used to, so go with your eyes open.",
+    "summary": "Bring Thessan 6 hill boar haunches from the south hills, beyond the lake's south shore.",
+    "waiting": "Six haunches. Hill boar, not the grey ones!",
+    "done": "Six haunches, and fine ones. The wardens will eat like a council tonight. I've written to Vesorrin, and this time I've underlined everything. Here, take some coin for your trouble."
+  },
+  "objectives": [
+    {
+      "id": "haunches",
+      "bring": "isle/omhnch01",
+      "count": 6,
+      "drops": [
+        {
+          "creature": "tbboar01",
+          "area": "gacwwlic",
+          "chance": 0.6
+        }
+      ],
+      "text": "Hill boar haunches",
+      "mapAreas": ["gacwwlic"]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:34:53Z"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "mj3e5dmj",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "Mind the gears, they bite! I make things for the seed houses, and I mend whatever anyone brings me. Odda says I talk too much while I do it.",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "Show me what you have.",
+          "do": "vendor"
+        },
+        {
+          "text": "Teach me engineering.",
+          "do": "train"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line2": {
+      "text": "The bins are holding beautifully. I've had another idea about the beetle plates, involving a hinge, but Odda says I'm not allowed to explain it.",
+      "at": [300.0, 0.0],
+      "choices": [
+        {
+          "text": "Show me what you have.",
+          "do": "vendor"
+        },
+        {
+          "text": "Teach me engineering.",
+          "do": "train"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  },
+  "openings": [
+    {
+      "line": "line2",
+      "when": {
+        "finished": ["gcmnqvki"]
+      }
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T04:14:17Z"
+  }
+}

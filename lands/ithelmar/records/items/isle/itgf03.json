@@ -1,0 +1,18 @@
+{
+  "id": "itgf03",
+  "name": "Ringstone Sabatons",
+  "quality": "uncommon",
+  "itemLevel": 20,
+  "slot": "feet",
+  "armorType": "plate",
+  "requiredLevel": 3,
+  "icon": "boots",
+  "stats": {
+    "primary": 1,
+    "stamina": 1
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T02:53:01Z"
+  }
+}

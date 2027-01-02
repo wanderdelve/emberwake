@@ -1,0 +1,14 @@
+{
+  "id": "ubte5enr",
+  "creature": "bsspid01",
+  "at": [38603.7, null, 24740.8],
+  "yaw": 95.0,
+  "levels": [4, 5],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "spawnArea": "pspojvzz",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:56:52Z"
+  }
+}

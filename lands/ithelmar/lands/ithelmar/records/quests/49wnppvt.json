@@ -1,0 +1,43 @@
+{
+  "id": "49wnppvt",
+  "name": "More dogs",
+  "level": 8,
+  "zone": "fjhixovg",
+  "giver": "w32fxci6",
+  "hub": "m636jhpq",
+  "turnIn": "w32fxci6",
+  "after": ["i4fz0p7a"],
+  "text": {
+    "offer": "Those big hounds have been sniffing round the gap every night since I caught him. I think they're looking for him or for the rest of us.\n\nI can hear them now.\n\nGo up into the gap where the path climbs and put down eight of them before they find their way into the vale. I'd come, but somebody has to watch the scout and he bites.",
+    "summary": "Put down 8 poachers' hounds in the hidden gap, where the path climbs toward Ommeth, for Hob.",
+    "waiting": "Still howling up there? I can hear them.",
+    "done": "Eight of them, and quiet up in the gap at last! The scout went white when he heard the howling stop. He knows now that nobody's coming for him, and I think he's sorry he came."
+  },
+  "rewards": {
+    "choice": [
+      {
+        "item": "isle/swgs01"
+      },
+      {
+        "item": "isle/swgs02"
+      },
+      {
+        "item": "isle/swgs03"
+      }
+    ]
+  },
+  "objectives": [
+    {
+      "id": "hounds",
+      "kill": "eihound1",
+      "count": 8,
+      "area": "3jgmqjic",
+      "text": "Poachers' hounds in the gap",
+      "mapAreas": ["3jgmqjic"]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:41:21Z"
+  }
+}

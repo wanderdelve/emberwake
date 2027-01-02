@@ -1,0 +1,52 @@
+{
+  "id": "4nm42y2r",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "What are you staring at? Never seen a man tied to a fence before? Go away, unless you've come to cut the rope.",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "Who sent you?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line2": {
+      "text": "I answer to my captain, and my captain answers to people you'll never meet. That's all you're getting out of me.",
+      "at": [300.0, 0.0],
+      "choices": [
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line3": {
+      "text": "I heard the dogs stop, so nobody's coming for me now. The boy keeps bringing me soup and it's good soup, which is worse.",
+      "at": [600.0, 0.0],
+      "choices": [
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  },
+  "openings": [
+    {
+      "line": "line3",
+      "when": {
+        "finished": ["49wnppvt"]
+      }
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:45:23Z"
+  }
+}

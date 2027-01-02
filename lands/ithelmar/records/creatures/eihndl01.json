@@ -1,0 +1,61 @@
+{
+  "creatureType": "humanoid",
+  "look": {
+    "body": "humanoid",
+    "build": [0.4, 0.7],
+    "height": [5.6, 6.3],
+    "hair": ["short", "receding", "ponytail", "long", "bald", "mullet"],
+    "beard": ["none", "none", "stubble", "full", "goatee"],
+    "expression": ["frown", "smirk", "default"],
+    "colors": {
+      "skin": ["#f3d6bd", "#e8c2a0", "#e0b48c", "#d1a077", "#be8558", "#a56d48", "#8d5a3a", "#6b4029", "#4f2f1f"],
+      "hair": ["#2a1e16", "#3a2a1a", "#4a3020", "#5e4030", "#7a5a3a", "#9a7a50", "#6b6b6b"],
+      "primary": ["#5a4e3a", "#4a4636", "#6a5840", "#3e3a2e", "#5e5444", "#4a3e30"],
+      "secondary": ["#5a4e3a", "#4a4636", "#6a5840", "#3e3a2e", "#5e5444", "#4a3e30"]
+    },
+    "loadouts": [
+      {
+        "weapon": "dagger",
+        "weaponStyle": "crude",
+        "offhand": "dagger",
+        "offhandStyle": "crude",
+        "armor": {
+          "chest": {
+            "type": "leather",
+            "style": "tattered",
+            "colors": [
+              ["#5a4e3a", "#4a4636", "#6a5840", "#3e3a2e", "#5e5444", "#4a3e30"],
+              ["#5a4e3a", "#4a4636", "#6a5840", "#3e3a2e", "#5e5444", "#4a3e30"]
+            ]
+          },
+          "legs": {
+            "type": "leather",
+            "style": "tattered",
+            "colors": [
+              ["#5a4e3a", "#4a4636", "#6a5840", "#3e3a2e", "#5e5444", "#4a3e30"],
+              ["#5a4e3a", "#4a4636", "#6a5840", "#3e3a2e", "#5e5444", "#4a3e30"]
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "reaction": "hostile",
+  "name": "Poacher Dog Handler",
+  "id": "eihndl01",
+  "family": "poachers",
+  "levels": [8, 9],
+  "abilities": ["stock-gameplay:outlaw/lowBlow"],
+  "tags": ["melee"],
+  "notes": "Lives in: the poachers' landing, with a hound at heel. Placed beside a Poachers' Hound; keeps the dogs.",
+  "attack": {
+    "speed": 1.6
+  },
+  "health": 0.85,
+  "damage": 1.15,
+  "armor": 0.8,
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T23:57:01Z"
+  }
+}

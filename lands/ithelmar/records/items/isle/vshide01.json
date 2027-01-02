@@ -1,0 +1,14 @@
+{
+  "id": "vshide01",
+  "name": "Grey-touched Hide",
+  "quality": "common",
+  "itemLevel": 5,
+  "stack": 20,
+  "description": "A patch of hide from a grey-touched beast, blotched grey and cold to the touch.",
+  "kind": "quest",
+  "icon": "hide-scrap",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:02:45Z"
+  }
+}

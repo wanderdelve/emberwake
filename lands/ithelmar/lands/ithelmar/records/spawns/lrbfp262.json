@@ -1,0 +1,14 @@
+{
+  "id": "lrbfp262",
+  "creature": "eihound1",
+  "at": [39067.5, null, 26705.9],
+  "yaw": 277.0,
+  "levels": [7, 7],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "spawnArea": "6n1inu80",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:54:02Z"
+  }
+}

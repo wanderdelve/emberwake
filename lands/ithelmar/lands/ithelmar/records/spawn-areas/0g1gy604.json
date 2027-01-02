@@ -1,0 +1,31 @@
+{
+  "id": "0g1gy604",
+  "points": [
+    [38912.0, 27136.0],
+    [39424.0, 27136.0],
+    [39424.0, 27648.0],
+    [38912.0, 27648.0]
+  ],
+  "spawns": [
+    {
+      "creature": "eigstag1",
+      "density": 2.63,
+      "levels": [6, 7],
+      "pack": [1, 2],
+      "respawn": 180.0,
+      "wander": 15.0
+    },
+    {
+      "creature": "eigboar1",
+      "density": 2.63,
+      "levels": [6, 7],
+      "pack": [1, 1],
+      "respawn": 180.0,
+      "wander": 15.0
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:58:52Z"
+  }
+}

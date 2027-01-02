@@ -1,0 +1,14 @@
+{
+  "id": "kizrisp3",
+  "creature": "bswolf01",
+  "at": [38888.1, null, 30049.0],
+  "yaw": 126.0,
+  "levels": [8, 9],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "spawnArea": "cxh2rqch",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:53:55Z"
+  }
+}

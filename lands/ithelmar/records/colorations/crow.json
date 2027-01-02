@@ -1,0 +1,14 @@
+{
+  "colorations": [
+    {
+      "name": "skua",
+      "pattern": "standard",
+      "colors": {
+        "plumage": "#4e3e30",
+        "belly": "#7e6e5a",
+        "beak": "#22201c",
+        "eyes": "#1a1410"
+      }
+    }
+  ]
+}

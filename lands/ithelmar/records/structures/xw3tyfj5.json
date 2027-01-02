@@ -1,0 +1,278 @@
+{
+  "version": 1,
+  "ground": "ground",
+  "floors": [
+    {
+      "id": "ground",
+      "y": 0,
+      "height": 14.0,
+      "pieces": [
+        {
+          "op": "add",
+          "rect": [-12, -24, 12, 0]
+        }
+      ],
+      "lines": [
+        {
+          "from": [-12, -24],
+          "to": [12, -24]
+        },
+        {
+          "from": [12, -24],
+          "to": [12, 0]
+        },
+        {
+          "from": [12, 0],
+          "to": [-12, 0]
+        },
+        {
+          "from": [-12, 0],
+          "to": [-12, -24]
+        }
+      ],
+      "walls": [
+        {
+          "from": [-12, -24],
+          "to": [12, -24],
+          "openings": [
+            {
+              "kind": "window",
+              "width": 3,
+              "height": 7,
+              "sill": 4,
+              "along": 10.5
+            }
+          ]
+        },
+        {
+          "from": [12, -24],
+          "to": [12, 0],
+          "openings": [
+            {
+              "kind": "window",
+              "width": 3,
+              "height": 7,
+              "sill": 4,
+              "along": 10.5
+            }
+          ]
+        },
+        {
+          "from": [12, 0],
+          "to": [-12, 0],
+          "openings": [
+            {
+              "kind": "doorway",
+              "width": 8,
+              "height": 11,
+              "door": {
+                "open": 0.5
+              },
+              "along": 8.0
+            }
+          ]
+        },
+        {
+          "from": [-12, 0],
+          "to": [-12, -24],
+          "openings": [
+            {
+              "kind": "window",
+              "width": 3,
+              "height": 7,
+              "sill": 4,
+              "along": 10.5
+            }
+          ]
+        }
+      ],
+      "rooms": [
+        {
+          "outline": [
+            [-12, -24],
+            [12, -24],
+            [12, 0],
+            [-12, 0]
+          ],
+          "name": "Bower"
+        }
+      ],
+      "lights": [
+        {
+          "kind": "lamp",
+          "at": [-11.5, -12.0],
+          "up": 8,
+          "yaw": 90
+        },
+        {
+          "kind": "lamp",
+          "at": [11.5, -12.0],
+          "up": 8,
+          "yaw": 270
+        }
+      ],
+      "areas": [
+        [
+          [12, 0],
+          [-12, 0],
+          [-12, -24],
+          [12, -24]
+        ]
+      ],
+      "doors": [
+        {
+          "type": "door",
+          "at": [3.9, -4.5],
+          "up": 0.0,
+          "yaw": 1.571,
+          "scale": 1,
+          "height": 11.0,
+          "footprint": {
+            "rect": [8.0, 0.2]
+          },
+          "opening": [2, 0]
+        }
+      ]
+    },
+    {
+      "id": "tier",
+      "y": 15,
+      "height": 9,
+      "pieces": [
+        {
+          "op": "add",
+          "rect": [-7, -19, 7, -5]
+        },
+        {
+          "op": "hole",
+          "rect": [-6, -18, 6, -6],
+          "walkable": false
+        }
+      ],
+      "lines": [
+        {
+          "from": [-7, -19],
+          "to": [7, -19]
+        },
+        {
+          "from": [7, -19],
+          "to": [7, -5]
+        },
+        {
+          "from": [7, -5],
+          "to": [-7, -5]
+        },
+        {
+          "from": [-7, -5],
+          "to": [-7, -19]
+        }
+      ],
+      "walls": [
+        {
+          "from": [-7, -19],
+          "to": [7, -19],
+          "openings": [
+            {
+              "kind": "window",
+              "width": 2.5,
+              "height": 5,
+              "sill": 2,
+              "along": 5.75
+            }
+          ]
+        },
+        {
+          "from": [7, -19],
+          "to": [7, -5],
+          "openings": []
+        },
+        {
+          "from": [7, -5],
+          "to": [-7, -5],
+          "openings": [
+            {
+              "kind": "window",
+              "width": 2.5,
+              "height": 5,
+              "sill": 2,
+              "along": 5.75
+            }
+          ]
+        },
+        {
+          "from": [-7, -5],
+          "to": [-7, -19],
+          "openings": []
+        }
+      ],
+      "lights": [],
+      "thickness": 1.0,
+      "areas": [
+        [
+          [7, -5],
+          [-7, -5],
+          [-7, -19],
+          [7, -19]
+        ]
+      ],
+      "holes": [
+        [
+          [-6, -18],
+          [-6, -6],
+          [6, -6],
+          [6, -18]
+        ]
+      ]
+    }
+  ],
+  "connections": [],
+  "roofs": [
+    {
+      "outline": [
+        [-12, -24],
+        [12, -24],
+        [12, 0],
+        [-12, 0]
+      ],
+      "y": 14.0,
+      "style": "hip",
+      "pitch": 36,
+      "overhang": 5,
+      "kick": 5,
+      "kickPitch": 14.4,
+      "upsweep": 5,
+      "upsweepReach": 12
+    },
+    {
+      "outline": [
+        [-7, -19],
+        [7, -19],
+        [7, -5],
+        [-7, -5]
+      ],
+      "y": 24,
+      "style": "gable",
+      "ridge": 0,
+      "pitch": 55,
+      "overhang": 4,
+      "kick": 4,
+      "kickPitch": 22.0,
+      "sag": 1.2,
+      "upsweep": 4,
+      "upsweepReach": 8,
+      "horns": 7
+    }
+  ],
+  "name": "Elven bower",
+  "tags": ["elven", "home"],
+  "theme": "ithelmar:elven",
+  "plinth": {
+    "out": 1.5
+  },
+  "collection": "0dzm808y",
+  "id": "xw3tyfj5",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T21:29:14Z"
+  }
+}

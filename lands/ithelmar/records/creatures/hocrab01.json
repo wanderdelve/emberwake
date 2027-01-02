@@ -9,7 +9,7 @@
   "id": "hocrab01",
   "family": "crabs",
   "variants": 3,
-  "levels": [10, 12],
+  "levels": [6, 12],
   "attack": {
     "speed": 2.2
   },
@@ -21,6 +21,6 @@
   "notes": "Lives in: the beach below the Hollins estate and along the coast to Gull Bluff. Big grey-green crabs that come up the sand at low tide, after the estate's fish heads.",
   "$written": {
     "build": "unknown",
-    "at": "2026-12-30T00:46:26Z"
+    "at": "2027-01-02T01:51:28Z"
   }
 }

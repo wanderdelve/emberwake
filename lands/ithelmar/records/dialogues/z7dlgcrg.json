@@ -1,0 +1,28 @@
+{
+  "id": "z7dlgcrg",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "The stone for the longhouse came out of the hill behind the town. I cut it, and I can teach you to take ore from rock without breaking your back.",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "Show me what you have.",
+          "do": "vendor"
+        },
+        {
+          "text": "Teach me mining.",
+          "do": "train"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T04:14:35Z"
+  }
+}

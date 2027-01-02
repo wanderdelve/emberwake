@@ -1,0 +1,12 @@
+{
+  "id": "m636jhpq",
+  "name": "Selwick",
+  "at": [38250.0, 29650.0],
+  "type": "dwelling",
+  "levels": [7, 9],
+  "goal": 0.9,
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T02:54:44Z"
+  }
+}

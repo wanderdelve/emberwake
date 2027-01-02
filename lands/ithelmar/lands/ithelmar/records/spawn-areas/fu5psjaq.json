@@ -1,0 +1,31 @@
+{
+  "id": "fu5psjaq",
+  "points": [
+    [37376.0, 28672.0],
+    [37888.0, 28672.0],
+    [37888.0, 29184.0],
+    [37376.0, 29184.0]
+  ],
+  "spawns": [
+    {
+      "creature": "eihound1",
+      "density": 1.41,
+      "levels": [7, 8],
+      "pack": [1, 2],
+      "respawn": 180.0,
+      "wander": 15.0
+    },
+    {
+      "creature": "bswolf01",
+      "density": 1.41,
+      "levels": [7, 8],
+      "pack": [1, 1],
+      "respawn": 180.0,
+      "wander": 15.0
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:59:13Z"
+  }
+}

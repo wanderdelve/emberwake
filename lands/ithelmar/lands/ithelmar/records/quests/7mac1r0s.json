@@ -1,0 +1,49 @@
+{
+  "id": "7mac1r0s",
+  "name": "Tusks in the nursery",
+  "level": 2,
+  "zone": "fjhixovg",
+  "giver": "tege5yzg",
+  "hub": "ia3z0gl4",
+  "turnIn": "tege5yzg",
+  "after": ["vx3epvvv"],
+  "text": {
+    "offer": "Sit down and eat something first, because you look half empty. There now.\n\nThe boar piglets have found the seedling beds south of the green, and they're rooting up every little tree the wardens planted this spring. If Corrith sees it, he'll weep into my soup.\n\nGo down to the seedling beds and chase them off for me. Bring back six of their tusks, so I know you really did it!",
+    "summary": "Drive the boar piglets out of the seedling beds south of the green, and bring Hettie Fernley 6 piglet tusks.",
+    "waiting": "Have you been down to the beds yet? Eat first.",
+    "done": "Six tusks! Well, they won't be rooting with those again, will they? I'll keep one for the soup pot's lid, since the old knob fell off. Corrith needn't know how close he came to losing his seedlings."
+  },
+  "rewards": {
+    "choice": [
+      {
+        "item": "isle/itgb01"
+      },
+      {
+        "item": "isle/itgb02"
+      },
+      {
+        "item": "isle/itgb03"
+      }
+    ]
+  },
+  "objectives": [
+    {
+      "id": "tusks",
+      "bring": "isle/ittusk01",
+      "count": 6,
+      "drops": [
+        {
+          "creature": "eipigl01",
+          "area": "kh6apjp1",
+          "chance": 0.6
+        }
+      ],
+      "text": "Piglet tusks",
+      "mapAreas": ["kh6apjp1"]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T02:53:32Z"
+  }
+}

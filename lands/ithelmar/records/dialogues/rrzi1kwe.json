@@ -1,0 +1,52 @@
+{
+  "id": "rrzi1kwe",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "From up here I can see every inch of the shore, and most of the lake. If anything comes out of the water, I'm the one who shouts.",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "Has anything come out?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line2": {
+      "text": "Eels, snappers, and once something so big I didn't believe it myself. I shouted anyway, because Iselde says that's the job.",
+      "at": [300.0, 0.0],
+      "choices": [
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line3": {
+      "text": "The south shore stayed still all night. I kept my eyes on it till dawn, and I'll keep them on it tonight as well.",
+      "at": [600.0, 0.0],
+      "choices": [
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  },
+  "openings": [
+    {
+      "line": "line3",
+      "when": {
+        "finished": ["5g0fpbnl"]
+      }
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T04:15:55Z"
+  }
+}

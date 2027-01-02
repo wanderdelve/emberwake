@@ -1,0 +1,15 @@
+{
+  "id": "p2wewuel",
+  "creature": "bsbear01",
+  "at": [41382.0, null, 30118.0],
+  "yaw": 304.0,
+  "levels": [8, 9],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "pack": "txjiads1",
+  "spawnArea": "b6a6yp5v",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:59:33Z"
+  }
+}

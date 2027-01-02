@@ -1,0 +1,15 @@
+{
+  "id": "krbtun6y",
+  "creature": "bswolf01",
+  "at": [41852.1, null, 28834.9],
+  "yaw": 57.0,
+  "levels": [8, 9],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "pack": "5suqvn1s",
+  "spawnArea": "53jrfbp4",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:59:21Z"
+  }
+}

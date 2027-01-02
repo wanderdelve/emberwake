@@ -1,0 +1,14 @@
+{
+  "id": "ndwu8mfi",
+  "creature": "eiharpy1",
+  "at": [42147.6, null, 26740.8],
+  "yaw": 214.0,
+  "levels": [8, 9],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "spawnArea": "kuzod3tb",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:58:50Z"
+  }
+}

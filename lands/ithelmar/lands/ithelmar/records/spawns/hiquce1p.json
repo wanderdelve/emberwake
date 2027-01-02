@@ -1,0 +1,22 @@
+{
+  "id": "hiquce1p",
+  "npc": "eshalfl1",
+  "at": [37860.0, null, 27238.0],
+  "yaw": 90.0,
+  "respawn": 300,
+  "name": "Clem Lark",
+  "lean": "masculine",
+  "title": "Fisher",
+  "trains": {
+    "profession": "fishing",
+    "upTo": "Journeyman"
+  },
+  "vendor": {
+    "sells": ["stock-gameplay:fishing-pole"]
+  },
+  "dialogue": "6yek6xgj",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:28:47Z"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "3m1ec5v4",
+  "points": [
+    [38912.0, 29696.0],
+    [39424.0, 29696.0],
+    [39424.0, 30208.0],
+    [38912.0, 30208.0]
+  ],
+  "spawns": [
+    {
+      "creature": "tbboar01",
+      "density": 2.63,
+      "levels": [8, 9],
+      "pack": [1, 2],
+      "respawn": 180.0,
+      "wander": 15.0
+    },
+    {
+      "creature": "bsbear01",
+      "density": 2.63,
+      "levels": [8, 9],
+      "pack": [1, 1],
+      "respawn": 180.0,
+      "wander": 15.0
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:59:29Z"
+  }
+}

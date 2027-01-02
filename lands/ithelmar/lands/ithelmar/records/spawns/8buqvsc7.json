@@ -1,0 +1,15 @@
+{
+  "id": "8buqvsc7",
+  "npc": "eifolk01",
+  "at": [39056.0, null, 22708.0],
+  "yaw": 160.0,
+  "respawn": 300,
+  "name": "Seraine",
+  "lean": "feminine",
+  "title": "Grove Singer",
+  "dialogue": "tpa9cjqt",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T02:58:53Z"
+  }
+}

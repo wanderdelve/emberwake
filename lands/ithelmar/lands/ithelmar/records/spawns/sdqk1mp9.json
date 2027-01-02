@@ -1,0 +1,14 @@
+{
+  "id": "sdqk1mp9",
+  "creature": "eifell01",
+  "at": [38777.5, null, 30716.8],
+  "yaw": 104.0,
+  "levels": [8, 9],
+  "respawn": 180.0,
+  "wander": 0.0,
+  "spawnArea": "ixzsleqg",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:54:52Z"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "iw0bk3qh",
+  "npc": "eiwarden",
+  "at": [39273.9, null, 25035.0],
+  "yaw": 338.0,
+  "respawn": 300,
+  "name": "Isreth",
+  "lean": "feminine",
+  "title": "Hunter",
+  "trains": {
+    "profession": "skinning",
+    "upTo": "Journeyman"
+  },
+  "vendor": {
+    "sells": ["stock-gameplay:skinning-knife"]
+  },
+  "dialogue": "uwce59k8",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T04:14:40Z"
+  }
+}

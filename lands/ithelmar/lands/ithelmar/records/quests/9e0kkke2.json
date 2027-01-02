@@ -1,0 +1,30 @@
+{
+  "id": "9e0kkke2",
+  "name": "Something in the stores",
+  "level": 4,
+  "zone": "fjhixovg",
+  "giver": "ir7cb329",
+  "hub": "fdk47f20",
+  "turnIn": "ir7cb329",
+  "after": ["n31e5jau"],
+  "text": {
+    "offer": "Three things, and then I'll let you go. The seed houses are full, the boat to Deephome is late, and bark beetles have got into the stores.\n\nThey chew through the sacks and then through the seed, which is the part I mind. One bad winter of beetles could undo ten years of gathering across the whole isle.\n\nGo into the three seed houses east of the green and kill six of them. Mind the sacks while you do it!",
+    "summary": "Kill 6 bark beetles inside the three seed houses east of Vesorrin's green for Ilvane.",
+    "waiting": "Are the beetles gone? I can still hear chewing.",
+    "done": "Six beetles, and not a sack torn open! That's one thing off my list, which is a long one. Pim was asking after their shells, by the way. He's at the workshop across from the seed houses and he'll talk your ear off."
+  },
+  "objectives": [
+    {
+      "id": "beetles",
+      "kill": "bsbeet01",
+      "count": 6,
+      "area": "j1y2kra0",
+      "text": "Bark beetles in the seed houses",
+      "mapAreas": ["j1y2kra0"]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:12:43Z"
+  }
+}

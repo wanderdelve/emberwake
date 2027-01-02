@@ -1,0 +1,15 @@
+{
+  "id": "z5664xep",
+  "creature": "eicind01",
+  "at": [41894.5, null, 27999.2],
+  "yaw": 78.0,
+  "levels": [8, 8],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "pack": "4dybkv2u",
+  "spawnArea": "7e9ty4ew",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:59:03Z"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "8lfwin0e",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "You'll have to be quiet up here. If you listen hard you can almost hear them, but it never quite comes.",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "Hear what?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line2": {
+      "text": "The trees, of course. Lethwyn says they speak to anyone who empties themselves out enough, and I'm trying very hard.",
+      "at": [300.0, 0.0],
+      "choices": [
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line3": {
+      "text": "Did Maelis say anything about me? She came up last night and sat here for an hour without a word, which was worse than shouting.",
+      "at": [600.0, 0.0],
+      "choices": [
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  },
+  "openings": [
+    {
+      "line": "line3",
+      "when": {
+        "finished": ["mlhhs4qu"]
+      }
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T02:58:59Z"
+  }
+}

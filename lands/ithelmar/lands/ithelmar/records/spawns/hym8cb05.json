@@ -1,0 +1,14 @@
+{
+  "id": "hym8cb05",
+  "creature": "bswolf01",
+  "at": [40864.3, null, 29786.5],
+  "yaw": 175.0,
+  "levels": [8, 9],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "spawnArea": "w6oylcxo",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:59:32Z"
+  }
+}

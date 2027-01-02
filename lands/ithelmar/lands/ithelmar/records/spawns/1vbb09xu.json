@@ -1,0 +1,15 @@
+{
+  "id": "1vbb09xu",
+  "npc": "eshalfl1",
+  "at": [38320.0, null, 29735.0],
+  "yaw": 200.0,
+  "respawn": 300,
+  "name": "Milo Fernley",
+  "lean": "masculine",
+  "title": "Orchard Keeper",
+  "dialogue": "pki5hq99",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:43:32Z"
+  }
+}

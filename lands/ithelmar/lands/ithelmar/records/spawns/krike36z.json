@@ -1,0 +1,22 @@
+{
+  "id": "krike36z",
+  "npc": "eifolk01",
+  "at": [39334.6, null, 25222.9],
+  "yaw": 164.0,
+  "respawn": 300,
+  "name": "Evaine",
+  "lean": "feminine",
+  "title": "Enchanter",
+  "trains": {
+    "profession": "enchanting",
+    "upTo": "Journeyman"
+  },
+  "vendor": {
+    "sells": ["stock-gameplay:enchanting-vellum", "stock-gameplay:copper-rod", "stock-gameplay:silver-rod"]
+  },
+  "dialogue": "yedgxwy2",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T04:15:10Z"
+  }
+}

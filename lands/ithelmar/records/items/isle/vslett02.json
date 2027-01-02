@@ -1,0 +1,14 @@
+{
+  "id": "vslett02",
+  "name": "Barnaby's Letter",
+  "quality": "common",
+  "itemLevel": 5,
+  "stack": 20,
+  "description": "A fat letter sealed with a smear of honey, addressed to Walt Honeysett at Selwick.",
+  "kind": "quest",
+  "icon": "scroll-unfurled",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:02:47Z"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "xmckphox",
+  "creature": "eigboar1",
+  "at": [40800.4, null, 24781.1],
+  "yaw": 56.0,
+  "levels": [6, 7],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "spawnArea": "gd03r365",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:52:59Z"
+  }
+}

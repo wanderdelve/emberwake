@@ -1,0 +1,165 @@
+{
+  "version": 1,
+  "ground": "ground",
+  "floors": [
+    {
+      "id": "ground",
+      "y": 0,
+      "height": 12,
+      "pieces": [
+        {
+          "op": "add",
+          "rect": [-10, -28, 10, 0]
+        }
+      ],
+      "lines": [
+        {
+          "from": [-10, -28],
+          "to": [10, -28]
+        },
+        {
+          "from": [10, -28],
+          "to": [10, 0]
+        },
+        {
+          "from": [10, 0],
+          "to": [-10, 0]
+        },
+        {
+          "from": [-10, 0],
+          "to": [-10, -28]
+        }
+      ],
+      "walls": [
+        {
+          "from": [-10, -28],
+          "to": [10, -28],
+          "openings": []
+        },
+        {
+          "from": [10, -28],
+          "to": [10, 0],
+          "openings": [
+            {
+              "kind": "window",
+              "width": 2.5,
+              "height": 4,
+              "sill": 6,
+              "along": 12.75
+            }
+          ]
+        },
+        {
+          "from": [10, 0],
+          "to": [-10, 0],
+          "openings": [
+            {
+              "kind": "doorway",
+              "width": 8,
+              "height": 10,
+              "door": {
+                "open": 0.5
+              },
+              "along": 6.0
+            }
+          ]
+        },
+        {
+          "from": [-10, 0],
+          "to": [-10, -28],
+          "openings": [
+            {
+              "kind": "window",
+              "width": 2.5,
+              "height": 4,
+              "sill": 6,
+              "along": 12.75
+            }
+          ]
+        }
+      ],
+      "rooms": [
+        {
+          "outline": [
+            [-10, -28],
+            [10, -28],
+            [10, 0],
+            [-10, 0]
+          ],
+          "name": "Store"
+        }
+      ],
+      "lights": [
+        {
+          "kind": "lamp",
+          "at": [-9.5, -14.0],
+          "up": 7,
+          "yaw": 90
+        },
+        {
+          "kind": "lamp",
+          "at": [9.5, -14.0],
+          "up": 7,
+          "yaw": 270
+        }
+      ],
+      "areas": [
+        [
+          [10, 0],
+          [-10, 0],
+          [-10, -28],
+          [10, -28]
+        ]
+      ],
+      "doors": [
+        {
+          "type": "door",
+          "at": [3.9, -4.5],
+          "up": 0.0,
+          "yaw": 1.571,
+          "scale": 1,
+          "height": 10.0,
+          "footprint": {
+            "rect": [8.0, 0.2]
+          },
+          "opening": [2, 0]
+        }
+      ]
+    }
+  ],
+  "connections": [],
+  "roofs": [
+    {
+      "outline": [
+        [-10, -28],
+        [10, -28],
+        [10, 0],
+        [-10, 0]
+      ],
+      "y": 12,
+      "style": "gable",
+      "ridge": 90,
+      "pitch": 48,
+      "overhang": 4,
+      "kick": 4,
+      "kickPitch": 19.200000000000003,
+      "sag": 1.0,
+      "upsweep": 4,
+      "upsweepReach": 8,
+      "horns": 6
+    }
+  ],
+  "name": "Elven storehouse",
+  "tags": ["elven", "store", "farm"],
+  "theme": "ithelmar:elven",
+  "plinth": {
+    "out": 1.5,
+    "height": 2
+  },
+  "collection": "0dzm808y",
+  "id": "aw01guie",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T21:29:19Z"
+  }
+}

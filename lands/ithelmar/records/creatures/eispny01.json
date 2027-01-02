@@ -1,0 +1,26 @@
+{
+  "creatureType": "beast",
+  "look": {
+    "body": "spider",
+    "coloration": "moss",
+    "scale": 0.5
+  },
+  "reaction": "hostile",
+  "name": "Young Web-spinner",
+  "id": "eispny01",
+  "family": "spiders",
+  "levels": [1, 3],
+  "abilities": ["stock-gameplay:beast/bite"],
+  "tags": ["melee"],
+  "notes": "Lives in: the web hollow and the green's edge, Ithesel. A spider not long hatched, moss-backed and pale-legged.",
+  "attack": {
+    "speed": 1.6
+  },
+  "health": 0.7,
+  "damage": 1.1,
+  "armor": 0.6,
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T23:56:58Z"
+  }
+}

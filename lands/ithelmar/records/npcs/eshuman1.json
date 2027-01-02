@@ -1,0 +1,50 @@
+{
+  "creatureType": "humanoid",
+  "look": {
+    "body": "humanoid",
+    "height": [5.4, 6.2],
+    "build": [0.2, 0.7],
+    "hair": ["short", "long", "bun", "ponytail"],
+    "beard": ["none", "none", "goatee", "full"],
+    "colors": {
+      "primary": ["#6a4a3a", "#5a5a6a", "#7a6a4a"],
+      "secondary": ["#3a3028", "#2a2a3a"]
+    },
+    "armor": {
+      "chest": {
+        "type": "cloth",
+        "style": "fine",
+        "colors": [
+          ["#6a4a3a", "#5a5a6a", "#7a6a4a"],
+          ["#3a3028"]
+        ]
+      },
+      "legs": {
+        "type": "cloth",
+        "style": "fine",
+        "colors": [
+          ["#4a4038"],
+          ["#2a2a2a"]
+        ]
+      },
+      "feet": {
+        "type": "leather",
+        "style": "fine",
+        "colors": [
+          ["#3a3026"],
+          ["#2a2420"]
+        ]
+      }
+    }
+  },
+  "reaction": "friendly",
+  "name": "Traveller",
+  "id": "eshuman1",
+  "levels": [8, 8],
+  "says": ["Long way from home, this.", "The elves are polite. It's the trees that stare."],
+  "notes": "Humans from the mainland on the isle: road-worn wool and leather.",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T16:51:09Z"
+  }
+}

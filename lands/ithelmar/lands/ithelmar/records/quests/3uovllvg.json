@@ -1,0 +1,30 @@
+{
+  "id": "3uovllvg",
+  "name": "Crabs in the coves",
+  "level": 6,
+  "zone": "fjhixovg",
+  "giver": "hiquce1p",
+  "hub": "gsuyltdv",
+  "turnIn": "hiquce1p",
+  "after": ["6ceo9nc3"],
+  "text": {
+    "offer": "You'll be new here, I think. I'm Clem, and these are my nets, or they were before the crabs found them.\n\nShore crabs come up out of the coves at low water and cut straight through the mesh to get at the catch. A net takes me a week to knot, and a crab about a minute to ruin.\n\nGo south along the shingle to the coves and kill six of them. Watch out for the claws.",
+    "summary": "Kill 6 shore crabs in the south coves along the shingle from Caelira for Clem Lark.",
+    "waiting": "Still crabs in the coves? I can hear them clicking.",
+    "done": "Six crabs, and my nets might last the month now. Tibbet says I should knot them from wire, but then nothing would come up in them at all. Here's a little something for your trouble."
+  },
+  "objectives": [
+    {
+      "id": "crabs",
+      "kill": "hocrab01",
+      "count": 6,
+      "area": "wlzpmhly",
+      "text": "Shore crabs in the south coves",
+      "mapAreas": ["wlzpmhly"]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:26:14Z"
+  }
+}

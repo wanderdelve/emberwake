@@ -1,0 +1,14 @@
+{
+  "id": "vf2t4h82",
+  "creature": "eispin01",
+  "at": [41042.6, null, 22131.7],
+  "yaw": 36.0,
+  "levels": [3, 3],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "spawnArea": "k576caut",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:57:45Z"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "lfph513t",
+  "creature": "bsspid01",
+  "at": [39362.0, null, 24068.6],
+  "yaw": 205.0,
+  "levels": [3, 4],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "spawnArea": "dx2tcpty",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:54:55Z"
+  }
+}

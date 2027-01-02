@@ -1,0 +1,14 @@
+{
+  "id": "itcone01",
+  "name": "Fallen Cone",
+  "quality": "common",
+  "itemLevel": 5,
+  "stack": 20,
+  "description": "A heavy cone from one of the glade's old trees, closed tight over its seed.",
+  "kind": "quest",
+  "icon": "throwing-ball",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T02:52:58Z"
+  }
+}

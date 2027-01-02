@@ -1,0 +1,14 @@
+{
+  "id": "wicioqa0",
+  "creature": "bsboar01",
+  "at": [38261.4, null, 28522.6],
+  "yaw": 286.0,
+  "levels": [6, 7],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "spawnArea": "ui59fp5s",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:53:56Z"
+  }
+}

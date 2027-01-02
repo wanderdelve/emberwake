@@ -1,0 +1,12 @@
+{
+  "id": "ia3z0gl4",
+  "name": "Ithesel",
+  "at": [39100.0, 22750.0],
+  "type": "dwelling",
+  "levels": [1, 4],
+  "goal": 2.5,
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T02:54:41Z"
+  }
+}

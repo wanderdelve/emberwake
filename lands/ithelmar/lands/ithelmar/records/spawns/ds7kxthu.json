@@ -1,0 +1,14 @@
+{
+  "id": "ds7kxthu",
+  "creature": "bsspid01",
+  "at": [39557.7, null, 24112.1],
+  "yaw": 216.0,
+  "levels": [3, 4],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "spawnArea": "dx2tcpty",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:54:55Z"
+  }
+}

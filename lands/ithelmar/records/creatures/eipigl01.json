@@ -1,0 +1,28 @@
+{
+  "creatureType": "beast",
+  "look": {
+    "body": "boar",
+    "coloration": "black",
+    "scale": 0.55
+  },
+  "reaction": "hostile",
+  "name": "Boar Piglet",
+  "id": "eipigl01",
+  "family": "boars",
+  "skinnable": true,
+  "variants": 3,
+  "levels": [2, 3],
+  "abilities": ["stock-gameplay:beast/bite"],
+  "tags": ["melee"],
+  "notes": "Lives in: the seedling beds, Ithesel. Young black wood boars rooting up the seedlings.",
+  "attack": {
+    "speed": 1.6
+  },
+  "health": 0.7,
+  "damage": 1.1,
+  "armor": 0.6,
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T23:56:59Z"
+  }
+}

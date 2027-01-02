@@ -1,0 +1,24 @@
+{
+  "id": "ahtxrmmq",
+  "name": "What it was like",
+  "level": 6,
+  "zone": "fjhixovg",
+  "giver": "24kbfbes",
+  "hub": "gsuyltdv",
+  "turnIn": "24kbfbes",
+  "after": ["6ceo9nc3"],
+  "rewards": {
+    "xpScale": 0.5
+  },
+  "text": {
+    "offer": "Forgive me, but you're one of the returned? I walked three hundred miles to meet one of you and then I was too shy to ask.\n\nI'm writing a book.\n\nWould you tell me what waking was like? Tell me about the ring and the light and what you remembered first. I'll write it down exactly as you say it, and I promise not to make it any prettier than it was.",
+    "summary": "Tell Cullen Ashe, the pilgrim at Caelira, what waking in the ring was like.",
+    "waiting": "Take your time. I'm patient.",
+    "done": "A grey hall, and rows of sleepers, and then green light and cold water? I'll write it just so. Nobody on the mainland believes me when I tell them, you know. Perhaps they'll believe you."
+  },
+  "objectives": [],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:26:30Z"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "c1du436a",
+  "name": "The fisher who didn't come back",
+  "level": 4,
+  "zone": "fjhixovg",
+  "giver": "0x3vjq87",
+  "hub": "fdk47f20",
+  "turnIn": "7ej4v81m",
+  "after": ["525zjxo3"],
+  "text": {
+    "offer": "You've been kind, so I'll tell you. My Alfie went down the harbour road three days ago to sell our catch at Caelira, and he hasn't come back.\n\nHe always comes back by the second night.\n\nCould you walk down the harbour road for me? It crosses the footbridge below the ford and runs south-west under the bluff. If you find him, tell him I'm not cross, and I'll only shout a little.",
+    "summary": "Walk the harbour road south-west from the footbridge below Vesorrin and find Alfie Dimmock.",
+    "waiting": "Have you seen Alfie? He wears a blue cap.",
+    "done": "Who's there? Oh, thank goodness. I broke my leg three days ago, and I've been lying here eating raw fish. It was a dog that did it, and it had a collar on. Thirwen at the inn will know what to do for a leg."
+  },
+  "objectives": [
+    {
+      "id": "alfie",
+      "talk": "7ej4v81m",
+      "text": "Find Alfie on the harbour road"
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:13:03Z"
+  }
+}

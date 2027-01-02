@@ -1,0 +1,14 @@
+{
+  "id": "vsplat01",
+  "name": "Beetle Plate",
+  "quality": "common",
+  "itemLevel": 5,
+  "stack": 20,
+  "description": "A curved plate from a bark beetle's back, hard as horn and about the size of your palm.",
+  "kind": "quest",
+  "icon": "scales",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:02:45Z"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "viuvfpz2",
+  "creature": "eiharpy1",
+  "at": [41735.6, null, 28252.9],
+  "yaw": 44.0,
+  "levels": [7, 8],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "spawnArea": "df8l3ar1",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:52:50Z"
+  }
+}

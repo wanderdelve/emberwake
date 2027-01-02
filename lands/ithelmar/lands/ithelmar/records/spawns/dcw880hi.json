@@ -1,0 +1,14 @@
+{
+  "id": "dcw880hi",
+  "creature": "bswolf01",
+  "at": [41610.7, null, 23250.0],
+  "yaw": 245.0,
+  "levels": [6, 7],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "spawnArea": "b13j8upi",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:53:15Z"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "d5drnnmb",
+  "npc": "eiwarden",
+  "at": [39941.2, null, 27570.6],
+  "yaw": 336.0,
+  "respawn": 300,
+  "name": "Iselde",
+  "lean": "feminine",
+  "title": "Captain of the Rot-wardens",
+  "dialogue": "e4dryca1",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T04:15:27Z"
+  }
+}

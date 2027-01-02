@@ -1,0 +1,14 @@
+{
+  "id": "kbteycp9",
+  "creature": "bsbear01",
+  "at": [41895.4, null, 24840.9],
+  "yaw": 290.0,
+  "levels": [6, 7],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "spawnArea": "ozali4p1",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:54:42Z"
+  }
+}

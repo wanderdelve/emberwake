@@ -1,0 +1,14 @@
+{
+  "id": "mik2v3pp",
+  "creature": "eihndl01",
+  "at": [39271.7, null, 31192.7],
+  "yaw": 323.0,
+  "levels": [8, 9],
+  "respawn": 180.0,
+  "wander": 0.0,
+  "spawnArea": "p4e2s2eo",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:52:16Z"
+  }
+}

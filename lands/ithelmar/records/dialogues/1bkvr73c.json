@@ -1,0 +1,52 @@
+{
+  "id": "1bkvr73c",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "Welcome to Selwick, my friend! I'm the speaker here, which means I speak at the harvest feast and nobody listens. Sit anywhere you like because it's all very comfortable.",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "How is Selwick hidden?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line2": {
+      "text": "The vale only opens to the sea, and the gap from the hills is narrow and overgrown. Nobody finds it unless somebody shows them, and we rarely do.",
+      "at": [300.0, 0.0],
+      "choices": [
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line3": {
+      "text": "Forty men on the headland, and our vale the nearest green to them. I haven't slept properly since. Vaelor at Caelira has been told, at least.",
+      "at": [600.0, 0.0],
+      "choices": [
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  },
+  "openings": [
+    {
+      "line": "line3",
+      "when": {
+        "finished": ["esgt3q6d"]
+      }
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:45:00Z"
+  }
+}

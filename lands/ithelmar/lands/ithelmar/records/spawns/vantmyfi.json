@@ -1,0 +1,14 @@
+{
+  "id": "vantmyfi",
+  "creature": "bsboar01",
+  "at": [39255.1, null, 24345.6],
+  "yaw": 271.0,
+  "levels": [4, 5],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "spawnArea": "hvuvw5nx",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:56:33Z"
+  }
+}

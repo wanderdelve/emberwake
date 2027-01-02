@@ -1,0 +1,42 @@
+{
+  "id": "i2lvazqy",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "Good mainland timber, cheap as you'll find it anywhere on the coast! I've a few other bits and pieces too, if you're not the building sort.",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "Show me what you have.",
+          "do": "vendor"
+        },
+        {
+          "text": "Where does the timber come from?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line2": {
+      "text": "The mainland, of course, a yard in the port. I buy from a man who buys from a man, and I don't ask much past the price.",
+      "at": [300.0, 0.0],
+      "choices": [
+        {
+          "text": "Show me what you have.",
+          "do": "vendor"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:30:00Z"
+  }
+}

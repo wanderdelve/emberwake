@@ -1,0 +1,14 @@
+{
+  "id": "osmfwczn",
+  "creature": "eigstag1",
+  "at": [39565.7, null, 25984.5],
+  "yaw": 320.0,
+  "levels": [6, 6],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "spawnArea": "fsou1h15",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:58:35Z"
+  }
+}

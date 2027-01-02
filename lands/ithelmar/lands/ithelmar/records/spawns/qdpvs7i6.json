@@ -1,0 +1,18 @@
+{
+  "id": "qdpvs7i6",
+  "npc": "eshuman1",
+  "at": [38072.0, null, 27158.0],
+  "yaw": 160.0,
+  "respawn": 300,
+  "name": "Sella Marrow",
+  "lean": "feminine",
+  "title": "Trader",
+  "vendor": {
+    "sells": ["stock-gameplay:cloth-pouch", "stock-gameplay:canvas-satchel", "stock-gameplay:travelers-haversack", "stock-gameplay:mining-pick", "stock-gameplay:skinning-knife", "stock-gameplay:smithing-hammer", "stock-gameplay:fishing-pole", "stock-gameplay:coarse-thread", "stock-gameplay:fine-thread"]
+  },
+  "dialogue": "i2lvazqy",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:28:42Z"
+  }
+}

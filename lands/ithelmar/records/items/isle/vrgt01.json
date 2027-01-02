@@ -1,0 +1,17 @@
+{
+  "id": "vrgt01",
+  "name": "Seed of the Eldest",
+  "quality": "uncommon",
+  "itemLevel": 45,
+  "slot": "trinket",
+  "requiredLevel": 8,
+  "icon": "throwing-ball",
+  "stats": {
+    "primary": 1,
+    "stamina": 1
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:49:07Z"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "1fnwb5fm",
+  "name": "Stance",
+  "level": 1,
+  "zone": "fjhixovg",
+  "giver": "vkcwwdll",
+  "hub": "ia3z0gl4",
+  "turnIn": "vkcwwdll",
+  "after": ["vx3epvvv"],
+  "text": {
+    "offer": "Your feet are too close together, and you lean when you mean to stand. Don't argue with me. We'll fix that by doing, since talking never taught anyone to fight.\n\nThere are foxes and young web-spinners in the grass round the green's edge, and they've grown bold this year because the wardens have been busy elsewhere.\n\nGo out past the bowers on the west side. Put down four of each, then come back and let me see what you learned.",
+    "summary": "Kill 4 foxes and 4 young web-spinners round the green's edge west of Ithesel, then report to Thalen.",
+    "waiting": "Well? Did the foxes teach you anything?",
+    "done": "That was better than I hoped. You still drop your guard when you swing. Still, you come back on balance now, and that's the harder half. Take one of these. A blade that fits your hand will do more for you than any advice of mine."
+  },
+  "rewards": {
+    "choice": [
+      {
+        "item": "isle/itgw01"
+      },
+      {
+        "item": "isle/itgw02"
+      },
+      {
+        "item": "isle/itgw03"
+      }
+    ]
+  },
+  "objectives": [
+    {
+      "id": "foxes",
+      "kill": "nhfox001",
+      "count": 4,
+      "area": "3ic9egft",
+      "text": "Foxes at the green's edge",
+      "mapAreas": ["3ic9egft"]
+    },
+    {
+      "id": "spinners",
+      "kill": "eispny01",
+      "count": 4,
+      "area": "3ic9egft",
+      "text": "Young web-spinners at the green's edge",
+      "mapAreas": ["3ic9egft"]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T02:55:29Z"
+  }
+}

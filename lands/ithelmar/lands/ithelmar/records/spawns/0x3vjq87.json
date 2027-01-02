@@ -1,0 +1,22 @@
+{
+  "id": "0x3vjq87",
+  "npc": "eshalfl1",
+  "at": [39250.0, null, 25290.0],
+  "yaw": -0.0,
+  "respawn": 300,
+  "name": "Posy Dimmock",
+  "lean": "feminine",
+  "title": "Fisher",
+  "trains": {
+    "profession": "fishing",
+    "upTo": "Apprentice"
+  },
+  "vendor": {
+    "sells": ["stock-gameplay:fishing-pole"]
+  },
+  "dialogue": "zga4pzxt",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T04:14:29Z"
+  }
+}

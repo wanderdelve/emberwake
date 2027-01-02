@@ -1,0 +1,14 @@
+{
+  "id": "ojekgpng",
+  "creature": "eipigl01",
+  "at": [39257.9, null, 23895.5],
+  "yaw": 260.0,
+  "levels": [2, 3],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "spawnArea": "8avzmdx2",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:53:52Z"
+  }
+}

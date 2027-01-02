@@ -1,0 +1,27 @@
+{
+  "id": "tege5yzg",
+  "npc": "eshalfl1",
+  "at": [39124.0, null, 22744.0],
+  "yaw": 90.0,
+  "respawn": 300,
+  "name": "Hettie Fernley",
+  "lean": "feminine",
+  "title": "Cook",
+  "innkeeper": true,
+  "mail": true,
+  "rest": [
+    [39075, 22710],
+    [39145, 22710],
+    [39145, 22780],
+    [39075, 22780]
+  ],
+  "vendor": {
+    "sells": ["stock-gameplay:oat-cake", "stock-gameplay:smoked-sausage", "stock-gameplay:roast-fowl", "stock-gameplay:well-water", "stock-gameplay:mint-tea", "stock-gameplay:honeyed-milk", "stock-gameplay:berry-cordial"],
+    "repairs": true
+  },
+  "dialogue": "d09fg5ch",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T02:58:57Z"
+  }
+}

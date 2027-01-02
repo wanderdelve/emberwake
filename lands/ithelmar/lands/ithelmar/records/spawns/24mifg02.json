@@ -1,0 +1,15 @@
+{
+  "id": "24mifg02",
+  "npc": "eifolk01",
+  "at": [39369.4, null, 25046.7],
+  "yaw": 52.0,
+  "respawn": 300,
+  "name": "Annoren",
+  "lean": "masculine",
+  "title": "Seed-scribe",
+  "dialogue": "2cpc1b9x",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T04:14:46Z"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "swsnar01",
+  "name": "Poacher's Snare",
+  "quality": "common",
+  "itemLevel": 5,
+  "stack": 20,
+  "description": "A wire noose on a peg, oiled so it won't rust. It's far too strong for a rabbit.",
+  "kind": "quest",
+  "icon": "sewing-string",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:39:58Z"
+  }
+}

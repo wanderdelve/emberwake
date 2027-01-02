@@ -1,0 +1,12 @@
+{
+  "id": "gogjlxrl",
+  "name": "Vauresse",
+  "at": [42424.0, 25930.0],
+  "type": "outpost",
+  "levels": [7, 9],
+  "goal": 0.8,
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T02:54:44Z"
+  }
+}

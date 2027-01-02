@@ -1,0 +1,22 @@
+{
+  "id": "y7la4w33",
+  "npc": "eshalfl1",
+  "at": [39275.1, null, 25222.7],
+  "yaw": 191.0,
+  "respawn": 300,
+  "name": "Tansy Applegarth",
+  "lean": "feminine",
+  "title": "Tailor",
+  "trains": {
+    "profession": "tailoring",
+    "upTo": "Journeyman"
+  },
+  "vendor": {
+    "sells": ["stock-gameplay:oak-wand", "stock-gameplay:birch-wand", "stock-gameplay:linen-hood", "stock-gameplay:linen-mantle", "stock-gameplay:wool-cloak", "stock-gameplay:linen-robe", "stock-gameplay:linen-cuffs", "stock-gameplay:linen-gloves", "stock-gameplay:linen-sash", "stock-gameplay:linen-trousers", "stock-gameplay:linen-shoes", "stock-gameplay:coarse-thread"]
+  },
+  "dialogue": "vtgnom8o",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T04:15:02Z"
+  }
+}

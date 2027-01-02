@@ -1,0 +1,14 @@
+{
+  "id": "hhpd4mf7",
+  "creature": "eimoth01",
+  "at": [39837.1, null, 28820.7],
+  "yaw": 331.0,
+  "levels": [7, 8],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "spawnArea": "rzmfrrfr",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:59:17Z"
+  }
+}

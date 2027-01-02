@@ -1,0 +1,15 @@
+{
+  "id": "yee59yhm",
+  "creature": "eihound1",
+  "at": [39304.0, null, 29069.2],
+  "yaw": 26.0,
+  "levels": [7, 8],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "pack": "vdzcjllv",
+  "spawnArea": "u8xoc29u",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:59:16Z"
+  }
+}

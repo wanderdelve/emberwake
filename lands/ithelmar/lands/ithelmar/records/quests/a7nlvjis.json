@@ -1,0 +1,43 @@
+{
+  "id": "a7nlvjis",
+  "name": "Too many legs",
+  "level": 3,
+  "zone": "fjhixovg",
+  "giver": "vkcwwdll",
+  "hub": "ia3z0gl4",
+  "turnIn": "vkcwwdll",
+  "after": ["1fnwb5fm"],
+  "text": {
+    "offer": "There are more web-spinners in the hollow north-east of the green than I've seen in forty years. Their webs go from tree to tree now, and the young ones you fought came out of them.\n\nI'd go myself. I can't leave the glade while the returned keep coming up through the ring.\n\nFollow the brook up north-east to the web hollow. Kill eight of the grown web-spinners, and leave the young to the foxes.",
+    "summary": "Kill 8 web-spinners in the web hollow north-east of the green, then report to Thalen.",
+    "waiting": "Is the hollow any quieter?",
+    "done": "Eight of them! I hope you kept your feet and didn't chase them up into the trees. It won't last, because something is driving them down from the high woods. Still, that buys the glade a season. You've earned a better pair of gloves than those."
+  },
+  "rewards": {
+    "choice": [
+      {
+        "item": "isle/itgh01"
+      },
+      {
+        "item": "isle/itgh02"
+      },
+      {
+        "item": "isle/itgh03"
+      }
+    ]
+  },
+  "objectives": [
+    {
+      "id": "spinners",
+      "kill": "eispin01",
+      "count": 8,
+      "area": "0s3wj4j7",
+      "text": "Web-spinners in the web hollow",
+      "mapAreas": ["0s3wj4j7"]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T02:55:36Z"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "vkcwwdll",
+  "npc": "eiwarden",
+  "at": [39080.0, null, 22702.0],
+  "yaw": -0.0,
+  "respawn": 300,
+  "name": "Thalen",
+  "lean": "masculine",
+  "title": "Warden",
+  "dialogue": "sp2zbfnj",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T02:58:51Z"
+  }
+}

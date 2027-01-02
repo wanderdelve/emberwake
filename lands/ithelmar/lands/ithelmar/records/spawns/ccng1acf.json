@@ -1,0 +1,15 @@
+{
+  "id": "ccng1acf",
+  "npc": "eifolk01",
+  "at": [39425.7, null, 25074.2],
+  "yaw": 78.0,
+  "respawn": 300,
+  "name": "Velisse",
+  "lean": "feminine",
+  "title": "Nursery Keeper",
+  "dialogue": "qh9ehqam",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T04:14:11Z"
+  }
+}

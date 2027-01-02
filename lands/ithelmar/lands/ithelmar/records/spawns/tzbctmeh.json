@@ -1,0 +1,15 @@
+{
+  "id": "tzbctmeh",
+  "npc": "eielder1",
+  "at": [39046.0, null, 22692.0],
+  "yaw": 110.0,
+  "respawn": 300,
+  "name": "Maelis",
+  "lean": "feminine",
+  "title": "Elder Warden",
+  "dialogue": "de00n55t",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T02:58:49Z"
+  }
+}

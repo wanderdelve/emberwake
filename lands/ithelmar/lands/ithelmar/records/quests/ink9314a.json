@@ -1,0 +1,76 @@
+{
+  "id": "ink9314a",
+  "name": "Swarm",
+  "level": 7,
+  "zone": "fjhixovg",
+  "giver": "xfanvvgk",
+  "objectPools": [
+    {
+      "id": "swarms",
+      "type": "stock-objects:9p9nurhf",
+      "spots": [
+        {
+          "at": [38770, 29946],
+          "yaw": 0.0,
+          "scale": 1.0,
+          "colors": ["#d9a62a", "#8a5a12", "#f0c850", "#3a2a10"]
+        },
+        {
+          "at": [38882, 29498],
+          "yaw": 2.4,
+          "scale": 1.0,
+          "colors": ["#d9a62a", "#8a5a12", "#f0c850", "#3a2a10"]
+        },
+        {
+          "at": [38674, 29850],
+          "yaw": 4.8,
+          "scale": 1.0,
+          "colors": ["#d9a62a", "#8a5a12", "#f0c850", "#3a2a10"]
+        },
+        {
+          "at": [38754, 29802],
+          "yaw": 0.92,
+          "scale": 1.0,
+          "colors": ["#d9a62a", "#8a5a12", "#f0c850", "#3a2a10"]
+        },
+        {
+          "at": [38674, 29658],
+          "yaw": 3.32,
+          "scale": 1.0,
+          "colors": ["#d9a62a", "#8a5a12", "#f0c850", "#3a2a10"]
+        }
+      ]
+    }
+  ],
+  "hub": "m636jhpq",
+  "turnIn": "xfanvvgk",
+  "after": ["wo5q4gtf"],
+  "text": {
+    "offer": "Three of my hives swarmed this morning all at once, which they never do. Something frightened them, the dogs perhaps, and now they're hanging in the woods round the vale.\n\nBees come home if you ask.\n\nFind the swarms in the woods east of the village and hum to each of them until they settle. Then they'll follow you home. Go slowly and don't swat, because they remember a swat for a very long time.",
+    "summary": "Find the lost swarms in the woods round Selwick and coax 3 of them home for Daisy Lark.",
+    "waiting": "Hum to them, slowly. How many have come home?",
+    "done": "There they are, right back in their hives as if nothing happened! You hum nicely, for a big person. Have this. My mother made it for the first swarm she ever brought home, and now you've brought three."
+  },
+  "rewards": {
+    "items": [
+      {
+        "item": "isle/swgt01"
+      }
+    ]
+  },
+  "objectives": [
+    {
+      "id": "swarms",
+      "use": "pool:swarms",
+      "count": 3,
+      "time": 4,
+      "text": "Swarms coaxed home",
+      "mapAreas": ["pool:swarms"],
+      "doneText": "You hum low and steady. The swarm's roar softens, and one by one the bees drift down off the branch and into the air round you, following."
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:41:42Z"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "2ura9xtj",
+  "npc": "eielder1",
+  "at": [39257.3, null, 25035.2],
+  "yaw": 327.0,
+  "respawn": 300,
+  "name": "Aurenne",
+  "lean": "feminine",
+  "title": "First of the Council",
+  "dialogue": "jvti5ml5",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T04:14:08Z"
+  }
+}

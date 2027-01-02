@@ -1,0 +1,14 @@
+{
+  "id": "18rusra2",
+  "creature": "eispin01",
+  "at": [37037.0, null, 22759.6],
+  "yaw": 15.0,
+  "levels": [3, 3],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "spawnArea": "rxtrmlb8",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:57:25Z"
+  }
+}

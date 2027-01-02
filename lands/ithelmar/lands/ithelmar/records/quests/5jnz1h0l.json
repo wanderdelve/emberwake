@@ -1,0 +1,43 @@
+{
+  "id": "5jnz1h0l",
+  "name": "Listening",
+  "level": 4,
+  "zone": "fjhixovg",
+  "giver": "97maa7kv",
+  "objectPools": [
+    {
+      "id": "mat",
+      "type": "stock-objects:hopc76j8",
+      "spots": [
+        {
+          "at": [39035.0, 24763.0],
+          "yaw": 0.0,
+          "scale": 1.0
+        }
+      ]
+    }
+  ],
+  "hub": "fdk47f20",
+  "turnIn": "97maa7kv",
+  "after": ["siokbyto"],
+  "text": {
+    "offer": "The trees talk if you let them. I brought the saplings here because the voice asked me to. I think it was the trees' voice, though it's hard to be sure of anything when it goes so quiet for so long... Sorry, I lost it.\n\nYou could listen too, since it's easier with two of us.\n\nKneel on the mat here in the ring and empty yourself out. Then tell me whether you heard it and what it said.",
+    "summary": "Kneel on the mat in the torn ring beside Lethwyn and listen, then tell him what you heard.",
+    "waiting": "Kneel and listen. Don't try too hard.",
+    "done": "It spoke to you as well? Then it's true, and I'm not mad. It said the people should go, didn't it? It always says that. I only wish it would say where."
+  },
+  "objectives": [
+    {
+      "id": "mat",
+      "use": "pool:mat",
+      "time": 4,
+      "text": "Kneel and listen in the torn ring",
+      "doneText": "You kneel and close your eyes. The wind drops. Something speaks without a sound, slow and enormous, like roots moving under the ground: the people should go, and the isle should be left to grow. It doesn't sound angry. It doesn't sound as if it knows you're there at all.",
+      "mapAreas": ["pool:mat"]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:12:50Z"
+  }
+}

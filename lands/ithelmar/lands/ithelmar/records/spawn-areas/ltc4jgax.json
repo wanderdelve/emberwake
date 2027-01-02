@@ -1,0 +1,31 @@
+{
+  "id": "ltc4jgax",
+  "points": [
+    [42496.0, 26624.0],
+    [43008.0, 26624.0],
+    [43008.0, 27136.0],
+    [42496.0, 27136.0]
+  ],
+  "spawns": [
+    {
+      "creature": "bswolf01",
+      "density": 2.31,
+      "levels": [8, 9],
+      "pack": [1, 2],
+      "respawn": 180.0,
+      "wander": 15.0
+    },
+    {
+      "creature": "eicind01",
+      "density": 2.31,
+      "levels": [8, 9],
+      "pack": [1, 1],
+      "respawn": 180.0,
+      "wander": 15.0
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:58:51Z"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "nhw7htcu",
+  "npc": "eiwarden",
+  "at": [42396.0, null, 25952.0],
+  "yaw": 270.0,
+  "respawn": 300,
+  "name": "Iriveth",
+  "lean": "feminine",
+  "title": "Seed-climber",
+  "dialogue": "m4k3fk0j",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:57:17Z"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "gcmnqvki",
+  "name": "Beetle plates",
+  "level": 4,
+  "zone": "fjhixovg",
+  "giver": "p45fdxtg",
+  "hub": "fdk47f20",
+  "turnIn": "p45fdxtg",
+  "after": ["9e0kkke2"],
+  "text": {
+    "offer": "Those beetles have the most wonderful backs! The plates are light and hard, and they curve just so, which is exactly what I need to patch the seed bins where the beetles chewed through them.\n\nIt's the beetles mending their own mess, you see. I find that very satisfying.\n\nGo back into the seed houses and bring me five beetle plates. Take them off gently, because the cracked ones are no use to me.",
+    "summary": "Bring Pim Fettle 5 beetle plates from the bark beetles in the seed houses.",
+    "waiting": "Any plates yet? Whole ones, mind you.",
+    "done": "Five plates, and barely a scratch on them! I'll have the bins patched by supper, or by breakfast if I think of something better halfway through. I made you a pair of cuffs from the spares. Don't ask how it works."
+  },
+  "rewards": {
+    "choice": [
+      {
+        "item": "isle/vsgw01"
+      },
+      {
+        "item": "isle/vsgw02"
+      },
+      {
+        "item": "isle/vsgw03"
+      }
+    ]
+  },
+  "objectives": [
+    {
+      "id": "plates",
+      "bring": "isle/vsplat01",
+      "count": 5,
+      "drops": [
+        {
+          "creature": "bsbeet01",
+          "area": "j1y2kra0",
+          "chance": 0.7
+        }
+      ],
+      "text": "Beetle plates",
+      "mapAreas": ["j1y2kra0"]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:12:45Z"
+  }
+}

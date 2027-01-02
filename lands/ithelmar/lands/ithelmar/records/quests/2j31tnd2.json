@@ -1,0 +1,54 @@
+{
+  "id": "2j31tnd2",
+  "name": "The landing's captain",
+  "level": 10,
+  "zone": "fjhixovg",
+  "giver": "2ibk0xwq",
+  "hub": "gsuyltdv",
+  "turnIn": "2ibk0xwq",
+  "after": ["nrp74m64"],
+  "text": {
+    "offer": "One of the handlers talked before he ran. The landing answers to a captain, and the captain answers to a buyer on the mainland, and there are other crews on other shores.\n\nThe captain keeps a ledger.\n\nGo back down to the landing and beat the captain, who won't fight to the death if it goes badly. Bring me the ledger. I want the buyer's name, and so will the council.",
+    "summary": "Beat the captain at the landing on the south headland, and bring Vaelor the captain's ledger.",
+    "waiting": "The captain's ledger. Have you got it?",
+    "done": "Timber and hides and live birds are all priced and sold to one buyer in the mainland's port. This isn't the only crew either. There are three other landings named in here, and none of them is on our isle. Take your pick of these."
+  },
+  "rewards": {
+    "choice": [
+      {
+        "item": "isle/cagw01"
+      },
+      {
+        "item": "isle/cagw02"
+      },
+      {
+        "item": "isle/cagw03"
+      }
+    ]
+  },
+  "objectives": [
+    {
+      "id": "captain",
+      "kill": "eicapt01",
+      "count": 1,
+      "text": "Beat the landing's captain",
+      "mapAreas": ["25ufz6e9"]
+    },
+    {
+      "id": "ledger",
+      "bring": "isle/caledg01",
+      "count": 1,
+      "drops": [
+        {
+          "creature": "eicapt01",
+          "chance": 1
+        }
+      ],
+      "text": "The captain's ledger"
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:26:25Z"
+  }
+}

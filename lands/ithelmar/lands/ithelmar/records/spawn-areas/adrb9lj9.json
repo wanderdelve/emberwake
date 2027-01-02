@@ -1,0 +1,30 @@
+{
+  "id": "adrb9lj9",
+  "points": [
+    [38400.0, 23552.0],
+    [38912.0, 23552.0],
+    [38912.0, 24064.0],
+    [38400.0, 24064.0]
+  ],
+  "spawns": [
+    {
+      "creature": "eispny01",
+      "density": 5.27,
+      "levels": [2, 3],
+      "pack": [1, 2],
+      "respawn": 180.0,
+      "wander": 15.0
+    },
+    {
+      "creature": "stock-gameplay:deer",
+      "density": 0.4,
+      "levels": [2, 3],
+      "respawn": 180.0,
+      "wander": 30.0
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:58:03Z"
+  }
+}

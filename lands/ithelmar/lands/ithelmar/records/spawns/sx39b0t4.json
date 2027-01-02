@@ -1,0 +1,14 @@
+{
+  "id": "sx39b0t4",
+  "creature": "eimoth01",
+  "at": [38516.8, null, 30371.6],
+  "yaw": 356.0,
+  "levels": [8, 8],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "spawnArea": "41wch303",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:59:36Z"
+  }
+}

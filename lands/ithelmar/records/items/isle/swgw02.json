@@ -1,0 +1,18 @@
+{
+  "id": "swgw02",
+  "name": "Snarecutter's Bracers",
+  "quality": "uncommon",
+  "itemLevel": 40,
+  "slot": "wrists",
+  "requiredLevel": 7,
+  "icon": "bracer",
+  "stats": {
+    "primary": 1,
+    "stamina": 1
+  },
+  "armorType": "leather",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:39:59Z"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "wo5q4gtf",
+  "name": "A letter for Walt",
+  "level": 7,
+  "zone": "fjhixovg",
+  "giver": "1bl8adsy",
+  "hub": "fdk47f20",
+  "turnIn": "toomu4gv",
+  "after": ["c1du436a"],
+  "given": [
+    {
+      "item": "isle/vslett02"
+    }
+  ],
+  "text": {
+    "offer": "Do sit down! You look like a traveller who's going somewhere, and I have a letter for my brother Walt that's been on the shelf since spring. He keeps the granary at Selwick, in the vale.\n\nYou won't find the vale on any map, which is rather the point.\n\nTake the lake road to Ommeth, then the path west along the rim until it turns south into the hills. Follow it down, and look for the gap!",
+    "summary": "Take Barnaby's letter by way of Ommeth's rim path and the hidden gap to Walt Honeysett at Selwick.",
+    "waiting": "Ommeth, the rim path, then down to the gap.",
+    "done": "A letter from Barnaby, and it's sticky! He always seals them with honey. You found the gap, so you must be all right. Come in and have something to eat, because nobody comes through here and we've plenty."
+  },
+  "objectives": [
+    {
+      "id": "letter",
+      "bring": "isle/vslett02",
+      "count": 1,
+      "text": "Barnaby's letter"
+    }
+  ],
+  "rewards": {
+    "xpScale": 0.5
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:37:53Z"
+  }
+}

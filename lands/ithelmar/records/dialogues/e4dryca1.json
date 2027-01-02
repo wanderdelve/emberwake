@@ -1,0 +1,68 @@
+{
+  "id": "e4dryca1",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "The rot-wardens hold the lake, or what's left of it. I've more grey trees than wardens and more wardens than hope, so don't expect speeches.",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "What is the rot?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line2": {
+      "text": "It greys the trees and the beasts, starting with the oldest. It came up out of the lake a few years ago, and it's been walking outward ever since.",
+      "at": [300.0, 0.0],
+      "choices": [
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line3": {
+      "text": "You've seen it now, so you know what I know. Something lives at the heart of the lake, and the rot is its reach, not a sickness.",
+      "at": [600.0, 0.0],
+      "choices": [
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line4": {
+      "text": "The shore has been quiet since it sank. I walked the whole line last night and didn't see one grey beast. It won't last, but I'll take it.",
+      "at": [900.0, 0.0],
+      "choices": [
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  },
+  "openings": [
+    {
+      "line": "line4",
+      "when": {
+        "finished": ["o7kf5a60"]
+      }
+    },
+    {
+      "line": "line3",
+      "when": {
+        "finished": ["kn1p8f2d"]
+      }
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T04:15:24Z"
+  }
+}

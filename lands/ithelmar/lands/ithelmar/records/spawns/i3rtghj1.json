@@ -1,0 +1,15 @@
+{
+  "id": "i3rtghj1",
+  "creature": "eipigl01",
+  "at": [40836.4, null, 22358.6],
+  "yaw": 268.0,
+  "levels": [3, 3],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "pack": "kixa3a8v",
+  "spawnArea": "7exu4d9r",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:57:45Z"
+  }
+}

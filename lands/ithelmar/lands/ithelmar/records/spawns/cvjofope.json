@@ -1,0 +1,14 @@
+{
+  "id": "cvjofope",
+  "creature": "eispny01",
+  "at": [39772.9, null, 22839.8],
+  "yaw": 145.0,
+  "levels": [2, 3],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "spawnArea": "sbw2b2d1",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:54:35Z"
+  }
+}

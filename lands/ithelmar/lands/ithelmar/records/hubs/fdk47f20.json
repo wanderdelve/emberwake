@@ -1,0 +1,12 @@
+{
+  "id": "fdk47f20",
+  "name": "Vesorrin",
+  "at": [39300.0, 25100.0],
+  "type": "town",
+  "levels": [4, 7],
+  "goal": 2.3,
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T02:54:42Z"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "w32fxci6",
+  "npc": "eshalfl1",
+  "at": [38838.0, null, 29338.0],
+  "yaw": 221.0,
+  "respawn": 300,
+  "name": "Hob Tansley",
+  "lean": "masculine",
+  "title": "Gap Watch",
+  "dialogue": "pjied7du",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:43:41Z"
+  }
+}

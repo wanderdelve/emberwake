@@ -1,0 +1,52 @@
+{
+  "id": "o1t85xxt",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "Mind the hives, they're a bit cross today. The bees here make the best honey on the isle, and they know it, and so do I.",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "Why are they cross?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line2": {
+      "text": "They don't like dogs, and there have been dogs in the gap all week. Bees remember that sort of thing for a long time.",
+      "at": [300.0, 0.0],
+      "choices": [
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line3": {
+      "text": "All three swarms are home and settled. They've been humming the tune you hummed them all morning, I'm almost sure of it.",
+      "at": [600.0, 0.0],
+      "choices": [
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  },
+  "openings": [
+    {
+      "line": "line3",
+      "when": {
+        "finished": ["ink9314a"]
+      }
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:45:15Z"
+  }
+}

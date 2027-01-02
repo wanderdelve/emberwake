@@ -1,0 +1,25 @@
+{
+  "creatureType": "beast",
+  "look": {
+    "body": "eel",
+    "coloration": "grey-touched"
+  },
+  "reaction": "hostile",
+  "name": "Grey Eel",
+  "id": "eigeel01",
+  "family": "eels",
+  "levels": [7, 7],
+  "abilities": ["stock-gameplay:beast/bite"],
+  "tags": ["melee"],
+  "notes": "Lives in: the south shore and the lake. An eel the grey rot has reached, dull and blotched, its eyes gone milky.",
+  "attack": {
+    "speed": 1.4
+  },
+  "health": 0.85,
+  "damage": 1.15,
+  "armor": 0.85,
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-01T23:56:59Z"
+  }
+}

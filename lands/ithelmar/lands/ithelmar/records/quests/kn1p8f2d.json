@@ -1,0 +1,29 @@
+{
+  "id": "kn1p8f2d",
+  "name": "Into the shallows",
+  "level": 8,
+  "zone": "fjhixovg",
+  "giver": "d5drnnmb",
+  "hub": "4rfv7li7",
+  "turnIn": "d5drnnmb",
+  "after": ["v79411zh", "5g0fpbnl"],
+  "text": {
+    "offer": "Kestrin says the beasts on the shore were sent, and Maevra says the rot has a will. I've known it longer than either of them.\n\nSomething is down there.\n\nIn the middle of the lake there's a shelf where the water is only waist-deep, round a ring of drowned trees. Swim out to it and look, but do nothing more. Come back and tell me what lies there, and then we'll decide.",
+    "summary": "Swim out to the shallow shelf at the lake's heart, look at what lies there, and report to Iselde.",
+    "waiting": "What's at the heart? Did it see you?",
+    "done": "A shape under the water, and it turned toward you. Then it knows we're here, and it's been waiting for someone to come close enough. I won't send wardens out there to die. But I might send you."
+  },
+  "objectives": [
+    {
+      "id": "heart",
+      "reach": "mso6hzni",
+      "text": "Reach the shelf at the lake's heart",
+      "doneText": "The shelf is waist-deep and cold, ringed by grey trunks that stand out of the water like bones. Under the surface, further out where the shelf drops away, something vast and pale shifts. It doesn't rise. You feel it notice you.",
+      "mapAreas": ["mso6hzni"]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:33:31Z"
+  }
+}

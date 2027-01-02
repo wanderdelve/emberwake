@@ -1,0 +1,14 @@
+{
+  "id": "senueq5w",
+  "creature": "eigboar1",
+  "at": [39807.9, null, 28958.5],
+  "yaw": 133.0,
+  "levels": [7, 7],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "spawnArea": "j4q1kgvh",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:54:05Z"
+  }
+}

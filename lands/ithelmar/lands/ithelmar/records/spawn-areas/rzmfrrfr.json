@@ -1,0 +1,31 @@
+{
+  "id": "rzmfrrfr",
+  "points": [
+    [39424.0, 28672.0],
+    [39936.0, 28672.0],
+    [39936.0, 29184.0],
+    [39424.0, 29184.0]
+  ],
+  "spawns": [
+    {
+      "creature": "eimoth01",
+      "density": 2.52,
+      "levels": [7, 8],
+      "pack": [1, 2],
+      "respawn": 180.0,
+      "wander": 15.0
+    },
+    {
+      "creature": "eigrub01",
+      "density": 2.52,
+      "levels": [7, 8],
+      "pack": [1, 1],
+      "respawn": 180.0,
+      "wander": 15.0
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:59:17Z"
+  }
+}

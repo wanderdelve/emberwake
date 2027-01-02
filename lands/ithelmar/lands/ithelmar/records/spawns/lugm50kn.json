@@ -1,0 +1,14 @@
+{
+  "id": "lugm50kn",
+  "creature": "tbboar01",
+  "at": [40652.2, null, 30446.5],
+  "yaw": 161.0,
+  "levels": [8, 9],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "spawnArea": "5nb7dmrd",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:53:20Z"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "rg8p31mx",
+  "creature": "eicind01",
+  "at": [43137.8, null, 27483.0],
+  "yaw": 237.0,
+  "levels": [8, 9],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "spawnArea": "m8u0hqq5",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:57:26Z"
+  }
+}

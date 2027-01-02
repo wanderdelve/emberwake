@@ -1,0 +1,28 @@
+{
+  "id": "yedgxwy2",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "Enchanting is only asking things to be more themselves. A blade wants to be sharper, and a cloak wants to be warmer. I can teach you how to ask.",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "Show me what you have.",
+          "do": "vendor"
+        },
+        {
+          "text": "Teach me enchanting.",
+          "do": "train"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T04:15:07Z"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "creatureType": "beast",
+  "look": {
+    "body": "turtle"
+  },
+  "reaction": "neutral",
+  "name": "Snapping Turtle",
+  "id": "eisnapt1",
+  "family": "turtles",
+  "skinnable": true,
+  "variants": 3,
+  "levels": [4, 6],
+  "attack": {
+    "speed": 2.2
+  },
+  "abilities": ["stock-gameplay:beast/bite", "stock-gameplay:beast/hide"],
+  "tags": ["melee"],
+  "health": 0.9,
+  "damage": 0.95,
+  "armor": 1.7,
+  "notes": "Lives in: the reed bank below Vesorrin, taking the catch at the ford. The stock snapping turtle at the isle's levels.",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:50:41Z"
+  }
+}

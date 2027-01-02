@@ -1,0 +1,15 @@
+{
+  "id": "u1zqt1sv",
+  "npc": "eshalfl1",
+  "at": [38000.0, null, 29782.0],
+  "yaw": 45.0,
+  "respawn": 300,
+  "name": "Kit Thistlecombe",
+  "lean": "feminine",
+  "title": "Wanderer",
+  "dialogue": "xgk50ym4",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:43:51Z"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "frgoris6",
+  "creature": "eicind01",
+  "at": [42012.2, null, 28742.7],
+  "yaw": 149.0,
+  "levels": [8, 9],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "spawnArea": "ol7hvc5s",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:53:42Z"
+  }
+}

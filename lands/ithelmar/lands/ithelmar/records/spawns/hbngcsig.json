@@ -1,0 +1,14 @@
+{
+  "id": "hbngcsig",
+  "creature": "eigstag1",
+  "at": [40361.0, null, 25944.1],
+  "yaw": 186.0,
+  "levels": [6, 7],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "spawnArea": "rdpewhp7",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:58:36Z"
+  }
+}

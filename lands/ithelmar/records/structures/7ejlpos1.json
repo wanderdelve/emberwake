@@ -1,0 +1,303 @@
+{
+  "version": 1,
+  "ground": "ground",
+  "floors": [
+    {
+      "id": "ground",
+      "y": 0,
+      "height": 20,
+      "pieces": [
+        {
+          "op": "add",
+          "rect": [-22, -56, 22, 0]
+        }
+      ],
+      "lines": [
+        {
+          "from": [-22, -56],
+          "to": [22, -56]
+        },
+        {
+          "from": [22, -56],
+          "to": [22, 0]
+        },
+        {
+          "from": [22, 0],
+          "to": [-22, 0]
+        },
+        {
+          "from": [-22, 0],
+          "to": [-22, -56]
+        }
+      ],
+      "walls": [
+        {
+          "from": [-22, -56],
+          "to": [22, -56],
+          "openings": [
+            {
+              "kind": "window",
+              "width": 3,
+              "height": 9,
+              "sill": 5,
+              "along": 20.5
+            }
+          ]
+        },
+        {
+          "from": [22, -56],
+          "to": [22, 0],
+          "openings": [
+            {
+              "kind": "window",
+              "width": 3,
+              "height": 9,
+              "sill": 5,
+              "along": 12.5
+            },
+            {
+              "kind": "window",
+              "width": 3,
+              "height": 9,
+              "sill": 5,
+              "along": 40.5
+            }
+          ]
+        },
+        {
+          "from": [22, 0],
+          "to": [-22, 0],
+          "openings": [
+            {
+              "kind": "archway",
+              "width": 16,
+              "height": 16,
+              "style": "stock-objects:round-arch",
+              "along": 14.0
+            }
+          ]
+        },
+        {
+          "from": [-22, 0],
+          "to": [-22, -56],
+          "openings": [
+            {
+              "kind": "window",
+              "width": 3,
+              "height": 9,
+              "sill": 5,
+              "along": 12.5
+            },
+            {
+              "kind": "window",
+              "width": 3,
+              "height": 9,
+              "sill": 5,
+              "along": 40.5
+            }
+          ]
+        }
+      ],
+      "rooms": [
+        {
+          "outline": [
+            [-22, -56],
+            [22, -56],
+            [22, 0],
+            [-22, 0]
+          ],
+          "name": "Hall"
+        }
+      ],
+      "lights": [
+        {
+          "kind": "lamp",
+          "at": [-21.5, -28.0],
+          "up": 10,
+          "yaw": 90
+        },
+        {
+          "kind": "lamp",
+          "at": [21.5, -28.0],
+          "up": 10,
+          "yaw": 270
+        },
+        {
+          "kind": "lamp",
+          "at": [-21.5, -14],
+          "up": 10,
+          "yaw": 90
+        },
+        {
+          "kind": "lamp",
+          "at": [21.5, -42],
+          "up": 10,
+          "yaw": 270
+        }
+      ],
+      "areas": [
+        [
+          [22, 0],
+          [-22, 0],
+          [-22, -56],
+          [22, -56]
+        ]
+      ]
+    },
+    {
+      "id": "tier",
+      "y": 25,
+      "height": 9,
+      "pieces": [
+        {
+          "op": "add",
+          "rect": [-12, -46, 12, -10]
+        },
+        {
+          "op": "hole",
+          "rect": [-11, -45, 11, -11],
+          "walkable": false
+        }
+      ],
+      "lines": [
+        {
+          "from": [-12, -46],
+          "to": [12, -46]
+        },
+        {
+          "from": [12, -46],
+          "to": [12, -10]
+        },
+        {
+          "from": [12, -10],
+          "to": [-12, -10]
+        },
+        {
+          "from": [-12, -10],
+          "to": [-12, -46]
+        }
+      ],
+      "walls": [
+        {
+          "from": [-12, -46],
+          "to": [12, -46],
+          "openings": []
+        },
+        {
+          "from": [12, -46],
+          "to": [12, -10],
+          "openings": [
+            {
+              "kind": "window",
+              "width": 2.5,
+              "height": 5,
+              "sill": 2,
+              "along": 10.75
+            },
+            {
+              "kind": "window",
+              "width": 2.5,
+              "height": 5,
+              "sill": 2,
+              "along": 22.75
+            }
+          ]
+        },
+        {
+          "from": [12, -10],
+          "to": [-12, -10],
+          "openings": []
+        },
+        {
+          "from": [-12, -10],
+          "to": [-12, -46],
+          "openings": [
+            {
+              "kind": "window",
+              "width": 2.5,
+              "height": 5,
+              "sill": 2,
+              "along": 10.75
+            },
+            {
+              "kind": "window",
+              "width": 2.5,
+              "height": 5,
+              "sill": 2,
+              "along": 22.75
+            }
+          ]
+        }
+      ],
+      "lights": [],
+      "thickness": 1.0,
+      "areas": [
+        [
+          [12, -10],
+          [-12, -10],
+          [-12, -46],
+          [12, -46]
+        ]
+      ],
+      "holes": [
+        [
+          [-11, -45],
+          [-11, -11],
+          [11, -11],
+          [11, -45]
+        ]
+      ]
+    }
+  ],
+  "connections": [],
+  "roofs": [
+    {
+      "outline": [
+        [-22, -56],
+        [22, -56],
+        [22, 0],
+        [-22, 0]
+      ],
+      "y": 20,
+      "style": "hip",
+      "pitch": 30,
+      "overhang": 6,
+      "kick": 6,
+      "kickPitch": 12.0,
+      "upsweep": 6,
+      "upsweepReach": 16,
+      "top": 25.774
+    },
+    {
+      "outline": [
+        [-12, -46],
+        [12, -46],
+        [12, -10],
+        [-12, -10]
+      ],
+      "y": 34,
+      "style": "gable",
+      "ridge": 90,
+      "pitch": 50,
+      "overhang": 5,
+      "kick": 5,
+      "kickPitch": 20.0,
+      "sag": 1.5,
+      "upsweep": 5,
+      "upsweepReach": 10,
+      "horns": 9
+    }
+  ],
+  "name": "Elven lodge",
+  "tags": ["elven", "hall", "town"],
+  "theme": "ithelmar:elven",
+  "plinth": {
+    "out": 1.5
+  },
+  "collection": "0dzm808y",
+  "id": "7ejlpos1",
+  "$written": {
+    "build": "unknown",
+    "at": "2026-12-30T21:29:16Z"
+  }
+}

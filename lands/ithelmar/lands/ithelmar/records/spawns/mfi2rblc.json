@@ -1,0 +1,14 @@
+{
+  "id": "mfi2rblc",
+  "creature": "bswolf01",
+  "at": [37720.1, null, 24489.0],
+  "yaw": 300.0,
+  "levels": [4, 5],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "spawnArea": "40mwg1ro",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:58:11Z"
+  }
+}

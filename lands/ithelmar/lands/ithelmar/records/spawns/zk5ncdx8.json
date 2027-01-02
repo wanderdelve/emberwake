@@ -1,0 +1,15 @@
+{
+  "id": "zk5ncdx8",
+  "npc": "eifolk01",
+  "at": [39424.1, null, 25066.3],
+  "yaw": 75.0,
+  "respawn": 300,
+  "name": "Olisse",
+  "lean": "feminine",
+  "title": "Sapling-tender",
+  "dialogue": "fbaclyp4",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T04:14:43Z"
+  }
+}

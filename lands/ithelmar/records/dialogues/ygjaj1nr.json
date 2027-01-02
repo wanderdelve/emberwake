@@ -1,0 +1,54 @@
+{
+  "id": "ygjaj1nr",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "Don't touch the flasks on that shelf, please. I brew for the wardens and I study the rot, and I can teach you alchemy if your hands are steady.",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "Show me what you have.",
+          "do": "vendor"
+        },
+        {
+          "text": "Teach me alchemy.",
+          "do": "train"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line2": {
+      "text": "I've burned the rest of that salve. If it feeds the grey, I don't want it anywhere near a wounded warden, even by accident.",
+      "at": [300.0, 0.0],
+      "choices": [
+        {
+          "text": "Show me what you have.",
+          "do": "vendor"
+        },
+        {
+          "text": "Teach me alchemy.",
+          "do": "train"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  },
+  "openings": [
+    {
+      "line": "line2",
+      "when": {
+        "finished": ["xc3reoj1"]
+      }
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T04:15:43Z"
+  }
+}

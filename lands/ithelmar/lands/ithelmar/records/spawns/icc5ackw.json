@@ -1,0 +1,15 @@
+{
+  "id": "icc5ackw",
+  "creature": "bsbear01",
+  "at": [41076.8, null, 22785.1],
+  "yaw": 262.0,
+  "levels": [4, 5],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "pack": "dzomokdp",
+  "spawnArea": "6ipp88bq",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:57:51Z"
+  }
+}

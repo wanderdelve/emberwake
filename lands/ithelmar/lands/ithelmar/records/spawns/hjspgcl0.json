@@ -1,0 +1,14 @@
+{
+  "id": "hjspgcl0",
+  "creature": "hocrab01",
+  "at": [37676.4, null, 27654.9],
+  "yaw": 172.0,
+  "levels": [6, 7],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "spawnArea": "fbyzbv0m",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:52:01Z"
+  }
+}

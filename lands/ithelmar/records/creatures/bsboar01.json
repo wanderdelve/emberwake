@@ -10,7 +10,7 @@
     "scale": 0.9
   },
   "reaction": "hostile",
-  "levels": [5, 9],
+  "levels": [3, 9],
   "attack": {
     "speed": 1.4
   },
@@ -19,5 +19,9 @@
   "health": 0.85,
   "damage": 1.15,
   "armor": 0.85,
-  "notes": "Lives in: the wooded hills of the Northern heartland's plain, in pairs."
+  "notes": "Lives in: the wooded hills of the Northern heartland's plain, in pairs.",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:51:39Z"
+  }
 }

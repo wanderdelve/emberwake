@@ -1,0 +1,14 @@
+{
+  "id": "maw94ipl",
+  "creature": "eigspid1",
+  "at": [39971.5, null, 25066.2],
+  "yaw": 187.0,
+  "levels": [6, 6],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "spawnArea": "4ya2kgjo",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:57:19Z"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "drm3jb5h",
+  "points": [
+    [40448.0, 23040.0],
+    [40960.0, 23040.0],
+    [40960.0, 23552.0],
+    [40448.0, 23552.0]
+  ],
+  "spawns": [
+    {
+      "creature": "bsbear01",
+      "density": 3.33,
+      "levels": [4, 5],
+      "pack": [1, 2],
+      "respawn": 180.0,
+      "wander": 15.0
+    },
+    {
+      "creature": "stock-gameplay:deer",
+      "density": 0.4,
+      "levels": [4, 5],
+      "respawn": 180.0,
+      "wander": 30.0
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:57:57Z"
+  }
+}

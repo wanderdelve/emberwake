@@ -1,0 +1,26 @@
+{
+  "id": "vx3epvvv",
+  "name": "Welcome back",
+  "level": 1,
+  "zone": "fjhixovg",
+  "giver": "tzbctmeh",
+  "hub": "ia3z0gl4",
+  "turnIn": "vkcwwdll",
+  "text": {
+    "offer": "Welcome back. You came up through the ring at dawn as the returned always do, and you'll be a little lost for a while yet.\n\nThat feeling passes in time. Whatever you were before is still in you somewhere, though it may only come back to you in pieces.\n\nGo and find Thalen by the lodge on the north side of the green. He keeps the wardens and he'll want to see how you hold yourself.",
+    "summary": "Find Thalen, the glade's warden, by the wardens' lodge on the north side of the green.",
+    "waiting": "Thalen is by the lodge. You needn't hurry.",
+    "done": "So Maelis sent you to me. Good. Stand up straight, if you can, and let me look at you. You've come back with a body that doesn't know itself yet, and that's what I'm for."
+  },
+  "objectives": [
+    {
+      "id": "thalen",
+      "talk": "vkcwwdll",
+      "text": "Find Thalen by the wardens' lodge"
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T02:56:04Z"
+  }
+}

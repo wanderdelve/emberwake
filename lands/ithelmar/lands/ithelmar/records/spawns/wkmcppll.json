@@ -1,0 +1,14 @@
+{
+  "id": "wkmcppll",
+  "creature": "tbboar01",
+  "at": [39002.5, null, 30076.1],
+  "yaw": 235.0,
+  "levels": [8, 9],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "spawnArea": "3m1ec5v4",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:59:29Z"
+  }
+}

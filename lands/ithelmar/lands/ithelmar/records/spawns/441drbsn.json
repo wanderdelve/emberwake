@@ -1,0 +1,14 @@
+{
+  "id": "441drbsn",
+  "creature": "eispny01",
+  "at": [38582.1, null, 23936.5],
+  "yaw": 34.0,
+  "levels": [2, 3],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "spawnArea": "adrb9lj9",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:58:03Z"
+  }
+}

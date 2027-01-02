@@ -1,0 +1,19 @@
+{
+  "id": "wbi4a15h",
+  "npc": "esgnome1",
+  "at": [37856.0, null, 27262.0],
+  "yaw": 110.0,
+  "respawn": 300,
+  "name": "Tibbet Crank",
+  "lean": "masculine",
+  "title": "Boatwright",
+  "vendor": {
+    "sells": ["stock-gameplay:fishing-pole", "stock-gameplay:canvas-satchel"],
+    "repairs": true
+  },
+  "dialogue": "r48m7lbf",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:28:49Z"
+  }
+}

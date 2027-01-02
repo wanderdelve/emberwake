@@ -1,0 +1,14 @@
+{
+  "id": "zrurmagh",
+  "creature": "eimoth01",
+  "at": [39539.7, null, 29332.7],
+  "yaw": 177.0,
+  "levels": [7, 8],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "spawnArea": "ccnef40h",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:59:23Z"
+  }
+}

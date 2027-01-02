@@ -1,0 +1,19 @@
+{
+  "id": "5jzkilbn",
+  "npc": "eifolk01",
+  "at": [39114.0, null, 22791.0],
+  "yaw": 164.0,
+  "respawn": 300,
+  "name": "Corrith",
+  "lean": "masculine",
+  "title": "Seed-keeper",
+  "trains": {
+    "profession": "herbalism",
+    "upTo": "Journeyman"
+  },
+  "dialogue": "8bqgglzo",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T02:58:55Z"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "b0j9yow5",
+  "name": "A plank of her own",
+  "level": 7,
+  "zone": "fjhixovg",
+  "giver": "l6sgb4h7",
+  "hub": "gsuyltdv",
+  "turnIn": "l6sgb4h7",
+  "after": ["rcj9p5qf"],
+  "text": {
+    "offer": "The trader on the green is called Sella Marrow. She came over on the last boat with a cart of timber, and she's been selling planks to anyone who wants them, cheap.\n\nMainland timber, she says.\n\nGo and talk to her, and buy a plank from the stack beside her stall. Don't ask her anything about where it came from. I'd like to look at it before she knows I'm looking.",
+    "summary": "Talk to Sella Marrow on Caelira's green, and bring Orrenwe a plank from her timber stack.",
+    "waiting": "A plank from Sella's stack. Did she ask why?",
+    "done": "Let me see it. This isn't mainland timber because nothing on the mainland grows this slow any more. This is old growth, a giant from the isle's own south woods, and it was standing this spring."
+  },
+  "objectives": [
+    {
+      "id": "sella",
+      "talk": "qdpvs7i6",
+      "text": "Talk to Sella Marrow",
+      "doneText": "Sella counts your coin twice and waves at the stack. Take any one you like, she says, it's all good mainland wood."
+    },
+    {
+      "id": "plank",
+      "bring": "isle/caplnk01",
+      "count": 1,
+      "drops": [
+        {
+          "objectKind": "stock-objects:bmill003",
+          "area": "jomdhgo9",
+          "chance": 1,
+          "time": 1.5
+        }
+      ],
+      "text": "A plank from Sella's stack"
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:26:19Z"
+  }
+}

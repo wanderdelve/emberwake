@@ -1,0 +1,14 @@
+{
+  "id": "caledg01",
+  "name": "Captain's Ledger",
+  "quality": "common",
+  "itemLevel": 5,
+  "stack": 20,
+  "description": "A water-stained ledger of timber, hides and live birds, each line priced for a buyer on the mainland.",
+  "kind": "quest",
+  "icon": "open-book",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:25:24Z"
+  }
+}

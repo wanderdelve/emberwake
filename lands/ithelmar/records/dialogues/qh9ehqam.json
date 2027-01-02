@@ -1,0 +1,52 @@
+{
+  "id": "qh9ehqam",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "Careful, please, there are seedlings everywhere! I keep the nursery, and every tree in these rows will cross the water one day.",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "How many are there?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line2": {
+      "text": "About four thousand this year, though I count them differently every morning. Olisse says I worry them into growing, and perhaps she's right.",
+      "at": [300.0, 0.0],
+      "choices": [
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line3": {
+      "text": "Olisse says the saplings have all taken again. I went up to the ring myself this morning, just to look, and I cried a little. Please don't ever tell her that.",
+      "at": [600.0, 0.0],
+      "choices": [
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  },
+  "openings": [
+    {
+      "line": "line3",
+      "when": {
+        "finished": ["twtqeogx"]
+      }
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T04:14:10Z"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "cjl482xq",
+  "points": [
+    [40960.0, 27648.0],
+    [41472.0, 27648.0],
+    [41472.0, 28160.0],
+    [40960.0, 28160.0]
+  ],
+  "spawns": [
+    {
+      "creature": "eigboar1",
+      "density": 2.45,
+      "levels": [7, 7],
+      "pack": [1, 2],
+      "respawn": 180.0,
+      "wander": 15.0
+    },
+    {
+      "creature": "eigstag1",
+      "density": 2.45,
+      "levels": [7, 7],
+      "pack": [1, 1],
+      "respawn": 180.0,
+      "wander": 15.0
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:59:02Z"
+  }
+}

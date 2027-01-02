@@ -1,0 +1,74 @@
+{
+  "id": "9327t9tc",
+  "name": "What Vesorrin didn't send",
+  "level": 6,
+  "zone": "fjhixovg",
+  "giver": "bvg59f7f",
+  "objectPools": [
+    {
+      "id": "salvage",
+      "type": "stock-objects:bvill003",
+      "spots": [
+        {
+          "at": [39682, 26426],
+          "yaw": 0.0,
+          "scale": 1.0
+        },
+        {
+          "at": [39726, 26474],
+          "yaw": 2.4,
+          "scale": 1.0
+        },
+        {
+          "at": [39718, 26438],
+          "yaw": 4.8,
+          "scale": 1.0
+        },
+        {
+          "at": [39678, 26462],
+          "yaw": 0.92,
+          "scale": 1.0
+        },
+        {
+          "at": [39690, 26502],
+          "yaw": 3.32,
+          "scale": 1.0
+        },
+        {
+          "at": [39662, 26490],
+          "yaw": 5.72,
+          "scale": 1.0
+        }
+      ]
+    }
+  ],
+  "hub": "4rfv7li7",
+  "turnIn": "bvg59f7f",
+  "after": ["fsc5ylrk"],
+  "text": {
+    "offer": "Vesorrin promised us a cart of meal and lamp oil a week ago, and it never came. The wardens are eating the last of the bread and lighting the last of the lamps.\n\nI know where it went.\n\nThe cart overturned on the lake road, halfway back to the ford, and the driver walked home rather than ask for help. Go and salvage what you can from round it. Five sacks will keep us going.",
+    "summary": "Salvage 5 sacks of supplies from the overturned cart on the lake road toward Vesorrin for Thessan.",
+    "waiting": "Five sacks from the cart. Any luck?",
+    "done": "There's meal and oil and a wheel of cheese nobody mentioned, which I'll keep to myself. The wardens eat tonight. I'll write to Vesorrin again, and this time I'll underline the word cart."
+  },
+  "objectives": [
+    {
+      "id": "sacks",
+      "bring": "isle/omgood01",
+      "count": 5,
+      "drops": [
+        {
+          "pool": "salvage",
+          "chance": 1,
+          "time": 2
+        }
+      ],
+      "text": "Salvaged supplies",
+      "mapAreas": ["pool:salvage"]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:56:35Z"
+  }
+}

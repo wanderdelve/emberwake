@@ -1,0 +1,62 @@
+{
+  "id": "d09fg5ch",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "There you are at last! Sit down, because there's soup on and you're too thin for a body that's only just come back. I can mend that kit too, while you eat.",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "What have you got?",
+          "do": "vendor"
+        },
+        {
+          "text": "I'd like to rest here.",
+          "do": "home"
+        },
+        {
+          "text": "Is there any post?",
+          "do": "mail"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line2": {
+      "text": "The beds have been quiet since you saw off those piglets. Corrith counted his seedlings twice this morning and came up one short, but I think he miscounted.",
+      "at": [300.0, 0.0],
+      "choices": [
+        {
+          "text": "What have you got?",
+          "do": "vendor"
+        },
+        {
+          "text": "I'd like to rest here.",
+          "do": "home"
+        },
+        {
+          "text": "Is there any post?",
+          "do": "mail"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  },
+  "openings": [
+    {
+      "line": "line2",
+      "when": {
+        "finished": ["7mac1r0s"]
+      }
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T02:58:56Z"
+  }
+}

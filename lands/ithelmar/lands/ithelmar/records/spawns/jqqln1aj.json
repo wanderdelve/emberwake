@@ -1,0 +1,14 @@
+{
+  "id": "jqqln1aj",
+  "creature": "eigsnap1",
+  "at": [40335.2, null, 28976.2],
+  "yaw": 41.0,
+  "levels": [7, 7],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "spawnArea": "83hbsxii",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:52:07Z"
+  }
+}

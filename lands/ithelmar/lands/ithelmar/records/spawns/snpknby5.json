@@ -1,0 +1,14 @@
+{
+  "id": "snpknby5",
+  "creature": "eimoth01",
+  "at": [37484.5, null, 30190.4],
+  "yaw": 284.0,
+  "levels": [7, 8],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "spawnArea": "j92exm6j",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:52:14Z"
+  }
+}

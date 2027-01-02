@@ -1,0 +1,26 @@
+{
+  "creatureType": "beast",
+  "look": {
+    "body": "spider",
+    "coloration": "grey-touched",
+    "scale": 0.8
+  },
+  "reaction": "hostile",
+  "name": "Grey-touched Spider",
+  "id": "eigspid1",
+  "family": "grey-touched",
+  "levels": [6, 7],
+  "abilities": ["stock-gameplay:beast/bite"],
+  "tags": ["melee"],
+  "notes": "Lives in: Greywood. A spider the grey rot has reached, blotched pale over dark.",
+  "attack": {
+    "speed": 1.4
+  },
+  "health": 0.85,
+  "damage": 1.15,
+  "armor": 0.85,
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T00:46:41Z"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "esgt3q6d",
+  "name": "What Dace said",
+  "level": 7,
+  "zone": "fjhixovg",
+  "giver": "uzlrh0xq",
+  "hub": "m636jhpq",
+  "turnIn": "5q3vlwhx",
+  "after": ["i4fz0p7a"],
+  "rewards": {
+    "xpScale": 0.5
+  },
+  "text": {
+    "offer": "You look like you've got more sense than the boy. Go and tell your little speaker to let me go, because my captain will come looking when I don't report back.\n\nShe isn't the forgiving sort.\n\nThere's a landing on the headland with forty men on it, and a boat that comes and goes as it likes. Tell him that. Tell him the longer I'm tied here the worse it gets for all of you.",
+    "summary": "Carry Dace's threat about the landing and its captain back to Hollis Thistlecombe on Selwick's green.",
+    "waiting": "Go on, then. Tell him.",
+    "done": "Forty men and a captain, on our headland? He let that slip to frighten us, and it has. Vaelor at Caelira watches that coast, and he'll want to hear it. Hob will keep the scout where he is."
+  },
+  "objectives": [],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:41:12Z"
+  }
+}

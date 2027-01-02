@@ -2,11 +2,15 @@
 name: Halflings
 type: people
 status: canon
-tags: [framework, peoples]
-summary: Farmers in a few villages in hidden, safe places.
+tags:
+- framework
+- peoples
+summary: Farmers who live all over, in their own clusters and villages in safe places.
 ---
 
-Halflings have a few villages in hidden, safe places. They're mostly farmers.
+Halflings live all over the place, mostly as farmers, and tend to build their communities in safe areas. They aren't a people apart: they live in their own clusters and villages because they're more comfortable among things that are the right size.
+
+One such community, on the [[elves]]' island off [[ithelmar]], lies near a tear in the Dream, so halfling Wakers wake there. See [[the-sleepers]].
 
 Halflings live about as long as [[humans]].
 

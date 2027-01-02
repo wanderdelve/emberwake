@@ -1,0 +1,38 @@
+{
+  "id": "6ipp88bq",
+  "points": [
+    [40960.0, 22528.0],
+    [41472.0, 22528.0],
+    [41472.0, 23040.0],
+    [40960.0, 23040.0]
+  ],
+  "spawns": [
+    {
+      "creature": "bsbear01",
+      "density": 2.16,
+      "levels": [4, 5],
+      "pack": [1, 2],
+      "respawn": 180.0,
+      "wander": 15.0
+    },
+    {
+      "creature": "bsboar01",
+      "density": 2.16,
+      "levels": [4, 5],
+      "pack": [1, 1],
+      "respawn": 180.0,
+      "wander": 15.0
+    },
+    {
+      "creature": "stock-gameplay:deer",
+      "density": 0.4,
+      "levels": [4, 5],
+      "respawn": 180.0,
+      "wander": 30.0
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:57:51Z"
+  }
+}

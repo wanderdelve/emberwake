@@ -1,0 +1,59 @@
+{
+  "id": "v79411zh",
+  "name": "The wardens' line",
+  "level": 7,
+  "zone": "fjhixovg",
+  "giver": "d5drnnmb",
+  "hub": "4rfv7li7",
+  "turnIn": "d5drnnmb",
+  "after": ["fsc5ylrk"],
+  "text": {
+    "offer": "The rot-wardens hold a line round the lake, or we try to. The beasts in Greywood have gone grey in patches, and they carry it wherever they wander.\n\nWe can't cure them.\n\nGo east along the shore into Greywood and thin them out: four of the boars, three of the stags and three of the spiders. Every one you put down is one less walking the grey toward Vesorrin.",
+    "summary": "Thin the grey-touched boars, stags and spiders in Greywood, east along the lake shore, for Iselde.",
+    "waiting": "Greywood, east along the shore. Is it done?",
+    "done": "That will hold the line for a week, perhaps two. It never holds longer than that, and I've stopped expecting it to. Take a belt from the wardens' stores. We've more belts than wardens these days."
+  },
+  "rewards": {
+    "choice": [
+      {
+        "item": "isle/omgb01"
+      },
+      {
+        "item": "isle/omgb02"
+      },
+      {
+        "item": "isle/omgb03"
+      }
+    ]
+  },
+  "objectives": [
+    {
+      "id": "boars",
+      "kill": "eigboar1",
+      "count": 4,
+      "area": "xdv3mcx3",
+      "text": "Grey-touched boars in Greywood",
+      "mapAreas": ["xdv3mcx3"]
+    },
+    {
+      "id": "stags",
+      "kill": "eigstag1",
+      "count": 3,
+      "area": "xdv3mcx3",
+      "text": "Grey-touched stags in Greywood",
+      "mapAreas": ["xdv3mcx3"]
+    },
+    {
+      "id": "spiders",
+      "kill": "eigspid1",
+      "count": 3,
+      "area": "xdv3mcx3",
+      "text": "Grey-touched spiders in Greywood",
+      "mapAreas": ["xdv3mcx3"]
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:33:14Z"
+  }
+}

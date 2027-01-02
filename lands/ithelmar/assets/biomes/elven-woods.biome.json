@@ -1,0 +1,683 @@
+{
+  "name": "elven woods",
+  "tags": [
+    "elven woods",
+    "giant woods"
+  ],
+  "color": "#2a6a52",
+  "ground": {
+    "flat": {
+      "look": "deepLitter",
+      "patch": "deepMoss",
+      "share": 0.45
+    },
+    "slope": {
+      "look": "deepLitter",
+      "patch": "deepMoss",
+      "share": 0.5
+    },
+    "steep": {
+      "look": "grayStone",
+      "patch": "rock",
+      "share": 0.3
+    },
+    "shore": {
+      "look": "silt",
+      "patch": "dirt",
+      "share": 0.3
+    },
+    "bank": {
+      "look": "dirt",
+      "patch": "deepMoss",
+      "share": 0.4
+    }
+  },
+  "water": null,
+  "clutter": [
+    {
+      "kind": "stock-objects:clutter/big fern",
+      "per": 0.35,
+      "patches": 0.55
+    },
+    {
+      "kind": "stock-objects:clutter/fern",
+      "per": 0.5,
+      "patches": 0.5
+    },
+    {
+      "kind": "stock-objects:clutter/shade grass",
+      "per": 0.5
+    },
+    {
+      "kind": "stock-objects:clutter/twig",
+      "per": 0.15
+    },
+    {
+      "kind": "stock-objects:clutter/mushrooms",
+      "per": 0.05
+    },
+    {
+      "kind": "stock-objects:flora/bluebells",
+      "per": 0.05,
+      "patches": 0.12
+    },
+    {
+      "kind": "stock-objects:flora/foxgloves",
+      "per": 0.02,
+      "patches": 0.08
+    },
+    {
+      "kind": "stock-objects:bwood004",
+      "per": 0.03,
+      "patches": 0.12
+    },
+    {
+      "kind": "stock-objects:clutter/reeds",
+      "per": 1.4,
+      "patches": 0.6,
+      "water": {
+        "side": [
+          "in",
+          "out"
+        ],
+        "running": false,
+        "sea": false,
+        "edge": [
+          -1,
+          1
+        ]
+      }
+    },
+    {
+      "kind": "stock-objects:clutter/reeds",
+      "per": 0.5,
+      "patches": 0.35,
+      "water": {
+        "side": [
+          "in",
+          "out"
+        ],
+        "running": true,
+        "sea": false,
+        "edge": [
+          -1,
+          1
+        ]
+      }
+    },
+    {
+      "kind": "stock-objects:clutter/pebble",
+      "per": 1.5,
+      "water": {
+        "side": [
+          "out"
+        ],
+        "running": true,
+        "edge": [
+          null,
+          3
+        ]
+      }
+    },
+    {
+      "kind": "stock-objects:clutter/stone",
+      "per": 0.35,
+      "water": {
+        "side": [
+          "out"
+        ],
+        "running": true,
+        "edge": [
+          null,
+          3
+        ]
+      }
+    },
+    {
+      "kind": "stock-objects:clutter/pebble",
+      "per": 0.4,
+      "water": {
+        "side": [
+          "out"
+        ],
+        "running": false,
+        "edge": [
+          null,
+          3
+        ]
+      }
+    },
+    {
+      "kind": "stock-objects:clutter/pebble",
+      "per": 1.0,
+      "water": {
+        "side": [
+          "in"
+        ],
+        "running": true,
+        "sea": false,
+        "edge": [
+          -2,
+          null
+        ]
+      }
+    },
+    {
+      "kind": "stock-objects:clutter/stone",
+      "per": 0.3,
+      "water": {
+        "side": [
+          "in"
+        ],
+        "running": true,
+        "sea": false,
+        "edge": [
+          -2,
+          null
+        ]
+      }
+    },
+    {
+      "kind": "stock-objects:clutter/lily",
+      "per": 0.3,
+      "patches": 0.45,
+      "water": {
+        "side": [
+          "on"
+        ],
+        "running": false,
+        "sea": false,
+        "edge": [
+          -6,
+          -0.5
+        ]
+      }
+    },
+    {
+      "kind": "stock-objects:clutter/waterweed",
+      "per": 0.5,
+      "patches": 0.4,
+      "water": {
+        "side": [
+          "in"
+        ],
+        "running": false,
+        "sea": false,
+        "edge": [
+          null,
+          -1.5
+        ]
+      }
+    },
+    {
+      "kind": "stock-objects:clutter/big fern",
+      "per": 0.3,
+      "patches": 0.5,
+      "water": {
+        "side": [
+          "out"
+        ],
+        "edge": [
+          null,
+          3
+        ]
+      }
+    },
+    {
+      "kind": "stock-objects:clutter/twig",
+      "per": 0.2,
+      "water": {
+        "side": [
+          "out"
+        ],
+        "edge": [
+          null,
+          3
+        ]
+      }
+    }
+  ],
+  "scatters": [
+    {
+      "objects": [
+        "stock-objects:trees/monarch redwood",
+        "stock-objects:trees/tall giant oak",
+        "stock-objects:trees/grove redwood"
+      ],
+      "spacing": 550,
+      "scale": [
+        1.45,
+        1.85
+      ],
+      "where": {
+        "slope": [
+          [
+            0,
+            22
+          ]
+        ],
+        "water": [
+          [
+            0,
+            25,
+            0.3
+          ],
+          [
+            25,
+            9999
+          ]
+        ],
+        "cliff": [
+          [
+            0,
+            30,
+            0.2
+          ],
+          [
+            30,
+            9999
+          ]
+        ],
+        "aboveFloor": [
+          [
+            0,
+            300
+          ],
+          [
+            300,
+            600,
+            0.5
+          ],
+          [
+            600,
+            9999,
+            0.1
+          ]
+        ],
+        "edge": [
+          [
+            0,
+            80,
+            0.3
+          ],
+          [
+            80,
+            9999
+          ]
+        ]
+      },
+      "subBiomes": {
+        "1": 0.6,
+        "2": 0.2
+      }
+    },
+    {
+      "objects": [
+        "stock-objects:trees/giant oak",
+        "stock-objects:trees/giant sycamore",
+        "stock-objects:trees/old giant",
+        "stock-objects:trees/ghost sycamore",
+        "stock-objects:trees/tiered silverleaf",
+        "stock-objects:trees/spire redwood",
+        "stock-objects:trees/redwood ring",
+        "stock-objects:trees/silverleaf"
+      ],
+      "spacing": 58,
+      "scale": [
+        0.8,
+        1.2
+      ],
+      "stands": 420,
+      "where": {
+        "slope": [
+          [
+            0,
+            30
+          ],
+          [
+            30,
+            42,
+            0.5
+          ]
+        ],
+        "water": [
+          [
+            0,
+            6,
+            0.2
+          ],
+          [
+            6,
+            9999
+          ]
+        ],
+        "cliff": [
+          [
+            0,
+            10,
+            0.2
+          ],
+          [
+            10,
+            9999
+          ]
+        ],
+        "aboveFloor": [
+          [
+            0,
+            250
+          ],
+          [
+            250,
+            500,
+            0.6
+          ],
+          [
+            500,
+            9999,
+            0.25
+          ]
+        ],
+        "edge": [
+          [
+            0,
+            50,
+            0.4
+          ],
+          [
+            50,
+            150,
+            0.75
+          ],
+          [
+            150,
+            9999
+          ]
+        ]
+      },
+      "subBiomes": {
+        "1": 0.35,
+        "2": 0.3
+      }
+    },
+    {
+      "objects": [
+        "stock-objects:trees/upright birch",
+        "stock-objects:trees/weeping birch",
+        "stock-objects:trees/twin birch",
+        "stock-objects:trees/birch clump",
+        "stock-objects:trees/rosette silverleaf",
+        "stock-objects:trees/weeping silverleaf",
+        "stock-objects:trees/vase magnolia",
+        "stock-objects:trees/saucer magnolia",
+        "stock-objects:trees/evergreen magnolia",
+        "stock-objects:trees/old magnolia",
+        "stock-objects:trees/young redwood"
+      ],
+      "spacing": 75,
+      "scale": [
+        0.85,
+        1.2
+      ],
+      "stands": 260,
+      "where": {
+        "slope": [
+          [
+            0,
+            30
+          ],
+          [
+            30,
+            42,
+            0.5
+          ]
+        ],
+        "water": [
+          [
+            0,
+            6,
+            0.2
+          ],
+          [
+            6,
+            9999
+          ]
+        ],
+        "cliff": [
+          [
+            0,
+            10,
+            0.2
+          ],
+          [
+            10,
+            9999
+          ]
+        ],
+        "edge": [
+          [
+            0,
+            60,
+            1.3
+          ],
+          [
+            60,
+            9999
+          ]
+        ]
+      },
+      "subBiomes": {
+        "1": 0.6,
+        "2": 0.4
+      }
+    },
+    {
+      "objects": [
+        "stock-objects:trees/fountain willow",
+        "stock-objects:trees/mop willow",
+        "stock-objects:trees/old willow",
+        "stock-objects:trees/leaning willow"
+      ],
+      "spacing": 45,
+      "scale": [
+        0.85,
+        1.15
+      ],
+      "stands": 150,
+      "where": {
+        "slope": [
+          [
+            0,
+            25
+          ]
+        ],
+        "water": [
+          [
+            2,
+            30
+          ],
+          [
+            30,
+            60,
+            0.3
+          ]
+        ]
+      }
+    },
+    {
+      "objects": [
+        "stock-objects:trees/young silverleaf",
+        "stock-objects:trees/young giant oak",
+        "stock-objects:trees/young sycamore",
+        "stock-objects:trees/young redwood"
+      ],
+      "spacing": 110,
+      "scale": [
+        0.8,
+        1.2
+      ],
+      "stands": 300,
+      "where": {
+        "slope": [
+          [
+            0,
+            35
+          ]
+        ]
+      },
+      "subBiomes": {
+        "1": 1.0
+      }
+    },
+    {
+      "objects": [
+        "stock-objects:flora/ferns",
+        "stock-objects:flora/teal ferns",
+        "stock-objects:flora/shrubs",
+        "stock-objects:flora/violet shrubs",
+        "stock-objects:flora/flowering shrubs",
+        "stock-objects:flora/saplings",
+        "stock-objects:trees/birch sapling",
+        "stock-objects:trees/broadleaf sapling"
+      ],
+      "spacing": 40,
+      "scale": [
+        0.8,
+        1.3
+      ],
+      "stands": 140,
+      "where": {
+        "slope": [
+          [
+            0,
+            40
+          ],
+          [
+            40,
+            48,
+            0.5
+          ]
+        ],
+        "water": [
+          [
+            0,
+            4,
+            0.3
+          ],
+          [
+            4,
+            9999
+          ]
+        ],
+        "cliff": [
+          [
+            0,
+            6,
+            0.3
+          ],
+          [
+            6,
+            9999
+          ]
+        ]
+      },
+      "subBiomes": {
+        "1": 1.4,
+        "2": 0.5
+      }
+    },
+    {
+      "objects": [
+        "stock-objects:flora/bush",
+        "stock-objects:flora/thicket"
+      ],
+      "spacing": 100,
+      "scale": [
+        0.8,
+        1.2
+      ],
+      "where": {
+        "slope": [
+          [
+            0,
+            35
+          ]
+        ],
+        "edge": [
+          [
+            0,
+            60,
+            1.5
+          ],
+          [
+            60,
+            9999
+          ]
+        ]
+      }
+    },
+    {
+      "objects": [
+        "stock-objects:fallen/hollow stump",
+        "stock-objects:fallen/log"
+      ],
+      "spacing": 450,
+      "scale": [
+        0.8,
+        1.2
+      ],
+      "where": {
+        "slope": [
+          [
+            0,
+            20
+          ]
+        ]
+      }
+    },
+    {
+      "objects": [
+        "stock-objects:stones/mossy boulder"
+      ],
+      "spacing": 350,
+      "scale": [
+        0.8,
+        1.2
+      ],
+      "where": {
+        "slope": [
+          [
+            0,
+            20
+          ]
+        ],
+        "aboveFloor": [
+          [
+            0,
+            25
+          ],
+          [
+            25,
+            9999,
+            0.2
+          ]
+        ]
+      },
+      "subBiomes": {
+        "2": 4
+      }
+    }
+  ],
+  "subBiomes": [
+    {
+      "id": 1,
+      "name": "sparse"
+    },
+    {
+      "id": 2,
+      "name": "rocky",
+      "groundAs": "stock-objects:rocky",
+      "clutterAs": "stock-objects:rocky"
+    }
+  ]
+}

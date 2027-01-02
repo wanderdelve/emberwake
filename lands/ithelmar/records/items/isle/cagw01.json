@@ -1,0 +1,18 @@
+{
+  "id": "cagw01",
+  "name": "Landing-captain's Cutlass",
+  "quality": "uncommon",
+  "itemLevel": 50,
+  "slot": "oneHand",
+  "requiredLevel": 9,
+  "weaponType": "sword",
+  "icon": "broadsword",
+  "stats": {
+    "primary": 1,
+    "stamina": 1
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:25:26Z"
+  }
+}

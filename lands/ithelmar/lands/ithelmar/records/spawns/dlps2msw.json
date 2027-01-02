@@ -1,0 +1,14 @@
+{
+  "id": "dlps2msw",
+  "creature": "bswolf01",
+  "at": [38422.2, null, 25142.3],
+  "yaw": 260.0,
+  "levels": [4, 5],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "spawnArea": "5m708cav",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:54:39Z"
+  }
+}

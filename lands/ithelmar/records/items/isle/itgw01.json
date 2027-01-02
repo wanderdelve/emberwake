@@ -1,0 +1,18 @@
+{
+  "id": "itgw01",
+  "name": "Warden's Practice Blade",
+  "quality": "uncommon",
+  "itemLevel": 5,
+  "slot": "oneHand",
+  "requiredLevel": 1,
+  "weaponType": "sword",
+  "icon": "broadsword",
+  "stats": {
+    "primary": 1,
+    "stamina": 1
+  },
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T02:52:59Z"
+  }
+}

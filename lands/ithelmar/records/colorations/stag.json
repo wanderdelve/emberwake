@@ -1,0 +1,76 @@
+{
+  "colorations": [
+    {
+      "name": "grey-touched",
+      "pattern": "grey-touched",
+      "colors": {
+        "coat": "#7a6452",
+        "back": "#4e4236",
+        "belly": "#b2a894",
+        "eyes": "#b4b8b0",
+        "antler": "#a8a294",
+        "rot": "#94928a"
+      }
+    }
+  ],
+  "patterns": {
+    "grey-touched": {
+      "colors": {
+        "pupil": "#141212",
+        "nose": "#141212",
+        "hoof": "#2d2828",
+        "antler": "#bfa680"
+      },
+      "areas": {
+        "everything": {
+          "color": "coat",
+          "marks": [
+            {
+              "kind": "patches",
+              "style": "mottled",
+              "color": "rot",
+              "amount": 0.35,
+              "size": 1.5
+            }
+          ]
+        },
+        "back": {
+          "color": "back",
+          "marks": [
+            {
+              "kind": "patches",
+              "style": "mottled",
+              "color": "rot",
+              "amount": 0.35,
+              "size": 1.5
+            }
+          ]
+        },
+        "crown": "back",
+        "lower": "belly",
+        "limbs": {
+          "color": "coat",
+          "marks": [
+            {
+              "kind": "patches",
+              "style": "mottled",
+              "color": "rot",
+              "amount": 0.35,
+              "size": 1.5
+            }
+          ]
+        },
+        "shins": {
+          "color": "coat",
+          "tone": 0.85
+        },
+        "eyes": "eyes",
+        "pupils": "pupil",
+        "nose": "nose",
+        "ears": "back",
+        "hooves": "hoof",
+        "antlers": "antler"
+      }
+    }
+  }
+}

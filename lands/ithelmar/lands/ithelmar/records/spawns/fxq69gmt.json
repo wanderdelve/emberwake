@@ -1,0 +1,14 @@
+{
+  "id": "fxq69gmt",
+  "creature": "eimoth01",
+  "at": [37647.9, null, 29165.2],
+  "yaw": 267.0,
+  "levels": [7, 8],
+  "respawn": 180.0,
+  "wander": 15.0,
+  "spawnArea": "kcrpgny4",
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T01:54:09Z"
+  }
+}

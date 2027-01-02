@@ -1,0 +1,64 @@
+{
+  "id": "r48m7lbf",
+  "start": "hello",
+  "lines": {
+    "hello": {
+      "text": "If it floats, I build it, and if it leaks, I fix it. I can mend that gear of yours too, since it's leaking in a different way.",
+      "at": [0, 0],
+      "choices": [
+        {
+          "text": "Show me what you have.",
+          "do": "vendor"
+        },
+        {
+          "text": "What are you building?",
+          "next": "line2"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line2": {
+      "text": "A fishing skiff for Clem, who'll sink it by spring. It's the fourth I've built him, and he swears each one is the last.",
+      "at": [300.0, 0.0],
+      "choices": [
+        {
+          "text": "Show me what you have.",
+          "do": "vendor"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    },
+    "line3": {
+      "text": "I keep thinking about that plank. Four hundred years of growing, and somebody sawed it up to sell cheap on a green. It makes my hands ache.",
+      "at": [600.0, 0.0],
+      "choices": [
+        {
+          "text": "Show me what you have.",
+          "do": "vendor"
+        },
+        {
+          "text": "Goodbye.",
+          "do": "close"
+        }
+      ]
+    }
+  },
+  "openings": [
+    {
+      "line": "line3",
+      "when": {
+        "finished": ["tecwzhg7"]
+      }
+    }
+  ],
+  "$written": {
+    "build": "unknown",
+    "at": "2027-01-02T03:30:07Z"
+  }
+}
